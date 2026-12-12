@@ -1,0 +1,35 @@
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/30 ocr 863ch
+  p2/30 ocr 1878ch
+  p3/30 ocr 1936ch
+  p4/30 ocr 2193ch
+  p5/30 ocr 1935ch
+  p6/30 ocr 2379ch
+  p7/30 ocr 1589ch
+  p8/30 ocr 1816ch
+  p9/30 ocr 2297ch
+  p10/30 ocr 2091ch
+  p11/30 ocr 2067ch
+  p12/30 ocr 1943ch
+  p13/30 ocr 2052ch
+  p14/30 ocr 2337ch
+  p15/30 ocr 1839ch
+  p16/30 ocr 1682ch
+  p17/30 ocr 1964ch
+  p18/30 ocr 2334ch
+  p19/30 ocr 1945ch
+  p20/30 ocr 2004ch
+  p21/30 ocr 1934ch
+  p22/30 ocr 2308ch
+  p23/30 ocr 2781ch
+  p24/30 ocr 2627ch
+  p25/30 ocr 434ch
+  p26/30 text 1071ch
+  p27/30 text 1007ch
+  p28/30 text 1012ch
+  p29/30 text 1084ch
+  p30/30 text 454ch
+{"base":"SZABMU-RECONDUCTED-MDCAT-2024","pages":30,"ocr_pages":25,"chars":53856}

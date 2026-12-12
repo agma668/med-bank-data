@@ -1,0 +1,132 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/uhs-past-papers/UHS-2008-pastpaper-with-key.pdf",
+  "base": "UHS-2008-pastpaper-with-key",
+  "total_pages": 20,
+  "extracted_pages": 20,
+  "ocr_pages": 20,
+  "total_chars": 56138,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 2417
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3520
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3683
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3726
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 3659
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 3685
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3612
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=91",
+      "chars": 3486
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=91",
+      "chars": 3154
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=94",
+      "chars": 3080
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 2823
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 3478
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3582
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 3685
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3440
+    },
+    {
+      "page": 16,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 1684
+    },
+    {
+      "page": 17,
+      "method": "ocr",
+      "note": "ocr_conf=69",
+      "chars": 2984
+    },
+    {
+      "page": 18,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 76
+    },
+    {
+      "page": 19,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 183
+    },
+    {
+      "page": 20,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 181
+    }
+  ],
+  "generated_at": "2026-12-05T01:43:17.882Z"
+}

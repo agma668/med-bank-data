@@ -1,0 +1,132 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave3/ETEA-MDCAT-2024.pdf",
+  "base": "ETEA-MDCAT-2024",
+  "total_pages": 17,
+  "extracted_pages": 17,
+  "ocr_pages": 10,
+  "total_chars": 38749,
+  "dpi": 400,
+  "split_columns": true,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr-2col",
+      "note": "ocr_conf=92",
+      "chars": 3213,
+      "columns": 2
+    },
+    {
+      "page": 2,
+      "method": "ocr-2col",
+      "note": "ocr_conf=93",
+      "chars": 3360,
+      "columns": 2
+    },
+    {
+      "page": 3,
+      "method": "ocr-2col",
+      "note": "ocr_conf=94",
+      "chars": 3646,
+      "columns": 2
+    },
+    {
+      "page": 4,
+      "method": "ocr-2col",
+      "note": "ocr_conf=88",
+      "chars": 3231,
+      "columns": 2
+    },
+    {
+      "page": 5,
+      "method": "ocr-2col",
+      "note": "ocr_conf=91",
+      "chars": 2910,
+      "columns": 2
+    },
+    {
+      "page": 6,
+      "method": "ocr-2col",
+      "note": "ocr_conf=92",
+      "chars": 3323,
+      "columns": 2
+    },
+    {
+      "page": 7,
+      "method": "ocr-2col",
+      "note": "ocr_conf=92",
+      "chars": 4145,
+      "columns": 2
+    },
+    {
+      "page": 8,
+      "method": "ocr-2col",
+      "note": "ocr_conf=92",
+      "chars": 3616,
+      "columns": 2
+    },
+    {
+      "page": 9,
+      "method": "ocr-2col",
+      "note": "ocr_conf=93",
+      "chars": 4323,
+      "columns": 2
+    },
+    {
+      "page": 10,
+      "method": "ocr-2col",
+      "note": "ocr_conf=92",
+      "chars": 3437,
+      "columns": 2
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 555,
+      "columns": 1
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 531,
+      "columns": 1
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 525,
+      "columns": 1
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 551,
+      "columns": 1
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 557,
+      "columns": 1
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 557,
+      "columns": 1
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 269,
+      "columns": 1
+    }
+  ],
+  "generated_at": "2026-12-05T22:26:32.880Z"
+}

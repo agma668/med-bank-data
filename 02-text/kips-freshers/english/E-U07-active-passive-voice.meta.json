@@ -1,0 +1,42 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/english/E-U07-active-passive-voice.pdf",
+  "base": "E-U07-active-passive-voice",
+  "total_pages": 5,
+  "extracted_pages": 5,
+  "ocr_pages": 3,
+  "total_chars": 11758,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=90",
+      "chars": 4312
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 5212
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=37",
+      "chars": 1012
+    }
+  ],
+  "generated_at": "2026-12-04T23:36:20.046Z"
+}

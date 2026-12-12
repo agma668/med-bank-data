@@ -1,0 +1,328 @@
+# source: D:/MED-BANK/01-pdfs/kips-freshers/physics/P-U09-electronics-modern-physics.pdf
+# pages: 1-7 of 7
+
+
+===== PAGE 1 [text] =====
+@ preptitans
+ Follow
+ ELEVATE YOUR MDCAT PREP WITH  PREPTITANS
+ DIVE INTO A COMMUNITY OF ASPIRING MEDICAL MINDS
+ ON INSTAGRAM AND WHATSAPP.
+ Comment  Share
+ contact us:
+ prep like  pros!
+ STAY AHEAD WITH THE LATEST UPDATES, STUDY STRATERGIES AND
+ NAVIGATE THE MEDICAL JOURNEY TO SUCCESS WITH US!
+ LETS TURN DREAMS INTO  STETHOSCOPE!
+ @preptitans
+ +92-3417964379
+ preptitans@gmail.com  SCAN THE QR CODE TO JOIN US
+
+===== PAGE 2 [text] =====
+Follow
+ Comment
+Share
+ Follow our official Instagram account:
+ INSTAGRAM
+ Follow our Official WhatsApp Channel:
+ WHATSAPP CHANNEL
+ @ preptitans
+ prep like  pros!
+ LETS TURN DREAMS INTO  STETHOSCOPES!
+ FOUNDERS: Muhammad Tayyab Ali & Mellow
+ Join our WhatsApp community groups:
+ PREPTITANS  1
+ PREPTITANS 2
+ PREPTITANS  3
+ NOTE : If you have already joined one of our communities, please avoid joining
+ others, as the same material is shared across all of them
+ If all community groups are full or the links are not working, please contact us and
+ we will add you manually.
+ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ  ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ  ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ  ᵉᵛᵉʳ ᵉᵛᵉʳ ᵉᵛᵉʳ
+ Click Here Click Here Click Here
+ tͤ eͣ sͨ tͪ  Sͣ eͨ sͣ sͩ ıͤ oͫ nⷱ s drive
+ Click Here
+ Our Youtube Channel:
+ Click Here
+ Our Facebook platform:
+ ClicK Here
+
+===== PAGE 3 [ocr] =====
+Co fo VE   wa  ENBN &PIPREPARATION    :   Sh       WEARS Nes a Gy beat & 5x   nikaial :                 Lo
+wy 1              Ed      A"  ws    ey    Cd                 ;
+lie        PHYSICS MDCAT
+Yor          TOPIC WISE TEST (UNIT-9)                                              ed
+TOPICS: -              |              on                   Lo
+            v Electronics                                                               |
+~v Dawn of Modern Physics
+Q.1 Which device is primarily used for rectification?
+\. Transistor                       €. Diode                                     -
+       B. Capacitor         PR Ts               D. Resistor:
+       Q.2 The minimum frequency required to eject electrons is called              :
+A. Critical frequency          C. Threshold frequency (f,)
+B. Work frequency                    . D. Stopping frequency
+Q.3 If the scattering angle is 90°, the Compton shift (A2.) is:                         ytd                      ,
+A. 0         C.        :
+B. 2h                                      D. A/2               ;
+© Q.4 Wavelength of a 2 ¢V photon is approximately:
+A. 620 nm                  :               ~C. 6200 nm
+B. 62 nn                                       D. 0.62 nm                                        |
+Q.5 Voltage needed fora l A electron wavelength is:                     ;
+A. 150V            C: 15%
+.- -B, 1500:V                            CReliS       |
+Q.6 For a photosensitive surface, the work function is 3.3 x 107). Calculate the              |
+threshold frequency.
+A. 15 210" Hz                 C.25 x10" Hz                           |
+B.5 10" Hz                    - D.535 x 10M Hz
+Q.7 The work function of aluminium is 4.2 eV. If two photons, each of energy 3.5 ¢V   :
+:              strike an electron of aluminium, then emission of electrons will be                                         i
+A. Possible                  C. Not possible                                      |
+13. Data is incomplete                           DD. Depend upon the density of the surlace
+       Q.8 Full wave rectifier called center-tap design, uses
+A. Transtormer with center-taped secondary winding                           |               nL
+B. Inductor with center-taped secondary winding                              :
+(. Resistor with center-taped secondary winding                                                         RB             |
+1). Comparator with center-taped secondary winding
+Q.9 In half-wave rectification, the output frequency is:
+A. Equal to the input frequency              C. Twice the input frequency               "ig
+         13. Half the input frequency                   D. Four times the input frequency
+Q.10 The output frequency of a full-wave rectifier is:                                                   -
+A. I-qual to the input frequency                C. Twice the input frequency
+13. Half the input frequency                  D. Four times the input frequency
+Q.11 Which of the following is NOT a property of photons?
+© A. They have energy                      C. They have momentum            :
+B. They have charge                  D. They have frequency
+Q.12 Which of the following is true about the effect of electric and. magnetic fieldson ~~
+photons?                                                                                     :
+A. Photons are deflected by electric fields                                    |                 -
+13. Photons are deflected by magnetic fields                  |            .
+C. Photons are unaffected by electric and magnetic fields
+[). Photons are absorbed by electric fields                                  |
+© .13 Which of the following is true about the speed of photons?
+\. It depends on the medium               C. Itis always 3x10" m/s
+13. It is z¢ro in a vacuum                      D. It is infinite
+Q.14 If the frequency of incident light is below the threshold frequency:                  |
+A. Electrons are emitted with a delay
+13. No electrons are emitted                                          |
+C. Flectrons are emitted but with low energy
+|                 1) The metal heats up
+PHYSICS MDCAT UNIT-9 (A+ SERIES)                                            PAGE 1 OF 4
+ CamScanner
+
+===== PAGE 4 [ocr] =====
+gee              BEAN Tat                         ane gh Ha       PT       Tell  a
+FR eC                   :        eS  2    § Ng    J al   . 4    Xt Fa    Xi   ha       2
+LN KIPSIET es eG
+y         Ee                         RT PA      p
+Q.15 According to Einstein's photoelectric equation; K.E.man = ____-
+ng                A ht                     NT                 C.hi-o¢
+:        y              B.hf +e                                       D. ght                         ar THY
+Q.16 Which graph represents the correct relation between K.E.may and frequc "ey    .
+A. Parabola                                 C. Straight line with positive rend
+B. Hyperbola                                D. Straight line with negative slope 5
+Q.17 If the intensity of light is doubled, what happens to the photoelectric current.
+Cav          A. Becomes zero                            C. Halves w
+BB. Doubles                                   D. Remains the same
+Q.18 Which metal has the lowest work function?
+A Tron                  C. Copper
+B. Cesium (Cs)                              D. Platinum
+Q.19 The unit of work function is:                                            :
+       A Newton (N)                         :      C. Electron volt (¢V) or Joule (J)
+B ler (Hz)                                  D. Volt (V)                             1
+Q.20 If the frequency of light is equal to the threshold frequency, the  K.E. ol
+_ photoclectrons is:
+A Maximum                                  LC
+                B. Zero                                            D.o
+Q.21 The stopping potential depends on:
+A              A. Intensity of light               C. Frequency of light
+- B. Both intensity and frequency              D. Amplitude of light
+           Q.22 If the stopping potential is 2 V, the maximum K.E. of electrons is:
+A.2eV                               C.16~10 "J
+:                 B.3.2 x10 * J                     D.4eV                          :
+Q.23 If the wavelength of incident light is less than the threshold wavelength:
+A. No emission oceurs                        C. Emission occurs with K.I-. ~ 0
+B. Emission occurs but KLE. = ()             D. Emission depends on intensity
+Q.24 In the Compton Effect, the wavelength of the scattered photon is:
+A. Less than the incident photon             C. Greater than the incident photon
+          B. Equal to the incident photon           DD. None of the above
+     es     Q.25 The Compton Effect is significant for:                                                                  |
+A Visible light                      C. X-rays and gamma rays
+        B. Radio waves                 |             D. Infrared waves         .                              E
+Q.26 The recoil electron in Compton scattering gains:
+A. Only energy                              C. Only momentum
+- B. Both energy and momentum              D. None                                             :
+Q.27 The Compton Effect is negligible for visible light because:
+A Wavelength 1s woo small       :            C. Photon energy is too low             ’
+     1B. Electrons absorb all energy        D. None                                                  |
+Q.28 The rest mass energy of an electron is 0.511 MeV. What is the total energy released       Pry
+                 ‘when an electron-positron pair annihilates at rest?       :
+A. 0511 MeV                      C. 1.022 MeV              :               i
+B.2.044 MeV       D.0 MeV            |
+Q.29 If an electron and positron annihilate while moving with equal kinetic energy. the      |
+:             total energy of the photons produced will:                            ;
+A. Equal their rest mass energy     ~ C. Exceed their rest mass energy        |
+~ B. Be less than their rest mass energy         D. Depend on the direction of motion
+().30 A proton (charge te) and antiproton (charge —¢) annihilate. What is the total charoe
+of the resulting particles?           ho
+A +26                             C.-2e                :
+3.0                        :                D. +e
+().31 Annihilation of matter primarily produces:
+A. Neutrinos                   :                  C. Gamma photons      :
+j                   B. Alpha particles                         D. Beta particles
+|                ().32 Which process is the reverse of annihilation?
+                      A. Pair production                 |           C. Nuclear fission
+)                      B. Radioactive decay            D. Fusion
+;                                     |
+fo           PHYSICS MDCAT UNIT-9 (A+ PERIEN   :                                        PAGE 2 OF 4         |
+ CamScanner
+
+===== PAGE 5 [ocr] =====
+Y KIPSIETER “Yas of 2900 a
+;                                           LRTI S  ics) ” ¢    £5    oa    £5
+                      es                        I wb
+~ Q.33 Why are two photons typically emitted in opposite direction in annihilation’ of  |
+- ‘matter?           :
+A. To conserve energy                            C. To conserve charge
+B. To conserve momentum                       D. To conserve spin                    :
+Q.34 The rest mass energy of an electron is 0.511 MeV. What is the energy of each photon
+if annihilation occurs at rest?
+A 0.511 MeV                    C. 1.022 MeV
+B.2.044 MeV                                  D. 0.256 MeV
+Q.35 The speed of photons produced in annihilation is:             ak
+A. ¢/2         ARE                              Cie                 :
+B. 2¢               D. Variable
+Q.36 A photon has a wavelength of 1.2 X 10” > m. What is its energy?                  re.
+:     A. 3.02 MeV          |                      C. 1.03 MeV     -
+. B.2.04 MeV                            D. 0.51 MeV
+Q.37 A radio wave has a wavelength of 3 m. What is its frequency?
+-         A. bx 10° Hz          :     ne TEER lz
+B.1x10 * Hz       :                       D.0.1 Hz
+Q.38 Which experiment confirmed the wave nature of electrons?
+|     A. Young's double-slit +                C. Davisson-Germer           '                      :
+B. Millikan’s oil drop                           D. Rutherford’s alpha scattering
+Q-39 The De Broglie wavelength is inversely proportional to:
+        A. Mass                                     C. Velocity
+B. Both mass and velocity                     DD. Square root of mass
+Q.40 The thermal de Broglic wavelength decreases with:                                                        :
+           A. Increase in temperature                  C. Decrease in temperature
+:                  B. Increase in pressure                         D. Decrease in pressure                                       :
+Q.41 A proton and electron with the same de Broglie wavelength have:                                            !
+:         +A. Proton with higher K.L.                    C. Electron with higher K.E.
+           B. Same K.L.                                 D. Indeterminate
+:           Q.42 The de Broglie wavelength of a stationary particle is:
+            A. Zero          |          E                 C. Infinite
+B. Undefined                             * D. Planck's length
+Q.43 In Davisson-Germer, electrons scatter via:                                                :                             |
+A. Single shit                                   C. Double slit
+B. Crystal                                    D. Prism
+Q.44 In Davisson-Germer, varying the accelerating voltage alters the electrons:
+A. Charge         :                          C. Wavelength
+B. Mass                                D. Temperature
+,       Q.45 For a photon, how docs 4 vary with energy (KE)?                                           :       :
+A FF                                C. hat :                              -
+© B.axE                                 . Bam         :
+                               vi                ;
+Q.46. Why is the de Broglie wavelength of a baseball negligible?                    :
+A. Low velocity       C. Large mass            det                 :
+BB. High temperature                 :            D. Zero charge
+Q.47 The order of increasing wavelength for blue (b), green (8), red (r), and yellow (v)      :
+light is:                                                          ;                             :
+Ary. gb                                     C.ngvwb
+B.g.y.bor                                    BBB vb          :
+Q48 The frequency of light beam A is twice that of light beam B. The ratio E VER of
+            photon energies is:                                                                                             ;
+A 1D      y       ;                            C.1/4
+B 1/3                           “DA
+Q.49 The incident photon involved in the photoelectric effect experiment.
+A. Completely disappears                    C. Comes out with an increased frequency
+|                 BB. Comes out with a decreased frequency D. Comes out without change in frequency       :
+PHYSICS MDCAT UNIT-9 (A+ SERIES)                                         "PAGE 3 OF 4
+ CamScanner
+
+===== PAGE 6 [ocr] =====
+CL KEP OS sseeamanion TT mG (TIGER Ne,
+|                   Re Pa                                          = TT ie  ager    5    5   Ex  Ei
+                      i                          3 EF    oy    Ca
+Q.50. A free electron has a momentum of 5.0 x 107%! kgm/s, its wavelength is given by:
+A 13x10%m                       C. 13x10" m                 -
+             B.2.1 x10" m                D.2.1x10"* m
+Q.51 Wave is associated with matter                                                                     ’
+A. When it is stationary             Co.            |
+BB. When it is in motion with the velocity of light only
+             C. When it is in motion with any velocity
+DD. None of the above                          ig 1
+Q.52 Of the following, Compton scattering from clectrons is most casily observed for: |  :
+A. Microwaves                             C. Infrared light
+B. Visible light                        D. X rays         far 3
+Q.53 According to Compton’s effect, the increase in wave length
+              A. Depends on the wavelength of incident photon
+B. Is independent of the wavelength of incident photon
+          C. Depends on the velocity of incident photon.        |
+           D. Is not defined by any of there . ~~                        Tia
+Q.54 A radiation of energy E falls normally on a perfectly absorbing  surface. The
+momentum transferred to the surface is
+AE           ¢ 2
+                                             p¢
+B. Ec     ;                            D. 5
+¢                :        |
+Q.55 The applied input a.c. power to a half-wave rectifier is 100 watts. The d.c. output
+               power obtained is 40 watts. What is the rectification efficiency?
+A. 50%                                       C. 80%                                 :
+|                           B. 40%                                          D. 95%
+Q.56 If velocity Becomes 5 times, what happened to De Broglie Wavelength
+:      A. Decrease by 5 times                       C. Increasc by 5 times          |
+|                         B. Both                          :              D. None
+Q.57 Which of the following is correct relation for Compton's effect?
+| A                A. ie Bop — cos)                   C. 1 1.28 gq —cos0)
+RE                                  "I ‘me
+B. Li ANS AST — cost)                    D. LIL 1 cose)
+I I mc                                 if. me
+Q.58 The wavelength of the matter wave associated with a 10 eV free electron are:
+|               A.39%10"m                          C.1.3%x10%*m                         |
+|      B.1.2x10"m     |               . D.39x10"m                      al
+Q.59 The curves (A), (B), (C) and (D) show the variation between the applied potential
+difference (V) and the photoelectric current (I), at two different intensities of light
+(It > 12). In which figure is the correct variation shown      :
+f t    Intensity |      / t    Ticusin /     /    Intensity i.      {    hitenvin |
+“hens i,      J hntensin i   i       Tags
+|       i         ~~       %   a8       Sf {    / Ei {
+|            oN         v     V.         \    V     rege Xo         3
+                       A.                        B.                  C.                  1 ER         |
+            Q.60 What is produced during pair production? :                                              Ey
+     A Two electrons                               C. A photon and an electron                :
+:        13. An clectron and a positron       D. Two protons
+|           PHYSICS MDCAT UNIT-9 (A+ SERIES)                                       PAGE4 OF 4
+Koa i
+ CamScanner
+
+===== PAGE 7 [ocr] =====
+AY Yi  KIPS
+YZ” PREPARATIONS                                                                                           Ci
+
+1 O00 18 POOO® 31 OCOeO® 4 OOOO   Roll
+2 PPO00 UV A000 2 EO 4 EEE [[[[
+3 OP0® 18 O@O® 33 OO®OO® 48 OPO® OOOC
+4 @O®O® 1B OWOEO@O® 34 @EOO® 9 GEOE® OOOC
+
+5 @@OG® 20 ®OOG® 33 ®EOO® 550 OEO® OO®OCG
+6 O@O® 21 ®EO®® 3 OEOOG® 51 OE@OG® OOB®O®C
+7 O00 22 @900® 33 OEO®OO® 52 GWEOG OGOOOC
+8 @®O® 2 OOOO® 38 GEOO® 53 OOOO OOOOGCG
+9 @E®O® 22 OEOO® 39 GOOG 52 @EOOE® GOOG
+10 OO@® 25 OOOO® 440 OO®OO® 5 OOOO® OOOG
+1 O@O0O® 26 OOOG® 41 GEOG 56 @EO0® OEOOGCE
+12 OO0® 272 OWEOEOOG 442 OEed 57 Oe O00OeG
+13 @O®® 28 GWEOO® 483 OOOO 5583 CEO
+14  OX IGIO,  29  OIOX IO)  a4  OIOX IO   59  A@® EC @ "Use Bue Ball P.
+15   010] IO   30   O@ © ©   a5   0I10X IO    60   ol IOCIO) nas nie
+sumecr:__ (hye ics     cwonre__29_(A7 series)   in The Example
+NAME:      Ee —————————— EE oto (r= To Bl =     le:
+
+~~ R.NO.(NWORDS):_____     ME boi
+CLASS:                                                             SESSION:                                                     Incorrect Examples
+
+® sion                                                  DATE:
+
+i
+
+ CamScanner

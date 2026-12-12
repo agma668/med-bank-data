@@ -1,0 +1,30 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-repeaters/SOS-early-prep.pdf",
+  "base": "SOS-early-prep",
+  "total_pages": 3,
+  "extracted_pages": 3,
+  "ocr_pages": 2,
+  "total_chars": 7843,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1109
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 777
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 5957
+    }
+  ],
+  "generated_at": "2026-12-05T02:08:56.073Z"
+}

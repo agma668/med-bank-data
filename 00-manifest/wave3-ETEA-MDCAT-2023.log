@@ -1,0 +1,39 @@
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+Warning: Knockout groups not supported.
+  p1/17 ocr 2820ch
+Warning: Knockout groups not supported.
+  p2/17 ocr-2col 3053ch
+Warning: Knockout groups not supported.
+  p3/17 ocr-2col 2715ch
+Warning: Knockout groups not supported.
+  p4/17 ocr-2col 3262ch
+Warning: Knockout groups not supported.
+  p5/17 ocr-2col 2902ch
+Warning: Knockout groups not supported.
+  p6/17 ocr-2col 2453ch
+Warning: Knockout groups not supported.
+  p7/17 ocr-2col 3001ch
+Warning: Knockout groups not supported.
+  p8/17 ocr-2col 2820ch
+Warning: Knockout groups not supported.
+  p9/17 ocr-2col 3606ch
+Warning: Knockout groups not supported.
+  p10/17 ocr-2col 2640ch
+Warning: Knockout groups not supported.
+  p11/17 ocr-2col 3125ch
+Warning: Knockout groups not supported.
+  p12/17 ocr-2col 2751ch
+Warning: Knockout groups not supported.
+  p13/17 ocr-2col 2156ch
+Estimating resolution as 396
+  p14/17 ocr 3762ch
+Estimating resolution as 383
+  p15/17 ocr 5289ch
+Estimating resolution as 386
+  p16/17 ocr 4489ch
+Estimating resolution as 388
+  p17/17 ocr 3002ch
+{"base":"ETEA-MDCAT-2023","pages":17,"ocr_pages":17,"chars":53846}

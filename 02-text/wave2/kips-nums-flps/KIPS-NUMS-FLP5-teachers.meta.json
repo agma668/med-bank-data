@@ -1,0 +1,120 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-nums-flps/KIPS-NUMS-FLP5-teachers.pdf",
+  "base": "KIPS-NUMS-FLP5-teachers",
+  "total_pages": 18,
+  "extracted_pages": 18,
+  "ocr_pages": 1,
+  "total_chars": 39963,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1087
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 3416
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 2801
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 2928
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 2929
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 2462
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 2492
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 2935
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 3023
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 2931
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1847
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 1775
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 1713
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 1740
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1841
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 1722
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 1371
+    }
+  ],
+  "generated_at": "2026-12-05T00:47:55.221Z"
+}

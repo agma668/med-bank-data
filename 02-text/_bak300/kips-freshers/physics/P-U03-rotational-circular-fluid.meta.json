@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/physics/P-U03-rotational-circular-fluid.pdf",
+  "base": "P-U03-rotational-circular-fluid",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 17909,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=69",
+      "chars": 3483
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 4447
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 3566
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=61",
+      "chars": 4313
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=39",
+      "chars": 878
+    }
+  ],
+  "generated_at": "2026-12-04T23:18:49.050Z"
+}

@@ -1,0 +1,223 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave3/SZABMU-RECONDUCTED-MDCAT-2024.pdf",
+  "base": "SZABMU-RECONDUCTED-MDCAT-2024",
+  "total_pages": 30,
+  "extracted_pages": 30,
+  "ocr_pages": 25,
+  "total_chars": 53856,
+  "dpi": 400,
+  "split_columns": true,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 863,
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 1878,
+      "columns": 1
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=68",
+      "chars": 1936,
+      "columns": 1
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=66",
+      "chars": 2193,
+      "columns": 1
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1935,
+      "columns": 1
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 2379,
+      "columns": 1
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=65",
+      "chars": 1589,
+      "columns": 1
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=67",
+      "chars": 1816,
+      "columns": 1
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=62",
+      "chars": 2297,
+      "columns": 1
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=63",
+      "chars": 2091,
+      "columns": 1
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=70",
+      "chars": 2067,
+      "columns": 1
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=63",
+      "chars": 1943,
+      "columns": 1
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=65",
+      "chars": 2052,
+      "columns": 1
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 2337,
+      "columns": 1
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=65",
+      "chars": 1839,
+      "columns": 1
+    },
+    {
+      "page": 16,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 1682,
+      "columns": 1
+    },
+    {
+      "page": 17,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 1964,
+      "columns": 1
+    },
+    {
+      "page": 18,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 2334,
+      "columns": 1
+    },
+    {
+      "page": 19,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 1945,
+      "columns": 1
+    },
+    {
+      "page": 20,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 2004,
+      "columns": 1
+    },
+    {
+      "page": 21,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 1934,
+      "columns": 1
+    },
+    {
+      "page": 22,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 2308,
+      "columns": 1
+    },
+    {
+      "page": 23,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 2781,
+      "columns": 1
+    },
+    {
+      "page": 24,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 2627,
+      "columns": 1
+    },
+    {
+      "page": 25,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 434,
+      "columns": 1
+    },
+    {
+      "page": 26,
+      "method": "text",
+      "note": "",
+      "chars": 1071,
+      "columns": 1
+    },
+    {
+      "page": 27,
+      "method": "text",
+      "note": "",
+      "chars": 1007,
+      "columns": 1
+    },
+    {
+      "page": 28,
+      "method": "text",
+      "note": "",
+      "chars": 1012,
+      "columns": 1
+    },
+    {
+      "page": 29,
+      "method": "text",
+      "note": "",
+      "chars": 1084,
+      "columns": 1
+    },
+    {
+      "page": 30,
+      "method": "text",
+      "note": "",
+      "chars": 454,
+      "columns": 1
+    }
+  ],
+  "generated_at": "2026-12-05T22:31:24.201Z"
+}

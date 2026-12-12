@@ -1,0 +1,1042 @@
+{
+  "perFile": [
+    {
+      "file": "B-U01-cell-structure-function.txt",
+      "questions": 23,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U02-biological-molecules-enzymes.txt",
+      "questions": 32,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U03-bioenergetics.txt",
+      "questions": 40,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U04-biodiversity-biotech.txt",
+      "questions": 30,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U05-homeostasis.txt",
+      "questions": 28,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U06-digestion-respiration.txt",
+      "questions": 22,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U07-circulation-immunity.txt",
+      "questions": 14,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U08-coordination-control.txt",
+      "questions": 23,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U09-reproduction-support-movement.txt",
+      "questions": 38,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "B-U10-variation-genetics-evolution.txt",
+      "questions": 49,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U01-fundamental-concepts.txt",
+      "questions": 35,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U02-atomic-structure-bonding.txt",
+      "questions": 46,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U03-states-of-matter.txt",
+      "questions": 48,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U04-equilibrium-kinetics.txt",
+      "questions": 32,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U05-thermochem-electrochem.txt",
+      "questions": 36,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U06-s-p-block-transition.txt",
+      "questions": 29,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U07-organic-hydrocarbons.txt",
+      "questions": 43,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U08-benzene-alkyl-halides.txt",
+      "questions": 25,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U09-alcohols-phenols-aldehydes.txt",
+      "questions": 46,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "C-U10-carboxylic-macromolecules.txt",
+      "questions": 41,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "COMB-2-bio-chem.txt",
+      "questions": 129,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "COMB-3-phy-eng-lr.txt",
+      "questions": 136,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U01-subject-verb-agreement.txt",
+      "questions": 13,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U02-clauses-conjunctions.txt",
+      "questions": 25,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U03-tenses-verb-forms.txt",
+      "questions": 15,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U04-combination-mistakes.txt",
+      "questions": 25,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U05-misc-mistakes-modifiers.txt",
+      "questions": 19,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U06-prepositions.txt",
+      "questions": 31,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U07-active-passive-voice.txt",
+      "questions": 28,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U08-narration-punctuation.txt",
+      "questions": 31,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U09-nouns-determiners.txt",
+      "questions": 28,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "E-U10-pronouns-comprehension.txt",
+      "questions": 36,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U01-letter-symbol-series.txt",
+      "questions": 14,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U02-logical-problems.txt",
+      "questions": 17,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U03-logical-deductions.txt",
+      "questions": 16,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U04-course-of-action.txt",
+      "questions": 20,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U05-cause-and-effect.txt",
+      "questions": 16,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U06-critical-thinking.txt",
+      "questions": 17,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U01-force-and-motion.txt",
+      "questions": 55,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U02-work-and-energy.txt",
+      "questions": 52,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U03-rotational-circular-fluid.txt",
+      "questions": 26,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U04-waves-vectors-equilibrium.txt",
+      "questions": 35,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U05-thermodynamics.txt",
+      "questions": 37,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U06-electrostatics.txt",
+      "questions": 47,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U07-current-electricity-ac.txt",
+      "questions": 26,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U08-electromagnetism-emi.txt",
+      "questions": 22,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U09-electronics-modern-physics.txt",
+      "questions": 49,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "P-U10-atomic-spectra-nuclear.txt",
+      "questions": 38,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SW-biology.txt",
+      "questions": 91,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SW-chemistry.txt",
+      "questions": 88,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SW-english.txt",
+      "questions": 87,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SW-lr.txt",
+      "questions": 32,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SW-physics.txt",
+      "questions": 84,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SOS-early-prep.txt",
+      "questions": 2,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SOS-regular.txt",
+      "questions": 0,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "EP-biology-u1-10.txt",
+      "questions": 442,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "EP-chemistry-u1-10.txt",
+      "questions": 514,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "EP-english-u1-10.txt",
+      "questions": 315,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "EP-physics-u1-10.txt",
+      "questions": 33,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U01-letter-number-series.txt",
+      "questions": 16,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U02-logical-problems.txt",
+      "questions": 17,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-immunity-pyqs.txt",
+      "questions": 54,
+      "answered": 54,
+      "key_page": 7,
+      "key_entries": 61,
+      "key_conflicts": 1
+    },
+    {
+      "file": "BIO-past-paper-2021.txt",
+      "questions": 225,
+      "answered": 225,
+      "key_page": 26,
+      "key_entries": 230,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-past-paper-2022.txt",
+      "questions": 230,
+      "answered": 227,
+      "key_page": 39,
+      "key_entries": 227,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-past-paper-2023.txt",
+      "questions": 576,
+      "answered": 300,
+      "key_page": 66,
+      "key_entries": 300,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-past-paper-2024.txt",
+      "questions": 508,
+      "answered": 285,
+      "key_page": 62,
+      "key_entries": 285,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-past-paper-2025.txt",
+      "questions": 382,
+      "answered": 300,
+      "key_page": 28,
+      "key_entries": 300,
+      "key_conflicts": 0
+    },
+    {
+      "file": "CHEM-past-paper-2021.txt",
+      "questions": 135,
+      "answered": 134,
+      "key_page": 16,
+      "key_entries": 142,
+      "key_conflicts": 3
+    },
+    {
+      "file": "CHEM-past-paper-2022.txt",
+      "questions": 337,
+      "answered": 290,
+      "key_page": 39,
+      "key_entries": 290,
+      "key_conflicts": 0
+    },
+    {
+      "file": "CHEM-past-paper-2023.txt",
+      "questions": 353,
+      "answered": 294,
+      "key_page": 41,
+      "key_entries": 294,
+      "key_conflicts": 6
+    },
+    {
+      "file": "CHEM-past-paper-2024.txt",
+      "questions": 335,
+      "answered": 300,
+      "key_page": 39,
+      "key_entries": 300,
+      "key_conflicts": 0
+    },
+    {
+      "file": "CHEM-past-paper-2025.txt",
+      "questions": 292,
+      "answered": 290,
+      "key_page": 34,
+      "key_entries": 293,
+      "key_conflicts": 2
+    },
+    {
+      "file": "PYQ-circular-motion.txt",
+      "questions": 106,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "PYQ-forces-motion.txt",
+      "questions": 110,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "PYQ-work-power-energy.txt",
+      "questions": 56,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "Physics-set1-part2.txt",
+      "questions": 48,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "Physics-set1-test.txt",
+      "questions": 201,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "Physics-set2-test.txt",
+      "questions": 200,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SET1-bio-chem.txt",
+      "questions": 385,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "set-2.txt",
+      "questions": 73,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "set2-nuclear-worksheet.txt",
+      "questions": 0,
+      "answered": 0,
+      "key_page": 1,
+      "key_entries": 59,
+      "key_conflicts": 48
+    },
+    {
+      "file": "SL-biology-national-ultimatum.txt",
+      "questions": 13,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SL-chemistry-one-page.txt",
+      "questions": 7,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SL-imp-mdcat.txt",
+      "questions": 0,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SL-organic-one-page-remaining.txt",
+      "questions": 4,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SL-physics-one-page.txt",
+      "questions": 10,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "UHS-2008-pastpaper-with-key.txt",
+      "questions": 220,
+      "answered": 71,
+      "key_page": 17,
+      "key_entries": 83,
+      "key_conflicts": 13
+    },
+    {
+      "file": "UHS-2009-pastpaper-with-key.txt",
+      "questions": 220,
+      "answered": 62,
+      "key_page": 19,
+      "key_entries": 76,
+      "key_conflicts": 7
+    },
+    {
+      "file": "UHS-2010-pastpaper-with-key.txt",
+      "questions": 220,
+      "answered": 45,
+      "key_page": 18,
+      "key_entries": 52,
+      "key_conflicts": 7
+    },
+    {
+      "file": "UHS-2011-pastpaper-with-key.txt",
+      "questions": 220,
+      "answered": 40,
+      "key_page": 20,
+      "key_entries": 46,
+      "key_conflicts": 4
+    },
+    {
+      "file": "UHS-2012-pastpaper-with-key.txt",
+      "questions": 219,
+      "answered": 74,
+      "key_page": 20,
+      "key_entries": 83,
+      "key_conflicts": 9
+    },
+    {
+      "file": "UHS-2013-pastpaper-with-key.txt",
+      "questions": 220,
+      "answered": 31,
+      "key_page": 21,
+      "key_entries": 34,
+      "key_conflicts": 7
+    },
+    {
+      "file": "UHS-2014-pastpaper-with-key.txt",
+      "questions": 220,
+      "answered": 26,
+      "key_page": 22,
+      "key_entries": 35,
+      "key_conflicts": 5
+    },
+    {
+      "file": "UHS-2015-pastpaper-with-key.txt",
+      "questions": 220,
+      "answered": 78,
+      "key_page": 21,
+      "key_entries": 90,
+      "key_conflicts": 6
+    },
+    {
+      "file": "UHS-2016-pastpaper-with-key.txt",
+      "questions": 220,
+      "answered": 45,
+      "key_page": 20,
+      "key_entries": 57,
+      "key_conflicts": 8
+    },
+    {
+      "file": "UHS-2018-pastpaper-with-key.txt",
+      "questions": 170,
+      "answered": 18,
+      "key_page": 22,
+      "key_entries": 26,
+      "key_conflicts": 0
+    },
+    {
+      "file": "UHS-2022-pastpaper-with-key.txt",
+      "questions": 196,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "UHS-2023-pastpaper-with-key.txt",
+      "questions": 334,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "UHS-2024-pastpaper-with-key.txt",
+      "questions": 177,
+      "answered": 50,
+      "key_page": 17,
+      "key_entries": 54,
+      "key_conflicts": 5
+    },
+    {
+      "file": "UHS-year-wise-compilation-with-key.txt",
+      "questions": 220,
+      "answered": 121,
+      "key_page": 18,
+      "key_entries": 153,
+      "key_conflicts": 445
+    },
+    {
+      "file": "KIPS-NUMS-FLP1-academic-with-key.txt",
+      "questions": 145,
+      "answered": 9,
+      "key_page": 17,
+      "key_entries": 5,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP1-teachers.txt",
+      "questions": 252,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP2-academic-with-key.txt",
+      "questions": 146,
+      "answered": 1,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP2-teachers.txt",
+      "questions": 252,
+      "answered": 1,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP3-academic-with-key.txt",
+      "questions": 239,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP3-teachers.txt",
+      "questions": 252,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP4-academic-with-key.txt",
+      "questions": 155,
+      "answered": 0,
+      "key_page": 15,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP4-teachers.txt",
+      "questions": 252,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP5-academic-with-key.txt",
+      "questions": 143,
+      "answered": 1,
+      "key_page": 17,
+      "key_entries": 1,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-NUMS-FLP5-teachers.txt",
+      "questions": 252,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-U01.txt",
+      "questions": 60,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-U02.txt",
+      "questions": 60,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-U03.txt",
+      "questions": 60,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-U04.txt",
+      "questions": 50,
+      "answered": 25,
+      "key_page": 4,
+      "key_entries": 27,
+      "key_conflicts": 2
+    },
+    {
+      "file": "BIO-U05.txt",
+      "questions": 60,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-U06.txt",
+      "questions": 61,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-U07.txt",
+      "questions": 60,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-U08.txt",
+      "questions": 52,
+      "answered": 25,
+      "key_page": 4,
+      "key_entries": 29,
+      "key_conflicts": 1
+    },
+    {
+      "file": "BIO-U09.txt",
+      "questions": 60,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "BIO-U10.txt",
+      "questions": 60,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "CHEM-U01.txt",
+      "questions": 104,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "CHEM-U02.txt",
+      "questions": 98,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "ENG-U01.txt",
+      "questions": 76,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "LR-U01.txt",
+      "questions": 32,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "PHY-U01.txt",
+      "questions": 97,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "PHY-U02.txt",
+      "questions": 85,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "NUMS-Dogars-solved-papers.txt",
+      "questions": 255,
+      "answered": 152,
+      "key_page": 176,
+      "key_entries": 107,
+      "key_conflicts": 7
+    },
+    {
+      "file": "STEP-FLP1-marked.txt",
+      "questions": 175,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "STEP-FLP2-marked.txt",
+      "questions": 181,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    }
+  ],
+  "totals": {
+    "questions": 14894,
+    "answered": 3574,
+    "complete_options": 10125,
+    "flagged": 5215
+  }
+}

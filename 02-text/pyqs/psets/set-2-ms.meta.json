@@ -1,0 +1,24 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/psets/set-2-ms.pdf",
+  "base": "set-2-ms",
+  "total_pages": 2,
+  "extracted_pages": 2,
+  "ocr_pages": 0,
+  "total_chars": 1468,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 1297
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 171
+    }
+  ],
+  "generated_at": "2026-12-04T23:47:30.953Z"
+}

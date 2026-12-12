@@ -1,0 +1,78 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/swifts/SW-chemistry.pdf",
+  "base": "SW-chemistry",
+  "total_pages": 11,
+  "extracted_pages": 11,
+  "ocr_pages": 9,
+  "total_chars": 40253,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 4219
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=67",
+      "chars": 4523
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 4774
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 5010
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 4074
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 4003
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 4780
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 5314
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=41",
+      "chars": 2334
+    }
+  ],
+  "generated_at": "2026-12-04T23:33:39.008Z"
+}

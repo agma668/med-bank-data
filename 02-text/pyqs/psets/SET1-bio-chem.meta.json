@@ -1,0 +1,318 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/psets/SET1-bio-chem.pdf",
+  "base": "SET1-bio-chem",
+  "total_pages": 51,
+  "extracted_pages": 51,
+  "ocr_pages": 1,
+  "total_chars": 68119,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 1500
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 1310
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 1599
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1371
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 1340
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 1362
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 1365
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 1365
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 1146
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 1683
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 1443
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1432
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 1272
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 1290
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 1644
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1495
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 1380
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 1677
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 1205
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 1242
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 1061
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 1253
+    },
+    {
+      "page": 23,
+      "method": "text",
+      "note": "",
+      "chars": 1219
+    },
+    {
+      "page": 24,
+      "method": "text",
+      "note": "",
+      "chars": 1336
+    },
+    {
+      "page": 25,
+      "method": "text",
+      "note": "",
+      "chars": 1140
+    },
+    {
+      "page": 26,
+      "method": "text",
+      "note": "",
+      "chars": 1432
+    },
+    {
+      "page": 27,
+      "method": "text",
+      "note": "",
+      "chars": 1259
+    },
+    {
+      "page": 28,
+      "method": "text",
+      "note": "",
+      "chars": 1164
+    },
+    {
+      "page": 29,
+      "method": "text",
+      "note": "",
+      "chars": 1465
+    },
+    {
+      "page": 30,
+      "method": "text",
+      "note": "",
+      "chars": 1237
+    },
+    {
+      "page": 31,
+      "method": "text",
+      "note": "",
+      "chars": 1344
+    },
+    {
+      "page": 32,
+      "method": "text",
+      "note": "",
+      "chars": 1098
+    },
+    {
+      "page": 33,
+      "method": "text",
+      "note": "",
+      "chars": 1018
+    },
+    {
+      "page": 34,
+      "method": "text",
+      "note": "",
+      "chars": 1349
+    },
+    {
+      "page": 35,
+      "method": "text",
+      "note": "",
+      "chars": 1402
+    },
+    {
+      "page": 36,
+      "method": "text",
+      "note": "",
+      "chars": 1757
+    },
+    {
+      "page": 37,
+      "method": "text",
+      "note": "",
+      "chars": 1334
+    },
+    {
+      "page": 38,
+      "method": "text",
+      "note": "",
+      "chars": 1369
+    },
+    {
+      "page": 39,
+      "method": "text",
+      "note": "",
+      "chars": 1261
+    },
+    {
+      "page": 40,
+      "method": "text",
+      "note": "",
+      "chars": 1414
+    },
+    {
+      "page": 41,
+      "method": "text",
+      "note": "",
+      "chars": 1372
+    },
+    {
+      "page": 42,
+      "method": "text",
+      "note": "",
+      "chars": 1378
+    },
+    {
+      "page": 43,
+      "method": "text",
+      "note": "",
+      "chars": 1194
+    },
+    {
+      "page": 44,
+      "method": "text",
+      "note": "",
+      "chars": 1155
+    },
+    {
+      "page": 45,
+      "method": "text",
+      "note": "",
+      "chars": 1288
+    },
+    {
+      "page": 46,
+      "method": "text",
+      "note": "",
+      "chars": 1455
+    },
+    {
+      "page": 47,
+      "method": "text",
+      "note": "",
+      "chars": 1423
+    },
+    {
+      "page": 48,
+      "method": "text",
+      "note": "",
+      "chars": 1518
+    },
+    {
+      "page": 49,
+      "method": "text",
+      "note": "",
+      "chars": 1446
+    },
+    {
+      "page": 50,
+      "method": "text",
+      "note": "",
+      "chars": 1767
+    },
+    {
+      "page": 51,
+      "method": "text+ocr",
+      "note": "ocr_conf=94",
+      "chars": 90
+    }
+  ],
+  "generated_at": "2026-12-04T23:47:20.178Z"
+}

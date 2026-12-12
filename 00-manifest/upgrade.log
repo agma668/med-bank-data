@@ -1,0 +1,764 @@
+== waiting for finish.sh Sat Dec  5 05:00:28 PST 2026 ==
+== waiting for finish.sh Sat Dec  5 05:12:20 PST 2026 ==
+finish.sh never completed; aborting
+== waiting for finish.sh Sat Dec  5 06:35:17 PST 2026 ==
+== waiting for 0 active extractors Sat Dec  5 06:35:17 PST 2026 ==
+49 files at 300dpi queued for 400dpi
+== redo at 400dpi Sat Dec  5 06:40:32 PST 2026 ==
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/20 ocr 2417ch
+  p2/20 ocr 3520ch
+  p3/21 ocr 3499ch
+  p4/21 ocr 3744ch
+  p5/21 ocr 3270ch
+  p6/21 ocr 3830ch
+  p7/21 ocr 3717ch
+  p8/21 ocr 3813ch
+  p9/21 ocr 3311ch
+  p10/21 ocr 3065ch
+  p11/21 ocr 2904ch
+  p12/21 ocr 3336ch
+  p13/21 ocr 3508ch
+  p14/21 ocr 3591ch
+  p15/21 ocr 3222ch
+  p16/21 ocr 3310ch
+  p17/22 ocr 3432ch  p18/21 ocr 2926ch
+   p19/22 ocr 2870ch
+  p20/22 ocr 76ch
+  p21/22 ocr 183ch
+  p22/22 ocr 181ch
+{"base":"UHS-2009-pastpaper-with-key","pages":22,"ocr_pages":22,"chars":58987}
+paper-with-key.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/23 ocr 2496ch
+  p2/23 ocr 2321ch
+  p3/23 ocr 3113ch
+  p4/23 ocr 2053ch
+  p5/23 ocr 2123ch
+  p6/23 ocr 3379ch
+  p7/23 ocr 3824ch
+  p8/23 ocr 3248ch
+  p9/23 ocr 3562ch
+  p10/23 ocr 2850ch
+  p11/23 ocr 3018ch
+  p12/23 ocr 3344ch
+  p13/23 ocr 2653ch
+  p14/23 ocr 3474ch
+  p15/23 ocr 3548ch
+  p16/23 ocr 3400ch
+  p17/23 ocr 3648ch
+  p18/23 ocr 3688ch
+  p19/23 ocr 3247ch
+  p20/23 ocr 3104ch
+  p21/23 ocr 76ch
+  p22/23 ocr 183ch
+  p23/23 ocr 181ch
+{"base":"UHS-2011-pastpaper-with-key","pages":23,"ocr_pages":23,"chars":62533}
+h
+  p17/23 ocr 3741ch
+  p18/23 ocr 3370ch
+  p19/23 ocr 1774ch
+  p20/23 ocr 3011ch
+  p21/23 ocr 76ch
+  p22/23 ocr 183ch
+  p23/23 ocr 181ch
+{"base":"UHS-2012-pastpaper-with-key","pages":23,"ocr_pages":23,"chars":59522}
+ne cannot be recognized!!
+  p8/24 ocr 3653ch
+  p9/24 ocr 1698ch
+  p10/24 ocr 2108ch
+  p11/24 ocr 2204ch
+  p12/24 ocr 3277ch
+  p13/24 ocr 3144ch
+  p14/24 ocr 2740ch
+  p15/24 ocr 3522ch
+  p16/24 ocr 3500ch
+  p17/24 ocr 3645ch
+  p18/24 ocr 3494ch
+  p19/24 ocr 3517ch
+  p20/24 ocr 2920ch
+  p21/24 ocr 2730ch
+  p22/24 ocr 76ch
+  p23/24 ocr 183ch
+  p24/24 ocr 181ch
+{"base":"UHS-2013-pastpaper-with-key","pages":24,"ocr_pages":24,"chars":61900}
+[tess] initializing api
+  p1/25 ocr 2333ch
+  p2/25 ocr 2722ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p3/25 ocr 2184ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small   p4/7 ocr 4198ch
+  p5/7 ocr 5327ch
+  p6/7 ocr 4034ch
+  p7/7 ocr 976ch
+{"base":"P-U01-force-and-motion","pages":7,"ocr_pages":5,"chars":20131}
+not be recognized!!
+  p5/25 ocr 2591ch
+Image too small to scale!! (2x36   p4/7 ocr 5470ch
+  p5/7 ocr 4113ch
+  p6/7 ocr 5343ch
+  p7/7 ocr 1269ch
+{"base":"P-U02-work-and-energy","pages":7,"ocr_pages":5,"chars":21567}
+ch
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+  p7/25 ocr 2637ch
+  p8/25 ocr 3349ch
+  p9/25 ocr 2562ch
+  p10/25 ocr 3399ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p11/25 ocr 2652ch
+Line cannot be recognized!!
+  p12/25 ocr 2963ch
+  p13/25 ocr 2939ch
+  p14/25 ocr 3132ch
+  p15/25 ocr 2869ch
+  p16/25 ocr 3505ch
+  p17/25 ocr 3585ch
+  p18/25 ocr 3597ch
+  p19/25 ocr 3809ch
+  p20/25 ocr 3433ch
+  p21/25 ocr 2152ch
+  p22/25 ocr 2772ch
+  p23/25 ocr 76ch
+  p24/25 ocr 183ch
+  p25/25 ocr 181ch
+{"base":"UHS-2014-pastpaper-with-key","pages":25,"ocr_pages":25,"chars":64858}
+cognized!!
+
+  p5/7 ocr 4289ch
+  p6/7 ocr 3986ch
+  p7/7 ocr 922ch
+{"base":"P-U04-waves-vectors-equilibrium","pages":7,"ocr_pages":5,"chars":19283}
+ 810ch
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/8 ocr 3395ch
+  p4/8 ocr 3670ch
+  p5/8 ocr 3639ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p6/8 ocr 4388ch
+Line cannot be recognized!!
+  p7/8 ocr 651ch
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p8/8 ocr 1081ch
+{"base":"P-U05-thermodynamics","pages":8,"ocr_pages":6,"chars":18046}
+":5,"chars":17792}
+Line cannot be recognized!!
+alizing api
+  p3/7 ocr 3047ch
+  p4/7 ocr 3665ch
+  p5/7 ocr 4304ch
+  p6/7 ocr 3413ch
+  p7/7 ocr 1159ch
+{"base":"P-U07-current-electricity-ac","pages":7,"ocr_pages":5,"chars":16810}
+act
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 3647ch
+  p4/7 ocr 6294ch
+  p5/7 ocr 4228ch
+  p6/7 ocr 4798ch
+  p7/7 ocr 966ch
+{"base":"P-U08-electromagnetism-emi","pages":7,"ocr_pages":5,"chars":21155}
+ing language traineddata
+[tess] initializing api
+  p3/7 ocr 4247ch
+  p4/7 ocr 4653ch
+  p5/7 ocr 4370ch
+  p6/7 ocr 3616ch
+  p7/7 ocr 1161ch
+{"base":"P-U09-electronics-modern-physics","pages":7,"ocr_pages":5,"chars":19269}
+sseract
+[tess] loading language traineddata
+[tess] initializing api
+Image too small to scale!! (2x36 vs min width of 3)
+  p3/7 ocr 6640ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p4/7 ocr 3909ch
+  p5/7 ocr 5741ch
+  p6/7 ocr 4173ch
+  p7/7 ocr 1313ch
+{"base":"P-U10-atomic-spectra-nuclear","pages":7,"ocr_pages":5,"chars":22998}
+ess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 4436ch
+  p4/7 ocr 3330ch
+  p5/7 ocr 4009ch
+  p6/7 ocr 3798ch
+  p7/7 ocr 1304ch
+{"base":"C-U01-fundamental-concepts","pages":7,"ocr_pages":5,"chars":18099}
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 3143ch
+  p4/7 ocr 3622ch
+  p5/7 ocr 3638ch
+  p6/7 ocr 3414ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p7/7 ocr 724ch
+{"base":"C-U02-atomic-structure-bonding","pages":7,"ocr_pages":5,"chars":15763}
+Line cannot be recognized!!
+r 3245ch
+  p4/7 ocr 4193ch
+  p5/7 ocr 3839ch
+  p6/7 ocr 3572ch
+  p7/7 ocr 985ch
+{"base":"C-U03-states-of-matter","pages":7,"ocr_pages":5,"chars":17056}
+t core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 4386ch
+  p4/7 ocr 4496ch
+  p5/7 ocr 4323ch
+  p6/7 ocr 4473ch
+  p7/7 ocr 1216ch
+{"base":"C-U04-equilibrium-kinetics","pages":7,"ocr_pages":5,"chars":20116}
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 3545ch
+  p4/7 ocr 4489ch
+  p5/7 ocr 3872ch
+  p6/7 ocr 3747ch
+  p7/7 ocr 878ch
+{"base":"C-U05-thermochem-electrochem","pages":7,"ocr_pages":5,"chars":17753}
+ading language traineddata
+[tess] initializing api
+  p3/7 ocr 3861ch
+  p4/7 ocr 4161ch
+  p5/7 ocr 2899ch
+  p6/7 ocr 4139ch
+  p7/7 ocr 1188ch
+{"base":"C-U06-s-p-block-transition","pages":7,"ocr_pages":5,"chars":17470}
+ding tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 3234ch
+  p4/7 ocr 3686ch
+  p5/7 ocr 4818ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p6/7 ocr 3473ch
+Line cannot be recognized!!
+  p7/7 ocr 875ch
+{"base":"C-U07-organic-hydrocarbons","pages":7,"ocr_pages":5,"chars":17308}
+4/7 ocr 4675ch
+  p5/7 ocr 3996ch
+  p6/7 ocr 4203ch
+  p7/7 ocr 1176ch
+{"base":"C-U08-benzene-alkyl-halides","pages":7,"ocr_pages":5,"chars":19035}
+] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 3615ch
+  p4/7 ocr 5015ch
+  p5/7 ocr 4581ch
+  p6/7 ocr 4462ch
+  p7/7 ocr 1226ch
+{"base":"C-U09-alcohols-phenols-aldehydes","pages":7,"ocr_pages":5,"chars":20121}
+esseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 2672ch
+  p4/7 ocr 3745ch
+  p5/7 ocr 3120ch
+  p6/7 ocr 3945ch
+Warning: getOperatorList - ignoring ExtGState: "FormatError: ExtGState should be a dictionary.".
+  p7/7 ocr 671ch
+{"base":"C-U10-carboxylic-macromolecules","pages":7,"ocr_pages":5,"chars":15375}
+cr 4828ch
+  p5/7 ocr 4511ch
+  p6/7 ocr 4480ch
+  p7/7 ocr 1389ch
+{"base":"B-U01-cell-structure-function","pages":7,"ocr_pages":5,"chars":21664}
+tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 3313ch
+  p4/7 ocr 4842ch
+  p5/7 ocr 3965ch
+  p6/7 ocr 5040ch
+  p7/7 ocr 1124ch
+{"base":"B-U02-biological-molecules-enzymes","pages":7,"ocr_pages":5,"chars":19506}
+tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 3517ch
+  p4/7 ocr 3585ch
+  p5/7 ocr 3944ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p6/7 ocr 4098ch
+Line cannot be recognized!!
+  p7/7 ocr 1182ch
+{"base":"B-U03-bioenergetics","pages":7,"ocr_pages":5,"chars":17548}
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+alizing api
+  p3/5 ocr 5286ch
+  p4/5 ocr 4816ch
+  p5/5 ocr 1345ch
+  p6/7 ocr 3914ch
+  p7/7 ocr 1307ch
+{"base":"B-U04-biodiversity-biotech","pages":7,"ocr_pages":5,"chars":18024}
+initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/5 ocr 4439ch
+  p4/5 ocr 4860ch
+  p5/5 ocr 1113ch
+{"base":"E-U02-clauses-conjunctions","pages":5,"ocr_pages":3,"chars":11634}
+e
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/5 ocr 3962ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p4/5 ocr 5302ch
+Line cannot be recognized!!
+  p5/5 ocr 1307ch
+{"base":"E-U03-tenses-verb-forms","pages":5,"ocr_pages":3,"chars":11793}
+eddata
+[tess] initializing api
+  p3/5 ocr 5850ch
+  p4/5 ocr 6895ch
+  p5/5 ocr 1150ch
+{"base":"E-U04-combination-mistakes","pages":5,"ocr_pages":3,"chars":15117}
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/5 ocr 5873ch
+  p4/5 ocr 5805ch
+  p5/5 ocr 1066ch
+{"base":"E-U05-misc-mistakes-modifiers","pages":5,"ocr_pages":3,"chars":13966}
+s] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/11 ocr 4067ch
+  p4/11 ocr 3334ch
+  p5/11 ocr 4399ch
+  p6/11 ocr 3762ch
+  p7/11 ocr 4550ch
+  p8/11 ocr 5102ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p9/11 ocr 4640ch
+Line cannot be recognized!!
+  p10/11 ocr 5002ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p11/11 ocr 2196ch
+{"base":"SW-biology","pages":11,"ocr_pages":9,"chars":38274}
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line can  p10/11 ocr 5928ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p11/11 ocr 2530ch
+{"base":"SW-chemistry","pages":11,"ocr_pages":9,"chars":41976}
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+sseract
+[tess] loading language traineddata
+[tess] initializing api
+Image too small to scale!! (2x36 vs min width of 3)
+  p3/7 ocr 1936ch
+Line cannot be recognized!!
+  p4/7 ocr 2360ch
+  p5/7 ocr 2419ch
+  p6/7 ocr 1263ch
+  p7/7 ocr 939ch
+{"base":"LR-U03-logical-deductions","pages":7,"ocr_pages":5,"chars":10139}
+ss] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 2435ch
+  p4/7 ocr 3260ch
+  p5/7 ocr 2895ch
+  p6/7 ocr 3551ch
+  p7/7 ocr 987ch
+{"base":"LR-U04-course-of-action","pages":7,"ocr_pages":5,"chars":14350}
+
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 2391ch
+  p4/7 ocr 2918ch
+  p5/7 ocr 3414ch
+  p6/7 ocr 2636ch
+  p7/7 ocr 693ch
+{"base":"LR-U05-cause-and-effect","pages":7,"ocr_pages":5,"chars":13274}
+oading language traineddata
+[tess] initializing api
+  p3/9 ocr 5119ch
+  p4/9 ocr 6132ch
+  p5/9 ocr 5560ch
+  p6/9 ocr 5608ch
+  p7/9 ocr 5967ch
+  p8/9 ocr 3006ch
+  p9/9 ocr 1060ch
+{"base":"COMB-2-bio-chem","pages":9,"ocr_pages":7,"chars":33674}
+uage traineddata
+[tess] initializing api
+  p3/12 ocr 4984ch
+  p4/12 ocr 5278ch
+  p5/12 ocr 4907ch
+  p6/12 ocr 5549ch
+  p7/12 ocr 5560ch
+  p8/12 ocr 4368ch
+  p9/12 ocr 5910ch
+  p10/12 ocr 5443ch
+  p11/12 ocr 4011ch
+  p12/12 ocr 1357ch
+{"base":"COMB-3-phy-eng-lr","pages":12,"ocr_pages":10,"chars":48589}
+ll to scale!! (2x36 vs min width of 3)
+  p3/5 ocr 2786ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized  p2/7 ocr 777ch
+  p3/7 ocr 2539ch
+  p4/7 ocr 2433ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p5/7 ocr 2789ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p6/7 ocr 1433ch
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p7/7 ocr 1177ch
+{"base":"LR-U02-logical-problems","pages":7,"ocr_pages":7,"cha  p7/46 ocr 1136ch
+  p8/46 ocr 3326ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p9/46 ocr 2794ch
+Line cannot be recognized!!
+  p10/46 ocr 3990ch
+  p11/46 ocr 4013ch
+  p12/46 ocr 831ch
+  p13/46 ocr 3795ch
+  p14/46 ocr 3537ch
+  p15/46 ocr 3769ch
+  p16/46 ocr 3329ch
+  p17/46 ocr 977ch
+  p18/46 ocr 3394ch
+  p19/46 ocr 3978ch
+  p20/46 ocr 3535ch
+  p21/46 ocr 3155ch
+  p22/46 ocr 777ch
+  p23/46 ocr 3866ch
+  p24/46 ocr 3925ch
+  p25/46 ocr 4316ch
+Image too small to scale!! (1x36 vs min width of 3)
+  p26/46 ocr 2889ch
+Line cannot be recognized!!
+Image too small to scale!! (1x36 vs min width of 3)
+Line cannot be recognized!!
+  p27/46 ocr 739ch
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p28/46 ocr 3546ch
+  p29/46 ocr 3643ch
+  p30/46 ocr 3622ch
+  p31/46 ocr 3679ch
+  p32/46 ocr 736ch
+  p33/46 ocr 3570ch
+  p34/46 ocr 3615ch
+  p35/46 ocr 3712ch
+  p36/46 ocr 3651ch
+  p37/46 ocr 602ch
+  p38/46 ocr 3267ch
+  p39/46 ocr 3641ch
+  p40/46 ocr 3644ch
+  p41/46 ocr 3605ch
+  p42/46 ocr 640ch
+  p43/46 ocr 3218ch
+  p44/46 ocr 3316ch
+  p45/46 ocr 3937ch
+  p46/46 ocr 3561ch
+{"base":"EP-biology-u1-10","pages":46,"ocr_pages":45,"chars":138287}
+redo done: kips-repeaters/complete-sets/EP-biology-u1-10.pdf
+== keeping the better text per file Sat Dec  5 07:19:23 PST 2026 ==
+400dpi kept: 49, reverted to 300dpi: 0
+== rebuild Sat Dec  5 07:19:24 PST 2026 ==
+B-U01-cell-structure-function.txt             q=  20 ans=   0 key[pnull] entries=0 conflicts=0
+B-U02-biological-molecules-enzymes.txt        q=  27 ans=   0 key[pnull] entries=0 conflicts=0
+B-U03-bioenergetics.txt                       q=  31 ans=   0 key[pnull] entries=0 conflicts=0
+B-U04-biodiversity-biotech.txt                q=  21 ans=   0 key[pnull] entries=0 conflicts=0
+B-U05-homeostasis.txt                         q=  28 ans=   0 key[pnull] entries=0 conflicts=0
+B-U06-digestion-respiration.txt               q=  22 ans=   0 key[pnull] entries=0 conflicts=0
+B-U07-circulation-immunity.txt                q=  14 ans=   0 key[pnull] entries=0 conflicts=0
+B-U08-coordination-control.txt                q=  23 ans=   0 key[pnull] entries=0 conflicts=0
+B-U09-reproduction-support-movement.txt       q=  38 ans=   0 key[pnull] entries=0 conflicts=0
+B-U10-variation-genetics-evolution.txt        q=  49 ans=   0 key[pnull] entries=0 conflicts=0
+C-U01-fundamental-concepts.txt                q=  35 ans=   0 key[pnull] entries=0 conflicts=0
+C-U02-atomic-structure-bonding.txt            q=  43 ans=   0 key[pnull] entries=0 conflicts=0
+C-U03-states-of-matter.txt                    q=  48 ans=   0 key[pnull] entries=0 conflicts=0
+C-U04-equilibrium-kinetics.txt                q=  23 ans=   0 key[pnull] entries=0 conflicts=0
+C-U05-thermochem-electrochem.txt              q=  36 ans=   0 key[pnull] entries=0 conflicts=0
+C-U06-s-p-block-transition.txt                q=  33 ans=   0 key[pnull] entries=0 conflicts=0
+C-U07-organic-hydrocarbons.txt                q=  33 ans=   0 key[pnull] entries=0 conflicts=0
+C-U08-benzene-alkyl-halides.txt               q=  19 ans=   0 key[pnull] entries=0 conflicts=0
+C-U09-alcohols-phenols-aldehydes.txt          q=  44 ans=   0 key[pnull] entries=0 conflicts=0
+C-U10-carboxylic-macromolecules.txt           q=  34 ans=   0 key[pnull] entries=0 conflicts=0
+COMB-2-bio-chem.txt                           q= 129 ans=   0 key[pnull] entries=0 conflicts=0
+COMB-3-phy-eng-lr.txt                         q= 136 ans=   0 key[pnull] entries=0 conflicts=0
+E-U01-subject-verb-agreement.txt              q=  11 ans=   0 key[pnull] entries=0 conflicts=0
+E-U02-clauses-conjunctions.txt                q=  21 ans=   0 key[pnull] entries=0 conflicts=0
+E-U03-tenses-verb-forms.txt                   q=  15 ans=   0 key[pnull] entries=0 conflicts=0
+E-U04-combination-mistakes.txt                q=  19 ans=   0 key[pnull] entries=0 conflicts=0
+E-U05-misc-mistakes-modifiers.txt             q=  23 ans=   0 key[pnull] entries=0 conflicts=0
+E-U06-prepositions.txt                        q=  31 ans=   0 key[pnull] entries=0 conflicts=0
+E-U07-active-passive-voice.txt                q=  28 ans=   0 key[pnull] entries=0 conflicts=0
+E-U08-narration-punctuation.txt               q=  31 ans=   0 key[pnull] entries=0 conflicts=0
+E-U09-nouns-determiners.txt                   q=  28 ans=   0 key[pnull] entries=0 conflicts=0
+E-U10-pronouns-comprehension.txt              q=  36 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U01-letter-symbol-series.txt               q=  14 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U02-logical-problems.txt                   q=  14 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U03-logical-deductions.txt                 q=  16 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U04-course-of-action.txt                   q=  20 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U05-cause-and-effect.txt                   q=  13 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U06-critical-thinking.txt                  q=  17 ans=   0 key[pnull] entries=0 conflicts=0
+P-U01-force-and-motion.txt                    q=  43 ans=   0 key[pnull] entries=0 conflicts=0
+P-U02-work-and-energy.txt                     q=  45 ans=   0 key[pnull] entries=0 conflicts=0
+P-U03-rotational-circular-fluid.txt           q=  26 ans=   0 key[pnull] entries=0 conflicts=0
+P-U04-waves-vectors-equilibrium.txt           q=  35 ans=   0 key[pnull] entries=0 conflicts=0
+P-U05-thermodynamics.txt                      q=  37 ans=   0 key[pnull] entries=0 conflicts=0
+P-U06-electrostatics.txt                      q=  47 ans=   0 key[pnull] entries=0 conflicts=0
+P-U07-current-electricity-ac.txt              q=  26 ans=   0 key[pnull] entries=0 conflicts=0
+P-U08-electromagnetism-emi.txt                q=  17 ans=   0 key[pnull] entries=0 conflicts=0
+P-U09-electronics-modern-physics.txt          q=  49 ans=   0 key[pnull] entries=0 conflicts=0
+P-U10-atomic-spectra-nuclear.txt              q=  34 ans=   0 key[pnull] entries=0 conflicts=0
+SW-biology.txt                                q=  86 ans=   0 key[pnull] entries=0 conflicts=0
+SW-chemistry.txt                              q=  78 ans=   0 key[pnull] entries=0 conflicts=0
+SW-english.txt                                q=  87 ans=   0 key[pnull] entries=0 conflicts=0
+SW-lr.txt                                     q=  32 ans=   0 key[pnull] entries=0 conflicts=0
+SW-physics.txt                                q=  84 ans=   0 key[pnull] entries=0 conflicts=0
+SOS-early-prep.txt                            q=   2 ans=   0 key[pnull] entries=0 conflicts=0
+SOS-regular.txt                               q=   0 ans=   0 key[pnull] entries=0 conflicts=0
+EP-biology-u1-10.txt                          q= 442 ans=   0 key[pnull] entries=0 conflicts=0
+EP-chemistry-u1-10.txt                        q= 514 ans=   0 key[pnull] entries=0 conflicts=0
+EP-english-u1-10.txt                          q= 315 ans=   0 key[pnull] entries=0 conflicts=0
+EP-physics-u1-10.txt                          q=  33 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U01-letter-number-series.txt               q=  16 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U02-logical-problems.txt                   q=  17 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-immunity-pyqs.txt                         q=  54 ans=  54 key[p7] entries=61 conflicts=1
+BIO-past-paper-2021.txt                       q= 225 ans= 225 key[p26] entries=230 conflicts=0
+BIO-past-paper-2022.txt                       q= 230 ans= 227 key[p39] entries=227 conflicts=0
+BIO-past-paper-2023.txt                       q= 576 ans= 300 key[p66] entries=300 conflicts=0
+BIO-past-paper-2024.txt                       q= 508 ans= 285 key[p62] entries=285 conflicts=0
+BIO-past-paper-2025.txt                       q= 382 ans= 300 key[p28] entries=300 conflicts=0
+CHEM-past-paper-2021.txt                      q= 135 ans= 134 key[p16] entries=142 conflicts=3
+CHEM-past-paper-2022.txt                      q= 337 ans= 290 key[p39] entries=290 conflicts=0
+CHEM-past-paper-2023.txt                      q= 353 ans= 294 key[p41] entries=294 conflicts=6
+CHEM-past-paper-2024.txt                      q= 335 ans= 300 key[p39] entries=300 conflicts=0
+CHEM-past-paper-2025.txt                      q= 292 ans= 290 key[p34] entries=293 conflicts=2
+PYQ-circular-motion.txt                       q= 106 ans=   0 key[pnull] entries=0 conflicts=0
+PYQ-forces-motion.txt                         q= 110 ans=   0 key[pnull] entries=0 conflicts=0
+PYQ-work-power-energy.txt                     q=  56 ans=   0 key[pnull] entries=0 conflicts=0
+Physics-set1-part2.txt                        q=  48 ans=   0 key[pnull] entries=0 conflicts=0
+Physics-set1-test.txt                         q= 201 ans=   0 key[pnull] entries=0 conflicts=0
+Physics-set2-test.txt                         q= 200 ans=   0 key[pnull] entries=0 conflicts=0
+SET1-bio-chem.txt                             q= 385 ans=   0 key[pnull] entries=0 conflicts=0
+set-2.txt                                     q=  73 ans=   0 key[pnull] entries=0 conflicts=0
+set2-nuclear-worksheet.txt                    q=   0 ans=   0 key[p1] entries=59 conflicts=48
+SL-biology-national-ultimatum.txt             q=  13 ans=   0 key[pnull] entries=0 conflicts=0
+SL-chemistry-one-page.txt                     q=   7 ans=   0 key[pnull] entries=0 conflicts=0
+SL-imp-mdcat.txt                              q=   0 ans=   0 key[pnull] entries=0 conflicts=0
+SL-organic-one-page-remaining.txt             q=   4 ans=   0 key[pnull] entries=0 conflicts=0
+SL-physics-one-page.txt                       q=  10 ans=   0 key[pnull] entries=0 conflicts=0
+UHS-2008-pastpaper-with-key.txt               q= 220 ans=  71 key[p17] entries=83 conflicts=13
+UHS-2009-pastpaper-with-key.txt               q= 220 ans=  62 key[p19] entries=76 conflicts=7
+UHS-2010-pastpaper-with-key.txt               q= 220 ans=  45 key[p18] entries=52 conflicts=7
+UHS-2011-pastpaper-with-key.txt               q= 220 ans=  40 key[p20] entries=46 conflicts=4
+UHS-2012-pastpaper-with-key.txt               q= 219 ans=  74 key[p20] entries=83 conflicts=9
+UHS-2013-pastpaper-with-key.txt               q= 220 ans=  31 key[p21] entries=34 conflicts=7
+UHS-2014-pastpaper-with-key.txt               q= 220 ans=  26 key[p22] entries=35 conflicts=5
+UHS-2015-pastpaper-with-key.txt               q= 220 ans=  78 key[p21] entries=90 conflicts=6
+UHS-2016-pastpaper-with-key.txt               q= 220 ans=  45 key[p20] entries=57 conflicts=8
+UHS-2018-pastpaper-with-key.txt               q= 170 ans=  18 key[p22] entries=26 conflicts=0
+UHS-2022-pastpaper-with-key.txt               q= 196 ans=   0 key[pnull] entries=0 conflicts=0
+UHS-2023-pastpaper-with-key.txt               q= 334 ans=   0 key[pnull] entries=0 conflicts=0
+UHS-2024-pastpaper-with-key.txt               q= 177 ans=  50 key[p17] entries=54 conflicts=5
+UHS-year-wise-compilation-with-key.txt        q= 220 ans= 121 key[p18] entries=153 conflicts=445
+KIPS-NUMS-FLP1-academic-with-key.txt          q= 145 ans=   9 key[p17] entries=5 conflicts=0
+KIPS-NUMS-FLP1-teachers.txt                   q= 252 ans=   0 key[pnull] entries=0 conflicts=0
+KIPS-NUMS-FLP2-academic-with-key.txt          q= 146 ans=   1 key[pnull] entries=0 conflicts=0
+KIPS-NUMS-FLP2-teachers.txt                   q= 252 ans=   1 key[pnull] entries=0 conflicts=0
+KIPS-NUMS-FLP3-academic-with-key.txt          q= 239 ans=   0 key[pnull] entries=0 conflicts=0
+KIPS-NUMS-FLP3-teachers.txt                   q= 252 ans=   0 key[pnull] entries=0 conflicts=0
+KIPS-NUMS-FLP4-academic-with-key.txt          q= 155 ans=   0 key[p15] entries=0 conflicts=0
+KIPS-NUMS-FLP4-teachers.txt                   q= 252 ans=   0 key[pnull] entries=0 conflicts=0
+KIPS-NUMS-FLP5-academic-with-key.txt          q= 143 ans=   1 key[p17] entries=1 conflicts=0
+KIPS-NUMS-FLP5-teachers.txt                   q= 252 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-U01.txt                                   q=  60 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-U02.txt                                   q=  60 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-U03.txt                                   q=  60 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-U04.txt                                   q=  50 ans=  25 key[p4] entries=27 conflicts=2
+BIO-U05.txt                                   q=  60 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-U06.txt                                   q=  61 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-U07.txt                                   q=  60 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-U08.txt                                   q=  52 ans=  25 key[p4] entries=29 conflicts=1
+BIO-U09.txt                                   q=  60 ans=   0 key[pnull] entries=0 conflicts=0
+BIO-U10.txt                                   q=  60 ans=   0 key[pnull] entries=0 conflicts=0
+CHEM-U01.txt                                  q= 104 ans=   0 key[pnull] entries=0 conflicts=0
+CHEM-U02.txt                                  q=  98 ans=   0 key[pnull] entries=0 conflicts=0
+ENG-U01.txt                                   q=  76 ans=   0 key[pnull] entries=0 conflicts=0
+LR-U01.txt                                    q=  32 ans=   0 key[pnull] entries=0 conflicts=0
+PHY-U01.txt                                   q=  97 ans=   0 key[pnull] entries=0 conflicts=0
+PHY-U02.txt                                   q=  85 ans=   0 key[pnull] entries=0 conflicts=0
+NUMS-Dogars-solved-papers.txt                 q= 255 ans= 152 key[p176] entries=107 conflicts=7
+STEP-FLP1-marked.txt                          q= 175 ans=   0 key[pnull] entries=0 conflicts=0
+STEP-FLP2-marked.txt                          q= 181 ans=   0 key[pnull] entries=0 conflicts=0
+{"outPath":"D:/MED-BANK/03-questions/PARSED.jsonl","total":14778,"answered":3574,"complete_options":10069,"flagged":5156}
+{
+  "generated_at": "2026-12-05T02:19:41.975Z",
+  "parsed_rows": 14778,
+  "unique_questions": 12583,
+  "duplicates_exact": 567,
+  "duplicates_near": 859,
+  "with_all_four_options": 8776,
+  "answered_total": 3976,
+  "answered_from_separate_key_files": 1090,
+  "answered_pct": 31.6,
+  "sources": 125,
+  "files_needing_redo": [
+    "B-U01-cell-structure-function",
+    "B-U02-biological-molecules-enzymes",
+    "B-U03-bioenergetics",
+    "B-U04-biodiversity-biotech",
+    "B-U05-homeostasis",
+    "B-U06-digestion-respiration",
+    "B-U07-circulation-immunity",
+    "B-U08-coordination-control",
+    "B-U09-reproduction-support-movement",
+    "B-U10-variation-genetics-evolution",
+    "BIO-past-paper-2025",
+    "BIO-U01",
+    "BIO-U02",
+    "BIO-U03",
+    "BIO-U04",
+    "BIO-U05",
+    "BIO-U07",
+    "BIO-U09",
+    "BIO-U10",
+    "C-U01-fundamental-concepts",
+    "C-U02-atomic-structure-bonding",
+    "C-U03-states-of-matter",
+    "C-U04-equilibrium-kinetics",
+    "C-U05-thermochem-electrochem",
+    "C-U06-s-p-block-transition",
+    "C-U07-organic-hydrocarbons",
+    "C-U08-benzene-alkyl-halides",
+    "C-U09-alcohols-phenols-aldehydes",
+    "C-U10-carboxylic-macromolecules",
+    "CHEM-U01",
+    "CHEM-U02",
+    "COMB-2-bio-chem",
+    "COMB-3-phy-eng-lr",
+    "E-U01-subject-verb-agreement",
+    "E-U02-clauses-conjunctions",
+    "E-U03-tenses-verb-forms",
+    "E-U04-combination-mistakes",
+    "E-U05-misc-mistakes-modifiers",
+    "E-U06-prepositions",
+    "E-U09-nouns-determiners",
+    "E-U10-pronouns-comprehension",
+    "ENG-U01",
+    "EP-biology-u1-10",
+    "EP-chemistry-u1-10",
+    "EP-english-u1-10",
+    "EP-physics-u1-10",
+    "KIPS-NUMS-FLP1-academic-with-key",
+    "KIPS-NUMS-FLP1-teachers",
+    "KIPS-NUMS-FLP2-academic-with-key",
+    "KIPS-NUMS-FLP2-teachers",
+    "KIPS-NUMS-FLP3-academic-with-key",
+    "KIPS-NUMS-FLP3-teachers",
+    "KIPS-NUMS-FLP4-academic-with-key",
+    "KIPS-NUMS-FLP4-teachers",
+    "KIPS-NUMS-FLP5-academic-with-key",
+    "KIPS-NUMS-FLP5-teachers",
+    "LR-U01",
+    "LR-U01-letter-number-series",
+    "LR-U01-letter-symbol-series",
+    "LR-U02-logical-problems",
+    "LR-U03-logical-deductions",
+    "LR-U04-course-of-action",
+    "LR-U05-cause-and-effect",
+    "LR-U06-critical-thinking",
+    "NUMS-Dogars-solved-papers",
+    "P-U01-force-and-motion",
+    "P-U02-work-and-energy",
+    "P-U03-rotational-circular-fluid",
+    "P-U04-waves-vectors-equilibrium",
+    "P-U05-thermodynamics",
+    "P-U06-electrostatics",
+    "P-U07-current-electricity-ac",
+    "P-U08-electromagnetism-emi",
+    "P-U09-electronics-modern-physics",
+    "P-U10-atomic-spectra-nuclear",
+    "PHY-U01",
+    "PHY-U02",
+    "SL-biology-national-ultimatum",
+    "SL-chemistry-one-page",
+    "SL-organic-one-page-remaining",
+    "SL-physics-one-page",
+    "STEP-FLP1-marked",
+    "STEP-FLP2-marked",
+    "SW-biology",
+    "SW-chemistry",
+    "SW-english",
+    "SW-lr",
+    "SW-physics",
+    "UHS-2015-pastpaper-with-key",
+    "UHS-2018-pastpaper-with-key",
+    "UHS-2022-pastpaper-with-key",
+    "UHS-2023-pastpaper-with-key",
+    "UHS-2024-pastpaper-with-key"
+  ]
+}
+manifest: 137 sources, 0 pending -> D:\MED-BANK\00-manifest\MANIFEST.md
+== upgrade done Sat Dec  5 07:19:43 PST 2026 ==

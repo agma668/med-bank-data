@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/lr/LR-U06-critical-thinking.pdf",
+  "base": "LR-U06-critical-thinking",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 14132,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 3516
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 3059
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=55",
+      "chars": 3917
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 1657
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=40",
+      "chars": 761
+    }
+  ],
+  "generated_at": "2026-12-04T23:35:45.413Z"
+}

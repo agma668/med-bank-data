@@ -1,0 +1,48 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-sr/ENG-U01.pdf",
+  "base": "ENG-U01",
+  "total_pages": 6,
+  "extracted_pages": 6,
+  "ocr_pages": 5,
+  "total_chars": 16271,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1087
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 3714
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 3375
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3662
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3483
+    }
+  ],
+  "generated_at": "2026-12-05T00:57:57.731Z"
+}

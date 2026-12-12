@@ -1,0 +1,62 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/reocr/KIPS-BIO-U04-CTS-Aplus.pdf",
+  "base": "KIPS-BIO-U04-CTS-Aplus",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 19519,
+  "dpi": 600,
+  "split_columns": true,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412,
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810,
+      "columns": 1
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 3540,
+      "columns": 1
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=55",
+      "chars": 5075,
+      "columns": 1
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=61",
+      "chars": 4384,
+      "columns": 1
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 4121,
+      "columns": 1
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=31",
+      "chars": 1177,
+      "columns": 1
+    }
+  ],
+  "generated_at": "2026-12-05T23:07:12.470Z"
+}

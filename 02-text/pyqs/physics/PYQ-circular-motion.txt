@@ -1,0 +1,692 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/physics/PYQ-circular-motion.pdf
+# pages: 1-24 of 24
+
+
+===== PAGE 1 [text] =====
+Circle/Circular  Motion  —  Basic  Definitions
+ 1.  The  cir cular  line  has  a  fixed  distance  fr om:
+ A.  Any  point
+ B.  A  fixed  point
+ C.  A  point  on  a  circle
+ D.  A  point  from  outside
+ Angular  Displacement/V elocity/Acceleration  —  Basics
+ 2.  Angular  displacement  is  measur ed  in:
+ A.  Degree
+ B.  Revolutions
+ C.  Radians
+ D.  All
+ 3.  In  angular  motion,  one  complete  r otation  is:
+ A.  π  radians
+ B.  2π  radians
+ C.  π/2  radians
+ D.  π/4  radians
+ 4.  Which  one  of  the  following  is  the  SI  unit  of  angular  displacement?
+ A.  Degree
+ B.  Radian
+ C.  Revolution
+ D.  Steradian
+ 5.  The  true  statement  about  angular  displacement  is:
+ A.  It  always  increases  with  time
+ B.  It  is  treated  as  a  vector  for  small  rotations
+ C.  It  is  always  a  scalar  quantity
+
+===== PAGE 2 [text] =====
+D.  It  is  measured  in  meters
+ 6.  Angular  displacement  is  a  vector  quantity  only  when  the:
+ A.  T ime  of  circular  motion  is  lar ge  enough
+ B.  T ime  of  circular  motion  has  no  ef fect
+ C.  T ime  of  circular  motion  is  moderate
+ D.  T ime  of  circular  motion  is  small  enough
+ 7.  For  a  rigid  body  that  r otates  about  a  fixed  axis,  the  angle  swept  out  by  a  line  passing
+ thr ough  any  point  on  the  body  and  intersecting  the  axis  of  r otation  perpendicularly  is
+ called
+ A.  Angular  acceleration
+ B.  Angular  displacement
+ C.  Angular  momentum
+ D.  Angular  velocity
+ 8.  The  angle  formed  at  the  center  of  a  cir cle  as  a  body  moves  fr om  one  position  to
+ another  is
+ A.  Angular  displacement
+ B.  Angular  velocity
+ C.  Angular  acceleration
+ D.  Angular  momentum
+ 9.  Which  one  is  not  a  vector  quantity?
+ A.  Angular  displacement
+ B.  Impulse
+ C.  Moment  of  inertia
+ D.  Momentum
+ 10.  The  number  of  r evolutions  per  second  of  a  body  is  known  as:
+ A.  Linear  frequency
+ B.  Angular  frequency
+
+===== PAGE 3 [text] =====
+C.  T ime  period
+ D.  Amplitude
+ Radian–Degree–Revolution  Conversions
+ 1 1.  One  radian  is  analogous  to:
+ A.  57°3′
+ B.  57°3″
+ C.  57°18′
+ D.  57°18″
+ 12.  One  degr ee  is  equal  to:
+ A.  π/90  radians
+ B.  π/180  radians
+ C.  π/270  radians
+ D.  π/360  radians
+ 13.  π  radians  ar e  equivalent  to:
+ A.  30°
+ B.  270°
+ C.  90°
+ D.  180°
+ 14.  The  angle  subtended  at  the  center  of  a  cir cle  by  an  ar c  equal  to  1/60th  of  a  degr ee  is
+ called:
+ A.  One  minute
+ B.  One  radian
+ C.  One  second
+ D.  One  steradian
+ 15.  The  number  of  r evolutions  in  3π  radians  is:
+ A.  1/60
+
+===== PAGE 4 [text] =====
+B.  3/2
+ C.  2
+ D.  6
+ 16.  A  wheel  makes  3  complete  r evolutions.  What  is  the  total  number  of  radians  thr ough
+ which  a  point  on  the  wheel  has  r otated?
+ A.  2π
+ B.  3π
+ C.  6π
+ D.  9π
+ 17.  A  body  moving  in  a  cir cle,  half  r evolution  in  terms  of  radians  is  equivalent
+ A.  π
+ B.  π/6
+ C.  π/2
+ D.  2π
+ 18.  How  many  radians  ar e  in  one  degr ee?
+ A.  0.0174  rad
+ B.  0.174  rad
+ C.  1.745  rad
+ D.  0.00174  rad
+ 19.  The  r elation  between  radian  and  degr ee  is:
+ A.  1  rad  =  57.3°
+ B.  1°  =  57.3  rad
+ C.  1  rad  =  1°
+ D.  1°  =  π  rad
+ 20.  1  radian  is  equal  to:
+ A.  57.3°
+
+===== PAGE 5 [text] =====
+B.  573°
+ C.  5.73°
+ D.  37.5°
+ 21.  The  number  of  r evolutions  in  5π  radian  is:
+ A.  1
+ B.  1.5
+ C.  2
+ D.  2.5
+ 22.  1  rad  =  ______
+ A.  0.159  rev
+ B.  57.3  rev
+ C.  0.01745  rev
+ D.  0.0028°
+ 23.  The  angle  subtended  at  the  centr e  of  a  cir cle  by  an  ar c  whose  length  is  equal  to  twice
+ the  radius  of  the  cir cle  is  equal  to:
+ A.  One  revolution
+ B.  One  radian
+ C.  T wo  degree
+ D.  T wo  radian
+ 24.  A  body  moving  along  a  cir cle  completes  two  r evolutions.  If  the  radius  of  the  cir cular
+ path  is  r ,  the  total  angular  displacement  cover ed  is:
+ A.  0
+ B.  2π
+ C.  2π r
+ D.  4π
+ Direction  of  Angular  V ectors  (Right-hand  rule)
+ 25.  Which  rule  helps  determine  the  dir ection  of  angular  velocity?
+
+===== PAGE 6 [text] =====
+A.  Head-to-tail  rule
+ B.  Kirchhof f ’ s  rule
+ C.  Left-hand  rule
+ D.  Right-hand  rule
+ 26.  According  to  the  right-hand  rule,  the  dir ection  of  angular  displacement  is  along  the:
+ A.  Curl  of  fingers
+ B.  First  finger
+ C.  Pointing  thumb
+ D.  Second  finger
+ 27.  If  an  object  is  moving  anticlockwise  along  a  cir cular  path,  in  a  horizontal  plane  on  a
+ page  then  the  dir ection  of  its  angular  velocity  is:
+ A.  T angential  to  any  point  on  the  circle
+ B.  T owards  centre  of  the  circle
+ C.  Perpendicular  to  the  plane  and  pointing  out  of  the  page
+ D.  Perpendicular  to  the  plane  and  pointing  into  the  page
+ 28.  For  positive  angular  displacement,  the  r otation  would  be:
+ A.  Clockwise
+ B.  Anti-clockwise
+ C.  Parallel
+ D.  Perpendicular
+ 29.  A  body  is  moving  on  a  cir cular  path  in  the  xy-plane.  Its  angular  displacement  will  be
+ dir ected  along:
+ A.  x-axis
+ B.  y-axis
+ C.  z-axis
+ D.  Radius
+
+===== PAGE 7 [text] =====
+30.  A  body  is  r otating  clockwise  with  decr easing  angular  velocity .  Its  angular
+ acceleration  is  dir ected:
+ A.  Into  the  plane  of  rotation
+ B.  Along  the  radius
+ C.  Out  of  the  plane  of  rotation
+ D.  Along  the  tangent  to  the  circle
+ 31.  When  a  body  moves  in  a  cir cle,  the  angle  between  its  linear  velocity  v  and  angular
+ velocity  ω  is:
+ A.  0°
+ B.  90°
+ C.  180°
+ D.  600°
+ Angular–Linear  Quantity  Relations  (v=r ω,  a=r α)
+ 32.  The  r elation  between  linear  and  angular  acceleration  is:
+ A.  a  =  r α
+ B.  a  =  r/ α
+ C.  a  =  r² α
+ D.  a  =  r α²
+ 33.  If  a  particle  moves  along  a  cir cular  path  of  radius  r  with  angular  displacement  θ  (in
+ radians),  then  the  ar c  length  s  is  given  by:
+ A.  r/ θ
+ B.  r θ
+ C.  r² θ
+ D.  θ/ r²
+ 34.  In  cir cular  motion,  if  angular  displacement  is  kept  constant,  decr easing  the  radius
+ will
+ A.  Increase  linear  displacement
+ B.  Increase  linear  velocity
+
+===== PAGE 8 [text] =====
+C.  Decrease  linear  displacement
+ D.  Not  af fect  linear  displacement
+ 35.  A  wheel  of  radius  0.4  m  has  an  angular  acceleration  of  6  rad/s².  The  linear
+ acceleration  is:
+ A.  1.2  m/s²
+ B.  1.2  m/s
+ C.  2.4  m/s
+ D.  2.4  m/s²
+ 36.  A  tractor  wheel  has  a  radius  of  2  m.  If  a  point  on  its  rim  covers  π/2  rad,  then  the
+ linear  distance  travelled  by  the  wheel  on  the  gr ound  is:
+ A.  1.57  m
+ B.  3.14  m
+ C.  45  m
+ D.  180  m
+ 37.  An  object  is  moving  along  a  cir cular  path  of  radius  4  m.  What  will  be  its  angular
+ displacement  if  it  moves  14  m  on  this  cir cular  path?
+ A.  5.5  radian
+ B.  5.0  radian
+ C.  4.5  radian
+ D.  3.5  radian
+ 38.  A  wheel  of  radius  1  m  covers  an  angular  displacement  of  180°.  Its  linear
+ displacement  is:
+ A.  3.14  m
+ B.  6.28  m
+ C.  π  rad
+ D.  0.157  m
+ 39.  Which  of  the  following  is  the  corr ect  set  of  r elations?
+ A.  S  =  r× θ,  v  =  r× ω,  a  =  r× α
+
+===== PAGE 9 [text] =====
+B.  S  =  θ× r ,  v  =  ω× r ,  a  =  α× r
+ C.  S  =  r× θ,  v  =  ω× r ,  a  =  α× r
+ D.  S  =  θ× r ,  v  =  r× ω,  a  =  r× α
+ 40.  A  point  mass  moves  thr ough  a  cir cular  ar c  of  length  'l'  and  radius  'r'  in  time  't'.  Its
+ angular  velocity  is:
+ A.  l/rt
+ B.  r/lt
+ C.  2r/lt
+ D.  2π r/t
+ Angular  Kinematics  —  Numericals
+ 41.  If  a  stone  of  mass  1  kg  is  whirled  in  a  horizontal  cir cle  (radius  =  1  m),  then  the
+ period  is:
+ A.  π  radians
+ B.  2π  radians
+ C.  π/2  radians
+ D.  π/4  radians
+ 42.  A  r otating  pulley  completes  12  r evolutions  in  4  seconds.  Calculate  its  average
+ angular  velocity  in  r evolutions  per  second.
+ A.  3
+ B.  4
+ C.  5
+ D.  6
+ 43.  Which  of  the  following  is  the  angular  velocity  of  an  electric  motor  if  it  is  400  RPM?
+ A.  51.2  rad/s
+ B.  41.9  rad/s
+ C.  45.2  rad/s
+ D.  38.5  rad/s
+
+===== PAGE 10 [text] =====
+44.  A  particle  is  executing  uniform  cir cular  motion  in  a  cir cle  of  radius  100  mm.  If  its
+ speed  is  10  cm/s,  then  its  angular  velocity  is:
+ A.  10  rad/s
+ B.  0.1  rad/s
+ C.  10  revolutions/s
+ D.  None  of  the  given  options
+ 45.  An  air craft  makes  a  turn  in  a  horizontal  cir cle  of  radius  100  m.  It  is  travelling  with  a
+ velocity  of  250  m/s.  The  angular  velocity  of  the  air craft  will  be:
+ A.  1.5  rad/s
+ B.  2.5  rad/s
+ C.  3  rad/s
+ D.  3.5  rad/s
+ 46.  An  electric  motor  turns  at  400  r evolutions  per  minute.  Its  angular  velocity  in  rad/s
+ will  be:
+ A.  20π/3
+ B.  30π/3
+ C.  40π/3
+ D.  30π/4
+ 47.  A  r otating  wheel  completes  12  r evolutions  in  4  s.  Find  the  average  angular  velocity
+ in  rad/sec.
+ A.  10.4  rad/s
+ B.  18.8  rad/s
+ C.  3.14  rad/s
+ D.  6.28  rad/s
+ 48.  One  wheel  has  a  diameter  of  30  inches  and  a  second  wheel  has  a  diameter  of  20
+ inches.  The  first  wheel  travels  a  certain  distance  in  240  r evolutions.  In  how  many
+ r evolutions  did  the  second  wheel  travel  the  same  distance?
+ A.  170
+
+===== PAGE 11 [text] =====
+B.  160
+ C.  360
+ D.  420
+ 49.  When  brakes  of  a  car  ar e  applied,  the  angular  velocity  of  a  flywheel  r educes  fr om
+ 900  cycle/min  to  720  cycle/min  in  6  sec.  The  angular  r etardation  is:
+ A.  π  rad/s²
+ B.  9π  rad/s²
+ C.  8π  rad/s²
+ D.  2/3  π  rad/s²
+ 50.  The  velocity  of  a  car  travelling  on  a  straight  r oad  is  36  km/h  at  an  instant  of  time.
+ Now  travelling  with  a  uniform  acceleration  for  10  s,  the  velocity  becomes  exactly
+ double.  If  the  wheel  radius  of  the  car  is  25  cm,  then  which  of  the  following  numbers  is
+ closest  to  the  number  of  r evolutions  that  the  wheel  makes  during  this  10  s?
+ A.  84
+ B.  95
+ C.  126
+ D.  135
+ 51.  An  object  r otates  with  a  fr equency  of  300  Hz.  How  many  r evolutions  will  it  turn
+ thr ough  in  15  s?
+ A.  20
+ B.  40π
+ C.  4500
+ D.  9000π
+ 52.  A  wheel,  1  m  in  diameter ,  makes  30  r ev/min.  The  linear  speed  of  a  point  on  its  rim  in
+ m/s  is:
+ A.  π
+ B.  π/2
+ C.  15
+
+===== PAGE 12 [text] =====
+D.  30
+ 53.  In  30  s,  the  crankshaft  of  a  truck  engine  operating  at  2400  r ev/min  turns  thr ough:
+ A.  80  rad
+ B.  1200  rad
+ C.  7200  rad
+ D.  7540  rad
+ Angular  Kinematics  —  Numericals  (Earth's  rotation)
+ 54.  Which  of  the  following  is  the  angular  speed  in  radians  per  hour  of  the  daily  r otation
+ of  our  earth?
+ A.  2π
+ B.  4π
+ C.  π/6
+ D.  π/12
+ Earth's  Rotation  /  Angular  Motion  Application
+ 55.  A  solar  day  is  the  time  interval  between  two  successive  appearances  of  the  sun
+ overhead.  The  time  that  is  r eferr ed  to  the  r otation  of  the  Earth  about  its  axis  is  called:
+ A.  Universal  time
+ B.  Length  of  the  day
+ C.  T ime  interval
+ D.  Solar  day
+ Rotation  of  Celestial  Bodies  (Earth/Moon)
+ 56.  The  ratio  of  angular  speed  of  the  moon  ar ound  the  Earth  to  its  angular  speed  about
+ its  own  axis  is:
+ A.  2:1
+ B.  1:6
+ C.  1:30
+ D.  1:1
+
+===== PAGE 13 [text] =====
+Identifying  Circular/Rotational  Motion  (Conceptual)
+ 57.  Consider  the  following  examples  of  motion:  I.  The  daily  motion  of  the  Earth  about
+ its  own  axis.  II.  The  motion  of  planets  ar ound  the  Sun.  III.  A  sugar cane  crushing
+ machine  run  by  a  camel  moving  in  a  cir cular  path  ar ound  the  machine.  IV .  Rotation  of
+ the  flywheel  about  its  axis.  Which  of  the  following  is  cir cular  or  r otational  motion?
+ A.  I,  II,  and  III  only
+ B.  I,  II,  and  IV  only
+ C.  I,  III,  and  IV  only
+ D.  All  of  the  above
+ Uniform  Circular  Motion  (velocity  ⟂  acc eleration)
+ 58.  If  a  particle  is  moving  with  uniform  cir cular  motion,  then:
+ A.  V elocity  and  acceleration  are  antiparallel
+ B.  V elocity  and  acceleration  are  parallel
+ C.  V elocity  and  acceleration  are  perpendicular
+ D.  Zero  acceleration
+ 59.  If  a  particle  moving  in  a  cir cle  describes  equal  angles  in  equal  times,  its  velocity
+ vector:
+ A.  Remains  constant
+ B.  Changes  in  magnitude
+ C.  Changes  in  direction
+ D.  Changes  both  in  magnitude  and  direction
+ 60.  Which  of  the  following  statements  is  false  for  a  particle  moving  in  a  cir cle  with
+ constant  angular  speed?
+ A.  The  velocity  vector  is  tangent  to  the  circle
+ B.  The  acceleration  vector  is  tangent  to  the  circle
+ C.  The  acceleration  vector  points  to  the  centre  of  the  circle
+ D.  The  velocity  vector  and  acceleration  vector  are  perpendicular  to  each  other
+ Uniform  Circular  Motion  (Examples  incl.  clock)
+
+===== PAGE 14 [text] =====
+61.  The  best  example  of  uniform  cir cular  motion  is:
+ A.  Motion  of  the  Earth  around  the  Sun
+ B.  Motion  of  a  mass  on  a  vertical  circle
+ C.  Motion  of  the  minute  hand  of  a  clock
+ D.  Motion  of  a  spinning  top
+ 62.  An  object  that  is  moving  with  constant  speed  travels  once  ar ound  a  cir cular  path.
+ Which  of  the  following  is  (ar e)  true  concerning  this  motion?  (I)  The  displacement  is  zer o
+ (II)  The  average  speed  is  zer o  (III)  The  acceleration  is  zer o
+ A.  I  only
+ B.  II  only
+ C.  I  and  III  only
+ D.  III  only
+ Centripetal  Force/Acceleration
+ 63.  The  centripetal  acceleration  of  an  object  moving  along  a  cir cle  of  radius  r  with  an
+ angular  speed  ω  is  given  by  the  formula:
+ A.  a  =  r ω²
+ B.  a  =  r ω
+ C.  a  =  r² ω
+ D.  a  =  r² ω²
+ 64.  A  particle  of  mass  m  is  moving  on  a  cir cular  path  of  radius  r  with  velocity  v ,  then
+ centripetal  for ce  acting  on  it  is  F .  If  the  velocity  of  particle  incr eases  by  2  times  and
+ radius  of  cir cular  path  incr eases  by  4  times  then  new  centripetal  for ce  F′  will  be:
+ A.  F′  =  2F
+ B.  F′  =  ½F
+ C.  F′  =  4F
+ D.  F′  =  F
+ 65.  A  r oller  coaster  is  moving  with  30  m  s ⁻ ¹  on  a  cir cular  track  of  radius  30  m.  The  net
+ mass  of  coaster  +  passengers  is  m.  The  centripetal  for ce  acting  on  it  is:
+
+===== PAGE 15 [text] =====
+A.  900m
+ B.  10m
+ C.  450m
+ D.  30m
+ 66.  A  car  is  moving  in  a  cir cular  path  at  a  constant  speed.  What  pr ovides  the  necessary
+ centripetal  for ce  to  keep  the  car  moving  in  this  path?
+ A.  The  car ’ s  inertia  resisting  any  change  in  direction
+ B.  The  car ’ s  mass  pulling  it  towards  the  centre  of  the  circle
+ C.  The  engine’ s  power  pushing  the  car  forward
+ D.  The  friction  between  the  tyres  and  the  road
+ 67.  When  the  mass  of  a  body  moving  along  a  cir cle  becomes  half  and  radius  becomes
+ double,  and  v  is  constant,  the  centripetal  for ce  becomes
+ A.  Double
+ B.  Half
+ C.  One  fourth
+ D.  Remains  same
+ 68.  The  radial  acceleration  is  also  consider ed  as:
+ A.  Angular  acceleration
+ B.  Centripetal  acceleration
+ C.  T angential  acceleration
+ D.  T ranslatory  acceleration
+ 69.  When  angular  speed  of  body  is  doubled,  the  centripetal  acceleration  becomes:
+ A.  Doubled
+ B.  Thrice
+ C.  Four  times
+ D.  Remains  the  same
+
+===== PAGE 16 [text] =====
+70.  A  body  is  moving  in  a  cir cle  with  constant  speed.  Which  of  the  following  statements
+ is  true?
+ A.  There  is  a  force  acting  on  the  body  at  a  tangent  to  the  circle
+ B.  There  is  a  force  acting  on  the  body  toward  the  center  of  the  circle
+ C.  There  is  no  acceleration  in  the  body
+ D.  There  is  a  force  acting  on  the  body  away  from  the  center  of  the  circle
+ E.  The  net  force  acting  on  the  body  is  zero
+ 71.  A  cyclist  moving  on  a  cir cular  track  skids  because:
+ A.  The  limiting  friction  is  perpendicular  to  the  centripetal  force
+ B.  The  limiting  friction  is  greater  than  the  required  centripetal  force
+ C.  The  limiting  friction  is  opposite  to  the  centripetal  force
+ D.  The  limiting  friction  is  equal  to  the  required  centripetal  force
+ E.  The  limiting  friction  is  less  than  the  required  centripetal  force
+ 72.  The  instantaneous  acceleration  of  an  object  moving  with  uniform  speed  in  a  cir cle
+ towards  the  centr e  is  called:
+ A.  Centrifugal  acceleration
+ B.  Centripetal  acceleration
+ C.  T angential  acceleration
+ D.  Angular  acceleration
+ 73.  Which  one  of  the  following  pr ovides  centripetal  for ce  in  a  cir cular  motion  of  a  body?
+ A.  vertical  component  of  weight
+ B.  horizontal  component  of  weight
+ C.  weight  of  body
+ D.  Force  of  friction
+ 74.  The  centripetal  for ce  in  terms  of  angular  velocity  is
+ A.  Fc  =  mr ω
+ B.  Fc  =  mr ω²
+
+===== PAGE 17 [text] =====
+C.  Fc  =  mr α²
+ D.  Fc  =  mr α
+ 75.  A  body  of  mass  m  moving  in  a  cir cle  of  radius  r  is  executing  uniform  cir cular
+ motion.  If  the  mass  of  the  body  is  doubled,  then  the  centripetal  for ce  acting  upon  the
+ body  is:
+ A.  Reduced  to  half
+ B.  Remains  the  same
+ C.  Doubled
+ D.  None  of  the  given  options
+ 76.  The  dir ection  of  centripetal  acceleration  in  a  cir cle?
+ A.  Opposite  to  the  centripetal  force
+ B.  T angent  to  the  circle
+ C.  Parallel  to  the  circle
+ D.  Parallel  to  the  centripetal  force
+ 77.  In  the  SI  system,  centripetal  for ce  is  measur ed  in:
+ A.  J
+ B.  N
+ C.  T
+ D.  W
+ 78.  A  motor cyclist  going  r ound  a  cir cular  track  at  constant  speed  has:
+ A.  Constant  linear  velocity
+ B.  Constant  acceleration
+ C.  Constant  angular  velocity
+ D.  Constant  force
+ Centripetal/Centrifugal  Force
+ 79.  Centrifugal  for ce  =
+ A.  mv²/r
+
+===== PAGE 18 [text] =====
+B.  m²v/r
+ C.  mv/r²
+ D.  mv²/r
+ Period  of  Circular  Motion  (T  =  2π/ω)
+ 80.  The  period  of  uniform  cir cular  motion  is  given  by:
+ A.  T  =  ω/2 r
+ B.  T  =  2π/ω
+ C.  T  =  2πω
+ D.  T  =  2rT
+ E.  T  =  2πω²
+ 81.  A  body  moves  in  a  cir cle  with  constant  speed,  radius  r ,  and  time  period  T .  The
+ centripetal  acceleration  is:
+ A.  a ₍ c ₎  =  4π r²/T
+ B.  a ₍ c ₎  =  4π² r/T²
+ C.  a ₍ c ₎  =  4π r/T
+ D.  a ₍ c ₎  =  4π² r²/T
+ E.  a ₍ c ₎  =  4π r²/T²
+ V ertical  Circular  Motion
+ 82.  A  fighter  plane  is  moving  in  a  vertical  cir cle  of  radius  r .  Its  minimum  velocity  at  the
+ highest  point  of  the  cir cle  will  be:
+ A.  √3gr
+ B.  √2gr
+ C.  √gr
+ D.  √(gr/2)
+ 83.  The  tension  in  the  string  at  the  top  of  the  vertical  cir cle  is
+ A.  zero
+ B.  mg
+
+===== PAGE 19 [text] =====
+C.  2mg
+ D.  4mg
+ Banking  of  Roads
+ 84.  At  what  angle  should  the  curved  path  be  banked  if  a  car  is  moving  with  a  speed  of
+ 12  m/s  at  a  radius  of  36  m?
+ A.  10°
+ B.  15°
+ C.  20°
+ D.  22°
+ Clock  Problems
+ 85.  The  ratio  of  angular  speed  of  the  minute  hand  to  the  hour  hand  of  a  watch  is:
+ A.  1:8
+ B.  6:1
+ C.  1:12
+ D.  12:1
+ 86.  A  clock  shows  the  time  4  O'clock.  The  angular  displacement  of  the  hour  hand  with
+ r espect  to  the  minute  hand  is:
+ A.  π/3
+ B.  π/6
+ C.  2π/3
+ D.  3π/2
+ 87.  The  length  of  the  second  hand  of  a  watch  is  1  cm.  The  velocity  of  the  tip  of  the
+ second  hand  in  cm/s  is:
+ A.  2π
+ B.  2π/60
+ C.  2π/(12×60)
+ D.  2π/(24×60)
+
+===== PAGE 20 [text] =====
+88.  The  ratio  of  magnitudes  of  the  angular  velocity  of  the  hour  hand  of  a  watch  to  that
+ of  the  Earth's  r otation  is:
+ A.  1:24
+ B.  12:1
+ C.  1:2
+ D.  2:1
+ Char ged  Particle  Circular  Motion  (Magnetic  Field)
+ 89.  When  a  neutr on  enters  a  magnetic  field  B  perpendicular  with  velocity  v ,  its
+ acceleration  is:
+ A.  Zero
+ B.  Centripetal
+ C.  Positive
+ D.  Uniform  and  non-zero
+ 90.  The  path  of  a  neutr on  moving  perpendicular  to  a  magnetic  field  is:
+ A.  Curve
+ B.  Straight  line
+ C.  Circular  path
+ D.  Ellipse  or  parabola
+ E.  Parabola
+ 91.  When  a  charged  particle  enters  the  magnetic  field  parallel  to  it,  it  will
+ A.  deflect  towards  north
+ B.  deflect  towards  south
+ C.  move  straight
+ D.  move  in  circular  path
+ Rotational  Motion  of  Rigid  Body  (Rotating  Disc)
+ 92.  Every  particle  of  a  r otating  disc  moves  with:
+ A.  Constant  linear  velocity
+
+===== PAGE 21 [text] =====
+B.  Constant  angular  velocity
+ C.  Constant  tangential  velocity
+ D.  Constant  linear  displacement
+ E.  Constant  linear  momentum
+ Rolling  Motion  (Disc/Hoop/Sphere)
+ 93.  A  disc,  a  hoop  and  a  spher e  ar e  r olling  down  fr om  an  inclined  plane  simultaneously .
+ Which  object  will  r each  the  bottom  first?
+ A.  Hoop
+ B.  Disc
+ C.  Sphere
+ D.  All  at  the  same  time
+ 94.  A  disc,  a  hoop  and  a  spher e  of  the  same  mass  and  radius  ar e  r olled  down  fr om  a
+ frictionless  inclined  plane.  Which  has  gr eater  speed  on  r eaching  the  gr ound?
+ A.  Disc
+ B.  Hoop
+ C.  Sphere
+ D.  All  have  the  same  speed
+ T orque  &  Angular  Momentum
+ 95.  The  angular  momentum  of  a  particle  changes  fr om  0  to  720  J·s  in  4  s.  The
+ magnitude  of  tor que  is:
+ A.  2880  N·m
+ B.  180  N·m
+ C.  360  N·m
+ D.  1440  N·m
+ E.  90  N·m
+ 96.  In  r otatory  motion,  angular  momentum  plays  a  r ole  which  is  analogous  to  that
+ played  by  ___  in  linear  motion?
+ A.  Linear  velocity
+
+===== PAGE 22 [text] =====
+B.  Linear  momentum
+ C.  Linear  acceleration
+ D.  Inertia
+ 97.  If  the  body  is  r otating  with  uniform  angular  velocity ,  then  its  tor que  is:
+ A.  0
+ B.  90°
+ C.  1
+ D.  -1
+ 98.  The  physical  quantity  which  pr oduces  angular  acceleration  in  the  body  is:
+ A.  Force
+ B.  Moment  of  inertia
+ C.  Impulse
+ D.  T orque
+ 99.  The  dimension  of  angular  momentum  is:
+ A.  [ML²T ⁻ ¹]
+ B.  [M ⁻ ¹L²T ⁻ ¹]
+ C.  [ML ⁻ ¹T ⁻ ¹]
+ D.  [M ⁻ ¹L ⁻ ¹T]
+ T orque  /  Couple
+ 100.  T wo  for ces  equal  in  magnitude  but  opposite  in  dir ection  and  not  acting  along  the
+ same  line  constitute  a  couple:
+ A.  Independent  of  the  location  of  origin
+ B.  Dependent  on  the  location  of  origin
+ C.  Always  produces  a  net  force
+ D.  Always  produces  a  net  torque
+ E.  A  and  D
+
+===== PAGE 23 [text] =====
+Newton's  Law  of  Gravitation  (foundational)
+ 101.  Find  the  gravitational  for ce  of  attraction  between  two  balls  each  weighing  10  kg,
+ when  placed  at  a  distance  of  1  m  apart.
+ A.  6.674  ×  10 ⁻⁹  N
+ B.  7.71  ×  10 ⁻⁹  N
+ C.  8.91  ×  10 ⁻⁹  N
+ D.  9.91  ×  10 ⁻⁹  N
+ E.  10.31  ×  10 ⁻⁹  N
+ Gravitational  PE  (Escape-V elocity  derivation)
+ 102.  The  absolute  potential  energy  of  a  spaceship  on  the  surface  of  the  Earth  is:
+ A.  GmMe/Re²
+ B.  GMe/Re
+ C.  GmMe/2Re
+ D.  −GMe/Re
+ 103.  The  absolute  gravitational  potential  energy  U  of  an  object  of  mass  m  on  Earth’ s
+ surface  is:
+ A.  U  =  −GmMₑ/Rₑ
+ B.  U  =  GmMₑ/Rₑ
+ C.  U  =  GmMₑ/Rₑ²
+ D.  U  =  GMₑ/Rₑ²
+ E.  U  =  −GMₑ/Rₑ²
+ Gravitational  Potential  (Escape-V elocity  derivation)
+ 104.  In  Earth’ s  gravitational  field,  the  absolute  potential  at  any  point  in  space  is:
+ A.  (GMe)/2Re
+ B.  (GmMe)/Re²
+ C.  (GMe)/Re
+ D.  (GmMe)/Re
+
+===== PAGE 24 [text] =====
+Escape  V elocity
+ 105.  The  escape  velocity  of  a  body  in  the  gravitational  field  of  Earth  is  dependent  on
+ A.  Angle  at  which  it  is  thrown
+ B.  Both  mass  of  the  body  and  the  angle  at  which  it  is  thrown
+ C.  Mass  of  Earth
+ D.  Mass  of  the  body
+ Artificial  Gravity  /  Satellites
+ 106.  In  a  r otating  spaceship,  to  pr oduce  artificial  gravity ,  what  does  the  centripetal  for ce
+ do?
+ A.  Has  no  ef fect  inside  the  spaceship
+ B.  Increases  spaceship’ s  rotation
+ C.  Pulls  objects  towards  the  centre
+ D.  Pushes  the  objects  towards  the  outer  wall
+ 107.  A verage  distance  of  the  earth  fr om  the  sun  is  L1.  If  one  year  of  another  planet
+ whose  average  distance  fr om  the  sun  is  L2,  then  that  planet's  year  will  be:
+ A.  (L2/L1)^1/2  days
+ B.  (L2/L1)^3/2  days
+ C.  (L2/L1)^2/3  days
+ D.  (L2/L1)^2  days

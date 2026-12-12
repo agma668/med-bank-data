@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/biology/B-U08-coordination-control.pdf",
+  "base": "B-U08-coordination-control",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 17210,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=71",
+      "chars": 3672
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 4233
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=69",
+      "chars": 4014
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3263
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=42",
+      "chars": 806
+    }
+  ],
+  "generated_at": "2026-12-05T00:02:55.597Z"
+}

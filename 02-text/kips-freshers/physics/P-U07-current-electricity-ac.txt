@@ -1,0 +1,323 @@
+# source: D:/MED-BANK/01-pdfs/kips-freshers/physics/P-U07-current-electricity-ac.pdf
+# pages: 1-7 of 7
+
+
+===== PAGE 1 [text] =====
+@ preptitans
+ Follow
+ ELEVATE YOUR MDCAT PREP WITH  PREPTITANS
+ DIVE INTO A COMMUNITY OF ASPIRING MEDICAL MINDS
+ ON INSTAGRAM AND WHATSAPP.
+ Comment  Share
+ contact us:
+ prep like  pros!
+ STAY AHEAD WITH THE LATEST UPDATES, STUDY STRATERGIES AND
+ NAVIGATE THE MEDICAL JOURNEY TO SUCCESS WITH US!
+ LETS TURN DREAMS INTO  STETHOSCOPE!
+ @preptitans
+ +92-3417964379
+ preptitans@gmail.com  SCAN THE QR CODE TO JOIN US
+
+===== PAGE 2 [text] =====
+Follow
+ Comment
+Share
+ Follow our official Instagram account:
+ INSTAGRAM
+ Follow our Official WhatsApp Channel:
+ WHATSAPP CHANNEL
+ @ preptitans
+ prep like  pros!
+ LETS TURN DREAMS INTO  STETHOSCOPES!
+ FOUNDERS: Muhammad Tayyab Ali & Mellow
+ Join our WhatsApp community groups:
+ PREPTITANS  1
+ PREPTITANS 2
+ PREPTITANS  3
+ NOTE : If you have already joined one of our communities, please avoid joining
+ others, as the same material is shared across all of them
+ If all community groups are full or the links are not working, please contact us and
+ we will add you manually.
+ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ  ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ  ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ  ᵉᵛᵉʳ ᵉᵛᵉʳ ᵉᵛᵉʳ
+ Click Here Click Here Click Here
+ tͤ eͣ sͨ tͪ  Sͣ eͨ sͣ sͩ ıͤ oͫ nⷱ s drive
+ Click Here
+ Our Youtube Channel:
+ Click Here
+ Our Facebook platform:
+ ClicK Here
+
+===== PAGE 3 [ocr] =====
+PHYSICS MDCAT
+TOPIC WISE TEST (UNIT-7)
+TOPIC:
+“      Current Electricity
+v       Alternating Current
+Q.1 Conventional current is defined as the flow of:
+\. Electrons                             C. Positive charges
+13 Protons                      [) Neutrons
+Q.2 Which of the following is an ohmic deviee?
+A. Diode                      C. Filament bulb
+B Copper wire                         I). lransistor
+Q.3 Which of the following graphs best represents the current-voltage relationship of an
+incandescent light bulb?
+:                              I Co”                '                                i
+fe                              /             \_
+A.              0 Rhine NRNNTE           ERS              a
+Q.4 Which of the following is a measure of a material's ability to conduct ¢lectricin?
+A. Resistivin                                C. Conductivity
+B. Resistance                           D. Temperature coetficient
+Q.5 A 12 V battery delivers 2 A of current for 5 seconds. How much energy is supplicd
+by the battery?
+\ 6                                  C 1201]
+B. 2401                DD 480)
+(2.6 The specific resistance of a rod of copper as compared to that of thin wire of copper is:
+Vv Less               IE
+5 More                   ¥
+C Same
+D. Depends upon the length and area of cross-section of the wire
+). 7 Electronic current is the flow of:
+A. Electrons                              ~C. Positive charges
+|                B. Protons      PRs adalh |      ~ D. Neutrons
+Q.8 The resistance of a conductor is inversely A mow to:
+A. Voluage               & Bb          C. Current
+B. Cross-sectional area        -               D. Length
+Q.9 The I-V graph for a non-ohmic device is:
+© AA straight ine passing through the origin
+:           B Acungs            |
+C. A straight line not passing through the engin
+es     DD Aparabola
+© Quit What bappens to the resistance of a conductor if its length is doubled and its
+pet    © xress-sectional area is hah ed?                 |
+wer         A Remains the same             LC. Doubics
+NEA    © B Quadruples                       D. Halves
+i     CANT A wire has a resistance of 3 £2 at UPC and 6 © at 100°C. What is its temperature
+LATE TR      ~ ¢oeflicient of resistance?
+Sede Rd DE A AA           C ou
+i    CU OAS                      PD. ool
+Co 812 Which of the folowing graphs correctly represents the  relationship between
+Co resistance and temperature for a conductor?
+deere al rhe A Lear graph with negative slope        C Linear graph with positive slope
+Bea         B Eaponential graph                 VD. Parabolic graph
+Se QU BY The temperature coefficient of resistance (a) for a metal is positive. What does this imph?
+ALAR |         A Resistance decreases with temperature    Ley
+Bei BL Resistanee increases with temperature
+     :     LU Hesistance remains constant with tempeiaiure        :         |
+ETE pA    cB Ressstunce becomes zero ai high temperatures                      :     |
+:     PHYSICS MDCAT UNIT-7 (A+ SERIES)                      CU RE
+ CamScanner
+
+===== PAGE 4 [ocr] =====
+Q. 14 A cell with zero internal resistance is called:    aly ih
+A. A real cell                                 C. An idea  a
+B. A dead cell                               ND. A secondary cv
+(0.15 Energy conservation in an electrical circuit implies:
+A. Energy is created in the circuit
+B Energy is destroyed in the circuit
+C Pnergy is transformed from onc form to another
+D. Energy remains constant in the circu        oan & Ni) resistor. The
+0.16 A cell of EMF 12 V and internal resistance 1 £218 connecter    a.
+current in the circuit is:
+A 3A                              C.4A
+B 6A                          PD. 12 A               ISR v—
+QQ. 17 The current passing through a resistor in a circuit is 1 A when the voliag: Nn  the
+same resistor is 10 V. What is the value of current when the voltage ac
+resistor is 8 V?
+ALO8 A                                   C.8A
+B80 A                                    D.18A                            p——
+Q.18 A wire of length 2m and another wire of length 5m arc made up of the wr
+material and have the same area of cross section. Which wire has higher resistance:
+A. Both have equal resistance
+B. The 2m wire has higher resistance
+C. The Sm wire has higher resistance
+D The value of resistance cannot be determined from the given data
+0.19 A conductor has length equal to © meters and radius r meters. Its resistance w ill be
+equal to:                                                                             :
+A. R= pr                        |          C.R=pr-
+BR pr                             D.R= pr
+(). 20 The emf of a battery is 6V and its internal resistance 0.2 It can deliver maximum power
+A. 30 WN                                        C. 60 W
+3.90 W                                     45 W
+Q. 21 The conductivity of a superconductor is:
+A. Inlinite                              C. Very large
+3. Very small                                D. Zero
+                Q.22 The SI unit of electromotive force (emf) is:
+A. Newton             i                        C. Ampere
+B. Volt                                      D. Joule
+;         QQ. 23 An clectron is circulating in a circular path with a frequency of 50 12. What is the
+associated current?
+A.08>10" A                        C.8x10"'A
+3                B.04 107A                           D. 80 x 107A
+SEE         Q. 24 During the verification of Ohm’s law:
+|                            A Ammeter and voltmeter should be connected in series
+Jas                     ~ 13. Ammeter should be connected in series and voltmeter in parallel
+ee                      C Ammeter should be connected in parallel and volumeter in series
+a       Eek           1). Ammeter and volimeter should be connected ti parallel
+© Q.2% The unit of electrical conductivity is              .
+Hi      Cale BE de piadmtee                               C. mho/sq.m
+|     i         BB. ohm/metre                               D. ohm/'sq.m
+i        Q.26 Two wires A and B are made of copper both wires are Im long but wire A is Imm
+       £0            thick and wire B is 2mm thick. The specific resistance is:
+A     : load        A. More for wire A                          C. Same tor both wires A and BB
+JRE 5  13. More for wire B                          DD. Cannot be compared
+:   |       Q. : |  lodged mg L and resistance R is cut into four equal pieces. Resistance of cach
+Xin         |       AR                             SRE ET
+        ERR. 1. JD                               D. R74
+-Q.28 The value of resistance depends upon:
+7h       Ame                       C. Physical state ~~
+Sr     (2%        B. Wimension                           D. All of them        |
+ CamScanner
+
+===== PAGE 5 [ocr] =====
+Tes 8 MER WF PREPARATION          te ry TR    be   i     ‘       i
+A                            JF tay    ©.    La
+Q.29 The resistance of a certain length wire, diameter 5 mm is 10 QQ. If the diameter is
+changed to 10 mm, then new resistance is:
+A. 40                                        C. 20
+B. 5                                       D.2.5
+Q.30 The ‘emf is always           even when no current is drawn through the battery of cell.
+A. Zero                             C. Absent
+13. Present                                D. Maximum                         £1
+Q.31 A 10 ohm resistor has a constant current. If 1200 C of charge flow through it in
+4 minutes what is the value of the current?                                                     |
+AOA                                  C.15A
+B11 A                                   D.5.0A
+Q. 32 The length of the wire is doubled. Its conductance will be
+A. Unchanged                            C. Halved
+13. Quadrupled                             [. 1/4 of the original value
+Q. 33 According to Ohm's Law, for a conductor at constant temperature:
+A Tx R                                    C.RxV
+B. Vel                              D. Ie I/V
+(). 33 The heating element of an electric heater is made of Nichrome because it has:
+A. High resistivity and low melting point C. [igh resisuvity and high melting pont
+3. Low resistivity and high melting point D. Low resistivity and low melting pont
+Q. 35 The drift velocity of electrons (vd) in a conductor carrving current I is given by
+(n = electron density, ¢ = electron charge, A = area):
+                     |                       |
+:    a          ry ei           = ee       D.
+ills (neA)   (ne)       EK  (nA)           Co (en)
+Q.36 The resistance of a carbon  resistor decreases with increasing temperature.  lis
+temperature coefficient of resistance (a) is:
+A. Positive                                   C. Zero
+B. Negative                                 D. Temperature-independent
+Q. 37 The velocity of free electrons at room temperature due to their thermal motion is:
+A Few km per see                            C. Several km per sce
+13 Several hundred km per sec               D. Several meter per sec
+QQ. 38 Resistor is a device which convert electric energy to:
+A. leat energy                               C. Elastic energy
+B. Chemical energy                           D. Nuclear energy
+. 39 Solar cells convert                   energy into electrical energy:
+A. Solar                                    C. Mechanical
+BB. Heat                                      D. Chemical
+(). 40 Electromotive force and potential difference both measured in:
+A. Coulomb                                     C. Ampere
+1B. Farad                                  D. Voli                                     |
+Q. 41 During danger the *eel’ turn itself into a living battery. Then the potential difference
+between its head and tail can be upto:
+ABOOV                                 C.220V
+|          B40 V                                    D.160V
+Q. 42 If 2 A current passes through a resistor when connected to a certain battery. If the
+.          resistance is replaced by the double resistance, then the current will become:
+A ZA                                           C. 4A
+LS                     3 6A                                     D. 1A    ,
+CQ. 43 12-volt battery is applied ACT OSS 65) resistance to have a steady flow of current.
+:                       ~ What must be the required potential difference across the same resistance to have a
+ek         :       steady current of one ampere?
+A. 12V                            C.3.V
+feo       de     Bey                               D.6.V
+|                © Q. 44 When a wire is compressed and its radius becomes 2R then its resistance will be:
+bes                     A 16 R              B.4R               C. 1/116 R             D144 R
+           ). 45 The change in a resistance of metallic conductor below 0°C?
+ni                    A. Nonlinear                               C. Lincar                                          |
+|         © UB. Curve                                        D. Curvilincar                      |
+bias       :      fiidiia sami dw sms 7 (A+ SERIES)                                     SABE ABFA IN
+ CamScanner
+
+===== PAGE 6 [ocr] =====
+Q. 46 Four cells of emf 3 volt are connected in series to form a battery. Net emf of the
+combination is:
+A. 12 volt                                 C. 9 volt
+B 1.35 vol                                 D. 7 volt
+Q. 47 For 0.5 siemens of conductance, resistance will be:
+A182                                 C. 20€)
+3.20                                 1). 1082
+Q. 18 No current flows between two charged bodies if they have same
+A Charge                            C. Capacity
+3. Potential                               1). Density
+Q. 49 A battery has an emf of 6.0V and an internal resistance of 0.4 £2. tis connected to 2
+2.60 resistor through a switch. When switch is open, the potential difference across
+the switch is:
+A OV                                      C.2.0V
+B.6.0YV                                    D.5S2V
+Q. 50 Total number of electrons present in 4 A current flowing for 1 sec is:
+A 2.5x10"                       C.1.25-10"
+B. 2.5: 10°                                 D. 6+10F
+Q. 51 In liquids and gases, the current is due to the motion
+A. Negative charges                          C. Postuve charges
+13. Both negative and positive charges        D. Neutral particles
+QQ. 32 The substances which  have a large number of free electrons  and offer a low
+resistance are called
+A Insulators                        C. Inductors
+13. Semiconductors                           D. Conductors
+QQ. 33 An alternating voltage is given by 20 sin 157 t. the frequency of alternating voltage is
+A. 50 Hy                                    C.251lz
+B. 10011,                   D.75 Hz
+QQ. 54 A sinusoidal current has rms value of 10 A. What is the maximum or peak value will
+bet
+\ 14.14 A                C.1802A
+.              B.7.07 A                                   D.2595 A
+(). 55 In which one of the following A.C circuit, the power dissipated by per eycle is not
+equal to zero:
+|        A Incandescent lamp               C. Inductor in A.C cireun
+      BB. Capacitor in A.C circuit                    ). It needs more information
+(). 36 In pure capacitor A.C circuit, a graph between reactance Xo and frequency | is:
+A Straight line                             C. Hyperbolic
+ig                  13, Parabolic                                D. Circle
+().37 The inductive reactance of a coil having inductance 0.5 Henry in which A.C of 50117
+RR                    flow is:
+4                       A 9420                                      LYE.
+                  B 1.574                                     DD. 9.42 Q
+y                (). 58 The  inductive reactance of a choke coil of  - >  m Henry m an AC circunt of
+hi 3               frequency 50 He, will be
+|      A258)                 (2.58)
+{Le ode             13. (1025 €2                             Hh 230
+bis        Q.59 An A.C current is given by 1 = 100 sinl00nt, It will achieve a value of 30 A after
+Cia              second.
+                      Kk               RL               C. rs               HJ
+Li                  600       300                  1800                900
+a                 0), 60 The root - mean — square value of the alternating current is equal to
+A Lwice the peak value                     C. Half the peak value
+    |           RY J2 umes the peitk value               1. qual to the peak value
+|            bp!    PHYSICS MDCAT UNIT-7 (A+ SERIES)                                           PAGE 4 OF 4
+ CamScanner
+
+===== PAGE 7 [ocr] =====
+@»                                    | "ET
+Wt KIPS
+NZ’ PREPARATIONS                                                                                  Clas:
+EE eR Bs =
+1 O00 1 @OOG 31 AOO® 4 @OO0G   Roll No.
+2 0000 17 @PEG® n AEO® ¥ E8O® [1
+3 @®PO0® 1B OOOO 33 MOOG 48 POO OOOOG
+4 OOO 19 POO MU OPO » OOO OOOOG
+5 OEeE0® 20 OOO 33 POO® 0 @OOG® OOOOG
+6 OOO 21 POEOO® 33 POOO® 51 POO® OOGOGG
+7 OOO 22 ®OO® 373 OOOO 522 PEPO® OOOO®G
+8 WOOO 2 GOO 33 @OOO® 3 OO O0OGGCG
+5 WOOO 22 WOOO 33 @OOO® 4 @OOO® OEOGCG
+10 WOOO 25 @GO®O® 0 OEO® 55 OO® OOOOG
+11 @OO0® 26 OEOO® 2 @OOO® 5 OOO OOEGG
+12 WE 27 OPO 2 OPO® 57 POCO OOOGC
+13 WOE 28 WEOO® 323 OEOY 2 OOO
+14   010 IO   29   0I0X IO   44   0I0X IO)    59   @OO00 1. Use Biue Ball Poin
+5 0000 » 0000 # OOOO © OO: wi
+SUBJECT:    [ys 1(S                CH/UNITE 27   (p 782i eS )     in The Example Ee
+NAME, Correct Example: (
+R. NO. (IN WORDS):                     .                                                     (
+CLASS:                                                   SESSION:       Fequda Y                      Incorrect Examples {
+
+® sin:                                                pATE:____
+
+B
+
+ CamScanner

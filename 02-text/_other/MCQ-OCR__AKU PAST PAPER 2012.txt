@@ -1,0 +1,1215 @@
+STUDY MATERIAL — EXTRACTED TEXT
+AKU PAST PAPER 2012
+Source: C:/Users/admin/OneDrive/Desktop/EXISTING AKU/AKU Material/AKU PAST PAPER 2012 .pdf
+PDF pages: 27
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+===== PAGE 1 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+                     BIOLOGY
+
+1. The diagram shows four food chains leading to humans.
+
+Which chains make the most efficient use of solar energy?
+
+a. 1 and 2                               b. 1 and 4
+
+c. 2 and 3                               d. 2 and 4
+
+2. The universal recipients (Group AB) can receive blood from any other blood group because:
+
+a. They do not suffer from anemia.
+
+b. They receive more blood than other people.
+
+c. Their blood contains neither A nor B antibodies.
+
+d. Their blood contains neither A nor B antigens.
+
+3. Which of the following respiratory organs is NOT closely associated with blood supply?
+
+a. Lungs and vertebrates                 b. Gills in fish
+
+c. Tracheal tubules in insects           d. Skin in earthworm
+
+4. Where in the mitochondrion do the reactions of the electron transfer system (chain) occur?
+
+a. On the inner membrane
+
+b. On the outer membrane
+
+c. In the mitochondrial ribosomes
+
+d. Between the outer and inner membrane
+
+5. Which of the following human cells do NOT contain mitochondria?
+
+a. Nerve Cell                            b. Red Blood Cell
+
+c. Liver Cell                            d. White Blood Cell
+
+===== PAGE 2 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+6. Bacteria were cultured in a medium containing heavy nitrogen (15N) until all the DNA was
+    labelled. These bacteria were then grown in a medium containing only normal nitrogen (14N)
+    for five generations. The percentage of cells containing 15N in each generation was estimated.
+    Which curve provides evidence that DNA replication is semi-conservative?
+
+7. The diagram shows the sequence of events occurring when an action potential arrives at a
+    synapse. The numbered arrows represent the movement of substances across the membrane.
+
+What are the substances moving across the membranes?
+
+        1                      2    3                         4
+                                                             K+
+a.      K+                     Na+  Acetylcholine     Acetylcholine
+                                                            Na+
+b.      K+                     Na+  K+                      Ca2+
+
+c.      Na+                    K+   Ca2+
+
+d.      Na+                    K+   Na+
+
+8. A mRNA is 999 nucleotides long. The number of amino acids in the polypeptide chain formed
+
+from this mRNA will be:
+
+a. 111                              b. 333
+
+c. 666                              d. 1998
+
+9. Which of the following changes occurs when a skeletal muscle contracts?
+
+a. The A band shorten               b. The I band shorten
+
+c. The thin filament contract       d. The thick filament contract
+
+===== PAGE 3 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+10. If brown eyes (B) is dominant to blue eyes (b), the genotype of the parents for eye colour
+    would be:
+
+a. Father Bb, mother BB                    b. Father BB, mother Bb
+
+c. Father Bb, mother Bb                    d. Father bb, mother bb
+
+11. In aerobic cellular respiration, most of the ATPs are synthesized during:
+
+a. Glycolysis                              b. Oxidation of pyruvic acid
+
+c. The Kreb’s cycle                        d. Electron transport chain
+
+12. A fragment of DNA, cut by a restriction enzyme, forms bonds with other DNA molecules that
+
+have:
+
+a. Been fragmented by the same restriction enzyme.
+
+b. Sticky ends
+
+c. Plasmid components
+
+d. Been attached to methyl group
+
+13. Chromosomes normally occur as homologous pairs in:
+
+a. A zygote                                b. A gamete
+
+c. An egg cell                             d. A sperm cell
+
+14. Star fish locomotes with the help of:
+
+a. Wings                                   b. Fins
+
+c. Tube feet                               d. Forelimbs
+
+15. What causes change in the body temperature between X and Y shown in the graph?
+
+a. Shivering
+b. Increased air temperature
+c. Increased evaporation of sweat
+d. Reduced blow flow through surface capillaries
+
+===== PAGE 4 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+16. The diagram shows part of the nitrogen cycle.
+
+    Which kind of bacteria are involved in steps 1, 2 and 3?
+
+17. The function of the structure labelled as Y is to:
+
+    a. Supply nutrients to the cell body
+    b. Transmit impulses towards the spinal cord
+    c. Facilitate rapid transmission of impulses
+    d. Assist in the metabolism of the cell body
+
+===== PAGE 5 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+18. The diagram shows blood group phenotypes of a mother and her two children.
+
+What is the genotype of the father?
+
+a. IAIB                                       b. IAi
+
+c. IBi                                        d. IBIB
+
+19. The diagram shows a section through the brain and spinal cord. Which of the labelled parts
+
+of the diagram secretes hormones?
+
+20. The following options indicate chromosome number before and after a process. Which option
+
+corresponds to the process of fertilization?
+
+a. 2n → n                                     b. 2n → 4n
+
+c. n → 2n                                     d. 2n → 2n
+
+===== PAGE 6 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+                             CHEMISTRY
+
+21. Which of the following changes in the ionization of H2S occurs when a small amount of HCl
+
+is added to its aqueous solution?
+
+a. It first increases then decreases
+
+b. It remains unaffected
+
+c. It decreases
+
+d. It increases
+
+22. The number of lone pairs of electrons provided by the ligand to the central metal atom or ion
+
+is called:
+
+a. Oxidation Number                             b. Atomic Number
+
+c. Octane Number                                d. Coordination Number
+
+23. In the formation of boron trifluoride (BF3) molecule, the boron (B) atom makes use of:
+
+a. Pure s and p orbitals                        b. Sp3 hybrid orbitals
+
+c. Sp2 hybrid orbitals                          d. Sp—hybrid orbitals
+
+24. Which of the following pairs of compounds are isomorphs of each other?
+
+a. K2SO4 and K2CrO4                             b. KNO3 and K2SO4
+
+c. MgO and KNO3                                 d. NaF and K2SO4
+
+25. The arrangement ABC ABC is referred to as:
+
+a. Cubic close packing                          b. Octahedral close packing
+
+c. Hexagonal close packing                      d. Tetrahedral close packing
+
+26. Suppose in a discharge tube, a cathode ray ejects an electron from an internal shell of a metal
+
+atom of anode. Which of the following rays is emitted when an electron falls from external
+
+shells to fill that gap?
+
+a. Beta Rays                                    b. Gamma Rays
+
+c. Alpha Rays                                   d. X Rays
+
+27. Water (H2O) exists in liquid state at room temperature but hydrogen sulphide (H2S) does not.
+
+This is due to the:
+
+a. Greater bond angle of water than H2S.
+
+b. Greater bond length in H2S than water.
+
+c. Hydrogen bonding in water
+
+d. Acidic character of H2S.
+
+===== PAGE 7 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+Questions 28 to 30 refer to the following information:
+
+Electrochemistry deals with the inter-conversion of electrical and chemical energy.
+Electrochemical processes are redox reactions in which the energy released by a
+spontaneous reaction is converted to electricity or in which electrical energy is used to cause
+a non-spontaneous reaction to occur. Redox reactions involve the transfer of electrons.
+These reactions are very much a part of the world around us, ranging from the combustion
+of fuels to the action of household bleach.
+
+28. Which of the following reactions takes place at anode in the electrochemical cell?
+
+                           Zn(s) / Zn2+ (aq) // Cu2+(aq) / Cu(s)
+
+a. Zn0 → Zn2+ + 2e-         b. Zn2+ + 2e- → Zn0
+
+c. Cu0 → Cu2+ + 2e-         d. Cu2+ + 2e- → Cu0
+
+29. If an aluminum strip is added to a blue solution of copper sulphate, copper is precipitated
+
+out. This happens due to:
+
+a. Oxidation of Cu2+ ions   b. Reduction of Cu2+ ions
+
+c. Hydration of Cu2+ ions   d. Reduction of Al
+
+30. Which of the following equations involves a redox reaction?
+
+a. HCl + NaOH → NaCl + H2O  b. CaCO3 → CaO + CO2
+
+c. 2KCIO3 → 2KCI + 3O2      d. Mg(OH)2 → MgO + H2O
+
+Questions 31 to 36 refer to the following information:
+
+Halogen-substituted alkanes are widespread throughout nature and are commonly called
+alkyl halides. These halo-alkanes are valuable as industrial solvents, anaesthetics,
+refrigerants and pesticides.
+
+Alkyl halides have the ability to undergo nucleophilic substitution and elimination
+reactions. They can also react with magnesium metal in ether to form an important class of
+organic reagents, called Grignard’s reagents.
+
+31. Which of the following products is produced when an alkyl halide reacts with potassium
+
+alkoxide?
+
+a. An acid                  b. An aldehyde
+
+c. An ether                 d. An ester
+
+32. Which of the following major products is formed when methyl magnesium bromide is allowed
+
+to react with carbon dioxide, followed by acid hydrolysis?
+
+a. Ethyl Alcohol            b. Methyl methanoate
+
+c. Ethanoic Acid            d. Acetaldyhyde
+
+33. Which of the following species always reacts through SN1 mechanism?
+
+a. Methyl Halide            b. Primary Alkyl Halide
+
+c. Secondary Alkyl Halide   d. Tertiary Alkyl Halide
+
+===== PAGE 8 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+34. Which of the following products is obtained when an alkyl halide reacts with alcoholic
+
+potassium hydroxide?
+
+a. An alkane                     b. An alkene
+
+c. An acid                       d. An alcohol
+
+35. Which of the following compounds produces a tertiary alcohol when treated with Grignard’s
+
+reagent?
+
+a. Carbon dioxide                b. Formaldehyde
+
+c. Acetaldehyde                  d. Acetone
+
+36. Which of the following is produced by the dehydrohalogenation of tertiary butyliodide?
+
+a. 1-butene                      b. 2-butene
+
+c. 2-methylpropene               d. 2-methylpropane
+
+Questions 37 to 40 refer to the following information:
+
+Benzene, having the molecular formula of C6H6, cannot be oxidized by alkaline KMnO4
+solution. It gives electrophilic substitution reactions with different electrophiles in the
+presence of a suitable Lewis acid catalyst. When an electrophilic substitution reaction takes
+place on benzene ring, only one mono-substituted benzene is obtained, showing that all the
+six positions in the ring are equivalent. However, the introduction of a second group into
+the ring may give three isomeric di-substituted products i.e. ortho, meta and para.
+
+37. Which of the following statements is assumed, when benzene does not undergo
+
+oxidation reaction with alkaline KMnO4 solution?
+
+a. Presence of unsaturation      b. Absence of unsaturation
+
+c. Presence of methyl group      d. Absence of stability
+
+38. Which of the following species is the most active nitrating agent during the nitration of
+
+benzene?
+
+a. NO3+                          b. NO2+
+c. NO2−                          d. NO2
+
+39. Which of the following products is/are obtained when toluene undergoes nitration reaction?
+
+a. Meta nitrotoulene             b. Ortho nitrotoulene
+
+c. Para nitrotoulene             d. Mixture of ortho-para-nitrotoulene
+
+40. Which of the following class of compounds is obtained when an alkyl benzene reacts with
+
+acidified potassium dichromate?
+
+a. A Ketone                      b. An aldehyde
+c. An acid                       d. An ester
+
+===== PAGE 9 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+                                        PHYSICS
+
+41.  The  molar  specific  heat  of  a  mono-atomic  gas  at  constant  volume  is  3⁄   R.  What  will  be  its
+                                                                                      2
+
+     molar specific heat at constant pressure?
+
+     a. ½ R                                          b. 5/2 R
+
+     c. 7/2 R                                        d. 9/2 R
+
+42. What will be the velocity of electrons, if a beam of electrons is moving un-deflected through
+
+     a magnetic field? (where the value of electric and magnetic field is 103 N/C and 2 mT
+
+     respectively).
+
+     a. 3 × 105 m/s                                  b. 5× 105 m/s
+
+     c. 5 × 108 m/s                                  d. 7 × 108 m/s
+
+43. If the sum of the quantities B∆L for all path elements into which the complete loop has been
+
+     divided equals to 𝜇0 times, then the total current enclosed by the loop is called a / an:
+
+     a. Gauss’s Law                                  b. Coulomb’s Law
+
+     c. Faraday’s Law                                d. Ampere’s Law
+
+44. The factor on which both kinetic and potential energies depend is:
+
+     a. Mass                                         b. Height
+
+     c. Velocity                                     d. Displacement
+
+45. By using head to tail method, the given vector diagram shows:
+
+     a. Associative property of vector addition
+     b. Distributive property of scalar product
+     c. Commutative property of vector addition
+     d. Associative property of vector multiplication
+
+===== PAGE 10 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+46. An object of mass 25 kg is dropped on an elastic spring which compresses by 4.9 cm. What
+    will be the force constant of the spring?
+
+a. 10 N/cm   b. 50 N/cm
+
+c. 100 N/cm  d. 150 N/cm
+
+47. The maximum wave length of a standing wave in a string of length 50 cm will be:
+
+a. 20 cm     b. 45 cm
+
+c. 80 cm     d. 100 cm
+
+48. The given diagram shows a junction of five resistors. The potential difference across R will be:
+
+a. 1 V       b. 2 V
+
+c. 3 V       d. 4 V
+
+49. In the given diagram, if no current flows through the galvanometer, then the value of resistor
+
+P will be:
+
+a. 10 Ω      b. 20 Ω
+c. 30 Ω      d. 40 Ω
+
+===== PAGE 11 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+50. A transformer has 1000 turns in its primary coil. If the input voltage of the transformer is 200
+
+volts, then what must be the number of turns of the secondary coil to obtain an output of 6.0
+
+volts?
+
+a. 30 turns                                    b. 60 turns
+
+c. 90 turns                                    d. 120 turns
+
+51. In a moving coil galvanometer, the soft iron cylinder and the concave shape of the poles of a
+
+magnet help to make the magnetic:
+
+a. Field weak and straight                     b. Field strong and radical
+
+c. Lines having 0° angle with each other d. Lines of force parallel to the plane of the
+
+                                               coil
+
+52. The maximum intensity wave length of a black body spectrum at 2898 K will be:
+
+a. 0.1 𝜇m                                      b. 1 𝜇m
+
+c. 10 𝜇m                                       d. 100 𝜇m
+
+53. If a man swims with a uniform velocity of 1.5 m/s, the magnitude of opposing drag force is
+
+110 N. Then the power developed by the swimmer will be:
+
+a. 55 watt                                     b. 110 watt
+
+c. 165 watt                                    d. 220 watt
+
+54. A car of mass 100 kg has an engine generating power of 500 watts. The minimum time
+
+required by the car to accelerate from rest to 60 m/s is:
+
+a. 240 sec                                     b. 300 sec
+
+c. 360 sec                                     d. 420 sec
+
+55. If the sound of frequency ‘f” is produced by an ambulance moving with half the velocity of
+
+sound,  then  the  frequency  detected  by  a  person  sitting  in  a  car  moving  with  1⁄    of  the
+                                                                                            10
+
+velocity of sound towards the source will be:
+
+a. 1.0 f                                       b. 1.2 f
+
+c. 2.0 f                                       d. 2.2 f
+
+===== PAGE 12 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+56. In the given PV diagram of a carnot engine, the efficiency of the engine will be:
+
+a. 30%                            b. 50%
+
+c. 70%                            d. 100%
+
+57. The ratio of the number of neutrons present at the beginning of a generation to the number
+
+present at the beginning of the next generation is called multiplication factor of the nuclear
+
+reactor K.
+
+The operation of the nuclear reactor is said to be critical if the multiplication factor K is
+
+a. K = 0                          b. K = 1
+
+c. K < 1                          d. K > 1
+
+58. According to the definition of current and concept of “quantization of change”
+                                                         I = 𝑞 = q = ±ne
+
+                                                                                    𝑡
+
+A wire carries a current of 3.2 ampere. How many electrons pass a point in the wire each
+
+second?
+
+a. 3.2 × 10-18                    b. 6.3 × 10-18
+
+c. 6.3 × 1018                     d. 2 × 1019
+
+59. By which of the following parameters is the stability of a nucleus judged?
+
+a. Mass defect                    b. Mass number
+
+c. Binding energy                 d. Binding fraction
+
+60. In the given circuit diagram
+
+If the current through the circuit is 5 A then what will be the potential difference from a to b?
+
+a. 5 volts                        b. 10 volts
+
+c. 25 volts                       d. 30 volts
+
+===== PAGE 13 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+            SCIENCE REASONING
+
+Question 61 – 65 refers to the following information
+
+As indicated in the diagram, water molecules pass freely across the semi-permeable
+membrane, while the sugar molecules do not. In setup A more water molecules move into
+the tube. The water level rises and the solution becomes more diluted. While in setup B,
+osmotic equilibrium has been reached and the same number of water molecules pass
+through the membrane in either direction.
+
+61. If a red blood cell is placed in a solution and hemolysis occurs due to the osmotic
+
+relationships, one can deduce that the cell was placed in a:
+
+a. Hypertonic Solutions             b. Hypotonic Solutions
+
+c. Isotonic Solutions               d. Super saturated Solutions
+
+62. The principle of osmosis depends upon the concentration of:
+
+I. Diffusible Particles
+
+II. Protons
+
+III. Starch Molecules
+
+a. I Only                           b. II Only
+
+c. I and II Only                    d. II and III Only
+
+63. If a cell were put into a solution of greater osmotic pressure than its protoplasm, the cell
+
+would:
+
+a. Swell                            b. Shrink
+c. Remain Unaffected                d. Freeze
+
+64. Which of the following conditions would cause red blood cells to burst?
+
+a. pH of 7.5                        b. Temperature of 37℃
+c. Being placed in distilled water  d. Being placed in 11% salt solution
+
+65. In an experiment frog’s eggs were placed in a salt solution. After several hours their mass
+
+increased significantly. Compared to frog’s eggs, the solution was:
+
+a. Concentrated                     b. Isotonic
+c. Hypotonic                        d. Hypertonic
+
+===== PAGE 14 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+Questions 96 to 99 refer to the following information:
+DNA molecules are composed of two nucleotide strands coiled together in a double helix.
+The two strands consist of sugar-phosphate backbones which are connected by pairs of
+bases. The DNA molecules may be illustrated as follows.
+
+66. The two most common sugars found in the nucleic acids are:
+
+a. Sucrose and ribose               b. Deoxyribose and glucose
+
+c. Ribose and Deoxyribose           d. Glucose and Fructose
+
+67. Which of the following is the correct matching of base pairs in DNA?
+
+a. Adenine – Guanine and Thymine -  b. Guanine – Cytosine and Adenine - Uracil
+
+Uracil
+
+c. Adenine – Guanine and Thymine -  d. Guanine – Thymine and Adenine -
+
+Cytosine                            Cytosine
+
+68. DNA replication involves the breaking of bonds between:
+
+a. Two bases                        b. Sugars and a base
+
+c. Phosphate and a base             d. Sugars and phosphate
+
+69. Recombinant DNA is defined as a DNA produced from
+
+a. Two bases                        b. Sugars and a base
+
+c. Phosphate and a base             d. Sugars and phosphate
+
+===== PAGE 15 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+Questions 100 to 104 refer to the following information:
+
+Buffer solutions are prepared by mixing a weak acid and a salt of it with a strong base, or a weak
+base and a salt of it with a strong acid. These solutions are resistant to changes in pH when a little
+acid or a base is added to them. Buffers are generally effective within ± pH unit of the pKa of the
+weak acid. According to Henderson’s equation, the pH of a buffer solution is defined by the pKa
+and the ratio of the concentrations of salt of a weak acid to the concentration of a weak acid.
+
+                       pH = pka + log [salt] [acid]
+
+70. When the salt is ten times that of the weak acid, then the pH of the buffer is:
+
+a. Equal to pka        b. The pka + 1
+
+c. Ten times the pka   d. 1 the pka
+
+                             10
+
+71. Which of the following represents a buffer solution?
+
+a. HNO3⁄               b. HCl⁄
+             NaNO3               NaCl
+
+c. HCOOH⁄              d. NaOH⁄
+               HCOONa               NaCl
+
+72. According to Henderson’s equation, when pH = pka, then the concentration of salt is:
+
+a. Equal to one        b. Less than the acid concentration
+
+c. At zero             d. Equal to that of the weak acid
+
+73. What is the pH of a buffer solution containing 0.1 M solution of a weak acid (pka = 5) and
+
+0.1 M salt?
+
+a. 1                   b. 3
+
+c. 5                   d. 7
+
+74. If a little strong acid is added to a buffer solution of HA/NaA system, the equilibrium state of
+
+dissociation of HA:
+
+a. Shifts in the forward direction to favor more ionization
+
+b. Shifts in the backward direction to produce undissociated molecules
+
+c. Shifts first in the forward direction then backward
+
+d. Remains unaffected
+
+===== PAGE 16 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+Questions 75 to 79 refer to the following information:
+Aromatic organic compounds are cyclic compounds that are stabilized by electron delocalization.
+For example:
+
+One of the most important characteristics of these compounds is to maintain their intact 𝜋 electron
+system and to undergo electrophilic substitution rather than addition reactions.
+75. Which of the following products is recovered in greatest yield when compound IV undergoes
+
+    chlorination?
+
+76. Which of the following products is/are obtained when compound I undergoes nitration
+    reaction?
+    a. Meta-nitro phenol only
+    b. Ortho-nitro phenol only
+    c. Mixture of meta and para nitro phenols
+    d. Mixture of ortho and para nitro phenols
+
+77. Let us assume that all of the given compounds, I-IV, undergo nitration reaction. Which of the
+    following is the correct statement?
+    a. I and II undergo nitration at the same rate
+    b. II undergoes nitration at the fastest rate
+    c. II and III undergo nitration at the same rate
+    d. IV undergoes nitration at the fastest rate
+
+===== PAGE 17 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+78. Which of the given compounds reacts with ethanoyl chloride in the presence of Lewis acid
+
+catalyst to form acetophenone?
+
+a. I Only                                   b. Both I & II
+
+c. II Only                                  d. Both II & III
+
+79. Which of the following schemes indicates the synthesis of m-bromo nitrobenzene using
+
+compound I?
+
+a. Mix compound I, conc. HNO3 and H2SO4
+
+b. First brominate compound and I then nitrate
+
+c. First nitrate compound I then brominate
+
+d. Mix compound I, bromine and conc. H2SO4
+
+Questions 80 and 81 refer to the following information:
+
+In this three-pulley system, the load is suspended from a central pulley that can move vertically.
+The load and its pulley are maintained in equilibrium by equal forces F applied at both ends of a
+rope passing over the movable and two fixed pulleys.
+
+80. The size of each force F is:
+
+a. 1 W                                      b. W
+
+      2
+
+c. 2 W                                      d. 3 W
+
+81. The size of the resultant force acting on the central pulley when it is stationary is:
+
+a. 0                                        b. 1 W
+
+                                                  2
+
+c. W                                        d. W + 2F
+
+===== PAGE 18 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+Questions 82 and 83 refer to the following information:
+
+The system of pulleys is a simple machine for changing the direction of a force and/or
+gaining mechanical advantage. Mechanical advantage is the size of the load divided by the
+size of the applied force.
+
+In the simplest case, a single pulley can allow a horizontal force to support or raise a load.
+Assuming that friction in the system is negligible, the load can be supported or raised by a
+force F equal to the weight W of the load. The tension T is assumed to be constant
+throughout the length of the rope and all pulleys and ropes are assumed to be light in weight
+and frictionless.
+
+82. In order to raise the load by a distance h the point X must be moved to the right, a
+
+distance equal to:  b. h
+                    d. 2h
+a. ℎ
+
+       2
+
+c. h √2
+
+83. The mechanical advantage of this single pulley system is 1 because the:
+
+a. Tension in the rope is equal throughout its length
+
+b. Direction of the force is moved through one right angle
+
+c. Weight of the load is equal to the distance moved by the force
+
+d. Size of the force needed to raise the load is equal to the size of the load
+
+===== PAGE 19 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+Questions 84 and 85 refer to the following in formation:
+Linkages can change one form of motion (such as circular motion) to another (such as
+oscillating motion). They can also change the direction, speed or timing of motion. They
+form the basis of many mechanisms.
+A four linkage consists of four bars of various lengths pivoted at their ends or elsewhere.
+In the four-bar linkage shown below P, Q, R and S are pivots about which the four bars can
+move freely in the plane of the paper.
+PQ = SR = 6 cm QR = PS = 4 cm
+(Assume that bars can move over each other if necessary)
+
+84. The maximum distance between P and R is
+
+a. 4 cm                                      b. 6.6 cm
+
+c. 7.2 cm                                    d. 10 cm
+
+85. If PQ is fixed and PS rotates clockwise at 360°, then R can be moved:
+
+a. In a clockwise direction                  b. In an anticlockwise direction
+
+c. In a clockwise non-circular ellipse       d. In an anticlockwise non-circular ellipse
+
+Questions 86 to 90 refer to the following information:
+
+The value of the equilibrium constant is specific and remains constant at a particular
+temperature. Equilibrium state for any system can be disturbed by applying changes in
+concentration, temperature and pressure. The equilibrium constant (Kc or Kp), helps to
+predict the direction in which a reaction mixture will proceed to achieve equilibrium and
+the extent of a chemical reaction.
+
+86. The value of Kc, for a certain reaction is obtained as 1073. This larger value of Kc suggests
+
+that the reaction:
+
+a. Is at equilibrium                         b. Does not proceeds to products
+
+c. Proceeds to reactant                      d. Is almost completed
+
+===== PAGE 20 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+87. The equilibrium constant for the reaction A + B ⇌ 2C, may be represented by the equation
+
+                 [𝐶]2
+
+    Kc = [ ] . If the concentration of B is doubled then the value of Kc will be:
+
+                𝐴 [𝐵]
+
+a. Halved                            b. Doubled
+
+c. Trebled                           d. Unaffected
+
+88. In the given reaction x2(g) + y2(g) ⇌ 2xy(g) + heat, if pressure is increased, then the equilibrium
+
+will:
+
+a. Markedly shift to the right       b. Markedly shift to the left
+
+c. Slightly shift to the left        d. Remain undisturbed
+
+89. A very small numerical value of Kc or Kp indicates that the reaction:
+
+a. Is almost completed               b. Is at equilibrium
+
+c. Proceeds very slowly to products  d. Proceeds very slowly to reactant
+
+90. Which of the following relationships correctly represents the given reaction?
+
+                                     N2O4(g) ⇌ 2NO2(g)
+
+a. kc = kp                           b. kc > kp
+c. kp > kc                           d. (kc)2 = kp
+
+===== PAGE 21 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+     MATHEMATICAL REASONING
+
+Questions 91 to 96 refer to the comparison of two quantities A and B:
+
+91. If x is an integer and 1 < x < 3,
+
+    Quantity A = x2
+    Quantity B = 2x
+
+    a. Quantity A is greater than Quantity B.
+    b. Quantity B is greater than Quantity A.
+    c. The two quantities are equal.
+    d. The relationship cannot be determined from the information given.
+92. If x and y are prime numbers and x + y = 12,
+
+    Quantity A = x
+    Quantity B = 8
+
+    a. Quantity A is greater than Quantity B.
+    b. Quantity B is greater than Quantity A.
+    c. The two quantities are equal.
+    d. The relationship cannot be determined from the information given.
+93. The perimeter of a rectangle is equal to the sum of all sides.
+
+    Quantity A = the perimeter of a rectangle whose area is 18 units.
+    Quantity B = the perimeter of a rectangle whose area is 28 units.
+
+    a. Quantity A is greater than Quantity B.
+    b. Quantity B is greater than Quantity A.
+    c. The two quantities are equal.
+    d. The relationship cannot be determined from the information given.
+94. The perimeter of a square and the circumference of a circle are equal.
+
+    Quantity A = the area of the circle
+    Quantity B = the area of the square
+
+    a. Quantity A is greater than Quantity B.
+    b. Quantity B is greater than Quantity A.
+    c. The two quantities are equal.
+    d. The relationship cannot be determined from the information given.
+
+===== PAGE 22 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+95. School X has 100 teachers and School Y has 200 teachers. Each school has 30% male teachers.
+
+Quantity A = the number of female teachers at School X.
+Quantity B = the number of female teachers at School Y.
+
+    a. Quantity A is greater than Quantity B.
+    b. Quantity B is greater than Quantity A.
+    c. The two quantities are equal.
+    d. The relationship cannot be determined from the information given.
+
+96. Amir types twice as fast as Wajid. Wajid charges 50% more per page than Amir.
+
+Quantity A= the amount Amir earns in 9 hours
+Quantity B= the amount Wajid earns in 12 hours
+
+    a. Quantity A is greater than Quantity B.
+    b. Quantity B is greater than Quantity A.
+    c. The two quantities are equal.
+    d. The relationship cannot be determined from the information given.
+
+97. Which expression is equivalent to the given expression?
+
+                                       8 × n – 18 + 6 – 5 × n
+
+     a. 3 (n – 12)                                                         b. 3 (n + 4)
+     c. 3 (n – 4)                                                          d. 3 (n – 8)
+98. Look at the number line below.
+
+Which point represents the value of – 3 1 ?
+
+                                                                        8
+
+a. Point A                                                                 b. Point B
+
+c. Point C                                                                 d. Point D
+
+99. Arrange from smallest to largest:
+
+                                       2, 2 3, 8, 2.6
+                                                                           43
+a. 2, 2.6, 2 3, 8                                                          b. 2, 2 3, 2.6, 8
+                                                                                    4    3
+                     43                                                    d. 2, 8, 2.6, 2 3
+                                                                                 3       4
+c. 2, 2.6, 8, 2 3
+
+                  34
+
+100. Solid cube of 6 × 6 × 6. This cube is cut into to 216 small cubes. (1 × 1 × 1).the big cube is
+
+painted in all its faces. Then how many of the small cubes are painted on at least 2 sides.
+
+a. 56                                                                      b. 45
+
+c. 28                                                                      d. 23
+
+101. The size of a wooden block is 5 × 1020 cm3. How many whole such blocks will it take to
+
+construct a solid wooden cube of minimum size?
+
+a. 6                                                                       b. 8
+
+c. 12                                                                      d. 16
+
+===== PAGE 23 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+102. Which set represents the intersection of sets A, B, and C as shown in the diagram at the
+      right?
+
+a. {2, 4, 6}                                    b. {2, 3, 4, 6}
+
+c. {2, 3, 4, 6, 7, 9}                           d. {3}
+
+103. Ezra was at the end of a calculation, accidentally divided by 1000 instead of multiplying by
+
+1000. What should she do to her incorrect answer to correct it?
+
+a. Multiply it by 1000                          b. Multiply it by 1, 000, 000
+
+c. Take square root of it                       d. Multiply it by 100, 000
+
+104. If a = 0.25, which of the following are less than a?
+
+I. √𝑎
+
+ II. a2
+III. 1
+
+            𝑎
+
+a. I Only                                       b. II Only
+
+c. III Only                                     d. II and III Only
+
+105. A palindrome is number that reads the same forward and backward such as 93539. How
+
+many palindromes are there between 100 and 1000?
+
+a. 10                                           b. 81
+
+c. 90                                           d. 100
+
+106. A jar contains 10 red marbles and 30 green marbles. How many red marbles must be added
+
+to the jar so that 60% of marbles will be red?
+
+a. 25                                           b. 30
+
+c. 35                                           d. 40
+
+107. Sara drove 8 miles west, 6 miles north, 3 miles east, and 6 more miles north. How many miles
+
+was Sara from her starting place?
+
+a. 13                                           b. 17
+
+c. 19                                           d. 21
+
+108. Which of the following shows correct value of x, such that the two expressions given below
+
+are equal?
+
+I. a + b - 𝑐 + 4c – 3a + 2𝑏
+               𝑥           𝑏
+
+II. a + b + 4c + 2𝑏 - 𝑐 – 3a
+
+                                𝑏 𝑎
+
+a. b                                            b. c
+
+c. a                                            d. 2
+
+===== PAGE 24 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+109. A university has 2,000 faculty members all of whom have a master’s degree, and some of
+      whom also have a doctorate. 35 percent of the faculty members are female.
+
+What fraction of the faculty members are female doctorate holders?
+
+Which of the following statements is sufficient to answer the above question?
+
+Statement:
+
+ I. 20 percent of the male faculty members have a doctorate
+II. A total of 1140 faculty members have only a master’s degree
+
+    a. Statement I alone is sufficient to answer the question.
+    b. Statement II alone is sufficient to answer the question.
+    c. Both statements taken together are sufficient to answer the question
+    d. Statements I and II together are not sufficient, and additional data is needed to answer the
+
+         question
+110. If x is a positive integer, is x > 15? Which of the following statements is sufficient to answer
+
+      the question?
+
+Statement:
+
+I. x > 10
+
+II. x < 14
+
+a. Statement (I) alone is sufficient
+
+b. Statement (II) alone is sufficient
+
+c. Both statements together are sufficient
+
+d. Additional data are needed
+
+111. In a 100 m race, A beats B by 10 m and C by 13 m. Maintaining the same speed as in 100 m
+
+race; in a race of 180 m B will beat C by:
+
+a. 4.5 m                                    b. 5.4 m
+
+c. 5.8 m                                    d. 6 m
+
+112. A, B, C, D and E play a game of cards. A says to B, "If you give me three cards, you will have
+
+as many as E has and if I give you three cards, you will have as many as D has." A and B
+
+together have 10 cards more than what D and E together have. If B has two cards more than
+
+what C has and the total number of cards be 133, how many cards does B have?
+
+a. 22                                       b. 23
+
+c. 25                                       d. 35
+
+113. A pineapple costs Rs. 7. A watermelon costs Rs. 5. Person X spends Rs. 38 on these
+
+fruits. The number of pineapples purchased is:
+
+a. 1                                        b. 2
+c. 3                                        d. 4
+
+===== PAGE 25 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+Questions 114 and 115 refer to the following information:
+A school has four sections A, B, C, D of Class IX students.
+The results of half yearly and annual examinations are shown in the table given below.
+
+114. If the number of students passing an examination be considered a criterion for comparison
+
+of difficulty level of two examinations, which of the following statements is true in this
+
+context?
+
+a. Half yearly examinations were more difficult.
+
+b. Annual examinations were more difficult.
+
+c. Both the examinations had almost the same difficulty level.
+
+d. The two examinations cannot be compared for difficulty level.
+
+115. How many students appeared in Class IX, half-yearly and annual examination, in the school?
+
+a. 860                                       b. 430
+
+c. 187                                       d. 112
+
+===== PAGE 26 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+Questions 116 to 117 refer to the following information and figure:
+Connect the X points with a smooth curve to form distribution X, the Y points with a smooth
+curve to form distribution Y, and the Z points with a smooth curve to form distribution Z.
+
+116. In the figure, which distribution's mean differs from the mean of the other two distributions?
+
+a. All distributions have same mean  b. Distribution X
+
+c. Distribution Y                    d. Distribution Z
+
+117. In the figure, which distribution has the smallest standard deviation?
+
+a. Distribution X                    b. Distribution Y
+
+c. Distribution Z                    d. All distributions have same standard
+
+                                     deviation
+
+118. How many four sided shapes does this diagram have?
+
+a. 16-20                             b. 21-25
+
+c. 26-30                             d. 31-35
+
+119. Which of the following diagrams is the odd one out?
+
+===== PAGE 27 [ocr:MCQ-OCR] =====
+
+Aga Khan University Admission Test 2012
+
+120. The distance between the bases on a baseball diamond is 90 feet, as shown below.
+
+What is the distance (d), in feet, between home plate and second base? Round your answer
+
+to the nearest whole number.
+
+a. 90                         b. 127
+
+c. 135                        d. 80

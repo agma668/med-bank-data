@@ -1,0 +1,153 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave3/ETEA-RECONDUCTED-2023.pdf",
+  "base": "ETEA-RECONDUCTED-2023",
+  "total_pages": 20,
+  "extracted_pages": 20,
+  "ocr_pages": 15,
+  "total_chars": 60097,
+  "dpi": 400,
+  "split_columns": true,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 4032,
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 3416,
+      "columns": 1
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 3828,
+      "columns": 1
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=90",
+      "chars": 4017,
+      "columns": 1
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=91",
+      "chars": 3684,
+      "columns": 1
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 3912,
+      "columns": 1
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 3811,
+      "columns": 1
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=91",
+      "chars": 4088,
+      "columns": 1
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=91",
+      "chars": 4414,
+      "columns": 1
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 3910,
+      "columns": 1
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 4266,
+      "columns": 1
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 4194,
+      "columns": 1
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 3896,
+      "columns": 1
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 4476,
+      "columns": 1
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 384,
+      "columns": 1
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 804,
+      "columns": 1
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 829,
+      "columns": 1
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 868,
+      "columns": 1
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 880,
+      "columns": 1
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 388,
+      "columns": 1
+    }
+  ],
+  "generated_at": "2026-12-05T22:26:21.732Z"
+}

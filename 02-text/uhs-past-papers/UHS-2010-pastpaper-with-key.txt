@@ -1,0 +1,933 @@
+# source: D:/MED-BANK/01-pdfs/uhs-past-papers/UHS-2010-pastpaper-with-key.pdf
+# pages: 1-21 of 21
+
+
+===== PAGE 1 [ocr] =====
+Page 1 of 17
+University of Health Sciences, Lahore
+0)
+Total MCQs: 220                               EN rE                            Max. Marks: 1100
+ENTRANCE TEST — 2010
+For F.Sc. Students Only
+Time Allowed: 150 minutes
+Instructions:
+i. Read the instructions on the MCQs Response Form carefully.
+ii. Choose the Single Best Answer for each question.
+iii. Candidates are strictly prohibited from giving any identification mark except
+Roll No. & Signature in the specified columns only.
+Q-ID. What is the color of your Question Paper?                   a|B|c|[p
+A) White.                             C) Pink.
+bl [oNoX Xe,
+B) Blue.                              D) Green.
+:             oi fee               110000
+Ans: Colour of your Question Paper is Pink.          210000
+Fill the Circle Corresponding to Letter 'C’              30000
+against 'ID’ in your MCQ response form              al0O000
+(Exactly as shown in the diagram).
+Q.1        Which one is the highest power multiple?
+A) Giga                                                    C) Mega
+B) Tera                                                    D) Deca
+Q.2        SI unit of charge is              ;
+A) Ampere                                                        C) Coulomb
+B) Volt                                                                   D) Calorie
+Q.3        The electrical analog of mass is electricity is                 .
+A) Capacitance                                                C) Charge
+B) Inductance                                               D) Resistance
+Q4        Which one of the following relations is correct?
+A)lwbm?Z=Nm'A"                                 C)1wbm?=1Tesla
+B) 1 Tesla = 10* Gausses                             D) All of these
+Q.5        Life time of electron in metastable state is about                 .
+A) 10° sec                                               C) 108 sec
+B) 10 sec                                                D) 102 sec
+Q.6        The torque acting on a current carrying coil is given by                        \
+A) T = NIAB cos a                                             C) T = NIAB sin a
+B) T=BILsina                          D)T=BILcosa
+Q.7        The grid in the cathode ray oscilloscope                        g
+A) Controls number of waves                                    C) Accelerates electrons
+B) Controls the brightness of spot formed                 D) Has positive potential with respect to cathode
+ CamScanner
+
+===== PAGE 2 [ocr] =====
+Page 2 of 17
+Q.8        The horizontal range of a projectile, at a certain place, is completely determined by
+A) The angle of projection                                    C) The mass of the projectile
+B) The initial velocity of projection                          D) Speed and mass of the projectile
+Q.9        If velocity is double, then.
+A) Momentum increase 4 times and K.E increases 2 times
+B) Momentum and K.E remain same
+C) Momentum increases 2 times and K.E increase constant
+D) Momentum increases 2 times and K.E increases 4 times
+Q.10      The consumption of energy by 60-watt bulb in 2 seconds is:
+A) 20]                                                                     C)301]
+B) 120)                                                          D) 0.021]
+Q.11      In transistors, the base region is very thin, of the order of
+A) 10° cm                                                C) 10° mm
+B) 10°m                                                    D) 106 pm
+Q.12      The closed loop gain of OP-AMP depends on
+A) Internal structure of OP-AMP                              C) Voltage of power supplies
+B) Externally connected resistances                        D) Input resistance
+Q.13     The net charge on an N-type substance is
+A) 0.7 volts                                                     C) 0.25 volts
+B) 0.3 volts                                                         D) 0.07 volts
+Q.14 The value of Wien’s constant is
+A) 2.90 x 10° mK                                             C)4.22 x 107 mK
+B) 3.34 x 10* mK                                              D) 3.42 x 10° mK
+Q.15      The minimum frequency below which no electron is emitted from the metal surface is called
+A) High frequency                                           C) Threshold frequency
+B) Low frequency                                                D) Resonance frequency
+Q.16 In pair production, the type of photon used
+A) a-particle                                                    C) X-rays
+B) p-particle                                                    D) y-radiations
+Q.17      The life time of an electron in an excited state is about 10® s. What is its uncertainty in energy
+during this time?
+A) 1.05 x 10]                                       C) 1.15x 10'°)
+B) 1.05 x 10%)                             D)2.19x 10%)
+Q.18      Velocity of electron moving in first orbit of hydrogen is
+A) 2.19 x 10” m/sec                                         C) 2.2 x 10° m/sec
+B) 2.18 x 10’ m/sec                                           D) 2,19 x 10° m/sec
+Q.19      LASER is a potential energy source for inducing which type of reaction?
+A) Radioactive                                                 C) Ionization
+B) Fission                                                   D) Fusion
+Q.20       In the half-life of an element, the equation for the number of decaying atoms is given by
+A) AN o -NAt                                             C) AN o -nAt
+B) AN = KNAt                                         D) AN = -ANAt
+Q.21      Decay constant ‘A’ is given as
+A _AN/N                                       c _N
+)     At                                                             )   At
+8) - AN                                                            5   AN/N
+)    At                                                               )    At
+ CamScanner
+
+===== PAGE 3 [ocr] =====
+Page 3 of 17
+Q.22      The SI unit of absorbed dose 'D’ i.e. radiation effect is Gray and one Gray is equal to
+A) KJ / mol                          C)kg/J
+B) J / mal                             D)J1/kg
+Q.23      The principle of homogeneity of dimensions determines
+A) Only variable in the equation                              C) Correctness of an equation
+B) Only constant in the equation                             D) Constant and variable in the equation
+Q.24      For a body to be in complete equilibrium
+A) Linear acceleration is zero
+B) Angular acceleration is zero
+C) Linear acceleration is zero but angular acceleration is not zero
+D) Linear acceleration and angular acceleration both should be zero
+Q.25     If length of a spanner is 'I' and a force 'F’ is applied on it to tighten a nut such that it passes
+through the pivot point, then torque is
+A) Zero                                                     C)FisinB
+B) Ff                                                          D) Fl sin BA
+Q.26      If a force of magnitude 8 N acts on a body in direction making an angle 30, its x and y
+components will be
+A)Fx=4y3 and Fy = 8                C)Fxk=4V3and Fy =4
+B) Fx=8 and Fy = 4V3                  D)Fx=8V3 and Fy = 4
+Q.27      The difference of a vector B and its negative vector -B is
+A) A null vector                                                       C) Twice the magnitude of vector B
+B) Equal to magnitude of vector B                          D) Smaller than magnitude of vector B
+Q.28      Time of projectile’s flight is
+2.2                                                                 2
+vj“ sin“ 0                                                            vi“sin 8
+A) ——                                       C) eee
+g                                                                 2  g
+2v;sin 8
+B) ——                                                        D)  L sin26
+g                                                                  g
+Q.29      If the velocity of the body changes by equal amount in equal intervals of time, the body is said
+to have:
+A) variable acceleration                                           C) uniform velocity
+B) uniform acceleration                                          D) negative acceleration
+Q.30      In order to determine the maximum height of the projectile, the equation of motion used is
+A) 25 =ursh                  €)25=a(v - v7)
+B) 2aS = v7 - Vf                 D) as = 2(v{ - v{)
+Q.31      If a force of 12 N acts on a car and changes its momentum from 36 kgm/sec to 60 kgm/sec, the
+time during which this change occurs will be
+A) 24 sec                                                        C) 12 sec
+B) 2 sec                                                          D) 8 sec
+Q.32      Which one of the following is a non-conservative force?
+A) Electric force                                                        C) Gravitational force
+B) Elastic spring force                                        D) Frictional force
+Q.33     Value of escape velocity for the surface of the earth is 11 km/sec. Its value for surface of the
+moon is
+A) 11 km/sec                                             C) 2.4 km/sec
+B) 10.4 km/sec                                       D) 4.3 km/sec
+Q.34      On a clear day at noon, the intensity of solar energy reaching the earth's surface is about
+A) 1.0 kWm?                                            C) 1.0 Wm?
+B) 1.4 kWm                                               D) 1.4 Wm
+ CamScanner
+
+===== PAGE 4 [ocr] =====
+Page 4 of 17
+Q.35       When a lift is accelerated upward, the apparent weight of an object in it will be
+A) Equal to its real weight                                       C) Zero
+B) Less than its real weight                                   D) Greater than its real weight
+Q.36 The moment of inertial of a thin rod is
+1                                                                    1
+-—     2                                                             —
+A)  3 mL                                             C) mL
+B   1   3L                                                          D  1   L2
+) gm                                                       zm
+Q.37      A wheel of radius 1 m covers an angular displacement of 180. Its linear displacement is
+A) 3.14 m                                                     C) 6.28 m
+B) mrad                                                            D) 0.157 m
+Q.38      Conservation of mass of fluid flow leads to
+A) Bernoulli's equation                                          C) Equation of motion
+B) Venturi meter                                           D) Equation of continuity
+Q.39      The blood vessels collapse when
+A) External pressure applied becomes greater than the systolic pressure
+B) External pressure applied is equal to systolic pressure
+C) External pressure applied is less than the systolic pressure
+D) External pressure applied is zero
+Q.40      An oscillating body is at mean position att = 0. Att = T/4 it will be at
+A) Extreme position                                        C) Between extreme and mean position
+B) Mean position                                          D) Beyond extreme position
+Q.41      In a simple pendulum, the tension of the string is
+A)gcos@                                                   C) mg cos 6
+B) mg sin 6                                                 D) mg
+Q.42    Two sound waves having the same amplitudes are moving in the same direction are out of
+phase. The amplitude of the resultant wave is
+A) Zero amplitude                                                C) Difference of the amplitudes of the two waves
+B) The sum of amplitude of the two waves                D) Double the amplitude of either wave
+Q.43       A source 'Y’ of unknown frequency produces 4 beats with a source of 240 Hz and 8 beats with a
+sound of 252 Hz. Frequency of the source 'Y’is
+A) 244 Hz                                                   C) 248 Hz
+B) 236 Hz                                                   D) 246 Hz
+Q.44      An organ pipe closed at one end has a length of 25 cm. Wavelength of the fundamental note is
+A) 25 cm                                                          C) 100 cm
+B) 50 cm                                                        D) 75cm
+Q.45       In Newton ring apparatus, at the point of contact of the lens and glass plate, the additional path
+difference introduced is
+A) N4                                                             C)A
+B) M2                                                             D) N/3
+Q.46      The path difference ‘BD’ for destructive interference is
+A) (m+ 2) A                               C)dsin ©
+B) mA                                                             D) 3A
+Q.47      In the case of a grafting spectrometer, the resolving power 'R’ of the grating is defined as
+A) AJ AA                                                         C)A/ A
+B)A/D                                                           D)Nxm
+Q.48      Which one of the following lights travels fastest in optical fibers?
+A) Visible light                                                  C) Ordinary light
+B) Ultraviolet light                                              D) Invisible infrared light
+ CamScanner
+
+===== PAGE 5 [ocr] =====
+Page 5 of 17
+Q.49      The value of universal gas constant is
+A) 8.314 Jmol IK!                                                     C) 7.23 Jmol K!
+B) 8.324 Jmol 'K'!                                                 D) 1.00 Jmol 'K!
+Q.50      The turbine in a steam power plant takes steam from a boiler at 427 °C and exhausts into a low
+temperature reservoir at 77 °C. What is the maximum possible efficiency?
+A) 50%                                                                C) 60%
+B) 40%                                                                D) 70%
+Q.51       Which one of the following Is a postulate of kinetic theory of gases?
+A) Molecules do not exert force on each other
+B) The size of molecules is much larger than separation between the molecules
+C) A finite volume of gas consists of a very small number of molecules
+D) The gas molecules are not in random motion
+Q.52      Which one is not an irreversible process?
+A) Slow compression of a gas into a cylinder            C) Explosion
+B) Changes due to friction                                    D) Dissipation of energy
+Q.53       Electric intensity is a vector quantity and its direction is
+A) Perpendicular to the direction of field                   C) At a certain angle
+B) Opposite to the direction of force                        D) Along the direction of force
+Q.54      The magnitude of an electric field between two separated plates can be calculated by the
+relation
+E
+A) AV = Ed                         CAVe= =
+Qo
+d
+B) AV = E/d                         D)E=75
+Q.55       SI unit of electric flux is
+A) NmC!                                                     C) Nm%C?2
+B) Nm2C?                                                        D) Nm?C?
+Q.56    The equivalent current which passes from a point at higher potential to a point at a lower
+potential as if it represented a movement of positive charges is
+A) Electronic current                                       C) Magnetic lines
+B) Electric current                                                        D) Conventional current
+Q.57      If ‘V’ is applied potential difference across a resistance 'R’, then loss in potential energy per unit
+time is
+V2
+A) VI                                                               C) ry
+B) IR                                                                     D) All of the above
+Q.58     The substances like germanium and silicon have
+A) Negative temperature coefficients                      C) Both A and B
+B) Positive temperature coeffidents                       D) None of the above
+Q.59      The sensitivity of a galvanometer can be decreased by
+C
+A) Increasing magnetic field                                 C) Increasing BAN Ration
+B) Increasing number of turns of the coil                  D) Decreasing length of couple 'c’
+Q.60      Force on a current carrying conductor in a uniform magnetic field is
+A) F = NIA cos a                        C)F =1LBsina
+B) F = pnl                         D)F =1ILA cos a
+Q.61      In an electrochemical series, standard electrode potentials are arranged on the basis of:
+A) pH scale                                                     C) Hydrogen Scale
+B) pOH scale                                                        D) pKa scale
+ CamScanner
+
+===== PAGE 6 [ocr] =====
+Page 6 of 17
+Q.62 The reaction which is responsible for the production of electricity in the Voltaic cell is:
+A) Hydrolysis reaction                                           C) Redox reaction
+B) Oxidation reaction                                      D) Reduction reaction
+Q.63      Glucose is converted into ethanol by the enzyme              present in yeast:
+A) Urease                                                     C) Sucrase
+B) Invertase                                                    D) Zymase
+Q.64      The rate of reaction involving ions can be studied by                   method
+A) Dilatometric                                             C) Optical rotation
+B) Refractometric                                      D) Electrical conductivity
+Q.65     When one mole of gaseous hydrogen ions are dissolved in water to form an infinitely dilute
+solution, the amount of heat liberated is
+A) -1891 kJmol*                                        C) -499 kJmol!
+B) -1075 kJmol!                                              D) -1562 kIJmol*!
+Q.66      Energy required to remove an electron from the outermost shell of its isolated gaseous atom in
+the ground state is
+A) Electron affinity                                             C) Ionization energy
+B) Lattice energy                                                 D) Crystal energy
+Q.67       Which of the following carbonates of alkali metals is not stable towards heat and is decomposed
+on heating to its oxide along with liberation of CO2?
+A) Li2COs                                              C) K2COs
+B) Mg:CO3                                                        D) Na:C0Os
+Q.68      The presence of calcium is essential for the normal development of plants, An adequate supply
+of calcium appears to stimulate the development of which part of the plants?
+A) Leaves                                              C) Root hairs
+B) Fruits                                                      D) Branches
+Q.69      Which of the following sulphates is not soluble in water?
+A) Sodium Sulphate                                           C) Potassium Sulphate
+B) Barium Sulphate                                               D) Zinc Sulphate
+Q.70      The trend in the densities of elements of Group III-A of the Periodic Table is
+A) A gradual increase                                                C) First decrease then increase
+B) A gradual decrease                                           D) First increase then decrease
+Q.71      White lead has one of the following properties
+A) Acidic                                                              C) Amorphous
+B) Crystalline                                                        D) Neutral
+Q.72      The strongest acid among the following is
+A) HF                                                               C) HCI
+B) HI                                                                D) HBr
+Q.73      The noble gas which is used in radiotherapy of cancer is
+A) Radon                                                     C) Krypton
+B) Xenon                                                            D) Argon
+Q.74      Paramagnetic behavior of an atom, ion or molecule is due to presence of
+A) Unpaired electrons                                          C) Protons
+B) Paired electrons                                         D) Neutrons
+Q.75      The geometry of the complexes depends upon thetypeof taking place in the valence
+shell of the central metal atom
+A) Hybridization                                             C) Deprotonation
+B) Protonation                                                 D) Dissociation
+Q.76      KMnOs acts as a
+A) Reducing agent                                          C) Germicide
+B) Excellent precipitating reagent                           D) Oxidizing agent
+ CamScanner
+
+===== PAGE 7 [ocr] =====
+Page 7 of 17
+Q.77      A gasoline of higher octane number can be obtained by
+A) Oxidative cleavage                                           C) Catalytic cracking
+B) Thermal cracking                                                 D) Steam cracking
+Q.78      Ethyne molecule is formed when two carbon atoms joined together to form a sigma bond by
+A) sp-s overlap                                                     C) 2py-2py overlap
+B) sp3-sp? overlap                                                 D) sp-sp overlap
+Q.79     Symmetrical alkanes can be produced by
+A) Sabatier Sender's Reaction                             C) Reduction Reaction
+B) Hydrogenolysis Reaction                                  D) Kolbe's Electrolytic Reaction
+Q.80       The catalyst used for the preparation of acrylonitrile is
+A) CuzCl; and NH4Cl                                           C) Cu:Cl2 and NH+OH
+B) Al;03; and NH4Cl                                             D) CuCl; and Al;03
+Q.81      When a hydrogen atom is removed from benzene, the group left behind is called
+A) Alkyl group                                             C) Benzyl group
+B) Phenyl group                                          D) Methyl group
+Q.82    The introduction of NO: group in benzene ring is called 'Nitration’. The nitration of benzene
+takes place when it is heated with a 1:1 mixture of                  at 50 °C-55 °C.
+A) Conc. HNOs and conc. HCl                             C) Conc. HNO3 and HiPOs4
+B) Conc. HNO3 and conc. Acetic acid                      D) Conc. HNO3 and conc. H2S04
+Q.83      During Sn2 reactions, configuration of the alkyl halide molecule:
+A) Gets inverted                                                C) Depends upon the carbon atom
+B) Remains same                                                 D) Depends upon the electronegativity of halide
+Q.84     Grignard reagents are prepared by the reaction of magnesium metal with alkyl halides in the
+presence of
+A) Dry Ether                                                C) Alcohol
+B) Sodium Lead Alloy                                          D) Water
+Q.85      Methanol is prepared from carbon monoxide and hydrogen. The catalyst used for this reaction is
+A) ZnO + CoO:                                            C) ZnO + Agz0
+B) ZnO + CuO                                             D) Cr203 + ZnO
+Q.86      Ethanol reacts with Ammonia to produce ethyl amine, the catalyst is
+A) ZnCl;                                                         C) CeHsN
+B) ThO:                                                      D) Cr:03
+Q.87      Dissociation constant of phenol is
+A) 1.2 x 10°10                                            C) 1.3 x 101°
+B) 1.2 x 10%                                          D)1.3x 101°
+Q.88    Dry distillation of a mixture of calcium salts of formic acid and acetic acid results into the
+formation of
+A) Formaldehyde                                            C) Calcium acetate
+B) Acetaldehyde                                                 D) Sodium acetate
+Q.89      Hydrolysis of cyano group by an aqueous acid results into
+A) Carboxylic Add                                                        C) Cyanohydride
+B) Acid Amide                                                    D) Formaldehyde
+Q.90      Brick red precipitates are formed when aldehydes react with
+A) Sodium borohydride                                  C) Sodium nitroprusside
+B) Sodium bisulphite                                          D) Fehling’s solution
+Q.91      The nature of the amino acid ‘lysine’ is
+A) Neutral                                                         C) Amphoteric
+B) Acidic                                                     D) Basic
+ CamScanner
+
+===== PAGE 8 [ocr] =====
+Page 8 of 17
+Q.92     Which of the following compounds, in the form of aqueous solution, on reaction with sodium
+carbonate will produce carbon dioxide gas?
+A) H3C-COO-C:zHs                                      C) H3C-CO-OH
+B) HiC2-CO0-CH;                                           D) HiC2-COO-C2Hs
+Q.93       Collagen and albumin are
+A) Simple proteins                                             C) Polyamides
+B) Derived proteins                                         D) Polysaccharides
+Q.94 Urea is produced by the reaction of liquid ammonia with
+A) CO:                                                             C) CaO
+B) CO                                                                  D)C
+Q.95      The calcium sulpho-aluminate is
+A) Co.Al203.3CaS04.6H:0                                     C) 3Ca.Al;03.3CaS04.2H:0
+B) 3Ca.Al201.CaS04.2H:20                                  D) 3Ca.Al203.3CaS04.6H20
+Q.96      The coagulant used in raw water to precipitate suspended impurities is
+A) Caustic soda                                                           C) Alum
+B) Lime water                                                     D) Soda ash
+Q.97      The whiteness of the recycled newspaper is improved by treating it with:
+A) Sodium hydroxide                                            C) Super oxides
+B) Per oxides                                                       D) Normal oxides
+Q.98      One mole of any gas at standard temperature and pressure (STP) occupies a volume of
+A) 20.414 dm?                                                C) 22.414 cm?
+B) 22.414 dm’                                                    D) 23.414 dm?
+Q.99      The relative abundance of the isotopes of the elements can be determined by:
+A) Mass Spectrometry                                            C) Chromatography
+B) X-rays                                                     D) Solvent Extraction
+Q.100 If we are given the mass of one substance, we can calculate volume of other substances and
+vice a versa with the help of balanced chemical equation. This is called
+A) Mass-mass relationship                                    C) Mole-volume relationship
+B) Mass-mole relationship                                     D) Mass-volume relationship
+Q.101 Sublimation is used to purify
+A) Ammonium sulphate                                          C) Benzoic acid
+B) Sodium chloride                                          D) Lead carbonate
+Q.102 The purity of a substance can be Identified by
+A) Sublimation                                                     C) Chromatography
+B) Filtration                                                    D) Solvent extraction
+Q.103 Which one of the following mathematical expressions represents the Avogadro's law?
+T                                                                  P
+A)V=R = (when 'T" and 'n’ are constant)                C)vV=R p=  (when 'P’ and 'n’ are constant)
+nT                                                                 nT
+B) V=R Ir (when 'P’, 'T" and 'n’ are constant)            D)V=R + (when 'P’ and 'T" are constant)
+Q.104 The root mean square velocity of gases is inversely proportional to the square root of their:
+A) Molar mass                                                     C) Pressure
+B) Temperature                                                      D) Volume
+Q.105 Plasma is the ionized gas mixture which consists of
+A) Ions and electrons                                        C) Electrons, ions and neutral atoms
+B) Electrons and neutral atoms                             D) Ions and neutral atoms
+Q.106 Which type of force is present in gasoline?
+A) Dipole-dipole forces                                    C) London dispersion forces
+B) Dipole-induced dipole forces                            D) hydrogen bonding
+ CamScanner
+
+===== PAGE 9 [ocr] =====
+Page 9 of 17
+Q.107 In the structure of NaCl, each Na* is surrounded by           Cl" ions.
+A) Four                                                            C) Five
+B) Eight                                                            D) Six
+Q.108 The charge of one gram of electron is
+A) 1.7588 x 10M                                       C) 1.602 x 10°19
+B) 1.7588 x 10"                                            D) 1.7588 x 10°
+Q.109 The ionization energy of hydrogen atom is
+A) Zero                                                 C) 1313.31 kimol*!
+B) 13.13 kJmol!                                      D) 1313.31 k%Jmol
+Q.110 Which quantum number helps to study the orientation of an orbital in space?
+A) Principal Quantum Number                              C) Magnetic Quantum Number
+B) Spin Quantum Number                              D) Azimuthal Quantum Number
+Q.111 The inter-ionic distance In a crystal lattice of KCl is
+A) 314 pm                                                  C) 95 pm
+B) 181 pm                                               D) 300 pm
+Q.112 The number of bonds in nitrogen molecule is
+A) One og and two w                                             C) Three o only
+C) One og and one                                             D) Two o and one mr
+Q.113 Which one of the following molecules has zero dipole moment?
+A) NH;                                                             C) BF
+B) CHCl;                                                          D) H.0
+Q.114 A spontaneous process is
+A) Unidirectional and irreversible                         C) Unidirectional and a real process
+B) Irreversible and a real process                          D) All of the above
+Q.115 The standard enthalpy of solutionof NH«Clis ___ Jmol
+A) +16.2                                                  C) +4.98
+B) -25.0                                                     D) +26.0
+Q.116 The K: has following units for the reaction Hag) + Iq) & 2HI (g)
+A) mol’dm                                                   C) mol*dm®
+B) moldm™                                                  D) No unit
+Q.117 0.1 mole of acetic acid has been dissolved per dm? of the solution, the percentage ionization of
+acetic acid will be
+A) 13                                               C)1.3
+B) 15                                                       D) 0.1
+Q.118 Solubility of Ce2(S04)3
+A) Increases with temperature                                C) Shows exceptional behavior
+B) Decreases with temperature                                    D) Remains constant
+Q.119 Seawater has 5.65 x 10 g of dissolved oxygen in one kilogram of water. Concentration of Oz in
+parts per million is
+A) 5.65                                                           C)5.20
+B) 7.69                                                           D)4.11
+Q.120 Metallic conduction involves the relatively free movement of their __ ~~ throughout the
+metallic lattice
+A) Atoms                                                   C) Electrons
+B) Molecules                                                   D) Ions
+Q.121 My advice had no                        on him,
+A) Effect                                                            C) Influence
+B) Affect                                                           D) Impression
+ CamScanner
+
+===== PAGE 10 [ocr] =====
+Page 10 of 17
+Q.122 Do not lose heart, itis just a                    in the tea cup
+A) Wind                                                  C) Blast
+B) Cyclone                                                      D) Storm
+Q.123 Pakistan                  from voting against Iran in the United Nations
+A) Prevented                                                    C) Abstained
+B) Detained                                                      D) Refused
+Q.124 Please                       the door after you.
+A) Close                                                               C) Leave
+B) Shut                                                  D) Knock
+c——> SPOT THE ERROR: In the following sentences, some segments of each sentence are
+underlined. Your task is to identify that underlined segment of the sentence, which
+contains the mistake that needs to be corrected. Fill the Circle corresponding to that
+letter under the segment in the MCQ Response From.
+Q.125 Suddenly he stopped at the edge of the meadow, taking his pocket knife from his pocket, and cut
+A)                                                        B)                         C)
+a wisp of alfalfa.
+D)
+Q.126 The study of population growth indicates one of the greatest paradox of our time.
+A)                 B)                     C)                 D)
+Q.127 Among the Western nations, the decline in the death rate is followed after an interval by the
+A)                                                       B)
+reduction in the birth rate, so that the population is not now growing so fast.
+0)                                               D)
+Q.128 In view of increasing hazards with our national security it is the duty of every citizen to keep a
+A)                             B)                                   0)
+watch on his surroundings.
+D)
+Q.129 Thrifty housewives preserved their homegrown vegetables and fruits in canning, pickling gr drying
+A)                     B)
+them for use during the cold weather.
+C)             D)
+Q.130 When a low-wage category worker finds he has to maintain _a large family, his expenses may
+A)                            B)                               C)
+exceeds his income.
+D)
+c——> In each of the following question, four alternative sentences are given.
+Choose the CORRECT one and fill the Circle corresponding to that letter in the
+MCQ Response Form.
+Q.131
+A) This is different to what had been expected.         C) This is different from what had been expected.
+B) This is different what had been expected.              D) This is different to what would be expected.
+Q.132
+A) He suddenly remembered that he has left his house unlocked.
+B) He suddenly remembered that he may have left his house unlocked.
+C) He suddenly remembered that he had left his house unlocked.
+D) He suddenly remembered that he will have left his house unlocked.
+Q.133
+A) He asked us would we care to go.                       C) He asked us we would care to go.
+B) He asked us if we would care to go.                     D) He asked us we will care to go.
+ CamScanner
+
+===== PAGE 11 [ocr] =====
+Page 11 of 17
+Q.134
+A) When this war is over, no nation will either be isolated in war or peace.
+B) When this war is over, no nation will be either isolated in war or peace.
+C) When this war is over, no nation will neither be isolated in war nor peace.
+D) When this war is over, no nation will be isolated either in war or in peace.
+Q.135
+A) When the fact failed him, he questions his senses.
+B) When the fact failed him, he questioned from his senses.
+C) When the fact fails him, he questions his senses.
+D) He will question his senses, when the fact will fail him.
+Q.136
+A) He said there has been no need to do it.               C) He said there had been not any need doing it.
+B) He said there wasn't no need to do it.                  D) He said there was no need to do it.
+Q.137
+A) I could barely make of the traffic sings through the rain.
+B) I could barely make out the traffic signs because of the rain.
+C) I could barely make up the traffic sings through the rain.
+D) I could barely make with the traffic signs through the rain.
+Q.138
+A) He walked as though he is lame.                        C) He walked as though he were lame.
+B) He walked as though he was lame.                    D) He walked as though he may have been lame.
+Q.139
+A) E-mail is a relatively new means of communication. C) E-mail is a relatively new mean to communication.
+B) E-mail is a relatively new mean of communication. D) E-mail is a relatively new means to communication.
+Q.140
+A) The remain of the body was thrown into the sea. C) The remains of the body were thrown to the sea.
+B) The remains of the body were thrown into the sea. D) The remains of the body was thrown into the sea.
+—>   In each of the following question, four alternative meanings of a word are
+given. You have to select the NEAREST CORRECT MEANING of the given word
+and fill the appropriate Circle on the MCQ Response Form.
+Q.141 WALLOW
+A) Roll about                                               C) Protest
+B) Mock                                                           D) Borrow
+Q.142 CONNOISSEUR
+A) Guide                                                              C) Expert critic of art
+B) Artist                                                           D) Teacher
+Q.143 ECCENTRIC
+A) Lunatic                                                      C) Upset
+B) Stern                                                           D) Odd
+Q.144 BOULDER
+A) Rounded stone / hill                                       C) Magnanimity
+B) Builder                                                            D) Magnitude
+Q.145 SLUMBER
+A) Heap                                                           C) Knee
+B) Humble                                                     D) Sleep
+Q.146 EXCREMENT
+A) Increment                                               C) Excitement
+B) Waste matter expelled from body                        D) Disagreement
+ CamScanner
+
+===== PAGE 12 [ocr] =====
+Page 12 of 17
+Q.147 VISAGE
+A) Vision                                                                      C) Trunk less
+B) Illusion                                                        D) A person's face
+Q.148 FELICITY
+A) Intense Happiness                                       C) Inspire
+B) Respite                                                      D) Sensational
+Q.149 ENMESHED
+A) Sojourn                                                       C) Gallows
+B) Entangled                                                         D) Cascade
+Q.150 CAPTIVATE
+A) Hesitate                                                   C) Hate
+B) Concentrate                                                D) Fascinate
+Q.151 Book lungs are present in arthropods for exchange of gases in class:
+A) Crustacea                                                 C) Myriapoda
+B) Insecta                                                                    D) Arachnida
+Q.152 Larvae of which group are similar to chordates?
+A) Echinodermata                                              C) Arthropoda
+B) Annelida                                                     D) Nematoda
+Q.153 Type of respiration which involves step by step breakdown of carbon chain molecules in the cell
+is called:
+A) External respiration                                     C) Pulmonary respiration
+B) Cellular respiration                                                  D) Cutaneous respiration
+Q.154 Instrument which is used to measure relative abilities of different pigments to absorb different
+wavelengths of light is called:
+A) Spectrometer                                            C) Barometer
+B) Photometer                                                   D) Spectrophotometer
+Q.155 End products of yeast fermentation, bacterial fermentation and anaerobic respiration are
+A) Citric acid, lactic acid, carbon dioxide and water ~~ C) Ethyl alcohol, lactic acid, carbon dioxide and water
+B) Ethyl alcohol, citric acid and carbon dioxide           D) Methanol, lactic acid and citric acid
+Q.156 In human beings, what is the function of amylase in digestion?
+A) Digestion of triglycerides                                   C) Digestion of all types of food
+B) Digestion of lipids                                              D) Digestion of carbohydrates
+Q.157 Where is the ileocolic sphincter located in your body?
+A) At the junction of esophagus and stomach           C) At the junction of ileum and large intestine
+B) At the junction of stomach and small intestine        D) At the junction of small intestine and large intestine
+Q.158 The term which is employed to the loss of appetite due to fear of becoming obese is
+A) Obesity                                                         C) Dyspepsia
+B) Anorexia nervosa                                        D) Bulimia nervosa
+Q.159 Which one of the following acts as functional unit of lungs in man?
+A) Air sac                                                                   C) Trachea
+B) Larynx                                                       D) Bronchioles
+Q.160 Which one of following factors is directly proportional to oxygen carrying capacity of haemoglobin?
+A) Carbon dioxide                                          C) pH
+B) Temperature                                                       D) Light
+ CamScanner
+
+===== PAGE 13 [ocr] =====
+Page 13 of 17
+Q.161 Expiration in human beings is carried out by
+A) Contraction of lungs                                       C) Relaxation of intercostal and diaphragm muscles
+B) Contraction of intercostal membrane                   D) Contraction of diaphragm muscles
+Q.162 Which one of the following is a precursor of steroid hormones?
+A) Glycerol                                                C) Amino acids
+B) Sterol                                                             D) Cholesterol
+Q.163 Granulocytes or white blood cells are produced in
+A) Lymph nodes                                          C) Tonsils
+B) Red bone marrow                                       D) Spleen
+Q.164 Which one of the following statements best describes the function of sinoatrial node?
+A) It sends out electrical impulses to atrial muscles causing both atria to contract.
+B) It consists of small number of diffusely oriented cardiac fibres
+C) It sends out electrical impulses to ventricular muscles causing both ventricles to contract
+D) It is present at upper end of left atrium.
+Q.165 The flow of lymph in lymphatic vessels is maintained by:
+A) Heart, activity of smooth muscles and valves
+B) Activity of skeletal muscles, heart and breathing movements
+C) Breathing movements, activity of skeletal muscles and valves
+D) Exercise, breathing movements and heart
+Q.166 Metabolic waste from metabolism of nucleic acid is
+A) Uric acid                                                                  C) Urea
+B) Creatine                                                   D) Creatinine
+Q.167 The central metabolic station and clearing house of a body is
+A) Liver                                                          C) Nephron
+B) Kidney                                              D) Glomerulus
+Q.168 The muscles that control urine in bladder are known as
+A) Striated muscles                                           C) Sphincter muscles
+B) Smooth muscles                                            D) Circular muscles
+Q.169 The living cells of cartilage are called
+A) Chrondrocytes                                            C) Ostecytes
+B) Osteoblasts                                                     D) Osteoclasts
+Q.170 The disease which causes immobility and fusion of vertebral joints is
+A) Osteomalacia (soft bones)                              C) Arthritis
+B) Disc slip                                                        D) Spondylosis
+Q.171 During muscle contraction
+A) I-band shortens                                             C) Actin filaments shorten
+B) Myosin filaments shorten                                  D) Z-line disappears
+Q.172 Hormones are the organic compounds of varying structural complexity. Which of the following
+is not a function or property of these compounds?
+A) They initiate new biochemical reactions                C) They may be proteins
+B) They are poured directly into blood                     D) They affect target cells
+Q.173 Reflexes and instincts type of behaviours respond to which combination /s?
+A) Biological rhythms, territorial, courtship and development
+B) The responses that do produce same result in different conditions
+C) Aggression, mating and altruism
+D) The responses that are predetermined like differentiation.
+Q.174 A typical neuron at rest
+A) Is more positive outside than inside                     C) Has no charge on either side
+B) Is more negative outside than inside                    D) has an equal charge on either side
+ CamScanner
+
+===== PAGE 14 [ocr] =====
+Page 14 of 17
+Q.175 The first cells produced by the repeated cell division of germinal epithelium of testis are
+A) Interstitial cells                                               C) Secondary spermatocytes
+B) Spermatogonia                                                D) Spermatids
+Q.176 Which of the following sequence is correct?
+A) LH = FSH — Estrogen — Progesterone             C) FSH — Estrogen — Progesterone — LH
+B) FSH — LH — Progesterone — Estrogen             D) FSH — Estrogen — LH — Progesterone
+Q.177 Which chromosomal abnormality in humans causes aggressive and antisocial behavior?
+A) XO                                                               C) XYY
+B) XXY                                                              D) XXX
+Q.178 Grey equatorial cytoplasm produces
+A) Muscle cells                                                 C) Notochord and neural tube
+B) Gut                                                     D) Larval epidermis
+Q.179 Sickle cell Anaemia is an example of which type of chromosomal defect?
+A) Chromosomal rearrangement                            C) Chromosomal aberration
+B) Transposition of gene                                   D) Point mutation
+Q.180 The karyotype of an individual is                of chromosomes.
+A) Number                                                    C) Number, types and chemical composition
+B) Types                                                          D) Number and types
+Q.181 The process of replication of DNA begins at
+A) One place only without any specific sequence of DNA
+B) One or more places without any specific sequence of DNA
+C) Any place with the uncoiling of two strands of DNA
+D) One or more places where there is a specific sequence of nudeotides
+Q.182 Amino acid attaches at which site of RNA
+A) Anticodon site                                               C) 3'-site with terminal OH
+B) Ribosomes recognition site                               D) Activation enzyme recognition site
+Q.183 Microtubules of spindle fibres are composed of a protein called
+A) Tubulin                                                         C) Myosin
+B) Actin                                                                D) Troponin
+Q.184 The kinetochore fibres contract and spindle or pole fibres elongate during
+A) Prophase I                                                               C) Telophase 1
+B) Metaphase 1                                            D) Anaphase 1
+Q.185 Cell death due to tissue damage is called
+A) Necrosis                                                                  C) Apoptosis
+B) Metastasis                                              D) Epistasis
+Q.186 When a disease is transmitted directly from an affected father to his son, it is called:
+A) X-linked                                                             C) Y-linked
+B) Autosomal                                                       D) X and Y-linked
+Q.187 Epistasis is a relationship between:
+A) Alleles of a gene                                            C) Two contrasting traits
+B) Two different genes at the same locus                 D) Two different genes at different loci
+Q.188 Gene for albinism in man is present on chromosome number:
+A) 11                                                C) 21
+B) 22                                                D) 12
+Q.189 Gene can be synthesized in laboratory from messenger RNA by using:
+A) Restriction enzymes                                             C) Vector
+B) cDNA (complementary DNA)                               D) Reverse transcriptase
+ CamScanner
+
+===== PAGE 15 [ocr] =====
+Page 15 of 17
+Q.190 Antibiotic resistance gene for tetracycline and ampicillin are present in the plasmid
+A) pSC 101                                                         C) pBR 322
+B) pCR 101                                                    D) pBR 233
+Q.191 Cloning is a form of
+A) Sexual Reproduction                                    C) Vegetative Propagation
+B) Asexual Reproduction                                   D) Genetic Recombination
+Q.192 Group of interbreeding individuals of particular species, sharing common geographical area is
+called:
+A) Population                                               C) Community
+B) Community ecology                                          D) Autecology
+Q.193 Which of the following proteins is common in man and aerobic bacteria?
+A) Haemoglobin                                               C) Cytochrome c
+B) Myoglobin                                                   D) Pilin
+Q.194 Ozone filters ultraviolet radiations from the sun in the upper
+A) Biosphere                                             C) Lithosphere
+B) Atmosphere                                                D) Hydrosphere
+Q.195 A parasite living inside body of the host is called
+A) Ectoparasite                                             C) Facultative parasite
+B) Obligate parasite                                        D) Endoparasite
+Q.196 An association between two organisms benefiting both is called
+A) Commensalism                                            C) Predation
+B) Parasitism                                                  D) Symbiosis
+Q.197 In aquatic ecosystem, human activities may accelerate the process of
+A) Eutrophication                                           C) Decomposition
+B) Photosynthesis                                          D) Recycling
+Q.198 Beri Beri is due to
+A) Metabolic disorder                                            C) Nutritional deficiency
+B) Chemical causes                                            D) Mental Iliness
+Q.199 The natural heat energy trapped underground is
+A) Geothermal energy                                         C) Electric energy
+B) Thermal energy                                                D) Solar energy
+Q.200 Which of the following is the lowest level of biological organization with respect to others?
+A) Multicellular organisms                                      C) Species
+B) Biosphere                                               D) Population
+Q.201 When an electron pair is shared between two atoms
+A) Two covalent bonds are formed                          C) Single covalent bond is formed
+B) Hydrogen bond is formed                             D) Ionic bond is formed
+Q.202 The first microbe to have the genome completely sequenced and was published on July 28%,
+1995 was
+A) Hyphomicrobium                                              C) Haemophillus malariae
+B) Haemophilus aquaticus                                   D) Haemophillus infulenzae
+Q.203 An activated enzyme consisting of polypeptide and a cofactor is known as
+A) Amylase                                                         C) Haloenzyme
+B) Apoenzyme                                                     D) Coenzyme
+ CamScanner
+
+===== PAGE 16 [ocr] =====
+Page 16 of 17
+Q.204                       forms weak linkages with enzymes and their effect can be neutralized completely
+or partly by an increase in the concentration of the substrate.
+A) Only competitive Inhibitors                               C) Irreversible inhibitors
+B) Reversible inhibitors                                     D) Both reversible and irreversible inhibitors
+Q.205 In prokaryotic cell, wall strengthening material is
+A) Cellulose                                                  C) Chitin
+B) Silica                                                           D) Peptidoglycan
+Q.206 The entire cell wall of bacteria is often regarded as a single huge molecule or molecular complex
+called
+A) Capsule                                                         C) Slime capsule
+B) Secondary wall                                                D) Sacculus
+Q.207 Krebs's cycle takes place in
+A) Ribosomes                                                C) Mitochondria
+B) Golgi apparatus                                               D) Endoplasmic Reticulum
+Q.208 Chemically, viruses are made up of
+A) Nucleic acid only                                        C) Nucleic acid and protein
+B) Protein only                                              D) Core and coat
+Q.209 Widespread epidemic disease, influenza is caused by
+A) DNA virus                                                   C) DNA enveloped virus
+B) RNA enveloped virus                                       D) RNA virus
+Q.210 When the division of cells is in three planes, the arrangement is known as
+A) Diplococcus                                                 C) Streptococcus
+B) Sarcina                                                       D) Staphylococcus
+Q.211 Bacterial ‘death rate’ is equal to ‘birth rate; in
+A) Lag phase                                               C) Death phase
+B) Log phase                                                   D) Stationary phase
+Q.212 Trypanosoma is a human parasite causing
+A) African sleeping sickness                                  C) Indonesian sleeping sickness
+B) European sleeping sickness                             D) American sleeping sickness
+Q.213 The feeding stage of slime mold is a
+A) Gastrozoid                                                C) Plasmodium
+B) Sporozoite                                               D) Merozote
+Q.214 Drug obtained from fungus used for lowing blood cholesterol is
+A) Lovastatin                                          C) Ergotin
+B) Cyclosporin                                                 D) Griseofulvin
+Q.215 Fungi store surplus food in the form of
+A) Cellulose                                                    C) Starch
+B) Glycogen                                                 D) Both Band C
+Q.216 The ecological role of fungi as decomposers is paralleled only by
+A) Prions                                                    C) Bacteria
+B) Algae                                                               D) Viruses
+Q.217 “Vascular System absent; gametophyte dominant, sporophyte attached to gametophyte;
+homosporous” are distinguishing characters of
+A) Psialpsida                                                       C) Angiosperms
+B) Pteropsida                                                D) Bryophyta
+ CamScanner
+
+===== PAGE 17 [ocr] =====
+Page 17 of 17
+Q.218 Which of the following features differentiate angiosperms from gymnosperms?
+A) Pollens disperse by air                                      C) Ovaries
+B) Haploid microspores                                    D) Pollen tubes
+Q.219 In Pakistan, the furniture wood is mainly obtained from the members of family:
+A) Rosaceae                                                 C) Minosaceae
+B) Solanaceae                                              D) Fabaceae
+Q.220 Which of the following is exclusive character of mammals?
+A) Homeothermic                                         C) Poikliothermic
+B) Hair                                                        D) Four chambered heart
+(MCAT Preparations 2017 — ARK)
+(Copyright Protected MCAT Preparations 2017 — ARK)
+ CamScanner
+
+===== PAGE 18 [ocr] =====
+EEN
+‘B 4  UNIVERSITY OF HEALTH SCIENCES, LAHORE
+AN V8              Entrance Test — 2010
+For admission to Medical / Dental Institutions of the Punjab
+ANSWER KEY
+The answer key to the questions of Entrance Test 2010 is being released.
+
+Candidates can calculate their scores with the help of carbon copy of their response forms. Each
+ Complaints/
+queries will be dealt only after the declaration of official result of the Entrance Test by the
+University. No request in this regard will be entertained before that.
+mC 1 6 UE Lowe ACL ssiiie J) CAME IB C0 Tass | DO
+ET VN ET Ty (a EZ (VR [A [TO EE) ET 15 [RT Coa) a ET J I Va
+| 2 | A ll Les |. bp | [eo | A | Hae || B |] [288 | C
+| 3 | ¢ | La | A | |Lss | ¢ | Lama | A | | 2m | D |
+| 4 | ob | |. so | A | |. 96 | cc | [242 | c | [188 | A |
+is |e 0) Ics Load) rer sl oe Sl hae peT [haee. | ni
+6 | aA | [52 | A | [98 | B | |L14a [| A | [190 | c |
+| 2 1 B | [L533 I op | [Lo | A | [Lass | D | [L291 | B |
+| 8 | A | [ s4 | A | | 200 | D | | 146 | B | [192 | A |
+oe op Ess) Gf] [=e ole ol jaar lo cp ol [xed | CG
+10 | B | [s6 | bp | [202 | c | [148 [| A | [194 [| B
+C11 Te i [571 0 | [ws iD] [Caes lB | [195 | 40%
+12 | 8 | [Ls | A | [L204 | A | [L3s0 | DO | [ 1967 |: WD WN
+13 1 A | |EEsse lc | [Caos ic] [ast | © | #A-397 [3A
+14 | A | [eo | CC | [106 | _C | |[C15aw] AN | § 198%" C
+35 | © | |e | € | |Lwz | Db | Lasse FDY|_T™i99 | A
+16 | Db | | & | ¢€ | [108 | Dg] J. 154 NLRB JE] | 200 | A
+| 17 | B | | & | bp | [100 [WC Ef |Mmass BC | [201 | €©
+28 1 Dp | [ea | Dp | [onl icailN|Aass | D | [202 |] D |
+[| 19 | bp | | 6 | B J%l.1af hWsAN] TMT asz |] c¢ | [203 |] C
+| 20 | A |] |e | € lel ™mi12 "AA | | 358 | 8 | [204 | B
+| 22 | A |] | e7a | An Nl Juxx | c | [ass |] a |] L2os | D |
+ 22 | D | gTeaw|LCL hs" 224 | D | JT aso |] € | [208 | D
+23 | iC | Na=t69. NW WBS] [135 "KN | las] C | [27 | ©
+[| 24. | Des” | 708 f= A | L236 |. D | |L2s2.] D |
+2S J*wAl |J |=? | € | | ma» | €¢ | [as] B | [209 | B |
+| 26 8] GW | 72 | 8B |] [118 |i. | Ql ase | A | [230 | B
+[| 2% att NW [73 | A | [220] A] Lassi ic 1 [2112 | D
+|. 28 | Bi] LL 2a | A | [F220 jr | {ass i A |] |-212 | A
+| 29 | BB 1 | | A 1 a2 A | liaez li aA" 1] | 238 | 'C |
+| 30 | Bt | | 26° | bi [ogaxs pe dl (cases der fl | 214 | A |
+| 5 | 8B | L727 1 ¢ 1 T3231 ce 1 Las | a II L215 | 8B |
+| 32 | op | [78 | po | | 224 | B | [1720 | D | | 216 [ Cc
+| 33 | © | IL | op | [12s I 8B |' [37 [| A | [L212 | D |
+| 34 | A | L800 | A | [226 | D | 1.272 | A | |. 218 | C
+| 35 | bo | |_s | B     | 173 | cc | [219 [ Db
+36 1 D1 |Lesz2] 0 | [res loa] ogame] cA E220] B |
+
+ 37 | A | [Ls | A | [229 | A | [175s | B |
+| 38 | bo | [8s | A | | 130 | pb | | 176 | D |
+[39 1A | |=88 |-D | [13] -C
+| a0 | A | |. B6 | B | [132 |] c
+a 1 ce | 1osz |p| [ams | (Cari —p
+| 42 | A | | 88 | B | | 134 | pb | [180 | D |
+| 43 | A | |. 8s | A | |L23s | c | [a8 | D |
+| 44 | c¢c | | %o | po | [136 | po | [182 | c |
+as | 8 "] | st | Dp | [237] B |] [iam] A
+ CamScanner
+
+===== PAGE 19 [ocr] =====
+oo
+If you want to
+add in Group for more
+MDCAT stuff whatsapp at
+0314-3200007
+
+===== PAGE 20 [ocr] =====
+<                                            :
+Dr. or Die
+MDCAT Study Buddy 121
+Group - 921 participants
+LC a Q
+Group call     Add      Search
+Add group description
+Created on 12/5/22
+
+===== PAGE 21 [ocr] =====
+¢                                                :
+Dr. or Die
+MDCAT Study Buddy 101
+Group - /34 participants
+
++9        Q
+Add      Search
+
+Add group description
+
+Created on 11/18/22

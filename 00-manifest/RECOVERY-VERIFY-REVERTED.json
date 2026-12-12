@@ -1,0 +1,631 @@
+{
+ "reverted": 103,
+ "kept": 13,
+ "slot_changed_or_missing": 0,
+ "bank": {
+  "rows": 14428,
+  "four_option": 11985,
+  "incomplete": 2443,
+  "answered": 4528
+ },
+ "rows": [
+  {
+   "id": "B-U09-reproduction-support-movement#1",
+   "letter": "C",
+   "text": "Fructose",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "C-U05-thermochem-electrochem#3",
+   "letter": "C",
+   "text": "Nuclear reaction",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "C-U07-organic-hydrocarbons#13",
+   "letter": "C",
+   "text": "Bonded with four different groups",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "C-U07-organic-hydrocarbons#13",
+   "letter": "D",
+   "text": "All of these",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "COMB-3-phy-eng-lr#16",
+   "letter": "D",
+   "text": "None is true",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "P-U03-rotational-circular-fluid#3",
+   "letter": "C",
+   "text": "Pressure",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "P-U03-rotational-circular-fluid#3",
+   "letter": "D",
+   "text": "Power",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "P-U04-waves-vectors-equilibrium#1",
+   "letter": "A",
+   "text": "Progressive waves",
+   "verdict": "attached"
+  },
+  {
+   "id": "P-U04-waves-vectors-equilibrium#1",
+   "letter": "C",
+   "text": "Electromagnetic waves",
+   "verdict": "attached"
+  },
+  {
+   "id": "P-U06-electrostatics#13",
+   "letter": "B",
+   "text": "Uniform",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "P-U06-electrostatics#13",
+   "letter": "D",
+   "text": "Inversely proportional to distance",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "P-U06-electrostatics#3",
+   "letter": "B",
+   "text": "Decrease",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "P-U07-current-electricity-ac#1",
+   "letter": "A",
+   "text": "Both have equal resistance",
+   "verdict": "attached"
+  },
+  {
+   "id": "P-U07-current-electricity-ac#2",
+   "letter": "D",
+   "text": "Neutral particles",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "P-U08-electromagnetism-emi#0~2",
+   "letter": "A",
+   "text": "Magnetic flux density",
+   "verdict": "attached"
+  },
+  {
+   "id": "P-U09-electronics-modern-physics#1",
+   "letter": "A",
+   "text": "Equal their rest mass energy",
+   "verdict": "attached"
+  },
+  {
+   "id": "P-U09-electronics-modern-physics#1",
+   "letter": "C",
+   "text": "Exceed their rest mass energy",
+   "verdict": "attached"
+  },
+  {
+   "id": "P-U09-electronics-modern-physics#3",
+   "letter": "C",
+   "text": "Wavelength",
+   "verdict": "attached"
+  },
+  {
+   "id": "SW-english#13~2",
+   "letter": "A",
+   "text": "have worked",
+   "verdict": "attached"
+  },
+  {
+   "id": "SW-lr#1",
+   "letter": "C",
+   "text": "A3A201IMD",
+   "verdict": "garbage"
+  },
+  {
+   "id": "SW-lr#1~3",
+   "letter": "C",
+   "text": "A3A201IMD",
+   "verdict": "garbage"
+  },
+  {
+   "id": "EP-biology-u1-10#2~3",
+   "letter": "B",
+   "text": "Nucleic acid",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#2~3",
+   "letter": "D",
+   "text": "Vitamins",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#11~3",
+   "letter": "C",
+   "text": "Repolarization",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#0~2",
+   "letter": "A",
+   "text": "Dilate the pupil",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#0~2",
+   "letter": "B",
+   "text": "Accelerates the heartbeat",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#2~7",
+   "letter": "B",
+   "text": "Nucleic acid",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#2~7",
+   "letter": "D",
+   "text": "Vitamins",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#11~7",
+   "letter": "B",
+   "text": "Hyper- polarization",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#15~6",
+   "letter": "A",
+   "text": "Monococcus",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#0~5",
+   "letter": "B",
+   "text": "Accelerates the heartbeat",
+   "verdict": "attached"
+  },
+  {
+   "id": "EP-biology-u1-10#8~7",
+   "letter": "C",
+   "text": "XX-XY type",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#8~8",
+   "letter": "A",
+   "text": "XO-XX type",
+   "verdict": "attached"
+  },
+  {
+   "id": "EP-biology-u1-10#11~10",
+   "letter": "C",
+   "text": "Repolarization",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-biology-u1-10#11~10",
+   "letter": "D",
+   "text": "Polarization",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#1~3",
+   "letter": "A",
+   "text": "Copper (1) oxide",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#13~4",
+   "letter": "B",
+   "text": "Ether linkage",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#13~6",
+   "letter": "A",
+   "text": "Ester linkage",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#13~6",
+   "letter": "B",
+   "text": "Ether linkage",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#42~6",
+   "letter": "A",
+   "text": "Maleic acid",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#3~6",
+   "letter": "A",
+   "text": "Formation of silver copper alloy",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#13~8",
+   "letter": "A",
+   "text": "Ester linkage",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#13~8",
+   "letter": "B",
+   "text": "Ether linkage",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#42~8",
+   "letter": "A",
+   "text": "Maleic acid",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#42~8",
+   "letter": "C",
+   "text": "Phthalic acid",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#42~8",
+   "letter": "D",
+   "text": "All of the above",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-chemistry-u1-10#42~9",
+   "letter": "B",
+   "text": "2-Methylpropanoic acid",
+   "verdict": "attached"
+  },
+  {
+   "id": "EP-english-u1-10#38",
+   "letter": "D",
+   "text": "dull",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-english-u1-10#34~2",
+   "letter": "B",
+   "text": "insidious",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-english-u1-10#8~3",
+   "letter": "B",
+   "text": "The students write the letters.",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-english-u1-10#2~7",
+   "letter": "B",
+   "text": "The chef baked the cake.",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "EP-english-u1-10#36~9",
+   "letter": "D",
+   "text": "disparaging",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "PYQ-forces-motion#4",
+   "letter": "C",
+   "text": "Mass",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "PYQ-forces-motion#4",
+   "letter": "D",
+   "text": "Weight",
+   "verdict": "attached"
+  },
+  {
+   "id": "PYQ-forces-motion#5~2",
+   "letter": "C",
+   "text": "Law of conservation of velocity",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "PYQ-forces-motion#5~2",
+   "letter": "D",
+   "text": "All",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "PYQ-work-power-energy#6~2",
+   "letter": "C",
+   "text": "Gravitational force",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "Physics-set1-part2#6",
+   "letter": "C",
+   "text": "Magnetic field per unit scalar area",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "Physics-set1-part2#6",
+   "letter": "D",
+   "text": "Magnetic field per unit vector area",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2022-pastpaper-with-key#26",
+   "letter": "C",
+   "text": "Progesterone",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2022-pastpaper-with-key#27",
+   "letter": "D",
+   "text": "Cranium",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2022-pastpaper-with-key#28",
+   "letter": "D",
+   "text": "Medulla",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2022-pastpaper-with-key#47",
+   "letter": "D",
+   "text": "Tiredness",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2022-pastpaper-with-key#68",
+   "letter": "C",
+   "text": "Pedigree Analysis",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2022-pastpaper-with-key#105",
+   "letter": "C",
+   "text": "Fixed bonds",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2022-pastpaper-with-key#156",
+   "letter": "D",
+   "text": "mass",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2022-pastpaper-with-key#175",
+   "letter": "C",
+   "text": "Gamma",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#37",
+   "letter": "D",
+   "text": "Pox virus",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#49",
+   "letter": "C",
+   "text": "Blue green algae",
+   "verdict": "attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#49",
+   "letter": "D",
+   "text": "Cyanobacteria",
+   "verdict": "attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#134",
+   "letter": "B",
+   "text": "Mass",
+   "verdict": "attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#134",
+   "letter": "D",
+   "text": "Sievert",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#167",
+   "letter": "C",
+   "text": "Charge",
+   "verdict": "attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#171",
+   "letter": "C",
+   "text": "Pair production",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#179",
+   "letter": "C",
+   "text": "North",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#194",
+   "letter": "C",
+   "text": "Decked",
+   "verdict": "attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#24~2",
+   "letter": "C",
+   "text": "Sarcomere",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#26~2",
+   "letter": "A",
+   "text": "Ovary",
+   "verdict": "attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#48~2",
+   "letter": "A",
+   "text": "Phospholipids",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#49~2",
+   "letter": "D",
+   "text": "Cyanobacteria",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#53~2",
+   "letter": "C",
+   "text": "External respiration",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#59~2",
+   "letter": "B",
+   "text": "polar covalent bonds",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#62~2",
+   "letter": "D",
+   "text": "Decarboxylase",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#100",
+   "letter": "A",
+   "text": "Alkaline earth metals",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#134~2",
+   "letter": "B",
+   "text": "Mass",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#168~2",
+   "letter": "D",
+   "text": "Positive",
+   "verdict": "attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#177~2",
+   "letter": "A",
+   "text": "Regular verb",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#179~2",
+   "letter": "A",
+   "text": "East",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#188",
+   "letter": "B",
+   "text": "sinking",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "UHS-2023-pastpaper-with-key#190~2",
+   "letter": "A",
+   "text": "found",
+   "verdict": "attached"
+  },
+  {
+   "id": "BIO-U07#5",
+   "letter": "D",
+   "text": "Seventy two",
+   "verdict": "attached"
+  },
+  {
+   "id": "PHY-U01#1~3",
+   "letter": "B",
+   "text": "One has half the range",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "NUMS-Dogars-solved-papers#109",
+   "letter": "D",
+   "text": "baryons",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "NUMS-Dogars-solved-papers#187~2",
+   "letter": "D",
+   "text": "Accidental",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "NUMS-Dogars-solved-papers#132~2",
+   "letter": "D",
+   "text": "Diesel fuel",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "STEP-FLP1-marked#33",
+   "letter": "A",
+   "text": "Extended euchromatin",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "STEP-FLP2-marked#4",
+   "letter": "C",
+   "text": "Epistasis",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "SZABMU-MDCAT-RECONDUCT-2024#97",
+   "letter": "C",
+   "text": "Volt",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "SZABMU-MDCAT-RECONDUCT-2024#148",
+   "letter": "A",
+   "text": "Methane",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "HEC-past-papers#30",
+   "letter": "B",
+   "text": "Acidic",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "HEC-past-papers#30",
+   "letter": "C",
+   "text": "Neutral",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "HEC-past-papers#30~2",
+   "letter": "B",
+   "text": "Acidic",
+   "verdict": "not-attached"
+  },
+  {
+   "id": "HEC-past-papers#30~2",
+   "letter": "C",
+   "text": "Neutral",
+   "verdict": "not-attached"
+  }
+ ]
+}

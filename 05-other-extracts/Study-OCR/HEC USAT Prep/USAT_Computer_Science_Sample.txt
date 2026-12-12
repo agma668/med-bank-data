@@ -1,0 +1,299 @@
+STUDY MATERIAL — EXTRACTED TEXT
+USAT_Computer_Science_Sample
+Source: C:/Users/admin/Downloads/EDWEB KNOWLEDGE BASE/USAT-M-Prep/Official_HEC_Samples/USAT_Computer_Science_Sample.pdf
+PDF pages: 7
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+--- PDF page 1 ---
+
+VERBAL REASONING
+
+Complete the sentences by choosing the best option,
+from the given lettered choices (A to D) below each.
+
+1. Naima met Salma ________ the afternoon.
+
+             A. after
+             B. at
+             C. before
+             D. in
+
+2. The Queen fell _______ ill and all hopes of her recovery
+      vanished.
+
+             A. easily
+             B. hardly
+             C. scarcely
+             D. seriously
+
+Four lettered pairs (A to D) follow a related pair of words
+given in the question. Select the lettered pair that best
+expresses a relationship similar to that expressed in the
+original pair in capital letters.
+
+3. BELL: RING::
+
+             A. clock: watch
+             B. guitar: music
+             C. paper: pencil
+             D. wind: whistle
+
+4. HELP: HINDER::
+
+             A. hurry: delay
+             B. smile: laugh
+             C. steal: thief
+             D. travel: journey
+
+Choose the lettered word or phrase that is MOST
+NEARLY OPPOSITE in meaning to the word in capital
+letters.
+
+5. A LOAFER is one who does not like to ______.
+
+             A. shake
+             B. sing
+             C. smile
+             D. work
+SAMPLE PAPER-USAT-COMPUTER SCIENCE
+
+--- PDF page 2 ---
+
+Choose the lettered word or phrase that is MOST
+NEARLY SIMILAR in meaning to the word in capital
+letters.
+
+6. If information gets MIX-UP, it becomes _______.
+
+             A. confusing
+             B. dangerous
+             C. old
+             D. sensitive
+
+Questions 7-8 are based on the following paragraph.
+
+Syed Ahmed had gone to England on a dual mission to learn and to
+teach. His mission of learning was fulfilled as well as it might be in
+a year and five months. He had learnt enough to understand what
+was there in the character, manner, modes, and instructions of the
+British that had made them rulers of a vast empire. His teachings
+mission, however, was not so successful. The British were not
+interested in being taught to understand and respect Islam. They
+had more important things to think about as for example, the
+discoveries and inventions of science, the reforms of the society,
+human progress, and freedom of thought and individual liberty. As
+for religion, well, if it was necessary or useful to have one,
+Christianity was good enough, whether as a mythology, a moral
+code, or a ritual system. Syed Ahmed, therefore, had to find other
+pupils to teach. So, he came back home full of ambitious plans to
+impart in his Muslim countrymen all that he had learnt in England
+as well as that he had gone there to teach but had been unable to.
+
+7. The type of this paragraph is ____________.
+
+             A. descriptive
+             B. expository
+             C. narrative
+             D. science
+
+8. The paragraph revolves around ________________.
+
+             A. Syed Ahmed’s dual mission
+             B. Syed Ahmed’s failure to teach
+             C. Syed Ahmed’s help for Muslims
+             D. Syed Ahmed’s visit to England
+
+SAMPLE PAPER-USAT-COMPUTER SCIENCE
+
+--- PDF page 3 ---
+
+QUANTITATIVE REASONING
+
+9. Evaluate [-30 + 47] -2[15 + (-119)] = ________.
+
+             A. -289
+             B. -191
+             C. 191
+             D. 225
+
+10. Which of the following is a binary operation?
+
+             A. Intersection
+             B. Square
+             C. Square root
+             D. Transpose
+
+11. A train is moving with a speed of 30km/h crosses a pole in 21
+        seconds. The length of train is _____.
+
+             A. 25m
+             B. 150m
+             C. 175m
+             D. 630m
+
+12. If f(x) = (x2 - 3) and f(x) = 1 then value of x is _______.
+
+             A. -3, 2
+             B. 2, -3
+             C. -2, 2
+             D. 4, -2
+
+13. In a tournament 8 teams were playing. Each team has to play
+        a match with every other team. Two semifinals and one final
+        are played. How many total matches were played?
+
+             A. 25
+             B. 28
+             A. 31
+             B. 34
+
+14. The angle between the hands of a clock at 4:30 is _______.
+
+             A. 30o
+             B. 35.5o
+             C. 37.5o
+             D. 40o
+
+SAMPLE PAPER-USAT-COMPUTER SCIENCE
+
+--- PDF page 4 ---
+
+PHYSICS
+
+15. The mathematical formula F = ma belongs to ________.
+             A. Newton’s First Law
+             B. Newton’s Second Law
+             C. Newton’s Third Law
+             D. Newton’s Law of Interference
+
+16. Which one of the following mechanisms is exhibited by an oil
+        film floating on water surface with powerful color pattern?
+             A. Diffraction of light
+             B. Interference of light
+             C. Reflection of light
+             D. Refraction of light
+
+17. Which of the following maximum value reached by the voltage
+        or current in one cycle of alternating current?
+             A. Instantaneous value
+             B. Peak to peak value
+             C. Peak value
+             D. Root means square value
+
+SAMPLE PAPER-USAT-COMPUTER SCIENCE
+
+--- PDF page 5 ---
+
+COMPUTER SCIENCE
+
+18. Computer register is a _________ in computer operation.
+             A. memory type
+             B. network device
+             C. physical device
+             D. program type
+
+19. ‘Bootstrap’ specifically helps in the _______ process of
+        computer.
+             A. arithmetic
+             B. backup
+             C. networking
+             D. turn-on
+
+20. The _______ is generally NOT a network topology of
+        computer networks.
+             A. mesh
+             B. ring
+             C. stage
+             D. star
+
+SAMPLE PAPER-USAT-COMPUTER SCIENCE
+
+--- PDF page 6 ---
+
+MATHEMATICS
+
+21. The sum of the series 2 + 2/3 + 2/9 + … is _____.
+
+   A. 2
+   B. 3
+   C. 3.4
+   D. 3.5
+
+                                                 1 2 3 
+22. What is the rank of the matrix 2 4 6  ?
+
+                                                 5 10 15
+
+   A. 1
+   B. 2
+   C. 3
+   D. 0
+
+23. Solution of the equation sin2x = 1 is ______.
+
+   A. ∏/4, 3∏/4
+   B. 3∏/4, ∏/2
+   C. ∏/4, 3∏/2
+   D. 3∏/2, ∏/2
+
+ANSWER KEY
+
+1  D        7  C  13 A  19 D
+
+2  D        8  A  14 D  20 C
+
+3  D        9  D  15 B  21 B
+
+4 A 10 A 16 B 22 A
+
+5 D 11 C 17 A 23 D
+
+6 A 12 C 18 A
+
+SAMPLE PAPER-USAT-COMPUTER SCIENCE
+
+--- PDF page 7 ---
+
+Note: Write two essays (one argumentative and one
+narrative) on the following topics either in English or
+in Urdu language on the given sheet.
+
+‫نوٹ: نیچے دی ٴےگ ٴے دونوں سوالات فراہم کردہ شیٹ پر اردو یا انگریزی‬
+                                                          ‫زبان میں حل کریں۔‬
+
+24. Write an argumentative essay on any one of the following
+
+topics.                                  15 Marks
+
+   I. Does technology limit creativity?
+ II. Are standardize tests effective?
+III. Can we reduce poverty in Pakistan?
+
+‫ نمبر‬۱۵  ‫مندرجہ ذیل میں سے کسی ایک عنوان پر مضمون لکھیں۔‬
+
+         ‫. کیا ٹیکنالوجی تخلیقی صلاحیتوں کو محدود کرتی ہے؟‬I
+
+         ‫. کیا معیاری ٹیسٹ موئثر ہیں؟‬II
+
+         ‫. کیا ہم پاکستان میں غربت کم کر سکتے ہیں ؟‬III
+
+25. The beginnings of three narrative essays are given below.
+     Select anyone beginning and write the complete essay
+     10 Marks
+
+        I. A day at the Amusement Park.
+       II. The novel that touched me the most.
+     III. A time when you experienced something truly frightening.
+
+‫مندرجہ زیل مضامین کے عنوانات میں سے ایک شروعات چُن کر مکمل‬
+
+‫ نمبر‬۱۰                                  ‫مضمون تحریر کریں۔‬
+
+                                         ‫. ایک دن تفریح پارک میں۔‬I
+                   ‫. وہ ناول جس نے مجھے سب سے زیادہ متاثر کیا۔‬II
+         ‫. ایک ایسا وقت جب آپ نے واقعی خوفناک چیز کا تجربہ کیا۔‬III
+
+SAMPLE PAPER-USAT-COMPUTER SCIENCE

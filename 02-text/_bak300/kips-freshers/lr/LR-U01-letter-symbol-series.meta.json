@@ -1,0 +1,42 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/lr/LR-U01-letter-symbol-series.pdf",
+  "base": "LR-U01-letter-symbol-series",
+  "total_pages": 5,
+  "extracted_pages": 5,
+  "ocr_pages": 3,
+  "total_chars": 6664,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=67",
+      "chars": 2195
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=63",
+      "chars": 2277
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=46",
+      "chars": 970
+    }
+  ],
+  "generated_at": "2026-12-04T23:27:35.745Z"
+}

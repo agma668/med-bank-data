@@ -1,0 +1,36 @@
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/24 ocr 2317ch
+  p2/24 ocr 2524ch
+  p3/24 ocr 2255ch
+  p4/24 ocr 2268ch
+  p5/24 ocr 2873ch
+  p6/24 ocr 1985ch
+  p7/24 ocr 2503ch
+  p8/24 ocr 2132ch
+  p9/24 ocr 2498ch
+  p10/24 ocr 2295ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p11/24 ocr 2217ch
+Line cannot be recognized!!
+  p12/24 ocr 2040ch
+  p13/24 ocr 2273ch
+  p14/24 ocr 2338ch
+  p15/24 ocr 2312ch
+  p16/24 ocr 2165ch
+  p17/24 ocr 2952ch
+  p18/24 ocr 2030ch
+  p19/24 ocr 1906ch
+  p20/24 ocr 2068ch
+  p21/24 ocr-2col 1779ch
+Estimating resolution as 569
+  p22/24 ocr 1912ch
+Detected 304 diacritics
+  p23/24 ocr 1595ch
+Estimating resolution as 573
+  p24/24 ocr 641ch
+{"base":"SZABMU-MDCAT-RECONDUCT-2024","pages":24,"ocr_pages":24,"chars":51878}
+Estimating resolution as 619
+Detected 339 diacritics

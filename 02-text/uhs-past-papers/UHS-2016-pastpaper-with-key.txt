@@ -1,0 +1,1126 @@
+# source: D:/MED-BANK/01-pdfs/uhs-past-papers/UHS-2016-pastpaper-with-key.pdf
+# pages: 1-23 of 23
+
+
+===== PAGE 1 [ocr] =====
+Page 1 of 19
+University of Health Sciences, Lahore
+Total MCQs: 220                            = Sag £                          Max. Marks: 1100
+ENTRANCE TEST — 2016
+For F.Sc. and Non-F.Sc. Students
+Time Allowed: 150 minutes
+Instructions:
+i. Read the instructions on the MCQs Response Form carefully.
+ii. Choose the Single Best Answer for each question.
+iii. Candidates are strictly prohibited from giving any identification mark except
+Roll No. & Signature in the specified columns only.
+COMPULSORY QUESTION FOR IDENTIFICATION
+Q-ID. What is the color of your Question Paper?                 a[B]c|p
+A) White.                             C) Pink.
+niO0®O
+B) Blue.                             D) Green.               110000
+Ans: Colour of your Question Paper is Pink.          210000
+Fill the Circle Corresponding to Letter 'C’           310000
+against ‘ID’ in your MCQ response form            al0O00O0
+(Exactly as shown in the diagram).
+PHYSICS
+Q.1        Which of the following graph represents the output of an X-ray?
+Intensity        |                                Intensity    |  |
+A)               Wavelength                        0)               Wavelength
+Intensity                                         Intensity
+B)               Wavelength                        D)               Wavelength
+Q.2        The continuous spectrum of X-ray is formed due to:
+A) Characteristics of X-rays                                       C) Soft X-ray
+B) Bremsstrahlung X-ray                                 D) Hard X-ray
+Q.3        Wavelength of y-rays is:
+A) Equal to the X-rays                                                 C) Shorter to the X-rays
+B) Longer to the X-rays                                         D) Boarder to the X-rays
+ CamScanner
+
+===== PAGE 2 [ocr] =====
+Page 2 of 19
+Q.4         Thorium is transformed after the transmission of -particle into:
+A) Bismuth                                                C) Polonium
+B) Protactinium                                               D) Palladium
+Q.5        Emission of y-rays from radioactive element results into:
+A) Bismuth                                                          C) Palonium
+B) Protactinium                                               D) Palladium
+Q.6       The relation between decay constant ‘A’ and half-life ‘T+’ of radioactive substance is:
+1
+A) A= =—                                                    C) A= Tw
+Ty,
+0.
+B) A= 0.693 Tw                             DA = 222
+Ty,
+Q.7        Radioisotope which is used to combat cancer of thyroid gland is:
+A) lodine-131                                                   C) Strontium-90
+B) Phosphorous-32                                          D) Cobalt-60
+Q.8        Sodium-24 is used for:
+A) Sterilization                                                     C) Skin Cancer
+B) Study of circulation of blood                               D) Thyroid Cancer
+Q.9        Energy radiation absorbed at the rate of one joule per kilogram is called:
+A) 1 Rad                                             C) 1 Yellow
+B) 1 Sievert                                           D) 1 Gray
+Q.10       The time period 'T’ of a simple pendulum depends on its length 'I' and acceleration due to gravity
+‘g’ using unit dimension. The correct equation for time period is:
+|
+A) T=k i;  where 'k’ is constant                      COT=k &     where ‘k’ is constant
+1 |g          -                                                    1 lI
+B)T= eal where 'k’ is constant                       D)T = K   a    where 'k’ is constant
+Q.11      The unit for electric charge is Coulomb and one Coulomb in terms of base unit is equivalent to:
+A) Am                                                               C) As
+B) Js!                                                               D)C
+Q.12      A man in elevator ascending with an acceleration will conclude that his weight is:
+A) Increased                                                      C) Reduced to zero
+B) Decreased                                                  D) Remain Constant
+Q.13      If we double the moment arm the value of torque becomes:
+A) Half                                                              C) Two-times
+B) Three-times                                                  D) Four-times
+Q.14      When fluid is incompressible, the quantity is constant is:
+A) Mass                                                       C) Pressure
+B) Density                                                         D) Force
+Q.15      The minimum distance from the eye at which an object appears to be distant is:
+A) 25 cm                                                        C) 35am
+B) 22 cm                                                            D) 20 cm
+Q.16     Using the relation for the magnifying power Lo, M = 1 + d/f, iff=5cm and d = 25 cm then M
+will be:
+A) 5                                                                 C)6
+B) 7                                                                 D)8
+Q.17      Resonance occurs when the driving frequency is:
+A) Greater than natural frequency                          C) Less than natural frequency
+B) Unequal the natural frequency                           D) Equal to the natural frequency
+ CamScanner
+
+===== PAGE 3 [ocr] =====
+Page 3 of 19
+Q.18      The red shift measurement of Doppler effect of galaxies indicate that the universe is:
+A) Expanding                                                   C) Stationary
+B) Contracting                                                   D) Osdillating
+Q.19      Frequency audible range to human hearing lies in the range:
+A) 2-2000 kHz                                              C) 20-20000 Hz
+B) 15-50000 kHz                                          D) 20-20000 kHz
+Q.20      Tuning a radio is a best example of:
+A) Natural resonance                                             C) Free resonance
+B) Mechanical resonance                              D) Electrical resonance
+Q.21      The ratio of applied stress to the volumetric strain is called:
+A) Bulk Modulus                                                  C) Tensile modulus
+B) Shear Modulus                                                D) Young's Modulus
+Q.22      The wire made of copper belong to which specific kind of material:
+A) Ductile material                                           C) Brittle material
+B) Tough material                                        D) Deformed material
+R
+Q.23      The relation Tg 1.38 x 10° JK! in a gas law is known as:
+A
+A) Avogadro's constant                                                C) Newton's constant
+B) Charles constant                                              D) Boltzmann's constant
+Q.24      The relation ‘PV = nRT’ shows which law of physics:
+A) Charles Law                                                      C) Newton's Constant
+B) Avogadro's Law                                               D) Ideal Gas Law
+Q.25      The rapid escape of air from a burst tyre is an example of:
+A) Adiabatic processes                                       C) Cooling process
+B) Isothermal process                                            D) First law of thermodynamics
+Q.26      Which relation exactly described the isothermal process?
+A)Q=W                                                  C)Q=-AU
+B)W =- AU                       D)Q=AU+W
+Q.27     If a turbine is working as a heat engine and takes that from hot body (427 °C) and exhausts
+into a body at 77 °C then what is the possible efficiency?
+A) 50%                                                            C) 90%
+B) 70%                                                            D) 95%
+Q.28      Which one of the following is the Boolean expression of NAND gate?
+A) X= A.B                                 C)X=AB
+B)X=A+B                     D)X=A+B
+Q.29      Which one of the following is the truth table of NAND gate?
+A)           A          B          Y                              C)          A          B          Y
+0 [ o | 1 |                                 0 | 1 | 1 |
+| 0 | 1 lo                                 | 1 | 1 | 0 |
+ES i] [A i
+| 1 | 1 | 0 |
+B)           A          B          Y                              D)          A          B          Y
+| 0 | 0 | 1 |                                 | 0 | 0 [ 0 |
+| 0 3 | 4 1                                 | 1 | 1 f[ 1 |
+1 [0 | 1
+| 1 | 1 | 0
+Q.30     If the length, width and separation between the plates of a parallel plate capacitor is doubled
+then its capacitance becomes:
+A) Double                                                       C) Four-times
+B) Half                                                     D) Eight-times
+ CamScanner
+
+===== PAGE 4 [ocr] =====
+Page 4 of 19
+Q.31      Resistance between two opposite faces of square thin film of area 1 mm? having thickness of
+1 pm if resistivity of material is 10° Q will be:
+A) 1000 Q                                                 01Q
+B) 100 Q                                                           D)10Q
+Q.32     Total resistance between ‘A’ and 'B’ in the given circuit is:
+50
+A
+i BE
+B
+A) 5.6 Q                                                             C)033Q
+B)3.33Q                                                         D)6.6 Q
+Q.33     'F’ is maximum force acting on a conductor. Now if we change the direction of conductor by
+making an angle of 45° with the magnetic field then the force becomes:
+F                                                                    F
+A) =                                                               C) —
+B) 2F                                                        D)V2F
+Q.34      If we doubled all the parameters of the force acting on current carrying conductor and 8 = 90°
+then magnetic force becomes:
+A) Half                                                      C) Eight-times
+B) Double                                                       D) Four-times
+Q.35      The force acting on current carrying conductor will be maximum if the angle between magnetic
+field and conductor is:
+A) 0°                                                              C) 90°
+B) 30°                                                             D) 60°
+Q.36       The shadow of the bones in X-rays photographic film appears lighter than the surrounding flesh
+due to:
+A) Bones reflect greater amount of X-rays                   C) Bones absorb greater amount of X-rays
+B) Bones absorb less amount of X-rays                     D) Bones totally reflect X-rays
+Q.37     The atom is excited to an energy level E; from its ground state energy level Eo, the wavelength
+of the radiations emitted is:
+(Eo — Ej)                                                               hc
+A) ———                                                      C) en
+he                                                            EE)
+(Ei — Eo)                                                           EEE
+B) ——                                                  —
+) he                                                          Pte ~ he
+Q.38       Which one of the following gas is the lasing or active medium in the laser tube?
+A) Hydrogen                                                C) Neon
+B) Helium                                                   D) Carbon dioxide
+Q.39      The target of X-ray tube is made up of which metal?
+A) Iron                                                            C) Brass
+B) Nickel                                                               D) Tungsten
+Q.40      The X-rays consists of:
+A) High energy proton                                        C) High energy y-rays
+B) High energy electrons                                  D) High energy photons
+1
+Q41      In Bernoulli's equation the term 3 pviis called:
+A) K.E. per unit volume                                       C) K.E. per unit area
+B) K.E.                                                      D) K.E. per unit length
+ CamScanner
+
+===== PAGE 5 [ocr] =====
+Page 5 of 19
+Q.42       Potential energy per unit volume is given by:
+A) mgh                                                               C) gh
+mgh
+B)——                                                               D) pgh
+p
+Q.43       If general equation for destructive interference’s is given by the relation,
+1
+Optic path difference =  (m + >) A
+where ‘m’ is an integer, then first dark fringe appears from ‘'m’ will be equal to:
+2
+A  _—
+) 3                                                                  C)0
+B                                                                  D)1
+)3                                                                    )
+Q.44      For bright fringe formation, the path difference is:
+1                                                                           A
+A) (n + 2) Awheren=0,1, 2, .........               C)(2n +1) 5 Where N=0,1,2 nee
+n+1
+B)nmAwheren=0,1, 2, .............                        D) (=) Mwheren=0,1,2, cooon.......
+Q.45      Which one of the following is structural formula of proline?
+Lk
+H.C          CH—COOH                                            SI
+2  \  /                                                        H,C     oH    COOH
+A)           NH                                                     0)            NH,
+ET                                     CH, —CoOH
+B)             CH,   NH,                                           D)   NH,
+Q.46      In the formation of Zwitter ion which one of the following donates the proton?
+A) COOH                                                           C) CHC00~
+B) NH:                                                 D) OH™
+Q.47                                         HOOC —CH,;—CH,—CH—COOH
+NH,
+What is the name of above given structural formula?
+A) Aspartic Add                                                         C) Adipic Acid
+B) Asparagine                                                           D) Glutamic Acid
+Q.48      Which one of the following is simplest amino acid?
+A) Lysine                                              C) Alanine
+B) Leucine                                                         D) Glycine
+Q.49      Which one of the following polymer is called as Nylon 6,6?
+A) Polyester                                               C) Polyamide
+B) Polyvinyl chloride                                        D) Polyvinyl acetate
+Q.50      Which one of the following is an exact composition of a carbohydrates?
+A) Carbon and Hydrogen                                    C) Carbon, Hydrogen and Oxygen
+B) Carbon and Oxygen                                       D) Hydrogen and Oxygen
+Q.51      Which one of the following nitrogen base is NOT present in DNA?
+A) Adenine                                                          C) Uracil
+B) Guanine                                                        D) Cytosine
+ CamScanner
+
+===== PAGE 6 [ocr] =====
+Page 6 of 19
+Q.52      In the woody parts of trees, the %age of cellulose is:
+A) 50%                                                           C) 30%
+B) 10%                                           D) 100%
+Q.53
+©   ’   (O  = €_p
+Choose the right molecule.
+A) CH3                                                           C) H:0
+B) CO                                                             D) NH3
+Q.54
+0                         0
+|                          |
+Cc                         C—0—CH,—CH,—O
+n
+Indicate the name of above given structure.
+A) Nylon 6,6                                                C) PVA
+B) Adipic Acid                                                      D) Polyester
+Q.55      In laboratory experiment an unknown compound was added in test tube containing iodine, the
+colour became intense blue. What could be the unknown compound?
+A) Cellulose                                                    C) Ribose
+B) Raffinose                                          D) Starch
+Q.56       Ozone concentration is measured in:
+A) Debye units                                             C) Debacle units
+B) Dupont units                                                  D) Dobson units
+Q.57      The gas which is mainly produced in landfills from the waste is:
+A) CH4                                                            C) SO:
+B) CO:                                                            D) Ci
+Q.58      The substance for the separation of isotopes is firstly converted into the:
+A) Neutral state                                                          C) Vapour state
+B) Free state                                                       D) Charged state
+Q.59      The number of moles of COz which contain 8.00 gm of oxygen is:
+A) 0.75                                                           C) 0.25
+B) 1.50                                               D) 1.00
+Q.60      London dispersion forces are the only forces present among the:
+A) Molecules of Hz0 in liquid state                             C) Atoms of helium in gaseous state at high temperature
+B) Molecules of HCI gas                                       D) Molecules of solid chlorine
+Q.61      Electrical conductivity of graphite is greater in one direction that in other due to:
+A) Isomorphism                                                      C) Anisotropy
+B) Cleavage plane                                              D) Symmetry
+Q.62 Number of neutrons in $$ Zn will be:
+A) 30                                                              C) 38
+B) 35                                                              D) 36
+Q.63      The maximum number of electrons in electronic configuration can be calculated by using
+formula:
+A)2l +1                                               C) 2n?
+B) 2n? + 2                                 D)2n? + 1
+ CamScanner
+
+===== PAGE 7 [ocr] =====
+Page 7 of 19
+Q.64                                                            H                 H
+Ne—i”
+> 4           ™N
+H                 H
+
+Calculate the number of 0 bonds and mr bonds in the molecule.
+
+A) 1m and 50 bonds                                       C) 3m and 30 bonds
+
+B) 2m and 40 bonds                                            D) 6m and 60 bonds
+
+1
+Q.65     3 Hae — Hig)        AH = 218 KImol*?
+
+In this reaction, AH will be called:
+
+A) Enthalpy of atomization                                          C) Enthalpy of formation
+
+B) Enthalpy of decomposition                                 D) Enthalpy of the dissociation
+
+1
+
+Q.66      Mg + 3 O25) ———» MgOqq) + -692 kImol? at STP.
+
+Enthalpy of the above reaction will be called:
+
+A) AH’                                                            C) AH gy
+
+B) AH®s                                                                      D) AH%
+Q.67       Freezing point will also be defined as that temperature at which its solid and liquid phases have
+
+the same:
+
+A) Concentration                                                  C) Vapour pressure
+
+B) Ratio between the particles                                D) Attraction between the phases
+Q.68      What mass of NaOH is present in 0.5 mol of sodium hydroxide?
+
+A) 40 gm                                                       C) 15gm
+
+B) 2.5 gm                                                         D) 20 gm
+Q.69
+
+              f          Hz(g)
+Cu               |
+|    |
+1M CuSO4                      |                       1M HCI
+Solution             |           Solution
+Porous Partition
+
+The diagram shows a galvanic cell. The current will flow from:
+
+A) Hydrogen electrode to copper electrode              C) Hydrogen electrode to HCl solution
+
+B) Copper electrode to hydrogen electrode                D) CuSOs solution to hydrogen electrode
+Q.70       Study the following redox reaction:
+
+10CI" +16H* + 2Mn04s~ —  5CIz2 + 2Mn*2 + 8H20
+
+A) Manganese is oxidized from +7 to +2                 C) Chlorine is reduced from zero to -1
+
+B) Chlorine ions are reduced from -1 to zero            D) Manganese is reduced from +7 to +2
+Q.71     Human blood maintains its pH between:
+
+A) 6.50 - 7.00                                                 C) 7.50 - 7.55
+
+B) 7.20 - 7.25                                                D)7.35- 7.40
+Q.72      Value of Ksp for PbSO4 system at 25 °C is equal to:
+
+A) 1.6 x 105 mol’dm®                                    C) 1.6 x 10® mol’dm®
+
+B) 1.6 x 10 mol?’dm*                                       D) 1.6 x 107 mol’dm*®
+
+ CamScanner
+
+===== PAGE 8 [ocr] =====
+Page 8 of 19
+Q.73      2A + B— Product
+If the reactant 'B’ is in excess, the order of reaction with respect to ‘A’ in given rate law,
+Rate = k[A]?[B] is:
+A) 2™ order reaction                                           C) Pseudo 1% order reaction
+B) 1% order reaction                                            D) 3" order reaction
+Q.74      The rate constant 'k’ is 0.693 min’. The half-life for the 1* order reaction will be:
+A) 1 min                                               C) 0.693 min
+B) 2 min                                                          D) 4 min
+Q.75      Melting points of group II-A elements are higher than those of group I-A because:
+A) Atoms of II-A elements have smaller size                C) Atoms of I1-A elements provide two binding electrons
+B) II-A elements are more reactive                          D) I-A elements have smaller atomic radius
+Q.76      The ionic radius of fluoride ion is:
+A) 72 pm                                                  C) 136 pm
+B) 95 pm                                                       D) 157 pm
+Q.77     2NaO0OH(aq) + Cl2¢g) — NaCl + NaClO + H20 proceed at:
+A) 500 °C                                                    C)-10°C
+B) 200 °C                                                    D) 15°C
+Q.78      Which halogen molecule 'X2’ has lowest dissociation energy?
+A) Cl;                                                             OL
+B) Bra                                                                D) F
+Q.79     The anomalous electronic configuration shown by chromium and copper among 3-d series of
+elements is due to:
+A) Colour of ions of these metals                            C) Stability associated with this configuration
+B) Variable oxidation states of metals                       D) Complex formation tendency of metals
+Q.80      Which element of 3d series of periodic table shows the electronic configuration of 3dS, 4s2?
+A) Copper                                                                  C) Zinc
+B) Cobalt                                                       D) Nickel
+Q.81      The %age of nitrogen in ammonium nitrate is:
+A) 46%                                                           C) 33%
+B) 82%                                                     D) 13%
+Q.82       Which one of the following is anhydride of sulphuric acid?
+A) Sulphur (II) oxide                                      C) Iron pyrite
+B) Sulphur (VI) oxide                                          D) Sulphur (VI) oxide
+Q.83      During contact process of H2504 synthesis, the following reaction occurs:
+2S02(q) + 02g)     —       2S03(g)            AH = -96 kIJmol?
+Which step Is used to increase the yield of S01?
+A) Temperature is raised to very high degree             C) Both temperature and pressure are kept very low
+B) SOs formed is removed very quickly                     D) An excess of air is used to drive the equilibrium to
+the right side
+Q.84      Synthesis of ammonia by Haber's process is a reversible reaction. What should be done to
+increase the yield of ammonia in the following reaction?
+Nag) + 3H2e) = 2NH3(g)           AH = -92 kIJmol™?
+A) Pressure should be decreased                            C) Pressure should be increased
+B) Ammonia should remain in reaction mixture          D) Concentration of nitrogen should be decreased
+Q.85      Which one of the following reactions shows combustion of a saturated hydrocarbon?
+1
+A) C:Hs + 30; ——» 2C0; + 2H:0                     C) CHa +5 02 —   CH30H
+5
+B) CH4 + 20; —» CO: + 2H:0                       D) CoH2 + 5 02 ——— 2C02 + H.0
+ CamScanner
+
+===== PAGE 9 [ocr] =====
+Page 9 of 19
+Q.86      Skeletal formula of an organic compound is given below:
+It is a hydrocarbon. IUPAC name of the compound is:
+A) 3, 3-dimethyl-3-hexene                                C) 3-hexene
+B) 3, 4-dimethyl-3-hexene                                    D) 2,3-dimethyl-1-hexene
+Q.87      Which one of the following pairs can be cis-trans isomer to each other?
+A) CHCI=CCl; and CH=CH;                                  C) CH3-CH=CH-CH3 and HiC-CH=CH-CH3
+B) CHCI=CH; and CH>=CHCI                                  D) CH:-CH3 and CH2=CH2
+Q.88     Consider the reaction given below:
+CH3CHzBr —iiy  HC=CHa + HBr
+Mechanism followed by the reaction is:
+A) E2                                                        C) Sul
+B) E1                                                                 D) Sn2
+Q.89      The average bond energy of C-Br is:
+A) 228 kKImol*!                                              C) 250 kJmol!
+B) 200 kmol!                                              D) 290 kKImal™!
+Q.90      Which one of the following is NOT a nucleophile:
+A) NHz™                                                              C) BF
+B) H:0                                                               D) CHs™
+Q.91      Which one of the following is an appropriate indication of positive iodoform test?
+A) Formation of H20                                      C) Brick red precipitate
+B) Release of Hz gas                                          D) Yellow crystal
+Q.92                                                                         !
+     IN] N
+H XY |
+H     =F =
+H
+Which one of the following is the proper classification of above formula:
+A) Primary                                                          C) Tertiary
+B) Secondary                                                  D) Polyhydride
+Q.93      Which one of the following is an appropriate structure of product of bromination?
+Br                                                   Br                      Br
+Br
+A)        Br                                                          C)              Br
+OH                                                                         Br
+:       Br                                                   0d
+ CamScanner
+
+===== PAGE 10 [ocr] =====
+Page 10 of 19
+Q.94                    OH
+
+NO;       )       NO,
+
+NO,
+
+Which one of the following is an appropriate name of above compound?
+
+A) 1,3,6-Trinitrophenol                                                C) Tartaric add
+
+B) m-Nitrophenal                                                        D) Picric acid
+Q.95                                                                       NO,
+
+®R
+)                      NO,
+CH,
+
+It is the general formula of:
+
+A) 2, 4-Dinitrophenyl hydrazine                            C) Phenyl hydrazone
+
+B) 1, 3-Dinitrophenyl hydrazone                         D) 2, 4-Dinitrophenyl hydrazone
+Q.96                                                                  0
+
+H—C—H
+
+Which one of the following is the IUPAC name of above given structure:
+
+A) Propionaldehyde                                               C) Acetaldehyde
+
+B) Methanone                                               D) Methanal
+Q.97      Which one of the following test is given by both aldehyde and ketone?
+
+A) Silver mirror test                                        C) 2, 4 DNPH test
+
+B) Fehling’s solution test                                            D) Benedict's solution test
+Q.98     CH3COOH + CHiCH:0H = CH3COOC:Hs + H20
+
+Which one of the following will act as a catalyst in above reaction?
+
+A) HNOs                                                     C) Acidified potassium dichromate
+
+B) H2S04                                                       D) SOC;
+Q.99      CH:COOH + PCls ——» ?
+
+Which one of the following options shows the products of above reaction?
+
+A) POCl2 + CH3COCI; + HO                            C) CHsCOCI + POCI2 + HCI
+
+B) POCls + CHiCOCl2 + H2                               D) POCIz + CH3COCI + HCI
+Q.100 Which one of the following reaction of carboxylic acid is reversible?
+
+A) Esterification                                                C) Reaction with PCls
+
+B) Salt formation                                            D) Reaction with SOCI:
+Q.101                                                             |
+
+AI a :
+NH;
+
+Select the best option indicating the name of the above structure:
+
+A) Cation                                                          C) Internal salt
+
+B) Neutral amino add                                    D) Anion
+Q.102 When acid is added to an amino acid, which one of the following will act as a base?
+
+A) NH3*                                                           C) H*
+
+B) COO~                                                                     D) R group
+
+ CamScanner
+
+===== PAGE 11 [ocr] =====
+Page 11 of 19
+Q.103 His theories have been                    by recent research.
+A) Pronounced                                             C) Dammed
+B) Rearmed                                                    D) Debunked
+Q.104 International rules                  the number of foreign entrants.
+A) Hoodwink                                               C) Fabricate
+B) Stipulate                                                                               D) Traverse
+Q.105 The assassination of the president                    the country into war.
+A) Articulated                                                     C) Hobbled
+B) Boomed                                                  D) Precipitated
+Q.106 She might be forgiven for                  beneath the pressure.
+A) Undertaking                                                     C) Buckling
+B) Extricating                                                 D) Resounding
+c——> SPOT THE ERROR: In the following sentences, some segments of each sentence are
+underlined. Your task is to identify that underlined segment of the sentence, which
+contains the mistake that needs to be corrected. Fill the Circle corresponding to that
+letter under the segment in the MCQ Response From.
+Q.107 It showed that he was a man capable of looking beneath the surface of things, a man not
+A)                               B)             C)
+dependent in paper manifestations.
+D)
+Q.108 When he was a child, every time he were naughty, his foster-mother used to threaten to send him
+A)                           B)                                 C)                 D)
+to Timbuktu.
+Q.109 I was faced with alternatively of either evicting the books or else leaving them in sole, undisturbed
+A)             B)                         C)
+tenancy and taking rooms elsewhere for myself.
+D)
+Q.110 I remember going to the British museum one day to read for the treatment for some slight ailment
+A)                                      B)
+of which 1 had a touch-hay fever, I fancy it was.
+C)     D)
+Q.111 The number of people in the world gre rapidly increasing rather like a gigantic snowball which not
+A)                     B)
+only gets bigger as it rolls but goes faster as well,
+C)                 D)
+Q.112 It has been calculated that unless the growth is checked, there will only be enough room on the
+A)                                        B)                C)
+earth for people to stand by,
+D)
+—>  In each of the following question, four alternative sentences are given.
+Choose the CORRECT one and fill the Circle corresponding to that letter in the
+MCQ Response Form.
+Q.113
+A) Inside a carton was a push-button unit fastened with a small wooden box.
+B) Inside a carton was a push-button unit fastened by a small wooden box.
+C) Inside a carton was a push-button unit fastened to a small wooden box.
+D) Inside a carton was a push-button unit fastened along a small wooden box.
+ CamScanner
+
+===== PAGE 12 [ocr] =====
+Page 12 of 19
+
+Q.114
+A) They both looked to one another, startled by all they had just finished saying.
+
+B) They both looked to each another, startled by all they had just finish saying.
+C) They both looked to each another, startle by all they had just finish saying.
+D) They both looked to each another, startled by all they had just finished saying.
+
+Q.115
+A) The lovely sentiments we go through repeating!
+
+B) The lovely sentiments we go about repeating!
+C) The lovely sentiments we go in repeating!
+D) The lovely sentiments we go for repeating!
+
+Q.116
+
+A) With the bright light, still in her eyes, she moved quick out of the door.
+B) With the bright light, still in her eyes, she moved quick out to the door.
+C) With the bright light, still in her eyes, she moved quickly out to the door.
+
+D) With the bright light, still in her eyes, she moved quickly out of the door.
+
+Q.117
+A) In a short while quiet a large crowd had been collected.
+
+B) In a short while quite a large crowd had collected.
+C) In a short while quite large crowd had collected.
+D) In a short while quite the large crowd had been collecting.
+
+Q.118
+A) She watched all the important matches in the Brookfield ground.
+
+B) She watched all the important matches on the Brookfield ground.
+C) She watched zll the important matches from the Brookfield ground.
+D) She watched all the important matches within the Brookfield ground.
+
+Q.119
+A) Something had happened, something whose ultimate significance had yet to be reckon.
+B) Something had happened, something whose ultimate significance had yet was reckon.
+C) Something had happened, something whose ultimate significance had yet to be reckoned.
+D) Something had happened, something whose ultimate significance had yet reckoned.
+
+Q.120
+A) His faculties were all unimpairment, and he had no personal worries of any kind.
+
+B) His faculties were all unimparing, and he had no personal worries of any kind.
+C) His faculties were all unimpaired, and he had no personal worry of any kind.
+D) His faculties were all unimpaired, and he had no personal worries of any kind.
+
+Q.121
+A) It was hard to him to speak out loud, but he managed to murmur something.
+
+B) It was hard on him to speak out loud, but he managed to murmur something.
+C) It was hard for him to speak out loud, but he managed to murmur something.
+D) It was hard upon him to speak out loud, but he managed to murmur something.
+
+Q.122
+A) There was a little money saved up beside.
+
+B) There was little money saved in besides.
+C) There was little money saved up beside.
+D) There was a little money saved up besides.
+
+—   In each of the following question, four alternative meanings of a word are
+given. You have to select the NEAREST CORRECT MEANING of the given word
+and fill the appropriate Circle on the MCQ Response Form.
+
+Q.123 STALWART
+A) Loyal                                                            C) Lacking strength
+B) Lazy                                                    D) High
+
+Q.124 CHIVALRY
+A) Coward                                                         C) Imitating
+B) Non-cooperative                                          D) Gallant
+
+ CamScanner
+
+===== PAGE 13 [ocr] =====
+Page 13 of 19
+Q.125 RAKISH
+A) Curved                                                   C) Formal
+B) Traditional                                                              D) Dashing
+Q.126 PRODIGIOUS
+A) Huge                                                     C) Little
+B) Trivial                                                                    D) Square
+Q.127 IMPROVISE
+A) Colophon                                                        C) Divert
+B) Concoct                                                   D) Respite
+Q.128 PARADOX
+A) Anomaly                                                       C) Steward
+B) Prototype                                            D) Fashion
+Q.129 MANIFESTATION
+A) Mode                                                    C) Quirk
+B) Token                                                            D) Bulwark
+Q.130 RECONNOITRE
+A) Patrol                                                    C) Exhort
+B) Arcane                                                       D) Falter
+Q.131 SOJOURN
+A) Visit                                                      C) Furry
+B) Belch                                                     D) Inking
+Q.132 MUSE
+A) Immaculate                                                     C) Sigh over
+B) Chew over                                                       D) Vagary
+Q.133 Random, uncontrolled activity of some cells in the brain leading to chaotic activity in both
+sensory and motor nerves causes patients of to see and hear different strange things.
+A) Epilepsy                                                       C) Alzheimer's Disease
+B) Parkinson's Disease                                          D) Huntington's Disease
+Q.134 Part of hind brain responsible for the balance and equilibrium of body is called:
+A) Medulla                                                       C) Pons
+B) Cerebellum                                                         D) Thalamus
+Q.135 Events of menustral cycle are regulated by the:
+A) Ethylene                                                      C) Auxins
+B) Gonadotrophins                                              D) Gibberellins
+Q.136 Decrease of FSH and increase of estrogen cause pituitary gland to secrete:
+A) Somatotropin                                                   C) Testosterone
+B) Luteinizing Hormone                                    D) Spermatogonium
+Q.137 Transmission of Neisseria gonorrhea is best described by which one of the following?
+A) Oro-fecal Route                                                C) Vector Borne
+B) Unsafe Sex                                              D) Droplet Infection
+Q.138 Syphilis is caused by:
+A) Spirochete                                                             C) Water blooms
+B) Nostoc                                                        D) Cyanobacteria
+Q.139 AIDS is caused by:
+A) Bacteria                                                    C) Fungi
+B) Virus                                                     D) Alga
+ CamScanner
+
+===== PAGE 14 [ocr] =====
+Page 14 of 19
+Q.140 Brain is protected and enclosed in:
+A) Lumbar vertebrae                                                   C) Vertebral column
+B) Coccyx                                                      D) Cranium
+Q.141 Longest bone in the human skeleton is:
+A) Ulna                                                            C) Tibia
+B) Fibula                                              D) Femur
+Q.142 Hips and shoulder joints are examples of:
+A) Hinge Joints                                                        C) Synovial Joints
+B) Ball and Socket Joints                                  D) Cartilaginous Joints
+Q.143 In pelvic region of human bosy, sacrum Is formed by the fusion of:
+A) 4 Vertebrae                                                    C) 6 Vertebrae
+B) 5 Vertebrae                                                    D) 3 Vertebrae
+Q.144 Each muscle fibre is surrounded by a modified cell membrance called:
+A) Sarcolemma                                                  C) Myosin Filament
+B) Sarcomere                                               D) Myofilament
+Q.145                       hormone is antagonistic to insulin and causes increase in blood glucose level.
+A) Glucagon                                                         C) Calatonin
+B) Nor-epinephrine                                    D) Thyroxine
+Q.146 Beta cells of islets of Langerhans produce                  hormone.
+A) Glucagon                                                            C) Pancreatic Juice
+B) Insulin                                                    D) Parathormone
+Q.147 The central portion of adrenal gland (Adrenal Medulla) produces               hormone.
+A) Aldosterone                                                          C) Androgen
+B) Epinephrine                                        D) Corticosterone
+Q.148                           hormones are called fight and flight hormones as they prepare an organism to face
+stressful situation.
+A) Adrenaline, Aldosterone                                C) Cortisone, Oxytocin
+B) Epinephrine, Nor-epinephrine                      D) Thyroxine, Nor-epinephrine
+Q.149 B-cells release antibodies in blood plasma, tissue fluid and lymph. This kind of immune response
+is called:
+A) Cell Mediated Response                                   C) Active Response
+B) Humoral Response                                   D) Compound Response
+Q.150 The type of immunity in which antibodies are passed from one individual to another is called:
+A) Passive Immunity                                           C) Natural Active Immunity
+B) Artificial Active Immunity                                 D) Humoral Immunity
+Q.151 To combat the active infections of tetanus, rabies and snakes the                 method of
+immunization is used:
+A) Active                                                                    C) Active Artificial
+B) Humoral                                           D) Passive
+Q.152 In antibody molecule, two heavy and two light chains are bonded by:
+A) Disulphide Bond                                         C) Hydrogen Bond
+B) Monosulphide Bond                                   D) Ionic Bond
+Q.153 Variable amino acid sequences in antibody molecule are found in               ”
+A) Bath light chains only                                          C) One heavy and one light chain
+B) Both heavy chains only                                   D) Both heavy and light chains
+Q.154 Each                consists of a light gathering antenna complex and reaction center.
+A) Chlorophyll                                                      C) Photon
+B) Photosystem                                       D) Electron
+ CamScanner
+
+===== PAGE 15 [ocr] =====
+Page 15 of 19
+Q.155 Photosystem I has chlorophyll a molecules which absorb maximum light of:
+A) 680 nm                                                     C) 700 nm
+B) 780 nm                                                D) 580 nm
+Q.156 Cyclic flow or C4 photosynthesis produces:
+A) ATP and CO:                                                 C) Only CO:
+B) ATP                                                                  D) Only Oxygen
+Q.157 Immediate product formed after CO: fixation in Calvin Cycle is:
+A) Unstable 6-carbon compound                             C) Unstable 4-carbon compound
+B) Unstable 5-carbon compound                         D) Unstable 3-carbon compound m
+Q.158 Functional group of chlorophyll a is:
+A) —CHs                                                          C) —COOH
+B) —CHO                                                         D) —OH
+Q.159 The modified plasmid or phage DNA is called:
+A) Clone DNA                                              C) cDNA
+B) Recombinant DNA                                      5 rDNA
+Q.160 The rapid exchange of materials through carrier proteins across the plasma membrane is called:
+A) Passive Diffusion                                        C) Endocytosis
+B) Active Transport                                             D) Facilitated Diffusion
+Q.161 The inner membrane of mitochondria form extensive infoldings called:
+A) Cristae                                                      C) Lamella
+B) Cisternae                                                      D) Bifidae
+Q.162 Which one of the following organelle is found in both prokaryotic and eukaryotic cells?
+A) Centriole                                                   C) Nucleus
+B) Endoplasmic Reticulum                                       D) Ribosome
+Q.163 The compounds which on hydrolysis yield polyhydroxy aldehyde or ketone subunits are:
+A) Lipids                                                    C) Polynucleotides
+B) Proteins                                                         D) Carbohydrates
+Q.164 Which one of the following is the formula structure of D (a) glucose?
+CH,OH                                                             CH,0OH
+H                 OH                                             0                 O, CH,0H
+H                                                                    H
+OH          H                                                      H            H
+OH                   OH                                           H                     OH
+A)      H            OH                                           C)       OH          OH
+OH
+0                                                                 0
+4                 OH                                          H,CHO                   OH
+OH          H                                                           H           H
+H                                                   H                   H
+B)       H            OH                                          D)            OH         OH
+Q.165 Secondary structure of protein is found in:
+A) Trypsin                                                               C) Insulin
+B) Keratin                                                          D) Glucagon
+Q.166 Waxes are formed by combination of fatty acids with:
+A) Alcohol                                                          C) Serine
+B) Glycerol                                                            D) Cysteine
+ CamScanner
+
+===== PAGE 16 [ocr] =====
+Page 16 of 19
+Q.167 Phosphodiester bond is:
+A) P—O0—C—P—0—C                                                  C) (—0—P—-0—C
+B) C—0—P                                                       D) C—C—0-—P
+Q.168 An enzyme required Mg** to catalyze the substrate. The Mg** is best identified as:
+A) Prosthetic group                                               C) Co-enzyme
+B) Activator                                                    D) Inhibitor
+Q.169
+L    7 Substrate
+Inhibitor
+Enzyme
+This figure represents                  inhibitor.
+A) Non-competitive                                            C) Irreversible
+B) Competitive                                                D) Isosteric
+Q.170 According to                  model the active site of enzyme is modified as the substrate interacts
+with enzyme.
+A) Induced fit                                                     C) Emil Fischer
+B) Lock and Key                                         D) Fluid Mosaic
+Q.171 Which one of the following graphs shows how the rate of reaction of pepsin is affected by pH?
+:              ;
+i           4
+5                                                                  6
+8                                                                  h
+e                                                                  ce
+246 810                                                  2 4 6 810
+—                                                            —
+5                                                                   8
+|           {
+k=]
+a
+3        [TN                                              3
+2 46 B10                                                   2 46 810
+——                                                             _
+B)              pH                                                 D)               PH
+Q.172 All viruses can reproduce within living organisms only, so they are known as:
+A) Ectoparasites                                                   C) Obligative Intracellular Parasites
+B) Endoparasites                                             D) Facultative Intracellular Parasites
+Q.173 Many bacteria are motile due to presence of:
+A) Flagella                                                           C) Cilia
+B) Pilli                                                    D) Microtubules
+Q.174                     is an invagination of cell membrane which helps in cell division.
+A) Fimbriae                                                     C) Mesosome
+B) Nucleoid                                           D) Endospore
+Q.175                     is the yeast that grows in the mucous membrane of mouth or vagina.
+A) Candida albicans                                                   C) Aspergillus fumigatus
+B) Saccharomyces cerevisiae                                    D) Aspergillus flavus
+ CamScanner
+
+===== PAGE 17 [ocr] =====
+Page 17 of 19
+Q.176 Taenia is an endoparasite of human, pig and cattle which belongs to phylum.
+A) Cnidaria                                                                  C) Annelida
+B) Aschelminthes                                           D) Platyhelminthes
+Q.177 Body of                  consists of segments called proglottis which contains mainly sex organs.
+A) Planaria                                                  C) Fasciola
+B) Ascaris                                                          D) Tapeworm
+Q.178                     is a common parasite of the intestine of human and pig which belongs to phylum
+nematode.
+A) Taenia solanum                                                   C) Ascaris lumbriocoides
+B) Schistosoma                                        D) Fasciola hepatica
+Q.179 In radial symmetry all body parts are arranged around the central axis. Radial symmetry
+represents                     mode of life.
+A) Sessile                                                                  C) Active
+B) Streamlined                                              D) Parasitic
+Q.180 Pseudo-coelomates have a body cavity but it is not true coelom. Which one of the following is
+included in the group.
+A) Planaria                                                  C) Earthworm
+B) Tapeworm                                                         D) Ascaris
+Q.181 Digestion of                   starts in oral cavity due to the action of enzyme present in saliva.
+A) Starch                                                                C) Fatty Acids
+B) Cellulose                                                 D) Polypeptides
+Q.182 Food enters from stomach into small intestine through:
+A) Pyloric Sphincter                                                  C) Semilunar valve
+B) Cardiac Sphincter                                              D) Diaphragm
+Q.183                          are the part of a gastric gland which produce hydrochloric acid.
+A) Parietal Cells                                                           C) Chief Cells
+B) Gablet Cells                                                   D) Zymogen Cells
+Q.184 Protein components of food are digested by the enzymatic secretion of:
+A) Goblet Cells                                                     C) Zymogen Cells
+B) Parietal Cells                                            D) Oxyntic Cells
+Q.185 Digestive System consists of different layers, the innermost is known as:
+A) Submucosa                                              C) Muscularis
+B) Mucosa                                                        D) Serosa
+Q.186 In human the closed sac which surrounds the heart is:
+A) Endocardium                                                    C) Pericardium
+B) Myocardium                                        D) Epicardium
+Q.187 Chordae tendinea are fibrous cords attached with:
+A) Cardiac end of stomach valve                                C) Pyloric sphincter of stomach
+B) Tricuspid valve of heart                                     D) Eyelid
+Q.188 Bicuspid valve controls the flow of blood from:
+A) Right atrium to right ventride                            C) Left ventricle to aorta
+B) Right ventricle to pulmonary artery                      D) Left atrium to left ventricle
+Q.189 Carboxyhaemoglobin (10-20%) is formed when COz combines with:
+A) Amino group of haemoglobin                            C) Haem portion of haemoglobin
+B) Iron part of haemoglobin                              D) Plasma proteins
+Q.190 Breathing consists of:
+A) Four phases                                                   C) One phase
+B) Three phases                                                  D) Two phases
+ CamScanner
+
+===== PAGE 18 [ocr] =====
+Page 18 of 19
+Q.191 Bowman's capsule continues as extensively convoluted portion known as:
+A) Peritubular capillaries                                              C) Efferent arterioles
+B) Proximal convuluted tubules                          D) Afferent arterioles
+Q.192 Restriction endonucleases cleave the                    of duplex DNA.
+A) Nitrogenous base                                              C) Phosphodiester bond
+B) Base sugar                                             D) Hydrogen bond
+Q.193 The enzyme which is responsible for the formation of bond between two double stranded DNA
+fragments is:
+A) Endonuclease                                           C) Ligase
+B) Urease                                                    D) Helicase
+Q.194 The organisms of third trophic level are:
+A) Primary consumer                                           C) Tertiary consumer
+B) Primary producer                                              D) Secondary consumer
+Q.195 The ultimate source of energy in an ecosystem is:
+A) Photosynthesis                                        C) Plants
+B) Sun                                                            D) Water
+Q.196 All the food chains and food webs begin with:
+A) Detritus                                                  C) Green plants
+B) Herbivores                                                  D) Omnivores
+Q.197 The change from bare rock or open area is rapid, especially in the initial stages and follows a
+series of recognizable and hence predictable stages. This process is called:
+A) Pioneers                                                    C) Succession
+B) Xerosere                                                      D) Secondary succession
+Q.198 The decline in the thickness of ozone layer is caused by:
+A) Increasing level of nitrogen oxide                     C) Decreasing level of CFCs
+B) Decreasing level of O:                                             D) Increasing level of CFCs
+Q.199 Which one of the following is considered as strong evidence of evolution?
+A) Embryology Record                                       C) Biochemical Record
+B) Molecular Record                                              D) Fossil Record
+Q.200 Structures found in different species which are believed to have a common evolutionary origin
+are called:
+A) Homologous                                                C) Vestigial
+B) Analogous                                                       D) Fossilized
+Q.201 Which one of the following is X-linked trait?
+A) Male pattern baldness                                  C) Haemophilia
+B) Diabetes mellitus                                              D) Erythroblastaosis fietalis
+Q.202 A character determined by three alleles is:
+A) Human skin colour                                          C) Human eye colour
+B) Human blood group                                    D) Human Rh factor
+Q.203 The total number of genes in a population is called:
+A) Gene pool                                               C) Genome
+B) Allele pool                                                    D) Genomic library
+Q.204                                is the branch of Biology used for the identification and interpretation of fossils.
+A) Evolution                                                    C) Zoogeography
+B) Paleontology                                            D) Biodiversity
+Q.205 Out of the given options, choose the one which shows the structures found only in plants
+A) Vacuole, Chloroplast, Ribosomes                     C) Chloroplast, Cell Wall, Vacuole
+B) Chloroplast, Microtubules, Peroxisomes             D) Chloroplast, Cell Wall, Mitochondria
+ CamScanner
+
+===== PAGE 19 [ocr] =====
+Page 19 of 19
+Q.206 Presence of large central vacuole is the characteristic of:
+A) Prokaryotes                                                 C) Fungi
+B) Protists                                                    D) Plants
+Q.207 The basic structure of plasma membrane is provided by:
+A) Proteins                                                     C) Cytoskeleton
+B) Cholesterols                                                 D) Phospholipids
+Q.208 The organelle involved in detoxification of drugs and poisons in the liver cells is:
+A) Smooth Endoplasmic Reticulum                       C) Golgi Apparatus
+B) Rough Endoplasmic Reticulum                         D) Lysosomes
+Q.209 Down's syndrome is characterized by                         at chromosome 21.
+A) Trisomy                                                      C) Palysomy
+B) Monosomy                                                     D) Disomy
+Q.210 Which of the following is an example of autosomal non-disjunction?
+A) Turner's Syndrome                                          C) Metastasis
+B) Jacob's Syndrome                                                D) Down's syndrome
+Q.211 Infertility, short height, webbed neck and low hairline at lack are symptoms of
+syndrome.
+A) Turner's                                                         C) Edward's
+B) Down's                                                   D) Patau’s
+Q.212 The concentration of sodium ions in body fluids is controlled by the hormone:
+A) Renin                                                           C) Angiotensin
+B) Aldosterone                                                     D) CPK
+Q.213 A hormone released from posterior pituitary lobe acts to be actively transport water from filtrate
+is collecting tubules back to kidney is shown as:
+A) Renin                                                           C) Angiotensin
+B) Antidiuretic hormone                                     D) Growth Factor
+Q.214 The removal metabolic waste from the blood is called:
+A) Thermoregulation                                        C) Kidney Failure
+B) Osmoregulation                                              D) Excretion
+Q.215 Highly toxic nitrogenous excretory product is:
+A) CO:                                                             C) Urea
+B) Uric Acid                                                                  D) Ammonia
+Q.216 Humans have homeostatic thermostat present in a specified portion of the brain that is:
+A) Lateral ventricle                                          C) Spinal Cord
+B) Thalamus                                                           D) Hypothalamus
+Q.217 The disease in which death of small number of cells in the basal ganglia leads to inability to
+select and initiate patterns of movement is known as:
+A) Fever                                                       C) Epilepsy
+B) Alzheimer's Disease                                    D) Parkinson's Disease
+Q.218 A neurological disorder characterized by the decline in brain function is              . Its symptoms
+are similar to those diseases that cause dementia.
+A) Parkinson's Disease                                       C) Alzheimer’s Disease
+B) Epilepsy                                                      D) Diabetes
+Q.219 A discharge by brain which causes chaotic activity in motor and sensory areas is:
+A) Meningitis                                               C) Epilepsy
+B) Alzheimer's Disease                                    D) Parkinson's Disease
+Q.220 X2O0OOOOOCOOOOOCOOOOOOOOOOOOOEONOOOOOOOOOOCOOOOOOOOOOOOOOOOOOE XXX XXX
+20000.
+A) X000XX                                                        C) XXXXXX
+B) Y00XXX                                                        D) X00                                        (X)
+(MCAT Preparations 2017 — ARK)
+(Copyright Protected MCAT Preparations 2017 — ARK)
+ CamScanner
+
+===== PAGE 20 [ocr] =====
+ol Er 3
+1)    UNIVERSITY OF HEALTH SCIENCES, LAHORE
+AN. 474               Entrance Test — 2016
+For admission to Medical / Dental Institutions of the Punjab
+ANSWER KEY
+The answer key to the questions of Entrance Test 2016 is being released.
+
+Candidates can calculate their scores with the help of carbon copy of their response forms. Each
+ Complaints/
+queries will be dealt only after the declaration of official result of the Entrance Test by the
+University. No request in this regard will be entertained before that.
+| mo | c | | 4 | A | [92 | c | [138 | A | [184 | C |
+| 2 | a i sz I" ip J | 88 | € | (jase 8 | | ass | 8 |
+| 2 | 8B | | 48 | Dp | [94 [| po | | 140 | D | | 18 | C |
+| 3 1 ¢ || ta | e 1 19 | op | 2st 1 | 287 | B |
+| a | 8B | | so | c | [9 | o | [142 | B | [188 | D |
+8 | ¢c 1 [Ls Le | 1 er | € | [|"assid--m 1] [ase | A |
+6 | o | | s2 | o | |[e8 | BB | | 144 | A | | 290 [ D
+2 1 A |] [ss Il o | (9 | o | [1e | A 1 [292 | 8 |
+| 8 | 8 | |. s4 | c | [100 | A | | 246 | B | | 192 [ C |
+9 J bo 7 [Ess |b] [F100 | G6 | |aex_jome | [288 | C
+10 | x | [5s | bp | [102 | B | | 248 | B | | 194 | D
+C11 [cc | [52 [A |] [ws] x | [3249 8B | |.295 J «SW |
+[12 TT A || [58 [Tc | [xa] 8 | [aso A | [2TH §
+(13 1c 1 [3 | ¢ | [208] Dp | [Cast on | fsa9 [36 ~
+24a | B | [66 | € | [206 |] € | [asag]| an | § aes)" D |
+a8 | A | [61 | € | soz | BD | [| as3aggDN|_"{=198_ [| D |
+16 | © || |. e2 | Db | | 108 | B &| J|-154 WNBJS]" | 200 | A |
+[17 | bo | [ea | € | | 209 [wa sjf|uss BC | [208 | C |
+18 | A | [es | A | | 2m0o%| NGA BS J1As6 | 8 | [L202 | B |
+19 | ¢ | [6s | A | %[.22r L,8AN TT as2 | A | [203 | A |
+[20 | © | [68 | D l~4/™i12 IND | [| 258 | A | | 208 | B |
+(212 | aA | [| e7za | cay Tiass | € | | 2s9 | '® 7] 1208 | © |
+22 | A | #A~esrisDRnst24 | D | [260] D | [206 | D |
+23 | Db | S68 YW WAS] | 128 [| B | [262 | A | [202 | D |
+24 | op | [70 | po | | 216 | pb | [162 | Db | [208 | A |
+(28 JeaAY |S lert | OD | [L122 | B | [263 | D | [209 | A |
+26 8] Aw | 72 | ¢ | [318 | B | | 268 | A | [2100 | D |
+22 Yeoh 8 | 73 | A | [220 | € | | 26 | 8B | | 231 | A |
+“a8 | cc | 7a [ia | [220 o | [ass Auf | 232 | B |
+"29 1B | [#5] _¢ 7     [ 213 | B |
+30 | A | [21 © | |-122 J" o | [168 | 8B :| [214 | D |
+3 | x | [wm | op | [am 1" a | [1 | a | [215 | D |
+32 | oo | [7 | »o | [124°] 0D J [a0 | A | [226 | D |
+33 | ¢ | [mm 1% | [23s | 0) (am | 0 J [C2271 © |
+aac | {E80 papi] emetic) [Tawa Cio] 1218] - CC]
+35 | c | | 8 | c | [122 | 8 | [173 | A | [219 | Cc |
+[ 36 | 8B -] | 8 Ji bp] [Ta28 | A     220° | x |
+
+37 |" cc | [Iss | bp | [120 | B | | 2725 | A |
+38 | c¢ | |_8 | c | [L130 | A | [176 | D |
+3 __ Db 1 [58s Qi-B~—:| [|=a3x |- A | [47m | 1D |
+40 | po | [8 | B | [132 | B |
+[Ca 1 a 1 Dep el jas | [Lae | “RK
+42 | p | [88 | A | [134 | B | [18 [ D |
+a3 | ¢ | es lip | [288 |B" 1] [ama | A |
+Cae |B 1 [Ceased [Camel —B_) [Sas d—oA
+a5 | A | [er | o | [137 | A | [18 [| A |
+ CamScanner
+
+===== PAGE 21 [ocr] =====
+oo
+If you want to
+add in Group for more
+MDCAT stuff whatsapp at
+0314-3200007
+
+===== PAGE 22 [ocr] =====
+<                                            :
+Dr. or Die
+MDCAT Study Buddy 121
+Group - 921 participants
+LC a Q
+Group call     Add      Search
+Add group description
+Created on 12/5/22
+
+===== PAGE 23 [ocr] =====
+¢                                                :
+Dr. or Die
+MDCAT Study Buddy 101
+Group - /34 participants
+
++9        Q
+Add      Search
+
+Add group description
+
+Created on 11/18/22

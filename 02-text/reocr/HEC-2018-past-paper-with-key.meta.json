@@ -1,0 +1,132 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/reocr/HEC-2018-past-paper-with-key.pdf",
+  "base": "HEC-2018-past-paper-with-key",
+  "total_pages": 17,
+  "extracted_pages": 17,
+  "ocr_pages": 17,
+  "total_chars": 13438,
+  "dpi": 600,
+  "split_columns": true,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 738,
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 950,
+      "columns": 1
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 853,
+      "columns": 1
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=35",
+      "chars": 956,
+      "columns": 1
+    },
+    {
+      "page": 5,
+      "method": "ocr-2col",
+      "note": "ocr_conf=80",
+      "chars": 939,
+      "columns": 2
+    },
+    {
+      "page": 6,
+      "method": "ocr-2col",
+      "note": "ocr_conf=77",
+      "chars": 910,
+      "columns": 2
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 434,
+      "columns": 1
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 757,
+      "columns": 1
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 741,
+      "columns": 1
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=42",
+      "chars": 1154,
+      "columns": 1
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 845,
+      "columns": 1
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 772,
+      "columns": 1
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 724,
+      "columns": 1
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 1108,
+      "columns": 1
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 861,
+      "columns": 1
+    },
+    {
+      "page": 16,
+      "method": "ocr-2col",
+      "note": "ocr_conf=71",
+      "chars": 687,
+      "columns": 2
+    },
+    {
+      "page": 17,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 9,
+      "columns": 1
+    }
+  ],
+  "generated_at": "2026-12-05T23:00:33.892Z"
+}

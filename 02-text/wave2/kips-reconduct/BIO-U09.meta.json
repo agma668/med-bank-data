@@ -1,0 +1,36 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-reconduct/BIO-U09.pdf",
+  "base": "BIO-U09",
+  "total_pages": 4,
+  "extracted_pages": 4,
+  "ocr_pages": 4,
+  "total_chars": 13373,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 3709
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 4031
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=90",
+      "chars": 4024
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=71",
+      "chars": 1609
+    }
+  ],
+  "generated_at": "2026-12-05T00:54:45.446Z"
+}

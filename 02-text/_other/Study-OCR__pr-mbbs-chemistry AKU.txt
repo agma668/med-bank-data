@@ -1,0 +1,445 @@
+STUDY MATERIAL — EXTRACTED TEXT
+pr-mbbs-chemistry AKU
+Source: C:/Users/admin/OneDrive/Desktop/EXISTING AKU/AKU Material/pr-mbbs-chemistry AKU.pdf
+PDF pages: 14
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+===== PAGE 1 [ocr:Study-OCR] =====
+
+Aga Khan University
+                                       Resource: Chemistry Practice Questions
+
+                                                    MBBS Programme
+
+Note:
+
+These questions are designed as practice questions to give candidates an opportunity solely to
+familiarize themselves with the type of questions in the actual exam While every reasonable care
+has been taken in preparing these questions in accordance with the generally accepted
+principles, neither AKU, nor any of its trustees, directors, professors, staff, authors, editors,
+publishers or any person working for, under or on behalf of AKU will be held responsible in any
+manner whatsoever for any inaccuracies, errors or omissions and any consequences thereof. All
+statements are believed to be correct but are not to be regarded as statements or representations
+of fact. All information and specifications are current at the time of going to press and are
+subject to such changes as may be required by the developer. Renderings and illustrations are
+artist’s impressions only suggestions and cannot be regarded as representations of fact.
+
+===== PAGE 2 [ocr:Study-OCR] =====
+
+1. When two electrons move in the same orbital, they do not have the same values of
+       four quantum numbers. This is known as
+
+       A. the Aufbau principle
+       B. Pauli’s Exclusion principle
+       C. Hund’s Rule
+       D. the n + l rule
+
+2. On the basis of VSEPR theory, the geometry of NH3 molecule is
+
+       A. trigonal pyramidal.
+       B. trigonal planner.
+       C. square planner.
+       D. tetrahedral.
+
+3. Which of the following pairs of molecules has greater forces of attraction?
+
+      A. HF and CH4
+      B. HCl and CH4
+       C. CHCl3 and H2O
+       D. NH3 and H2O
+
+4. The direction of a chemical reaction can be predicted by means of its Product
+                                                                        Reactant
+
+       ratio. When this ratio is less then Kc, the reaction proceeds to
+
+       A. forward direction.
+       B. backward direction.
+       C. at equilibrium.
+       D. reactants do not exist.
+
+5. Which of the following is a correct representation of Henderson’s equation?
+
+      A. pH = pKa − log salt
+                            acid
+
+      B. pH = pKa + log salt
+                            acid
+
+      C. pH = pKa − log acid
+                            salt 
+
+      D. pH = pKa + log acid
+                             salt 
+
+===== PAGE 3 [ocr:Study-OCR] =====
+
+6. Which of the following is strongest oxy acid of chlorine?
+      A. HClO
+      B. HClO 2
+      C. HClO 3
+      D. HClO 4
+
+7. Which of the following is obtained as a final product when acetylene is added
+       to water in the presence of mercuric sulphate that is dissolved in sulphuric
+       acid at 75 Co?
+
+         A.
+
+         B.
+         C.
+         D.
+8. Which of the following molecules shows higher reactivity, towards nucleophilic
+       addition reactions?
+
+         A.
+
+         B.
+
+         C.
+
+         D.
+
+===== PAGE 4 [ocr:Study-OCR] =====
+
+9. Which of the following properties is responsible for the more acidic behaviour of
+        phenols than of aliphatic alcohols?
+                i. Stability of phenoxide ion
+                ii. Delocalization of  - electrons
+       A. (i) only
+       B. (ii) only
+       C. (i) and (ii) both
+       D. Neither (i) nor (ii).
+
+10. Which of the following carboxylic acids is more soluble in water? (2010,2014)
+       A. CH3 – CH2 – CH2 – COOH
+       B. CH3 – CH2 – CH2 – CH2 – COOH
+       C. CH3 – CH2 – CH2 – CH2 – CH2 – COOH
+       D. CH3 – CH2 – CH2 – CH2 – CH2 – CH2 – COOH
+
+11. Which of the following can produce iodoform?
+       A. Acetaldehyde.
+       B. Formaldehyde.
+       C. Benzaldehyde.
+       D. Methanol
+
+12. The derivative of carboxylic acid with highest reactivity is:
+
+          A.
+
+          B.
+
+          C.
+
+          D.
+
+===== PAGE 5 [ocr:Study-OCR] =====
+
+13. For the reaction N2 + 3H2          2NH3 the value of Kc depends upon
+
+A. pressure
+B. catalyst.
+C. temperature.
+D. initial concentration of reactant.
+
+14. Diamond and graphite are two allotropic forms of carbon, their heat of
+        combustions are − 395.41Kjmol−1 and –393.5 Kj mol−1 respectively. Heat
+
+        change in the conversion of graphite to diamond is
+
+A. –1.9 Kj mol−1
+B. +1.9 Kj mol−1
+C. +788.9 Kj mol−1
+D. –788.9 Kj mol−1
+
+15. In electrochemical series, the electrodes are compared with SHE and they are
+        arranged in decreasing order of their
+
+       A. cell voltage.
+       B. ionization potential.
+       C. reduction potential.
+       D. oxidation potential.
+
+16. Which of the following groups has less dissociation energy and greater reactivity?
+
+                             
+
+       A. C− I
+
+                             
+
+       B. C− Br
+
+                             
+
+       C. C− Cl
+
+                             
+
+       D. C− F
+
+17. Which of the following intermediate states occurs in Williamson ether synthesis of
+        alcohol? (2010,2014)
+
+       A. Alkoxide ion
+       B. Carbocation
+       C. Oxide ion
+       D. Free radical
+
+===== PAGE 6 [ocr:Study-OCR] =====
+
+18. Reduction of aldehyde and ketones always gives
+
+         A. acid chloride
+         B. alcohols
+         C. amide
+         D. lactone
+
+ 19. Which of the following reactions can not occur if α − hydrogen is NOT present in
+         aldehydes and ketones?
+
+         A. Reduction to alcohols
+         B. Birch reduction
+         C. Cope reaction
+         D. Cannizzaro reaction
+
+ 20. The boiling point of dimer of carboxylic acid is relatively higher than its monomer
+         this is because of
+
+         A. hydrogen bonding.
+         B. dipole dipole forces.
+         C. london forces.
+         D. vanderwaal forces.
+
+Question 21-40 refer to the following information:
+
+Benzene, having the molecular formula of C6H6, cannot be oxidized by alkaline KMnO4 solution.
+Rather Benzene gives electrophilic substitution reactions with different electropiles in presence of
+a suitable Lewis acid catalyst. When an electrophilic substitution reaction takes place on a benzene
+ring, only one mono substituted benzene is obtained, showing that all six positions in the ring are
+equivalent. However, the introduction of a second group into the ring may give three isomeric
+disubstituted products; ortho, meta and para.
+
+ 21. Which of the following species is the most active nitrating agent during the
+         nitration of benzene?
+
+         A. NO3
+
+                                 +
+
+         B. NO 2
+
+                                 −
+
+         C. NO 2
+         D. NO2
+
+===== PAGE 7 [ocr:Study-OCR] =====
+
+22. Which of the following indication/statement is assumed, when benzene does not undergo
+        oxidation reaction with alkaline KMnO4 solution?
+
+       A. Presence of unsaturation
+       B. Absence of unsaturation
+       C. Presence of carboxylic group
+       D. Presence of acetyl group
+
+23. Which of the following react with benzene in presence of Lewis acid catalyst to produce
+        acetophenone?
+
+       A. Acetone
+       B. Acetic acid
+       C. Acetyle chloride
+       D. Acetic anhydride
+
+24. You have been given benzene, bromine, nitric acid and sulphuric acid. Select the correct
+        scheme to synthesize m-bromo nitrobenzene?
+
+       A. Mix all except bromine
+       B. Brominate the benzene and then nitrate
+       C. Nitrate the benzene and then brominate
+       D. Mix all except Sulphuric acid
+
+25. Which of the following products are obtained when toluene undergoes nitration
+        reaction?
+
+       A. Meta nitro toluene only
+       B. Ortho nitro toluene only
+       C. Para nitro toluene only
+       D. Mixture of ortho and para-nitro toluenes
+
+26. When 2g of sugar is added to 1000ml of water, the boiling point of solution will be
+
+       A. Increased
+       B. Decreased
+       C. Unaffected
+       D. Doubled
+
+===== PAGE 8 [ocr:Study-OCR] =====
+
+27. Which is the correct percentage of Na in the mole of NaOH? Mol.wt of NaOH (40g)
+
+       A. 40%
+       B. 57.5%
+       C. 59.5%
+       D. 65.5%
+
+28. Which of the following gases has the higher rate of diffusion?
+
+       A. CH4
+       B. NH3
+       C. H2S
+       D. HCN
+
+29. Which of the following molecule has linear shape?
+
+       A. H2S
+       B. H2O
+       C. HCN
+       D. NO3 / NO2
+
+30. Which of the following molecule is expected to show hydrogen bonding?
+
+       A. CH4
+       B. H2S
+       C. CH3OH
+       D. CHCl3
+
+31. When 4g of NaOH is dissolved in one litre of aqueous solution, the concentration of this
+        solution will be
+
+       A. 1M
+       B. 0.5M
+       C. 0.25M
+       D. 0.1M
+
+32. For the reaction H2 + I2 →2HI, the rate = K [H2][I2]. What is the order of this reaction?
+       A. First order
+       B. Second order
+       C. Third order
+       D. Zero order
+
+===== PAGE 9 [ocr:Study-OCR] =====
+
+33.
+
+        The given equation is an example of a/an
+
+       A. Endothermic reaction
+       B. Exothermic reaction
+       C. Addition reaction
+       D. Decomposition reaction
+
+34. How many sigma (𝝈 ) bonds are present in the acetylene molecule shown below?
+                                  H – C ≡ C – H
+
+       A. 1
+       B. 2
+       C. 3
+       D. 5
+
+35. Phenols are more acidic than alcohols because anions of phenols are stabilized by
+
+       A. Inductive effect
+       B. Hyper conjugation
+       C. Resonance effect
+       D. Electromeric effect
+
+36. Which of the following functional groups is incorrectly identified?
+
+===== PAGE 10 [ocr:Study-OCR] =====
+
+37. Which of the following molecules is more reactive for nitration?
+38. Which of the following molecules show high reactivity towards SN2 reaction?
+
+===== PAGE 11 [ocr:Study-OCR] =====
+
+39. The total number of peptide bonds present in the structure shown below is:
+
+       A. 2
+       B. 3
+       C. 4
+       D. 5
+
+40. Polyvinyl chloride (pvc) is an important polymer and extensively used to form plastic
+        things. Its formation takes place by:
+
+       A. Cationic mechanism
+       B. Anionic mechanism
+       C. Radical mechanism
+       D. Reduction mechanism
+
+41. Which of the following statements is CORRECT for the given reaction?
+
+2O3 ⇌ 3O2  kc = 1055 at 25oC
+
+A. Increase in pressure increases the rate of forward reaction.
+B. 𝑂𝑧𝑜𝑛𝑒 𝑓𝑜𝑟𝑚𝑎𝑡𝑖𝑜𝑛 is an exothermic reaction.
+C. Ozone is highly unstable at room temperature.
+D. Increase in concentration of O2 changes the value of Kc.
+
+42. The hybridization of an oxygen atom in water is
+
+       A. sp
+       B. sp2
+       C. sp3
+       D. dsp3
+
+===== PAGE 12 [ocr:Study-OCR] =====
+
+43. Which of the following orbital box diagrams represents represent phosphorus?
+
+44. A cylinder of gas particles is shown below.
+
+        Which of the following causes an increase in the pressure of the gas when the piston
+        is lowered?
+       A. Increase in the volume of the gas
+       B. Decrease in the volume of the gas
+       C. Decrease in the pressure outside the cylinder
+       D. Removal of some gas from the cylinder
+
+===== PAGE 13 [ocr:Study-OCR] =====
+
+45. Which of the following statements is CORRECT for the following reaction at
+        equilibrium?
+
+       A. The value of Kp falls with increasing temperature.
+       B. The value of Kp falls with increasing pressure.
+       C. The value of Kp equals to Kc.
+       D. The addition of catalyst increases the equilibrium yield of SO3.
+
+46. A buffer solution contains equal concentrations of X- and HX. The Kb for X- is
+        10-10. The pH of the buffer is
+       A. 4
+       B. 7
+       C. 10
+       D. 14
+
+47. Which of the following shows the rate expression for the reaction given below?
+
+===== PAGE 14 [ocr:Study-OCR] =====
+
+48. Which of the following substances acts as an oxidizing agent?
+         H2S(g) + Cl2(g) → 2HCl (g) + S(s)
+
+         A. S
+         B. Cl2
+         C. HCl
+         D. H2S
+
+ 49. Which of the following is the end product of an acidic hydrolysis of methyl nitrile?
+
+         A. Acetic acid
+         B. Acetaldehyde
+         C. Formalin
+         D. Vinyl cyanide
+
+50. Manure is used as a fertilizer for crop growth because it richly supplies plants with
+
+         A. Sulphur and Zinc
+         B. Oxygen and magnesium
+         C. Nitrogen and phosphorus
+         D. Carbon and hydrogen

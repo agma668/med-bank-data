@@ -1,0 +1,78 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/psets/Physics-set1-part2.pdf",
+  "base": "Physics-set1-part2",
+  "total_pages": 11,
+  "extracted_pages": 11,
+  "ocr_pages": 0,
+  "total_chars": 8341,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 1191
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 775
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 812
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1077
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 1010
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 544
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 515
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 443
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 454
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 731
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 789
+    }
+  ],
+  "generated_at": "2026-12-04T23:47:25.765Z"
+}

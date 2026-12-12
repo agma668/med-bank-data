@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/biology/B-U05-homeostasis.pdf",
+  "base": "B-U05-homeostasis",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 16612,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=71",
+      "chars": 3237
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 3834
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=66",
+      "chars": 3422
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 3618
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=45",
+      "chars": 1279
+    }
+  ],
+  "generated_at": "2026-12-05T00:02:54.681Z"
+}

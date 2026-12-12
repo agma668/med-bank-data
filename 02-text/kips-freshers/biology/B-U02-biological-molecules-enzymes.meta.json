@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/biology/B-U02-biological-molecules-enzymes.pdf",
+  "base": "B-U02-biological-molecules-enzymes",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 19672,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=71",
+      "chars": 3650
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=60",
+      "chars": 4774
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 3880
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=63",
+      "chars": 4972
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=49",
+      "chars": 1174
+    }
+  ],
+  "generated_at": "2026-12-04T23:17:15.365Z"
+}

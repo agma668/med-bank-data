@@ -1,0 +1,18 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/shortlistings/SL-imp-mdcat.pdf",
+  "base": "SL-imp-mdcat",
+  "total_pages": 1,
+  "extracted_pages": 1,
+  "ocr_pages": 0,
+  "total_chars": 298,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 298
+    }
+  ],
+  "generated_at": "2026-12-05T00:25:49.449Z"
+}

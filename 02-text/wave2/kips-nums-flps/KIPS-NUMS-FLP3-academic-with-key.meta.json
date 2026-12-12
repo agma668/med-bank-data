@@ -1,0 +1,144 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-nums-flps/KIPS-NUMS-FLP3-academic-with-key.pdf",
+  "base": "KIPS-NUMS-FLP3-academic-with-key",
+  "total_pages": 22,
+  "extracted_pages": 22,
+  "ocr_pages": 14,
+  "total_chars": 52825,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 1125
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3246
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 2989
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 3529
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3375
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 3239
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3400
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=60",
+      "chars": 3115
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 2840
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 2475
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 2873
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 2313
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 1986
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=33",
+      "chars": 1639
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1949
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 1978
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 1650
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 1787
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 1982
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 2175
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 2210
+    }
+  ],
+  "generated_at": "2026-12-05T00:47:11.462Z"
+}

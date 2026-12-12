@@ -1,0 +1,18 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/physics/PYQ-circular-motion-KEYS.pdf",
+  "base": "PYQ-circular-motion-KEYS",
+  "total_pages": 1,
+  "extracted_pages": 1,
+  "ocr_pages": 0,
+  "total_chars": 844,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 844
+    }
+  ],
+  "generated_at": "2026-12-04T23:46:00.567Z"
+}

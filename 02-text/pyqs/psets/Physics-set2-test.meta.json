@@ -1,0 +1,174 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/psets/Physics-set2-test.pdf",
+  "base": "Physics-set2-test",
+  "total_pages": 27,
+  "extracted_pages": 27,
+  "ocr_pages": 0,
+  "total_chars": 31057,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 1004
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 1166
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 1470
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1321
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 1027
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 891
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 1401
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 1268
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 1235
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 998
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 1245
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1126
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 1022
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 1145
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 1368
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1311
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 1147
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 1417
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 1088
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 1048
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 1037
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 1144
+    },
+    {
+      "page": 23,
+      "method": "text",
+      "note": "",
+      "chars": 1249
+    },
+    {
+      "page": 24,
+      "method": "text",
+      "note": "",
+      "chars": 1222
+    },
+    {
+      "page": 25,
+      "method": "text",
+      "note": "",
+      "chars": 1154
+    },
+    {
+      "page": 26,
+      "method": "text",
+      "note": "",
+      "chars": 1107
+    },
+    {
+      "page": 27,
+      "method": "text",
+      "note": "",
+      "chars": 446
+    }
+  ],
+  "generated_at": "2026-12-04T23:47:10.996Z"
+}

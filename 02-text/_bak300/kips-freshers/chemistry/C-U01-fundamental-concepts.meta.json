@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/chemistry/C-U01-fundamental-concepts.pdf",
+  "base": "C-U01-fundamental-concepts",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 17735,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=69",
+      "chars": 4429
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=70",
+      "chars": 3384
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=70",
+      "chars": 3689
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 3677
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=47",
+      "chars": 1334
+    }
+  ],
+  "generated_at": "2026-12-04T23:16:02.129Z"
+}

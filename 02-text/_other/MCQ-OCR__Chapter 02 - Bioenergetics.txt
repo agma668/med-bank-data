@@ -1,0 +1,1269 @@
+KIPS BIOLOGY PRACTICE BOOK 2025
+CHAPTER 2 — BIOENERGETICS
+Source PDF pages 40-61
+
+This is an OCR text transcription for personal study. Page markers are kept so you can compare with the book.
+The printed answer-key grid may OCR poorly; use the explanatory notes in this file or the book's key when checking answers.
+
+
+===== PAGE 40 [ocr:MCQ-OCR] =====
+
+~LTorPic YM PRACTICE EXERCISE
+Q.1 "I'he most abundint protein in elomplas is: a ’
+: A. Rubisco BO RUBP
+C. Ribulose bisphosphate DD. Ribulose bisphosphate hydrogenase
+QZ The products of photosynthesis in green plants are: :
+A CalnO + 60, B(CHL0), + 110 +25
+CoC 60, + 1,0 + energy 0. Coly:06 + 602 + 6 H:0
+Q.3 Incorrect statement for photosynthesis is:
+AL occurs during daytime 13. It uses water with CC
+Co It requires chlorophyil D. It uses oxygen : :
+QA Speetrophotometer is used to measure: :
+A. Absorption of CO, B. Absorption of’ (3; .
+B C. Reflection of pigments 1. Absorption of different wavelengths ’
+Q.5 Which shows the effectiveness of wavelengths of light driving photosynthesis?
+A. Absorption spectrum H. Action spectrum '
+C. Broad spectrum 1D. Narrow spectrum ‘
+Q.6 Conversion of light energy into chemical energy is function of:
+A. Mitochondria B. Cytoplasm
+C. Stroma of chloroplast D. Grana
+Q.7 © The source of oxygen released during photosynthesis is: .
+A. Water B. CO; .
+C. Glucose 12. Gxidation of chlorophyll ) ’
+Q.8 Van Neil hypothesis about the production of oxygen during photosynthesis was based on the :
+: study and investigations ou: .
+A. Bacteria B. Algae .
+- C. Protonema D. Cyanobacteria
+(3.9 Wavelength of blue light that is absorbed maximum by pigments:
+A. 670 nm f B. 540 nn y eo .
+k CC 430 0m D. 750 nm
+Q.10 Which of the following groups does not use water as proton donor? i
+A. Cyanobacteria B. Purple sulphur bacteria cl
+C. Plants “D. Algae J
+Q.11 Air contains percentage of carbon dioxide. . :
+CAL0.04-0.05 B.0.01-0.02 ~ bi 0 i
+C. 0.06-0.08 - D.0.03-0.04 | gr
+: d 12 Carotenoids absorb strongly: : BER fo
+: Q. A. Red to orange . B. Yellow green Ee : £ ; in
+; : C. Yellow red . 3 D. Blue violet on EAT El
+: Ray ium is central part of: iy, . PR ae A
+ire © ¢. Pyrrole ring i D. Hydrophobic parte. pe SA i fre
+oo. TOPIC2 g : er a A
+Tage : SRR Ce Se ae
+
+===== PAGE 41 [ocr:MCQ-OCR] =====
+
+KDP/|pra
+KDPIpRacice BOOK eel
+Q.14 Chlorophyll consists oft
+A. A head of phytol and tail of four pyrrole rings
+5. A head of linked carbons and tail of four pyrrole rings
+C. A head of four pyrrole rings and tail of linked trogen
+D. A head of four pyrrole rings and a phytol tail oo
+Q.15 Following is correct sequence of energy transfer between photosynthetic pigments:
+A.Chla - Chkb Carotenoids B. Carotenoids => Chl.b =» Chl.a
+C. Chlb -» Carotenoids => Chla D. In any direction
+Q.16 Altof the followings are differences petween Chl. tq” and ‘b’ except:
+i A. Chla has different types while Chl.b has single type Co
+B. Chl.a have functional group .C11y but ChL.b has-CHO
+¢. Chla is necessary pigment but Chl.b is accessory pigments :
+. 1. Chl.a is present in antenna complex while Chlb is in reaction center
+(0.17 Location of phytol tail of chlorophyll b is: -
+A. Stroma B. Thylakoid membrane
+C. Thy lakoid surface D. Thylakoid lumen
+Q.1§ Which one of the following is not function of carotenoids?
+A. Convert light energy into chemical energy B. Protect Chlorophyll
+C. Transfer energy D. Protect human cye
+0.19 Location of photosynthetic pigments in purple sulphur bacteria:
+A. Thylakoids B. Grana
+© C. Stroma D. Cytoplasm
+Q.20 PS is named as it:
+A. Absorbs wavelength of 680 nm B. Discovered earlier than PS-I1
+C. Absorbs wavelength of 700 nm D. Slightly located upward than PS-I
+().21 Photosystem II has reaction center of:
+A. Pose ) B. Proo i
+C. Pao D. Pawo
+Q.22 During cyclic photophosphorylation, electrons pass from all except:
+A. Photosystem 1 B. Ferredoxin
+C. Photosystem 11 ’ D. Cytochrome complex
+Q.23 Some photosynthetic organisms contain chloroplasts that lack photosystem II, yet are able to
+survive. The best way to detect the “lack of photosystem II” in these organisms would be:
+A. To determine if they have thylakoids in the chloroplasts
+B. To test for liberation of Oz in the light
+C. To test for CO; fixation in thie dark
+_ D. To do experiments to generate an action spectrum :
+Q.24 Where do the light reactions take place?
+» at ) iS Thylakoid membrane
+- . Leucoplas :
+QS ord of electrons during the noncyclic electron pathway is:
+© ATP iy Plotosysten u
+Q.26 a photon of light excites how many electrons?
+C.2 . iS ‘ -
+Q.17 Sater splits during photosynthesis in/on:
+C nto the pase of thylakald B. Outside the thylakoid membrane
+Sele i © 20
+1
+
+===== PAGE 42 [ocr:MCQ-OCR] =====
+
+Eo KDPIPRACTICE BOOK Bioenergetics i
+Cas NADP” reductase transfers electron from: | : TT ——" {5h a
+TA NADP! to ferredoxin B. Ferredoxin to NADP HI Ed fa el SR
+: Re ADP 10 ATP DD. Cytochrome complexto NADP: 750 2 Eh ; EL
+29 ‘Which of the following is correct sequence for the movement of electrons during non-cyeling “ wi
+photophospherylation? i ER Lm Rh
+
+) A. P680 — P700 — water — NADP! .B. Water — P700 — PGBO — NADP* FATE - Si i
+
+C. Water — P680 — P700 — NADP D. P6830 — P700 — NADP" — water =
+
+: 0.30 Which statement is not true about the noncyclic electron pathway? Loy wi Ea fs wl oh
+Alt absorbs photons into PS-1 B. Its a long pathway Cae EEE
+
+. "© C. Itproduces ATP D. Carbon dioxide fixation EA
+Q.31 NADPH; is produced in photosynthesis during: : . sal fh
+
+~ A. Dark reaction *'B. Pseudo cyclic photophosphorylation + + © Le ee
+
+C. Non-cytlic photophosphorylation D. Cyelic photophosphorylation ER na
+
+0.32 Z-scheme is another name used for: FEE RARE dy
+
+A. Cyclic photophosphorylation B. Calvincycle ~~ cE TL a
+
+C. Non-cyclic photophosphorylation D. Oxidative phosphorylation SIE 7 fa
+
+(0.33 Which is not true for dark reaction? ey
+
+A. Docs not require light directly . B. It uses ATP or STE
+
+C. Also called Z-scheme D, GsP is produced EE i
+
+Q.34 The process in which carbon from CO; is incorporated into organic molecules [CH A aint
+
+A. Glycolysis . B. Calvin cycle . co EE
+
+C. Krebs cycle * D. Light dependent reactions. ~~. © NE
+
+Q.35 Which is associated with the Calvin cycle? . oR RT fi
+
+A. ATP production i B. Oxygen production a Sr
+
+C. Carbon dioxide fixation D. Carbon dioxide production gg) EE
+
+Q.36 The product of the dark reaction is: ' SL Se i 7 hs i
+
+A. ATP B. NADPH 5 CL Fy EAE iy
+
+C.G:P D. PEP Lon alate te ant Xt
+
+(0.37 If12 NADPH are used in Calvin eycle, then how many glucose molecules will be formed: © oC on i
+
+A. One © B.Six a CITE
+
+C. Two D. Twelve re en
+
+(0.38 Calvin cycle is also known as C; pathway due to: “ : CURL EAs i
+
+A. Initial incorporation of 3 CO; molecules B. Production of 3 carbon G3P en ER
+
+) C. Production of 3 carbon 3PGA " D. Cycle has 3 steps ER A A or EL
+
+(.3% For fixing 3 molecules of CO; in Calvin cycle, what is needed? JE Sar Sa E
+
+A. 9ATP + 6NADPH; B. IBATP + I2NADPH, "0 0 ed
+
+C. 6ATP + INADPH: D-3ATP#3NADRHy «+0 nl ie a el
+
+Q.40 NADH is oxidized during: po oN TNE na SEs
+A. Glycolysis B. Krebseycle HE ha ET
+
+' C. Lactic acid fermentation . D. Dark reactions: ©. GC SC a
+Q.41 * Which of the following can perform anaerobic respiration? CE ERR RE
+
+A. Bacteria oo B.Yeast Gs
+
+: C. Skeletal muscles , + DAIABC Ee
+"© Q42 Amount of energy extracted from glucose molecule during respiration without oxygen is: es
+
+i A. 4% Br2% Ene nn degen TERR
+C.6% D.8% :0 Een ARR Ee
+
+- Q43" In cellular respiration, product formed as a result of release of energy: +" ay Hah eee
+
+: AATP : LC BrOxygen.' dr Ee
+RE: C. NADH Ce DGlueose fo Es Tis See a
+Tories oa
+
+===== PAGE 43 [ocr:MCQ-OCR] =====
+
+A oo oe BE]
+KDPirractice Book Bioenerge,
+O44 Numbior of ATE molecules ured during preparatory phase of glycolysis
+
+hod ] Ia
+Co | [3 4
+OAS In plants, energy is released during the process of:
+A. Photenynthents H Ps HpifaleR -
+Co hanspiation By water propio
+0,46 Water Is relensed during conversion ol:
+A Dephwphoplyeerate os PEP
+18 3 phesphoplyeerate phosphoglycerate
+COU nplionphoplycerate 3 Jophosplisplsccraty
+Ihe, 8 » 1.3 biaphosphegic cenne
+0.47 Which ane of the following represents de-phesphorslation?
+A bret bophosphate «Dra tee Dhbphepdinte
+Vo burn oi braphospliopts cette - bps pigs Lerate
+Co fructere Dphosphate << Froctose eploaphate
+. 1 Glucose 6 phosphate oe Fructose Lphesphate
+O48 Grow production of ATP molecules during ghcolvsis is
+AD 1d
+Ch IRI
+Q.A4Y The net gain of energy from one molecule of glucose during acrobic respiration in
+prokaryvoles is;
+AZALD [AR ATE
+CATE Doan ALR
+Q.50 The oxidation of succinate produces
+A NADH BEAD
+0 Malate : ATP
+0.51 Both NADU and FADH; are formed during:
+A Glhveolvan oI The ee a tem
+[SN ETS CTR | TF Sore en gen i
+52 When products of glycols sis pass through Krebs cxcle, ib will produce:
+AINADIL 2 VAD 2 ALE BoNADH FAD. ATP
+CUNAIIL SEAL CZ AYP DONALD 2 FAD 2 ALP
+Q.53 The precursor of fumarate during Krebs cycle requires for fumarate synthesis.
+A Succmnate B. Fumarate dehydrogenase
+C Sucomate deliv drogenase [FAL Oxidase
+0.54 Before pyruvate enters the citric acid cycle, it is decarboxylated, oxidized and combined
+with cornzyme A, forming acetyl CoA, carbon dioxide and one molecule of:
+ACNADN B. FAD:
+CATE L. ADP
+Q.55 Starting from end products of glycolysis, how many molecules of CO; are produced up to the
+formation of succinate in a single Krehs cycle? ] :
+AD B.12 =
+Ch n.3
+O.56 Which of the following process is used in the conversion of pyruvate to acetyl CoA?
+A. Decarboxylation B. Debydration co
+C Dehydrogenation . 1). Both A and C Ji
+Q.57 Biological axidation involves removal of hydrogen, linked with specific coenzymes and i
+catalyzed by: CRETE
+AL Carboxylase 83. Hydrogenase ESE
+€. Dehydrogenase [. Catalase Fm B
+TOPIC-2 PETE 5
+: ’ Le FE
+
+===== PAGE 44 [ocr:MCQ-OCR] =====
+
+a
+().58 Phosphorylation of ADP during glycolysis occurs via:
+- A. Photophusphory fanon 3. Oxidative phosphors Jation
+©, Clietiiosmosis 0. Substrate fevel phosphon lation
+().59 Before entering, Krebs evele, the pyruvate decarboxylated into:
+A. u-ketoglutiric acid B. Gly ceric seid
+(. Ciric acid 0. Acetaldehyde |
+().60 During respiratory chain of cellular respiration, cytochrome ‘¢’ oxidizes: |
+A Cytochrome uw 3 Cytochrome “bh |
+¢ Cyochrome “a DD. Coenaame ) ’
+0.0! Which of the following is the fina acceptor of electron in respiratory chain? ;
+A. Cytochrome a BB. Cytochrome a
+Lo Onypen iy hvdiogen
+().62 Flectron transport chain in mitochondria is used to:
+A. Synthesize NADY tioaonthesize ADP
+CC. Create election eradient Dy Create proton gradient ;
+0.63 Which of the following fips of nmmmatan vel does not carry out oxidative
+phosphorylation?
+A. Bnvthrocs ios 3 Nuon
+C_Oxyntic cell 1) Codie muscie cell
+0.64 The stage of cellular respiration producing wmavimum ATP: : i
+AL Glveolvsis 15. Oxidation of pyrinate
+Krebs oaele [3 Chemiosmosts .
+().65 ATP formation thromgh yaidanye phosphorylation involves:
+A. Light reactions B. Dark reacnions . .
+C Chemiosimosis 2. Fermentation
+Q.66 Phosphofructokinase is inhibited by: ) a
+A. High concentration of NADH BB. Low concentration of citrate . K
+© Co Migh concentration of ATT D. Pyruvate decarboxylase Co
+0.67 High concentration of NADH inhibits: ) :
+A Pyruvate decarboxy fase B. Phosphofructokinase No
+. Glucokinase D. Pyruvate kinase : i Coa .
+(0.68 A aldo sugar that is intermediate between respiration and photosynthesis: y 3 RC
+A. Glucose B. Dihvdroxyacetone 7 Costa
+C, Glyceraldehyde 3-phosphare D. Fructose CT ame
+0.69 GP is converted into glucose phosphate in: . Ts as EE fl
+A. Mitochondria B. Chloroplast Em eh 5 Hil
+C. Golgi apparatus D. Endoplasmic reticulum: oT Fa i
+Q.70 An 18 carbon fatty acid is converted into how many acetyl-CoA molecules? ©, © © Chey
+A LNG Sheri Cf
+TOPIC 2 EERSTE
+DE
+
+===== PAGE 45 [ocr:MCQ-OCR] =====
+
+KDP| PRACTICE BOOK Bing,
+ero ypePE re aE pe ————————————— —— ee :
+Q.71 Deamination of amino acid takes place in: %
+A Liver 13. Kidney
+C. Pancreas 0. Gall bladder
+(0.72 ATP molecule is used in all of the following except: ”
+A. Assimilation B. Muscular contraction
+C. Osmosis 0. Nerve conduction
+Q.73 Which of the following is not a type of phosphorylation in hiological systems?
+A. Subarate level phosphorylation B. Reductive phosphar lation
+. Oxidative phosphorylation D. Photophosphery lation
+(0.74 In ATP, high energy bond is the one which links: Co
+A. Adenine with phosphate B. Adenine with ribose
+C. Ribose with phosphate D. Phasphate with phosphate
+Q.75 A molecule of chlorophyll a has ____ pyrrole ring which forms __ porphyrin ring.
+A LA B. 4.1
+Con D. 16.4
+0.76 Photosystem I has chlorophyll ‘a’ molecules which absorb maximum light of:
+A. 680 nm B. 700 nm
+C. 780 nm D. 580 nm
+().77 Which of the following is used in baking?
+A. Acrobic respiration B. Anacrobic respiration
+C. External respiration 0. Internal respiration
+.78 Its tee about preparatory phase of glycolysis:
+A. ATP are consumed 3. NADH we consumed
+C. ATP are produced D. NAD are produced
+Q.79 Glycolytic pathway involves 10 reactions. Each individual reaction needs:
+A. One molecule of ATP 13. One molecule of ADP
+C. One molecule of NADH 0D. One molecule of specibic cnsvine
+().80 Succinic dehydrogenase reduces:
+A. NADY B. NADPH
+C. FAD D. NADP”
+().81 During oxidative phosphorylation, pumping of protons is across:
+A. Thylakoid membrane B. Inner membrane of chloroplisst
+C. inner membrane of mitochondria D. Outer membrane of mitochondri
+
+===== PAGE 46 [ocr:MCQ-OCR] =====
+
+EE . a oii TEE HA og
+2 BIOENERGETICS |
+. [0] a ——
+| Toric JM PAST PAPERS MCQ’S
+Q.42 During photosynthesis, COy works as: (NUMS-2022)
+: A. Proton donor - B. Electron donor .
+C Proton accepter ‘ D. Source of (J,
+(0.83 In the process of photosynthesis, water acts as: © (NUMS-2022)
+A. Proton acceptor ) B. Electron donor
+C. CO: reducer D. CO; accepter
+Q.84 The range of visible light is from: ' (ETEA-2022)
+A. 300-650 nm Ce B. 350-700 nm
+C_ 380-750 nm D. 430-790 nm
+(Q.85 Which scientist among the following hypothesized that plant splits water to release
+"oxygen as by-product? : (ETEA-2022)
+A. Van Neil B. Lysenko :
+C. Calvin © D.Krebs
+Q.86 Maximum photosynthesis occurs when: (BUMIHS-2022)
+A. Blue light is given to the plant © B. Red light is given to the plant
+C. Green light is given to the plant 1. Yellow light is given wo the plant
+(0.87 What is the colour of chlorephyll ‘b’ molecule? (UIIS-2022)
+A. Bluish green : B. Yellowish green
+C. Dark green i D. Reddish green
+(.48 Magnesium is an important nutrient in plant for the formation of: (NUMS-2022)
+A. Proteins . B. Lipids - '
+C. Chlorophyll D. Enzymes
+(0.89 If oxygen is available, complete breakdown of glucose produces ATP molecules
+in prokaryotes. . (NUMS-2022)
+A. 20 3.36
+C.38 i 1. 40
+(0.90 What is the number of hydrogen atoms in the molecular formula of chlorophyll *a’?
+AS : . I (BUMHS-2022)
+. Six . . Fifty five :
+C. Seventy D. Seventy two
+0.91 Each carrier in electron transport chainisfivst ~~ and then __ (UHS-2022)
+A. Broken-down, regenerate ; B. Generated, broken down
+C. Oxidized, reduced D. Reduced, oxidized :
+Q.92 Electron transport chain explains: . (UI1S-2022)
+A. Photophosphorylation B. Z-scheme
+C. Photolysis D. Mechanism of ATP synthesis
+Q.93 What are the products of light dependent reactions of photosynthesis? (NUMS-2022)
+A. ATP, RuBP and réduced NAD ) B. ATP, oxygen and reduced NADP
+: C. GP. oxygen and reduced NAD D. GP, reduced NADP and RuBP
+Q.94 Each granum consists of thylakoids. ‘ (SZABMU-2022)
+A. 40-60 : B. 25-50
+C. 50-70 ’ D. 100-200
+Q95 The element whose electrons are excited during light reactions of photosynthesis is: 5
+: (SZABMU-2022)
+A. Carbon : B. Hydrogen :
+0.96 C. Magnesium D. Nitrogen - : i a
+7b Light reaction of photosynthesis takes place in: (DUHS-2022) py
+A. Cristae i B. Stroma So
+C. Cisternae D. Thylakoid MER ht
+eee eee eee eee etre ee ER 5 : he]
+TOPIC-2 25 0
+
+===== PAGE 47 [ocr:MCQ-OCR] =====
+
+KDP|pracTicCEBOOK Bioenergg,
+Nergey,
+: t
+Q.97 Lind product of Calvin cycle is: (NUMy
+. A. 3-phosphoglycerate B.1-3 hisphosphoglycerate 0)
++ C. Glyceraldehyde 3-phosphate D. Glucose
+(0.98 Light independent phase of photosynthesis involves: — (SZABMU.y,
+A. Formation of energy rich carbohydrates B. Hydrolysis pri ecu )
+C. ATP generation D. Production @ reducing molecules
+Q.9Y In which part of chioroplast the fixation of carbon dioxide results in the formation
+surars”? (ETEA.
+" rama B. Stroma : ny
+C. Intergranum 1. Outer membrane ol chloroplast nN
+Q.100 The Calvin cyele is completed in _____—— sLges. (11 EA-21,
+A. Two 13. Three
+C. Four D. Five
+. Q.101 The enzyme which is used in Calvin cycle is: (DUBS,
+A. Oxidase B3. Reductase
+C Isomerase 0. Rubisco oo
+Q.102 Whats the end product of glucose by yeast in anaerobic respiration? (UHS-20,
+A. Ethanol and oxygen 3. Ethanol and oe
+¢ Ethanol and CO: 1. Lactic acid an )
+©Q.103 Which of the following is nota consequence of anaerobic respiration mn human muscles cell
+(LHS-200
+. . ~e)
+A. Cramps 13. High consumption of energy
+C. Pain 12. Tiredness
+Q.14 Which of the following is used in baking? (BUNMIIS-202)
+A. Aerobic respiration B. External respiration
+C Internal respiration 1. Anaerobic respiration ’
+Q.105 Net ATP produced at the end of glycolysis: (DUTES-2022)
+ALZALP B.AATP
+COAT D.3ATP
+Q.106 Pyruvic acid is acid of: (DUHS-2022)
+A. 4 carbon compound B. 5 carbon compound
+(. 6 carbon compound D. 3 carbon compound
+Q.107 In aerobic respiration, glucose molecule is completely broken down into CO 11:0
+and . (FTEA-2022)
+A. ZATP B.4 ATP
+: C34 ATP D.36 ATP
+Q.108 Which is the main event in electron transport chain? (UTIS-202
+A. ATP synthesis B. Decarboxylation
+: C. Substitution D. Isomerisation
+Q.1y Out of 36 ATPs, how many are produced in electron transport chain? (LHIS-2023)
+a 28 B. 30
+32 : D.34
+Q.110 The major enzymes involved in transfer of phosphate group from ATP to Glucose ist
+A. Tsomers ) (UNIS-2023)
+c merase B. Dehydrogenase
+: D. Decarboxylase
+: Q.111 The end product of glycolysis in anacrobic res iration is: ’ Si 23)
+A Ethanol and Carbon dioxide B Lactat . (szABMU-2
+) *. Pyruvate - - Lactate ’
+Q.112 The ATP D. Acetyl CoA
+formed i ar A s »
+Al ed in the preparatory phase of glycolysis is (are): (ETEA-202)
+C.4 . B.2
+TOPIC-2 D.C :
+| 2
+
+===== PAGE 48 [ocr:MCQ-OCR] =====
+
+Be inl eb peapamapsomiimer ee eee mere et eee eee,
+a1 13 Which of the following bs used in haking? ) oo (UH5-2023)
+A. fetobi respiration 15. Anaerobic respiration
+{ Esternsd respiration 1. drternal respiration
+RILRL alcoholic fecmendation ATE molecules are produced from 1 glucose molecule,
+(ETEA-2023)
+nd B18 )
+[A IX [2.36
+(115 What i= the mnber of csrbion stems in pyruvic acid? (ETEA-2023 Retake)
+Ad ) ' B.3
+«4 5
+0.116 The final acceptor of both electrons and protons during light reactions of photosynthesis is:
+{(SLABMU-2023)
+AI) B. PC
+1 DD. NADP
+0.117 When light falls on Pa, which event is likely to occur? (NUMS-2023)
+A. induces photolysis, BB. Gains hydrogen
+O° Accept elections : DD Iti oxidized
+(118 The only copper containing protein involved during light reactions of photosynthesis is:
+(SZABMU-2023)
+AL Plastoguinone B. Cytochrome
+CL Ferredonm ND. Plastocyanin
+OF End product of Calvin cyele is: (SZABMU-2023)
+A 3 phosphoplycerate B. 1-7 bisphosphoglycerate
+€. Glveeraldehyde 3 phosphate D2. Glucose
+Q.120 Which are the end products of light reactions of photosynthesis? (NUMS-2023)
+AATP and NADPH B. ATP and glucose . -
+C Glucose and NADP DATE and water
+0.21 Synthesis of ATE during photosyuthesds takes place at the region: (NUMS-2023)
+AL Sirona B. Thylakoid
+CC Matrix D. Cisternae
+0.122 Which of the following molecules are released after completion of light reaction and the ) .
+ufilized in the dark reaction of photosynthesis? (NUMS-2023) i
+AAT and NADP 3. ADP and NADP” )
+CADP and NADPM ; D. ATP and NADPH BE
+0.123 Light reaction accurs in the of chloroplast: : (ETEA-2023) :
+A Outer membrane B. Inner membrane i L
+Gran D. Stroma : : : .
+Q124 "Ihe carotenoids absorb light in the visible spectrum between and wavelengths, EE
+' (ETEA-2023 Retake) REE
+AAG B. 630-700nm SS WE nv a
+C360-600nm D. 500-600nm ; LTE
+0125 1 ghee aon-eyelic electron transport of light reaction, the deficitol.____.___electronsacenr. TERRE
+in the chlorophyll, as it absorbs energy. (ETEA-2023 Retake): LE PE
+All B.2 : PRES Aes re Leh
+3 D. 4 a a Teh ET
+
+===== PAGE 49 [ocr:MCQ-OCR] =====
+
+K:DP|prA |
+DP | PRACTICE BOOK Bioenerggy,
+Q.126 T 2s
+120 | he process of ATP synthesis through a combination of electrocheniical and usmngj;
+is known us: ¢ tye
+- i , (KML,
+A. Fermentation i. Glyeolyss hy
+C. Oaidative phosphorylation p. Oxidation of pyruvate to acetyl Cop
+().127 Which of the following receives electrons from FADH:z during oxidative phosphoryl, .
+cristae of mitochondria? } - (SZAMm py
+A. Cytochrome a 3. Coenzyme Q Y
+C. Cytochrome ¢ D. Cytochrome b
+0.128 What is the product formed at the end of the respiratory chain in inner membran
+mitochondria? i i (SZAMBU-20y,
+A. NADH . Bowen
+C. Water Dp. Carbon dioxide
+0.129 The type of phosphorylation which involves the transfer of clectrons from NADI
+Coenzyme Q in the inner mitochondrial membrane i$ called : ) (SZAMBLU-202,
+A. Cyclic phosphorylation B. Non-cyelic phosphorylation
+. ph Oridative Phosphorylation D. Substrate Jevel Phosphorylation
+Q.130 Which mechanism would be compromised in the absenct of cytochrome complex during ligy,
+reactions of photosynthesis” ’ : (NUMS-20)y,
+A. Reduction of reaction center chiorophyll
+‘ B. Photolysis of water
+C. Oxidation of primary electron receptor ]
+D. Establishment of proton gradient across thylakoid membranc
+0.131 Which of the following steps of glycolysis does not involve ATP directly? (SZAMBU-2024)
+A. Conversion of Glucose to Glueose 6-phosphate :
+B. Conversion of Fructose 6-phosphate 1© Fructose | 6-bisphosphate
+. Conversion of Glyceraldehyde 3-phosphate to 1.3 bisphosphoglycerate
+1). Comversion of 1,3 bisphosphoglycerate to 3- phosphoglycerate
+0.132 During glycolysis, isomerization takes place in the form of: (NUMS-2024) |
+A. Dilvdroxyacetone phosphate and 2-phosphogleerait ’
+{3 GI? and fructose 6-phaesphales !
+C. PEP and pyruvate
+D. Fructose 6-phosphate and 3-phosphoglycerate
+. Q.133 The production of energy is ; (KMU-2024)
+A. Faster In anaerobic respiration B. Faster in aerobic respiration
+C. Same in both types of respiration D. Not associated with respiration |
+Q.134 The pathway to the breakdown of glucose, carried out by micro-organisms, is called: |
+a . - (KMU-2014)
+A. Lactic acid fermentation B. Alcoholic fermentation
+Co C. Cellular respiration D. None of the above
+Q.135 The amount of encrgy present in bonds of glucose which is converted into ATP during
+anacrobic respiration is: 1BU-2
+A. 2% B. 4% (SZAMBU 2024)
+0.136 Which D. 36%
+. Which option is correct about a chlorophyll molecule? : (UHS-204)
+A Chemical formula C55H7006N4M in with ni >
+. 2 B. Porphyrin ring with nitroge
+. C. Methyl group of seco d . g rogen in centre
+Q.137 In the journey of electron as hots D. Aldehyde group on second pyrrole ring
+s from photosystem I1 to photosystem 1 plastocyanin is reduced by:
+CL A. Plastoquinone . (UHS-2044)
+C. P700 B. Cytochrome complex k
+JEL eed |
+TOPIC-2 _ : HE
+EE 28
+
+===== PAGE 50 [ocr:MCQ-OCR] =====
+
+1 .
+: Q "138 Enzyme NADP reductase is responsible for: (UHS-2024)
+A. Reducing NADP+ B. Oxidizing NADP
+C. Reducing Ferredoxin D. Reducing P700
+Q.139 The P'S 11 during light reactions receives electrons from splitting: (UHS-2024)
+_ A Water : B. Plastoquinone
+C. Plastocyvanin D. Ferredoxin
+Q.140 In Calvin cycle CO; reacts with RuBP to produce . (UIIS-2024)
+A. 3-PGA B. G3P
+C. 6-Carbon unstable intermediate D. 1,3 bisphosphoglycerate
+Q.141 The step of Calvin Cycle during which five molecules of Glyceraldehyde 3-phosphate (G31)
+are converted in Ribulose 1,5-Phosphate by utilizing 3 molecules of ATP is:
+: (SZAMBU-2024)
+A. Fixation B. Reduction
+C. Regeneration D. Phosphorylation :
+(2.142 Which of the following does net take place during cyclic phosphorylation of the light
+dependent reaction of photosynthesis? (SZAMBU-2024)
+: A. ATP synthesis -B. Light Absorption
+C. Photoexcitation of electrons ’ D. Phatolysis of water
+Q.143 Ubiquinone contains: (SZAMBU-2024-Reconduct)
+A. Iron chloride B. Iron sulphate .
+C. Iron D. Iron Phosphate
+(0.144 Chlorophyll and accessory pigments absorb light and transfer the energy, that initiates the :
+light reactions. What is the order of energy transfer? . (SZAMBU-2024-Reconduct)
+A. Chlorophyll b — Carotenoids — Chlorophyll a )
+BB. Chlorophyll b — Carotenoids — Chlorophyll b
+’ C. Chloraphyll a — Chlorophyll b — Carotenoids .
+D. Carotenoid — Chlarephyll b — Chlorophyll a
+(1.145 What is the concentration of COy in air? . (SZAMBU-2024)
+A. 0.003-0.004% B. 0.03-0.04%
+C. 0.0003-0.0004% D. 3-4%
+Q.146 What is the efficiency of CO: fixation in plants with photercspiration? (SZAMBU-2024)
+A. 20% - B.25% i
+C. 45% J D. 75%
+Q.147 Presence of PEP carboxylase in Cy plants enable them to avoid photorespiration due to:
+: : (NUMS-2024)
+A. Presence of enzyme in high concentration B. Absence of RuBisCO
+C. PEP carboxylase being strictly carboxylase D. High yield of enzyme
+Q.148 Fats and proteins can be used as respiratory fuel. Which of the following SErVes as common
+molecule produced through their catabolism? (NUMS-2024) :
+| A. Acetyl CoA : B. Pyruvate B
+C.G;P . D. Lactate :
+————————
+- TOPIC-2 29
+[rr—— : . ' ' ’ tou . VE
+
+===== PAGE 51 [ocr:MCQ-OCR] =====
+
+KDP|rrac g Cn |
+| KDP [pracrice BOOK : mn
+
+ay ” ee i Bonu,
+
+pm TE ee MY
+
+TR 737 =o Ep) pup Ep hd
+
+ANSWER KEY)
+
+oe RRC TICK EXERCISE Ra
+
+EEE EN JE go A EI of
+
+mel o E78 0 RGl Ua i
+
+spe SEY 10258 ot : | |
+
+ny + 12 El [IE A hE 01 Bed ET
+
+spss E fg La LF 65 Be ey | |
+
+oe BY EY Bel +40 J vd fe |
+
+SEER ov ENT 07 Bll ‘|
+
+eB EE ¢ Biv El £05 TH
+
+, xa 1 i 2 1 EY CBT 0 Ed oo ET ol |
+
+SB yo RC ED EE FR
+
+: oT PAIERM CON |
+
+el RE 6 BE is 12° 133 [LR 143
+
+oo Kd 9+ A 10 ED ON Be 134. J 1H
+
++ EE © BL BY 115 125 BY 135 145 IE
+
+BN oc EY oc IN 100 Re 16 R120 ES 130 ROS (146 WI
+
+vw ior EB nil 17 E147 |
+
+| bi Be TE QU LR © L135 BW
+
+oR oo Koo EY EI EDN | |
+
+90 [BY 100 Ril 110. [K&F 120 BAS 130 Jo f40? « i
+
+; 91 Ji 101 IBN 111 © al BEE CC 141 [A — {
+
+1
+
+co
+
+TOPIC-2
+
+(2 camscanmer
+
+===== PAGE 52 [ocr:MCQ-OCR] =====
+
+: KDR RA eee v |
+= EXPLANATORY NOTES)
+: : co REE wa) NEA Ux LA 1 E S) ay "EE
+I Carbon Jioxide fixation in dark reaction is carried oat by the enzyme Ribnlose biapliseghiate : i
+carboxylase, also known as Rubisco. It is the most abundant protein in chloroplasts, and probly so TE
+“the most abundant protein on arth. : :
+: : Sun's energy i
+. ) . yo 3 IY .
+6Cco, + 12HO0 — CH,.0, + BHO + 60.1 in
+Carbon Waler 5 &w Sugars Water Oxygen
+. diode J C5 . ik
+“2 Chlorophyll } :
+3 Photosynthesis is the biochemical process tha accurs during day time and requires chlorophyll fur :
+sugar synthesis and uses COy as reactant, Os. however, is produced as by-product during light» 4
+) dependent phase of photosynthesis and consumed during cellular respiration. He
+4. Spectrophotameter is an electrical strement, which is used to measure the relative abilities of 0
+different pigments to absorb different wavelengths of light.
+5. The wraph showing relative effectiveness of different wavelengths of light in driving photosynthesis 5
+is called action spectrum. It was reported by T.W Engelmann. - . id
+6. Light dependent phase of photosynthesis takes place in grana of chloroplast in which light energy
+is converted into chemical energy. ‘ wi
+7. The source of oxygen released during photosynthesis is water. This was confirmed by scientists ; EN
+Van Niel during 1930s when {inst use of an isotopic tracer (OF) in biological research was made. 0 :
+8. Using evidence from Bacteria that utilize hydrogen sulfide (HS) for photosynthesis, vah Niel ge
+hypothesized that all. photosynthetic organisms need a hydrogen source and that plants split water pea ;
+as their hydrogen source, releasing oxygen. Scientists confirmed this hypothesis by using a heavy, ph :
+isotope of oxygen (0). . rman
+9. Wavelength of visible light varies from 380 nm to 750 nin. This spectrum contains seven dilferent = aa
+colors. Out of them blue and red wavelengths are absorbed maximally. 430 nm and 670 nm: are ul -
+most effective and they represent blue and'red color respectively. { : eid Sy
+10. Photosynthetic bacteria use hydrogen sulphide as proton donor. Rest of organisms use water ds. © ia
+proton donor for photosynthesis. While other groups use walter as proton donor, - Sa Pein £ .
+CLL Air contains very less amount of carbon dioxide around 0.03-0.04%. Water conlains more Carb EA
+. dioxide than air. . .- : iE 5 i! fs nd hn fy
+12. Carotenoids are yellow and red to orange pigments that absorb strongly the ‘bluesviolet ite AE
+different wavelengths than the chlorophyll absorbs, so they broaden the spectrum of light that jl
+provide energy for photosynthesis. ra ER andi & Ly Ge
+¥ - : . . : ER EEE SY et
+TOPIC-2 TT Ta ag hf
+Hu : ; ER I ea
+
+===== PAGE 53 [ocr:MCQ-OCR] =====
+
+K.DP|rRa Bioe :
+13. .
+CH;
+¢ CH;
+. \ ~~ " a
+EN
+HC hy ‘CH-
+AN Nz :
+Mg!
+[IY NE
+CH
+HCN oe }
++o ~
+: RO “0 OCH;
+
+14. A chlorophs It molecule has two main parts; enc flat, fight absorbing hydrophilic head and the oth
+long, anchoring, hydrophobic Invdrocarbon tal The head as comple porphyrin mg w hich is made
+up of four joined smaller pyerole times
+
+15. Carotenoids and chlorophyll “bare called accesso piaments because they absorb light ang
+transfer the energy to chlorepiy Ia, which then mites the light reactions. Tos generally believed
+
+that the order of transfer of enerey is Carotenoids» Chl bo» Chia
+
+16. The antenna complex has many nolecles of chierophy I “a chlorapha 1b" and carotenords, mos
+of them channeling the energy fo reacion center. Reaction center has one or more molecules of
+ehloraphall “a’ along with prameny election acceptors, and associated electron cares of 11 .C
+
+17. Chtoraphy I molecule has 2 dong hydrocarbon tail w uch 1s attached to one of the pyrrole rings of
+chlorephy IE molecules and is embedded m the hy drophobic core of thylakoid membrane,
+
+18, Transfer of enerpy, broadenimy the specinim, protection of chlorophyll molecules and exes are the
+functions of carotenoids. The vonversion of light energy inte chemical energy 1s the function of
+chleropln Dmelecules.
+
+19. some bacteria are photosyothoie but they lack chloroplast Their photosynthetic pigments are
+
+present in eytoplas of cell,
+LL. 20. Photosynthetic pigments. are organized into clusters. called photosystems. There are two
+Ee photos stems found in plants, PS-1and PS-11. These are named so in order of their discovery.
+11. here are two types of photosy stems named as PS and PS [1 PS 1 has type of chlorophy Ila that
+F absorbs maximum wavelength of 700 nm while PS 11 has type of chlorophyll a that absorbs
+maximum wavelength of 68¢ am
+22.
+§ Primary
+Wt secepler |
+Fomary | H Hy,
+| receptor Fd / ON
+— —N | x
+7 \ 4
+. 1 LT NADP"
+reduttase | SNADP*
+Cytoctuome|
+tomplex | i N
+| N—— = {naorH
+1
+" Py PEN
+om Gores
+ooo Energy for wae
+- Do .
+CX chemiosmotic
+- synthesh of Photosystem |
+i}
+Photosystem U oe
+otosys! Sli
+Af
+———————— ee —————
+TOPIC-2
+32
+
+===== PAGE 54 [ocr:MCQ-OCR] =====
+
+18 23. Photosystem 11 is involved in photolysis of water (as a result oxygen is evolved) I photosystem 11
+is absent in an organism, oxygen will not be liberated.
+3 24. The light reactions of photosynthesis take place at thylakoid membrane while dark reactions take
+; place in stroma of chloroplast.
+
+25. NADP’ acts as the final electron acceptor during non-cyclic electron flow. while electrons are
+moved back from ferredoxin to cytochrome complex 10 generate assimilating power via cyclic
+clectron flow,
+
+: 20. Each photon of light is able to excite a single electron during light reactions of photosynthesis.
+
+27.
+
+4H
+Stroma
+= PSI |
+k| BH
+. bs -
+i] 1H:0 0; +41’ fo
+4 by
+; H Thylakoid lumen iB
+Ee a — ——m——
+: AmB way aA La
+(E Ala gs Nl Bn
+15.
+re! fem
+ron IN ayo NE
+f a Cae
+retuctasy © HATPY
+Cytochrome .
+[oz : Ns nmorh |
+NE | oo
+FT ae
+i oe : Rea
+oe Deglr C3
+rs pwr Photorystem |
+Fholeryitem Ha
+Ed
+29, -
+i Cyche slecivon low a
+Suc mind Taye
+Lean DAL
+. | itepioe LB
+: Creda iS Sia
+: ’ TY [wee
+ni oe iy ay | quo Tae w
+§ gommeg at was Drone, \ Hr NV
+H relakils OEYQHN | ‘compiex | ty | . :
+Polini | complex | Ia i
+k3 Yr chiboiwgr Energy lor chemiosmoiesy.
+13 aw "O° synthesis oI ATP Pe = —
+Io an, heed eee 257 :
+. oy >i (PIS 9 < .
+Cw TRGEIRSES WE AY :
+MHWL Protosyatem |
+[aS]
+Photesystam ft
+E- Ce men : in li spendent phase of photosynthesis; rather its
+5 30. Carbon dioxide fixation does not take place in light dep p Pp ynthes
+. ET osynthesis. :
+) - : 33.
+& TOPIC-2 .
+
+===== PAGE 55 [ocr:MCQ-OCR] =====
+
+RAST IP IWR INILVE DUUA Bioeng .
+ee — ee Oetign
+Cy
+| Fi) , rl %,
+seceplor oh a Fd) ©
+| lS Sg ae
+0. 1 Cytaahroma, £ 0 [ries 7oy NADPH
+tly cee] O60
+90 oy 3 ha
+hatosystem 1
+REN Z-scheme is another name use for light dependent reaction of photosynthesis because electro,
+move in zigzag fashion, )
+33. Dark reaction is eyclic process. It does not show Z-scheme. It utilizes energy to synthesize ip
+REN The Calvin eyele or light independent reactions or the dark reactions. is a series ol chemin
+reactions that convert carbon dioxide and hydrogen carrier compounds into sugar
+3s. The production of ATT and Os as by product is associated with light reactions while CO- ting,
+is associated with dark reactions. .
+36. ATP and NADH are the products of light dependent reactions of photosynthesis. PEP Phosphoengl
+pyruvate is intermediate molecule of glycolysis.
+37. Smee 6 molecules of NADPH are used for the synthesis of 1 G3P in Calvin eyvele, so for the
+i synthesis of one glucose molecule that requires 2 G3P molecules. 12 molecules of NADPH age
+required.
+34. Because the product of initial carbon fixation is a three - carbon compound, the Calvin eaele is also
+known as C3 pathway, ]
+/ 39. Uhe chemical equation of dark reaction is:
+’ FCO HENADPHIATP — a (C1L0), + 6NAD ES P14 3110
+: 440. During glycolysis, NADH is produced. When cell cannot abtain Oxygen. it converts pyruvate to
+either alcohol or lactic acid. In this process, NADL is oxidized.
+41. Aerobic organisms use oxygen to produce energy for their metabolism. Almost all pes of cells
+are adapted to do respiration without oxygen,
+12. During anaerobic respiration, only 2% of energy of plucose molecule is extracted.
+43. Celular respiration is a process in which energy is released in the form of ATP due to catabolism
+of organic substance. .
+44. Citycolysis comprises of two phases. In 1° half, Glucose is converted into two 3 carbon compounds
+known as glyceraldehyde phosphate using 2 molecules 6F ATP in step wise reactions.
+45, Energy is released during cellutar respiration by catabolism of organic molecules in all organisms.
+Toric.
+. ' a
+
+===== PAGE 56 [ocr:MCQ-OCR] =====
+
+K:DP PRACTICE BOOK Bioenergetics:
+eid SO .
+EL ———— EE LL tet
+46.
+H
+j
+&o
+Glyceraloenyde- HC-0Hg ,
+phosphate He-0-p i
+. Hog .
+. i. NAD'+ F, Giyreraehye : .
+gr - pinosphie i ’
+a : dehyiegease
+NADH + H' :
+x
+S10 op ATI
+v oF ATP OA OA” Ho 6 Ap id iw oO ~
+Fo \ / ¢ £9 Coo / ¢
+Hse y HOH — HCO HE 0:0 — cso
+Bopp LEHR HC. 082g PRI Re HE OHO Frgdne ¢ 3 Lr HCH
+W 3 M ) UAE M Wo ul ;
+1.3-Bisphosphoglycerate 3-Phosphoglycerate 2-Phosphoglycerate fi pie neIpyrUvate Pyrat
+iT a Ci 1
+~ y, Ce ~ ]
+47. Removal of phosphate group from a molecute’is called de-phosphorylation. Conversion ol fructose
+1. 3-bisphosphoglycerate into 3-phosphoglycerate is a de-phosphorylation reaction.
+48. .
+“ B
+1
+to
+Glyceraidehyde- H-C:OHD" . .
+3phosphate HC-0-:0 .
+. Hoo :
+NAD’ +P, Giytoraldehy ce ’ .
+3 Johesphare
+vw wri nase ’
+NADH +H .
+2X
+OFT ap A 4 oo HO ADP ATP
+. a Oy ~ bie *N A [+N pe
+20 pe § 9 f hol / c
+Lo 1 arp Ves [i A 1 :
+Ley HCOOH oy HTW0R0 HEC-0-P=0 bE)
+- TU sromgbeetste .G-0-pa0 Prosnogyeea HEOHOT Favese ad Hl
+hime id ; } mutase fH HH hase ;
+& E .
+= Phosphoenglipyruvate r——
+© 13-Biepnosphoglycerale 3-Phosphogycerate 2-Phosphoglycerale (PEP) Pyruvate
+Co? YL a
+19. Fowl 40 ATP molecules are produced due to aerobic breakdown of glucose in both prokaryotes
+and eukaryotes. In prokaryotes, 2 ATP are utilized in preparatory phase of glycolysis, so net ATP
+: production is 38. oo .
+30. Fe oxidation of succinate into fumarate produces FADH2.This reaction is catalyzed by an enzyme
+. called succinic acid dehydrogenase. i . oo )
+51. I'he cyclic reactions of Krebs cycle produce both NADH and FADHz, while in glycolysis. only
+: NADI! is produced. During electron transport chain, these NADH and FADH: molecules are -
+i oxidized 10 produce ATP molecules. Lo
+i 52. When rods of glycolysis pass through Krebs cycle, it will produce 6 molecules of NADH. 2
+i molecules of FADH2 and 2 molecules of ATP. :
+Topics 3
+
+===== PAGE 57 [ocr:MCQ-OCR] =====
+
+- rr imine PHURNerg at.
+—_—— Te 4%
+era eee iy
+C00™ mp FAD
+\ yoo C00
+\ ., ys
+CH \ {
+. ' "rt | on » {
+I
+He CoH Sueoera ye
+| Uemydrogensse =00C H
+i t
+| Succinate Fumarate
+wf, .
+Pera
+) CYTOSOL Fic 4 MITOCHONDRION
+Va
+// NAD* [NADH] +H* oo
+© B® C=
+=5 9 @ )
+—= t
+) C= o
+C=0 i
+\ : @ ® CH;
+[} 1
+CHa A I Acetyl CoA
+| Pyruvate a (CoEnzymerD)
+Transport protein So
+
+55. Starting from end product of glycolysis, 3 times decarboxylation occurs. One molecule is produced
+during pyruvate oxidation while remaining 2 are produced during Krebs cycle. It means 3
+molecules of CO; produced.
+
+56. When pyruvate molecule is converted into acetyl CoA, one carbon of pyruvate is removed in the
+form of carbon dioxide (decarboxylation) along with hydrogen (dehydrogenation) that is added to
+NADH.
+
+57. Biological oxidation involves the removal of hydrogen, a redox reaction catalyzed by the
+dehydrogenases, linked to a specific coenzyme.
+
+58. The ATP molecules are produced during glycolysis via substrate level phosphorylation in cytosol
+while oxidative phosphorylation is associated with mitochondria, Photophosphorylation is the
+process of utilizing light energy from photosynthesis to convert ADP to ATP and is associated with
+chloroplasts.
+
+59. Glycolysis results in pyruvaté formation, It emers mitochondria where an enzyme pyruvate
+decarboxylase removes carbon dioxide from it. This decarboxylation results in formation of acetic
+acid. :
+
+60. In electron transport chain electrons moves through proteins named as electron carriers. Coenzyme
+Q reduces cytochrome *b” and then electrons are passed on to cytochrome *¢" resulting in oxidation
+of cytochrome *b°, )
+
+_—m—m—
+
+TOPIC-2 36
+
+===== PAGE 58 [ocr:MCQ-OCR] =====
+
+. Io
+
+[CDP PRACTICE BOOK Bioenergetics :
+
+—————
+
+01.
+
+Haochongrial if gring Abr ang §pace ’
+© dm 2 on Comms EST
+. $ ty \ \ ) 1 i
+9 | oN
+. Ld 3 \- + .
+reemins Hamer tm “ys
+ATP Synthate
+
+02. Passage of electrons between donor and acceptor in ETC releases energy. which is used to generate
+a proton gradient across the mitochondrial membrane by actively “pumping” protons into the inter-
+membrane space, producing a thermodynamic state that has the potential to do work.
+
+03. RBCs are unable tw carry out oxidative phosphors tation because they lack mitochondria.
+
+Osyatie eels, neurons and cardiac muscle cells are able to produce ATP molecules through
+onidative phosphorylation because they have mitochondria.
+
+64. Glveolysis produces 2 net ATP molecules. while link reaction produces only two NADI
+molecules. Krebs evele produces 2 ATP molecules. 6 NADH and 2 FAD: molecules, These
+reduced electron carriers are then oxidized via E.T.C to generate maximum ATP molecules through
+chemiosmosis.
+
+65. Chemiosmosis is the movement of ions across a semi-permeable membrane. down their
+clectrochemical gradient. An example of this would be the generation of ATP by the movement of
+1" across a membrane during cellular respiration or photosynthesis. '
+
+60. Phosphofructokinase is invoh ed in process of glycolysis which results in production of ATP. When
+concentration ol ATT is high. it binds with phosphefructokinase and inhibits its catalytic activity.
+
+67. Citric acid results in high concentration of NADH. This increase inhibits catalytic activity of
+pyruvate decarbosylase leading to shut down of citric acid cycle.
+
+08. G30 is a“trisaccharide and contains aldehyde group. It is formed as an intermediate compound
+during glycolysis and Calvin cycle.
+
+: 69. Comersion of glucose phosphate from G;P takes place in chloroplast and it is converted in to
+i glucose, fructose, and sucrose and eventually in starch. i :
+0. Acetyl-CoA has two carbon atoms. When 18 carbons fatty acid is broken down, it produces 9
+: Acetyl-CoA molecules,
+: 71. Amino acid undergoes deamination in liver. This amino group become ammonia and this enters
+into urea cycle. ) ) i A . N
+| 72. Osmosis is a passive process driven by the concentration gradient of walter. requiring no ATP. In
+3 contrast. assimilation, muscular contraction. and nerve conduction involve active processes
+| powered by ATP. CL. . .
+73. Reductive phosphorylation is not a type of phosphorylation in biological systems.
+; 14 In ATP (adenosine triphosphate). the high-energy bonds are the phosphoanhydride bonds that link
+1 the phosphate groups together. . . —
+I: 15. A molecule of chlorophyll a contains 4 pyrrole rings which form one porphyrin ring.
+g 76. Photosystem | has chlorophyll 'a' molecules that absorb light most efficiently at a wavelength of
+700 nm. which is referred 10 as Pro.
+| a
+HB TOPIC-2 37
+
+===== PAGE 59 [ocr:MCQ-OCR] =====
+
+DP | PRACTICE BOOK Bioenergyeticg
+—_———— ee
+tu baking. yeast undergoes anaerobic respiration (fermentation). producing carbon dioxide gy
+which causes the dough to rise. sr
+During the preparatory phase of glycolysis, 2 ATP molecules are consumed to convert glucose jy,
+fructose 1.6-bisphosphate.
+. Lach reaction in the glycolytic pathway requires a specific enzyme 10 catalyze the process,
+. Succinate dehydrogenase reduces FAD to FADH: during the conversion of suceimate o funn,
+int the citric acid cycle. . : : ‘
+: During oxwdative phosphorylation, protons are pumped across the inner mitochondrial membr,
+© into inter-membrang space, creating a proton sradient that drives ATP sy nthesis.
+PASTPATBIRMUD!
+2. During Calvin cycle. CO; is reduced into glyceraldehyde 3-phosphate. lt receives proton fron
+NADPH during phase 2 (Reduction). That's why COs is acted as proton acceptor.
+3. During light reaction, water splits into SH. vO: and releases electrons. Fhese electrons ape
+received by chlorophyll molecules. )
+34. The visible light spectrum. is the segment of the electromagnetic spectrum that The human eye cay
+view. Range uf visible spectrum is 380-730, !
+43, In 1930s. Van Niel hypothesized that plants spht water as a source ol hydrogen. releasing ony een
+as a by-product. ]
+Yo. Maximum photosynthesis occurs due te blue light. Blue light is maxpoum absorbed by pigments.
+87. Color of ehlorephyll *a® is bluc-zieen while chleropha it "bis yellow-green.
+88. Magnesium is present i center of porphyrin ring of chlorophyll. Without it chlorophyll is nut i
+formed. Deficiency of magnesium causes chlorosis
+sy. In prokaryotes. total 40 molecules are produced during complete breakdown of glucose in the
+presence of oN gen.
+90. Molecular formula of chlorophy i) a” is CesHzON:My. .
+vl. Electron transport chain is a redox reaction. Carriers in ETC first receive electrons (reduced) then
+release them (oxidized).
+
+92. Electrons mote along the FTC and release their energy which is used in chemiosmosis lor the
+
+production of ATP ‘
+
+93. During light reaction. water breaks into oxygen. ATP is formed through chemiosmosis and NADP
+is converted into NADPH. .
+
+94. Thylakoid sacs are stacked in column called granum. Each granum is consisted of 25-50 thy lukoid
+SuCs.
+
+95. Magnesium presents in center of chlorophyll and releases its electrons when it gets excited due to
+sunlight.
+
+96. Photosynthesis is consisted of two reactions. Light reaction which is linked thylakoid membrane
+and dark reaction is occurred in stroma of chloroplast.
+
+97. tind product of Calvin eyele is glyceraldehyde 3-phosphate which is formed during reduction
+phase. Total six molecules of G3P are formed but only ene molecule is released (rom cyclic and
+remaining 3 molecules are stay in cycle and regenerated into RuBP.
+
+98. Light independent reaction is basically Calvin cycle. Its end product is G3P which is carboly drate.
+Two inolecules of G3P are combined to form one glucose molecule. .
+
+YY. Fination of carbon dioxide is first phase of Calvin cycle. Calvin cycle is occurred in stoma of
+chloroplast.
+
+“HM, There are three phases of Calvin cycle,
+
+e Phase I: Carbon fixation :
+s Phase Il: Reduction ,
+® Phase Ill; Regeneration of CO» acceptor, RuBP
+
+01. Carbon fixation is performed by an enzyme which is referred as ribulose bisphosphate carboxylase.
+Also known as rubisco. It is most abundant protein on this planet. . ’
+
+_-— —
+
+- TOPIC-2 18
+
+’ a
+
+===== PAGE 60 [ocr:MCQ-OCR] =====
+
+© K‘DPIPRACTICE BOO i
+| KDPIPRACTOESOOC ______ biosnergetiss
+: 102. First yeast converts glucose into pyryi aci - I n N
+: converted into ethanol and CO, 1 hn ee Il oxygen is not present. then pyruvate is further
+. Anaerobic respiration IH , SU . .
+j 103 Amore t aration provides low energy yield. Cramps, pain and tiredness arc consequences of
+Anaerobic respiration is also ref .
+; 104. i lycalysis oe ao referred as fermentation. Fermentation is used for baking purposes.
+; 105. EE ysis. total four molecules of ATP are produced but two molecules of ATP are
+consumed first, phase of glycolysis. 2 molecules of ATP are net pain of alveolveic
+End product of glycolysis i ic aci ich | oy pen 3 BIYE0 SS.
+106. YEOLYSIS 1s pyruvic acid, which is consisted of 3 carbon atoms.
+107. In eukaryotes. complete breakdown of glucose yields total 40 molecules of ATP. 2 ATP molecu!
+are used in preparatory ph molecules of ATP. molecules
+Y Phase of glycolysis. Molecules of NADH which fi d d ’
+Jlycolysis are not abl } s ich are formed during
+al permeable to mitochondrial membrane. They donate thei ited electrons t
+mitochondrion matrix and recejved b : red orto ADH, Tr ae ,
+molesules. So. enka f wed by FAD' and converted into FADH.. It gives only 2 ATP
+08 The ue —— NE es yield two less number of ATP than prokaryotes (38 ATP molecules).
+. phosphorylation ancl ie electron transport chain is the production of ATP through oxidative
+109. Out of the 36 ATP Toon are transferred along protein complexes, driving proton pumping.
+. 36 molecules prod uced during cellular respiration. 28 are generated in the electron
+transport chain through chemiosmosis,
+© 1. Kinases are enzymes that transfer phosphate groups from ATP to glucose or other substrates,
+playing a key role in phasphorylation.
+111. In anaerobic conditions, glycolysis ends with pyruvate being converted to lactate (in animals) or
+ethanol and CO (in yeast), depending on the organism.
+112. the preparatory phase of glycolysis consumes 2 ATP to activate glucose, producing no ATP at this
+S1d ze.
+113. Baking relies on yeast performing anaerobic respiration (fermentation). producing CO: to leaven
+ugh,
+114. Alcoholic fermentation, an anacrobic process, yields only 2 ATP per glucose molecule via
+. glycolysis, as no further ATP is made without oxygen. .
+15. Pyruvic acid (pyruvate) has a 3-carbon structure (CH.COCOOH), formed as an end product of
+glycolysis.
+116. In the light reactions, NADP" accepts electrons and protons (H") to form NADPH, which is used
+in the Calvin cycle,
+117. P700, the reaction center of Photosystem I, absorbs light and loses electrons, becoming oxidized as
+they are transferred to an electron acceptor. ¢ ‘
+118. Plastocyanin, a copper-containing protein, shuttles electrons between the cytochrome complex and
+Photosystem I in the light reactions.
+~~ 9. The Calvin cycle uses ATP and NADPH to fix CO;, ultimately producing glyceraldehyde 3-
+phosphate (G3P), a 3-carbon sugar precursor. -
+120. The light reactions produce ATP and NADPH, which provitle energy and reducing power for the
+Calvin cycle, along with oxygen as a byproduct. d
+121. ATP synthesis occurs in the thylakoid membranes, where a proton gradient drives ATP synthase
+during the light reactions. :
+© 122. ATP and NADPH, produced in the light reactions. are consumed in the Calvin cycle {dark
+reactions) to fix CO; into sugars. )
+123. The light reactions take place in the granum, the stacked thylakoid membranes where chlorophyll
+: absorbs light energy.
+C124, Carotenoids absorb light primarily in the blue-green range (500-600 nm), complementing
+chlorophy!l’s absorption spectrum. :
+; 125. In non-cyclic electron transport, chlorophyll in Photosystem I1loses 2 electrons, which are replaced
+: by splitting water. :
+
+===== PAGE 61 [ocr:MCQ-OCR] =====
+
+Bi 0ene ry eli
+N
+CDP PRACTICE BOOK PTET ——
+126. Oxidative phosphory TP via ATP synthase.
+membrane to synthesize AT ' ow ecirons from FADH2 in the electron wranspont chaiy
+127. Coenzyme Q (ubiquinone) peep s ie
+am 10 subsequent COmpIExes. . hat ine wi . _.
+128. ayn is the final clectron acceptor in the respiratory chain, combining with electrons ang prot,
+f ater. ten i
+129. Gide phosphono electron transfer from NADH to Coenzyme O. driving 4,
+anthesis via a proton gragient. . , . i
+130. chine complex helps transfer electrons during the light reactions, contributing tithe
+proton gradient necessary for ATP synthesis via chemiosmosts. ADH but i doe
+131. This step involves the oxidation of G3P. where NAD+ is reduced to » butitdoes not reg,
+ATP. ATP is involved in the earlier steps of glycolysis. such as the phosphorylation of glucose ang
+fructose 6-phosphate. ~
+132. Fructose 6-phosphate undergoes isomerization to form Glucose 3-phosphate (G3P) through
+enzyme phosphoglucose isomerase. This is a key step in glycolysis.
+133. Aerobic respiration produces significantly more ATP (36-38 ATP) by fully oxidizing ule.
+while anaerobic respiration only vields 2 ATP due to incomplete glucose breakdown.
+134. [his process occurs in microorganisms like yeast, where glucose is broken down into ethunol a1
+carbon dioxide in the absence of oxygen, producing small amounts of ATP.
+135. In anaerobic respiration, only about 2% of the energy in glucose is converted into ATP, as if:
+glucose is only partially broken down compared to aerobic respiration.
+136. Chemical formula C55H7006N4Mg. This is the chemical formula for chlorophyll. which contain,
+magnesium at the center of its porphyrin ring.
+137. Inthe light reactions, electrons move from photosystem [1 to photosystem | through the cy tochrar:
+complex, where plastocyanin is reduced.
+138. NADP reductase is responsible for reducing NADP+ to NADPH by adding electrons in the light
+dependent reactions.
+139. Photosystem Il receives electrons from the splitting of water molecules (photolysis). producing
+oxygen as a by product,
+140. Inthe Calvin cycle, CO; reacts with RuBP to form a 6-carbun intermediate that quickly splits mt
+two 3-PGA molecules. ’
+141. During the Calvin cycle, the regeneration step involves converting G3P back into RuBP using ATF
+142. During cyclic phosphorylation, electrons cycle through photosystem | without the need for wats
+splitting (photolysis), which only occurs in non-cyclic phosphorylation.
+143. Ubiquinone (also known as coenzyme Q) contains an iron atom, which is part of the elector
+transport chain involved in cellular respiration. :
+144. In photosynthesis, carotenoids absarb light energy and transfers'it to chlorophyll b, which then past
+the energy to chlorophyll a, where the light reactions are initiated.
+145. The concentration of CO in the Earth's atmosphere is about 0.03-0.04%, which is essential for I:
+process of photosynthesis in plants.
+146. In plants with photorespiration, the efficiency of CO, fixation is reduced to about 75% due to Ff
+oxygenation activity of RuBisCO, i ;
+147. In C4 plants, PEP carboxylase avoids photarespiration because it only catalyzes the fixation ol
+COq, unlike RuBisCO, which can also fix oxygen,
+148. During the catabolism of fats and proteins, acetyl CoA is a common molecule produced. whist
+enters the citric acid cycle for ATP production,
+oe? ———————————————

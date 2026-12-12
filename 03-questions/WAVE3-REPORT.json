@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-05T22:58:30.319Z",
+  "parsed_rows": 1503,
+  "unique_questions": 14285,
+  "duplicates_exact_this_batch": 43,
+  "duplicates_near_this_batch": 49,
+  "with_all_four_options": 10056,
+  "answered_total": 4626,
+  "answered_pct": 32.4,
+  "sources": 155,
+  "last_batch": {
+    "name": "wave3",
+    "added": 290,
+    "added_answered": 197,
+    "added_all_four_options": 211,
+    "dropped_column_merge": 60,
+    "files_accepted": 3,
+    "files_rejected": [
+      "AKU-PAST-PAPERS-PLS-2",
+      "AKU-PastPaper-Solved-PLS-1",
+      "ETEA-MDCAT-2023",
+      "National-MDCAT-Key-2020-PLS",
+      "SZABMU-RECONDUCTED-MDCAT-2024"
+    ]
+  },
+  "per_file": [
+    {
+      "file": "AKU-PAST-PAPERS-PLS-2",
+      "rows": 285,
+      "questions": 228,
+      "four_options": 77,
+      "answered": 0,
+      "ratio": 0.34,
+      "accepted": false
+    },
+    {
+      "file": "AKU-PastPaper-Solved-PLS-1",
+      "rows": 608,
+      "questions": 401,
+      "four_options": 78,
+      "answered": 0,
+      "ratio": 0.19,
+      "accepted": false
+    },
+    {
+      "file": "ETEA-MDCAT-2023",
+      "rows": 54,
+      "questions": 50,
+      "four_options": 13,
+      "answered": 0,
+      "ratio": 0.26,
+      "accepted": false
+    },
+    {
+      "file": "ETEA-MDCAT-2024",
+      "rows": 198,
+      "questions": 193,
+      "four_options": 165,
+      "answered": 193,
+      "ratio": 0.85,
+      "accepted": true
+    },
+    {
+      "file": "ETEA-RECONDUCTED-2023",
+      "rows": 94,
+      "questions": 87,
+      "four_options": 61,
+      "answered": 87,
+      "ratio": 0.7,
+      "accepted": true
+    },
+    {
+      "file": "National-MDCAT-Key-2020-PLS",
+      "rows": 3,
+      "questions": 0,
+      "four_options": 0,
+      "answered": 0,
+      "ratio": 0,
+      "accepted": false
+    },
+    {
+      "file": "SZABMU-MDCAT-RECONDUCT-2024",
+      "rows": 105,
+      "questions": 102,
+      "four_options": 61,
+      "answered": 0,
+      "ratio": 0.6,
+      "accepted": true
+    },
+    {
+      "file": "SZABMU-RECONDUCTED-MDCAT-2024",
+      "rows": 156,
+      "questions": 145,
+      "four_options": 24,
+      "answered": 0,
+      "ratio": 0.17,
+      "accepted": false
+    }
+  ]
+}

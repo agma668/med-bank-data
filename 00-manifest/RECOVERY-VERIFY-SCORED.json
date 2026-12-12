@@ -1,0 +1,1187 @@
+{
+  "generated_at": "2026-12-08T18:46:14.115Z",
+  "counts": {
+    "not-found": 37,
+    "unclear": 8,
+    "confirmed": 17,
+    "garbage": 2
+  },
+  "results": [
+    {
+      "id": "B-U09-reproduction-support-movement#1",
+      "source_file": "B-U09-reproduction-support-movement",
+      "source_page": 3,
+      "q_no": 1,
+      "letter": "C",
+      "text": "Fructose",
+      "stem": "A process that produces new generations and maintains a species population is:",
+      "page": 2,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "fructose"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "C-U05-thermochem-electrochem#3",
+      "source_file": "C-U05-thermochem-electrochem",
+      "source_page": 3,
+      "q_no": 3,
+      "letter": "C",
+      "text": "Nuclear reaction",
+      "stem": "An enthalpy change which always proceeds through absorption of heat A A, C AH pion",
+      "page": 3,
+      "score": 0.5,
+      "stem_score": 0.889,
+      "matched": [
+        "reaction"
+      ],
+      "missed": [
+        "nuclear"
+      ],
+      "verdict": "unclear"
+    },
+    {
+      "id": "C-U07-organic-hydrocarbons#13",
+      "source_file": "C-U07-organic-hydrocarbons",
+      "source_page": 3,
+      "q_no": 13,
+      "letter": "C",
+      "text": "Bonded with four different groups",
+      "stem": "Propene molecule contains bonds ¥",
+      "page": 4,
+      "score": 0.6,
+      "stem_score": 1,
+      "matched": [
+        "with",
+        "different",
+        "groups"
+      ],
+      "missed": [
+        "bonded",
+        "four"
+      ],
+      "verdict": "unclear"
+    },
+    {
+      "id": "P-U03-rotational-circular-fluid#3",
+      "source_file": "P-U03-rotational-circular-fluid",
+      "source_page": 3,
+      "q_no": 3,
+      "letter": "C",
+      "text": "Pressure",
+      "stem": "If a particle moves along a circular path of radius r, the relation between linear displac",
+      "page": 4,
+      "score": 1,
+      "stem_score": 0.909,
+      "matched": [
+        "pressure"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "P-U03-rotational-circular-fluid#3",
+      "source_file": "P-U03-rotational-circular-fluid",
+      "source_page": 3,
+      "q_no": 3,
+      "letter": "D",
+      "text": "Power",
+      "stem": "If a particle moves along a circular path of radius r, the relation between linear displac",
+      "page": 2,
+      "score": 0,
+      "stem_score": 0.909,
+      "matched": [],
+      "missed": [
+        "power"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "P-U04-waves-vectors-equilibrium#1",
+      "source_file": "P-U04-waves-vectors-equilibrium",
+      "source_page": 3,
+      "q_no": 1,
+      "letter": "A",
+      "text": "Progressive waves",
+      "stem": "A 40 cm long plastic tube is open at both ends and resonating in its first harmonic. Ihe w",
+      "page": 4,
+      "score": 1,
+      "stem_score": 0.917,
+      "matched": [
+        "progressive",
+        "waves"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "P-U04-waves-vectors-equilibrium#1",
+      "source_file": "P-U04-waves-vectors-equilibrium",
+      "source_page": 3,
+      "q_no": 1,
+      "letter": "C",
+      "text": "Electromagnetic waves",
+      "stem": "A 40 cm long plastic tube is open at both ends and resonating in its first harmonic. Ihe w",
+      "page": 4,
+      "score": 1,
+      "stem_score": 0.917,
+      "matched": [
+        "electromagnetic",
+        "waves"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "P-U06-electrostatics#13",
+      "source_file": "P-U06-electrostatics",
+      "source_page": 3,
+      "q_no": 13,
+      "letter": "B",
+      "text": "Uniform",
+      "stem": "36 ul D.12 ul Q.13 One clectron volt (eV) is defined as:",
+      "page": 2,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "uniform"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "P-U06-electrostatics#13",
+      "source_file": "P-U06-electrostatics",
+      "source_page": 3,
+      "q_no": 13,
+      "letter": "D",
+      "text": "Inversely proportional to distance",
+      "stem": "36 ul D.12 ul Q.13 One clectron volt (eV) is defined as:",
+      "page": 3,
+      "score": 0.333,
+      "stem_score": 1,
+      "matched": [
+        "distance"
+      ],
+      "missed": [
+        "inversely",
+        "proportional"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "P-U06-electrostatics#3",
+      "source_file": "P-U06-electrostatics",
+      "source_page": 6,
+      "q_no": 3,
+      "letter": "B",
+      "text": "Decrease",
+      "stem": "ENTRY TESTS gl SD oe ‘(GH Bots v4 ’ a 87) KIPS|EN RA on TY & a ¢ , eT » y Y Ne GO) ] J ( C",
+      "page": 5,
+      "score": 1,
+      "stem_score": 0,
+      "matched": [
+        "decrease~"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "P-U07-current-electricity-ac#1",
+      "source_file": "P-U07-current-electricity-ac",
+      "source_page": 3,
+      "q_no": 1,
+      "letter": "A",
+      "text": "Both have equal resistance",
+      "stem": "Conventional current is defined as the flow of:",
+      "page": 4,
+      "score": 1,
+      "stem_score": 1,
+      "matched": [
+        "both",
+        "have",
+        "equal",
+        "resistance"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "P-U07-current-electricity-ac#2",
+      "source_file": "P-U07-current-electricity-ac",
+      "source_page": 3,
+      "q_no": 2,
+      "letter": "D",
+      "text": "Neutral particles",
+      "stem": "Which of the following is an ohmic deviee?",
+      "page": 2,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "neutral",
+        "particles"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "P-U08-electromagnetism-emi#0~2",
+      "source_file": "P-U08-electromagnetism-emi",
+      "source_page": 5,
+      "q_no": 0,
+      "letter": "A",
+      "text": "Magnetic flux density",
+      "stem": "32 A conductor of length 0.5 m moves at speed of 10 m/s perpendicular to a magni field of ",
+      "page": 6,
+      "score": 1,
+      "stem_score": 0.857,
+      "matched": [
+        "magnetic",
+        "flux",
+        "density"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "P-U09-electronics-modern-physics#1",
+      "source_file": "P-U09-electronics-modern-physics",
+      "source_page": 3,
+      "q_no": 1,
+      "letter": "A",
+      "text": "Equal their rest mass energy",
+      "stem": "Which device is primarily used for rectification? \\. Transistor €. Diode -",
+      "page": 4,
+      "score": 1,
+      "stem_score": 1,
+      "matched": [
+        "equal",
+        "their",
+        "rest",
+        "mass",
+        "energy"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "P-U09-electronics-modern-physics#1",
+      "source_file": "P-U09-electronics-modern-physics",
+      "source_page": 3,
+      "q_no": 1,
+      "letter": "C",
+      "text": "Exceed their rest mass energy",
+      "stem": "Which device is primarily used for rectification? \\. Transistor €. Diode -",
+      "page": 4,
+      "score": 1,
+      "stem_score": 1,
+      "matched": [
+        "exceed",
+        "their",
+        "rest",
+        "mass",
+        "energy"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "SW-lr#1",
+      "source_file": "SW-lr",
+      "source_page": 7,
+      "q_no": 1,
+      "letter": "C",
+      "text": "A3A201IMD",
+      "stem": "Find the missing term: 5, 6, 915, 2440 e524",
+      "page": 7,
+      "score": 1,
+      "stem_score": 0.571,
+      "matched": [
+        "a3a201imd~"
+      ],
+      "missed": [],
+      "verdict": "garbage"
+    },
+    {
+      "id": "SW-lr#1~3",
+      "source_file": "SW-lr",
+      "source_page": 9,
+      "q_no": 1,
+      "letter": "C",
+      "text": "A3A201IMD",
+      "stem": "The government should immediately make alternative arrangements to ensure adequate supply ",
+      "page": 8,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "a3a201imd"
+      ],
+      "verdict": "garbage"
+    },
+    {
+      "id": "EP-biology-u1-10#2~3",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 8,
+      "q_no": 2,
+      "letter": "B",
+      "text": "Nucleic acid",
+      "stem": "Out of the following which one iy not wn example of macromolecule?",
+      "page": 8,
+      "score": 0.5,
+      "stem_score": 0.875,
+      "matched": [
+        "acid"
+      ],
+      "missed": [
+        "nucleic"
+      ],
+      "verdict": "unclear"
+    },
+    {
+      "id": "EP-biology-u1-10#2~3",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 8,
+      "q_no": 2,
+      "letter": "D",
+      "text": "Vitamins",
+      "stem": "Out of the following which one iy not wn example of macromolecule?",
+      "page": 7,
+      "score": 0,
+      "stem_score": 0.875,
+      "matched": [],
+      "missed": [
+        "vitamins"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-biology-u1-10#11~3",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 13,
+      "q_no": 11,
+      "letter": "C",
+      "text": "Repolarization",
+      "stem": "Pick an enzyme which catalyzes the fixation of COz2 in the Calvin cycle:",
+      "page": 12,
+      "score": 0,
+      "stem_score": 0.9,
+      "matched": [],
+      "missed": [
+        "repolarization"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-biology-u1-10#0~2",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 28,
+      "q_no": 0,
+      "letter": "A",
+      "text": "Dilate the pupil",
+      "stem": "1 The movement of water through the xylem is primarily due to: | A ATP-driven pumps C Cohe",
+      "page": 27,
+      "score": 0.333,
+      "stem_score": 0.917,
+      "matched": [
+        "the"
+      ],
+      "missed": [
+        "dilate",
+        "pupil"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-biology-u1-10#0~2",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 28,
+      "q_no": 0,
+      "letter": "B",
+      "text": "Accelerates the heartbeat",
+      "stem": "1 The movement of water through the xylem is primarily due to: | A ATP-driven pumps C Cohe",
+      "page": 27,
+      "score": 0.333,
+      "stem_score": 0.917,
+      "matched": [
+        "the"
+      ],
+      "missed": [
+        "accelerates",
+        "heartbeat"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-biology-u1-10#2~7",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 28,
+      "q_no": 2,
+      "letter": "B",
+      "text": "Nucleic acid",
+      "stem": "Fucilitated diffusion requires to transport substances across membrane:",
+      "page": 29,
+      "score": 0.5,
+      "stem_score": 1,
+      "matched": [
+        "acid"
+      ],
+      "missed": [
+        "nucleic"
+      ],
+      "verdict": "unclear"
+    },
+    {
+      "id": "EP-biology-u1-10#2~7",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 28,
+      "q_no": 2,
+      "letter": "D",
+      "text": "Vitamins",
+      "stem": "Fucilitated diffusion requires to transport substances across membrane:",
+      "page": 27,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "vitamins"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-biology-u1-10#11~7",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 31,
+      "q_no": 11,
+      "letter": "B",
+      "text": "Hyper- polarization",
+      "stem": "Humoral D Inflammaton (0.49 A person iv injected with antibodies against tetanus toxin aft",
+      "page": 30,
+      "score": 0,
+      "stem_score": 0.9,
+      "matched": [],
+      "missed": [
+        "hyper",
+        "polarization"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-biology-u1-10#15~6",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 34,
+      "q_no": 15,
+      "letter": "A",
+      "text": "Monococcus",
+      "stem": "All of following neuron have fast conduction of nerve impulse except: A Neuron with larger",
+      "page": 33,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "monococcus"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-biology-u1-10#0~5",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 36,
+      "q_no": 0,
+      "letter": "B",
+      "text": "Accelerates the heartbeat",
+      "stem": "44 Kidney stone bs due to:",
+      "page": 35,
+      "score": 1,
+      "stem_score": 1,
+      "matched": [
+        "accelerates",
+        "the",
+        "heartbeat"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "EP-biology-u1-10#11~10",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 43,
+      "q_no": 11,
+      "letter": "C",
+      "text": "Repolarization",
+      "stem": "The number of linkage group varies from species to species. Man has ____ linkage . groups:",
+      "page": 42,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "repolarization"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-biology-u1-10#11~10",
+      "source_file": "EP-biology-u1-10",
+      "source_page": 43,
+      "q_no": 11,
+      "letter": "D",
+      "text": "Polarization",
+      "stem": "The number of linkage group varies from species to species. Man has ____ linkage . groups:",
+      "page": 42,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "polarization"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-chemistry-u1-10#1~3",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 8,
+      "q_no": 1,
+      "letter": "A",
+      "text": "Copper (1) oxide",
+      "stem": "The number of molecules in 8.5g of HaS is",
+      "page": 7,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "copper",
+        "oxide"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-chemistry-u1-10#13~4",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 17,
+      "q_no": 13,
+      "letter": "B",
+      "text": "Ether linkage",
+      "stem": "For which of the following reaction, rate of reaction is equal to rate constant of reactio",
+      "page": 16,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "ether",
+        "linkage"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-chemistry-u1-10#13~6",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 28,
+      "q_no": 13,
+      "letter": "A",
+      "text": "Ester linkage",
+      "stem": "The clectronic configuration of central metal ion in Ky[Fe(CN)4|",
+      "page": 27,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "ester",
+        "linkage"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-chemistry-u1-10#13~6",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 28,
+      "q_no": 13,
+      "letter": "B",
+      "text": "Ether linkage",
+      "stem": "The clectronic configuration of central metal ion in Ky[Fe(CN)4|",
+      "page": 27,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "ether",
+        "linkage"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-chemistry-u1-10#42~6",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 29,
+      "q_no": 42,
+      "letter": "A",
+      "text": "Maleic acid",
+      "stem": "The total number of transition elements from 19K to 36Kr",
+      "page": 30,
+      "score": 0.5,
+      "stem_score": 1,
+      "matched": [
+        "acid"
+      ],
+      "missed": [
+        "maleic"
+      ],
+      "verdict": "unclear"
+    },
+    {
+      "id": "EP-chemistry-u1-10#3~6",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 37,
+      "q_no": 3,
+      "letter": "A",
+      "text": "Formation of silver copper alloy",
+      "stem": "Which of the following is not used for alkyl halide preparation?",
+      "page": 38,
+      "score": 0.25,
+      "stem_score": 1,
+      "matched": [
+        "formation"
+      ],
+      "missed": [
+        "silver",
+        "copper",
+        "alloy"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-chemistry-u1-10#13~8",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 37,
+      "q_no": 13,
+      "letter": "A",
+      "text": "Ester linkage",
+      "stem": "Which of the following favour elimination reaction over substitution? A Bulky alkyl groups",
+      "page": 36,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "ester",
+        "linkage"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-chemistry-u1-10#13~8",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 37,
+      "q_no": 13,
+      "letter": "B",
+      "text": "Ether linkage",
+      "stem": "Which of the following favour elimination reaction over substitution? A Bulky alkyl groups",
+      "page": 38,
+      "score": 0.5,
+      "stem_score": 1,
+      "matched": [
+        "ether"
+      ],
+      "missed": [
+        "linkage"
+      ],
+      "verdict": "unclear"
+    },
+    {
+      "id": "EP-chemistry-u1-10#42~8",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 44,
+      "q_no": 42,
+      "letter": "A",
+      "text": "Maleic acid",
+      "stem": "Alcohols behave as weak acids. The acidic nature of alcohols is in the order A 192% 3° : :",
+      "page": 43,
+      "score": 0.5,
+      "stem_score": 0.909,
+      "matched": [
+        "acid"
+      ],
+      "missed": [
+        "maleic"
+      ],
+      "verdict": "unclear"
+    },
+    {
+      "id": "EP-chemistry-u1-10#42~8",
+      "source_file": "EP-chemistry-u1-10",
+      "source_page": 44,
+      "q_no": 42,
+      "letter": "C",
+      "text": "Phthalic acid",
+      "stem": "Alcohols behave as weak acids. The acidic nature of alcohols is in the order A 192% 3° : :",
+      "page": 43,
+      "score": 1,
+      "stem_score": 0.909,
+      "matched": [
+        "phthalic",
+        "acid"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "EP-english-u1-10#38",
+      "source_file": "EP-english-u1-10",
+      "source_page": 6,
+      "q_no": 38,
+      "letter": "D",
+      "text": "dull",
+      "stem": "He was growing pale.",
+      "page": 5,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "dull"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-english-u1-10#34~2",
+      "source_file": "EP-english-u1-10",
+      "source_page": 11,
+      "q_no": 34,
+      "letter": "B",
+      "text": "insidious",
+      "stem": "The team ____ high attendance at the event; yet, the actual turnout was much lower than ex",
+      "page": 10,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "insidious"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-english-u1-10#8~3",
+      "source_file": "EP-english-u1-10",
+      "source_page": 13,
+      "q_no": 8,
+      "letter": "B",
+      "text": "The students write the letters.",
+      "stem": "The famous juggler and conjurer____ too unwell to perform.",
+      "page": 12,
+      "score": 0.4,
+      "stem_score": 1,
+      "matched": [
+        "the",
+        "the"
+      ],
+      "missed": [
+        "students",
+        "write",
+        "letters"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-english-u1-10#2~7",
+      "source_file": "EP-english-u1-10",
+      "source_page": 43,
+      "q_no": 2,
+      "letter": "B",
+      "text": "The chef baked the cake.",
+      "stem": "Our (A) teacher he (B) gave us(C) extra homework because we(D) didn’t complete yesterday’s",
+      "page": 43,
+      "score": 0.4,
+      "stem_score": 1,
+      "matched": [
+        "the",
+        "the"
+      ],
+      "missed": [
+        "chef",
+        "baked",
+        "cake"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "EP-english-u1-10#36~9",
+      "source_file": "EP-english-u1-10",
+      "source_page": 46,
+      "q_no": 36,
+      "letter": "D",
+      "text": "disparaging",
+      "stem": "IMPETUOUS |",
+      "page": 45,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "disparaging"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "PYQ-forces-motion#4",
+      "source_file": "PYQ-forces-motion",
+      "source_page": 1,
+      "q_no": 4,
+      "letter": "C",
+      "text": "Mass",
+      "stem": "In the displacement-time graph, if the slope is constant then the velocity is:",
+      "page": 1,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "mass"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "PYQ-forces-motion#4",
+      "source_file": "PYQ-forces-motion",
+      "source_page": 1,
+      "q_no": 4,
+      "letter": "D",
+      "text": "Weight",
+      "stem": "In the displacement-time graph, if the slope is constant then the velocity is:",
+      "page": 2,
+      "score": 1,
+      "stem_score": 1,
+      "matched": [
+        "weight"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "PYQ-forces-motion#5~2",
+      "source_file": "PYQ-forces-motion",
+      "source_page": 12,
+      "q_no": 5,
+      "letter": "C",
+      "text": "Law of conservation of velocity",
+      "stem": "The vertical and horizontal component of the projectile motion are",
+      "page": 11,
+      "score": 0.333,
+      "stem_score": 1,
+      "matched": [
+        "velocity"
+      ],
+      "missed": [
+        "law",
+        "conservation"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "PYQ-work-power-energy#6~2",
+      "source_file": "PYQ-work-power-energy",
+      "source_page": 14,
+      "q_no": 6,
+      "letter": "C",
+      "text": "Gravitational force",
+      "stem": "0 . I f t w o p o i n t s a r e a t t h e s a m e p o t e n t i a l i n a n e l e c t r i ",
+      "page": 13,
+      "score": 0.5,
+      "stem_score": 0,
+      "matched": [
+        "force"
+      ],
+      "missed": [
+        "gravitational"
+      ],
+      "verdict": "unclear"
+    },
+    {
+      "id": "Physics-set1-part2#6",
+      "source_file": "Physics-set1-part2",
+      "source_page": 1,
+      "q_no": 6,
+      "letter": "C",
+      "text": "Magnetic field per unit scalar area",
+      "stem": "The line spectrum of hydrogen atom contains spectral lines in the region of:",
+      "page": 1,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "magnetic",
+        "field",
+        "per",
+        "unit",
+        "scalar",
+        "area"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "Physics-set1-part2#6",
+      "source_file": "Physics-set1-part2",
+      "source_page": 1,
+      "q_no": 6,
+      "letter": "D",
+      "text": "Magnetic field per unit vector area",
+      "stem": "The line spectrum of hydrogen atom contains spectral lines in the region of:",
+      "page": 1,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "magnetic",
+        "field",
+        "per",
+        "unit",
+        "vector",
+        "area"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#37",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 3,
+      "q_no": 37,
+      "letter": "D",
+      "text": "Pox virus",
+      "stem": ". The enzyme which can work on pH 7 of the medium js? a",
+      "page": 2,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "pox",
+        "virus"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#171",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 15,
+      "q_no": 171,
+      "letter": "C",
+      "text": "Pair production",
+      "stem": ".A charged particle moves in a uniform electric field > ] O oppositely charged parallel] m",
+      "page": 14,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "pair",
+        "production"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#48~2",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 23,
+      "q_no": 48,
+      "letter": "A",
+      "text": "Phospholipids",
+      "stem": ". In human females, what fel mall, pear-shaped, muscular, distensibis;\"sac-llke organ wher",
+      "page": 22,
+      "score": 0,
+      "stem_score": 0.692,
+      "matched": [],
+      "missed": [
+        "phospholipids"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#49~2",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 23,
+      "q_no": 49,
+      "letter": "D",
+      "text": "Cyanobacteria",
+      "stem": ". The labour pains to expel fetus ste de to action of oxyt :",
+      "page": 22,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "cyanobacteria"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#62~2",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 24,
+      "q_no": 62,
+      "letter": "D",
+      "text": "Decarboxylase",
+      "stem": ". Which statement bout regarding both starch and cellulose Z",
+      "page": 23,
+      "score": 1,
+      "stem_score": 0.875,
+      "matched": [
+        "decarboxylase"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#134~2",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 31,
+      "q_no": 134,
+      "letter": "B",
+      "text": "Mass",
+      "stem": ", I 0.5 7 field is appli an arca of a) Ba ch lies at an angle of 60 degree with the field,",
+      "page": 32,
+      "score": 1,
+      "stem_score": 0.889,
+      "matched": [
+        "mass"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#177~2",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 36,
+      "q_no": 177,
+      "letter": "A",
+      "text": "Regular verb",
+      "stem": ". A carpenter carves on cab doors. Choose the right word to fill In the blank.",
+      "page": 37,
+      "score": 1,
+      "stem_score": 1,
+      "matched": [
+        "regular",
+        "verb"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#179~2",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 36,
+      "q_no": 179,
+      "letter": "A",
+      "text": "East",
+      "stem": ". At last the My oor The most appropriate word to be filled In Is: 5°",
+      "page": 35,
+      "score": 0,
+      "stem_score": 0.875,
+      "matched": [],
+      "missed": [
+        "east"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "UHS-2023-pastpaper-with-key#188",
+      "source_file": "UHS-2023-pastpaper-with-key",
+      "source_page": 37,
+      "q_no": 188,
+      "letter": "B",
+      "text": "sinking",
+      "stem": ". ___ methods don't work. Choose the correct option: S",
+      "page": 36,
+      "score": 1,
+      "stem_score": 0.857,
+      "matched": [
+        "sinking"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "PHY-U01#1~3",
+      "source_file": "PHY-U01",
+      "source_page": 7,
+      "q_no": 1,
+      "letter": "B",
+      "text": "One has half the range",
+      "stem": "A car moves 60 meters east and then 80 meters north. What is the magnitude of the car's \"4",
+      "page": 6,
+      "score": 1,
+      "stem_score": 1,
+      "matched": [
+        "one",
+        "has",
+        "half",
+        "the",
+        "range"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    },
+    {
+      "id": "NUMS-Dogars-solved-papers#109",
+      "source_file": "NUMS-Dogars-solved-papers",
+      "source_page": 123,
+      "q_no": 109,
+      "letter": "D",
+      "text": "baryons",
+      "stem": "The half-life of a nucleus is 9.70 hours. What is its decay constant? \\",
+      "page": 122,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "baryons"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "NUMS-Dogars-solved-papers#187~2",
+      "source_file": "NUMS-Dogars-solved-papers",
+      "source_page": 132,
+      "q_no": 187,
+      "letter": "D",
+      "text": "Accidental",
+      "stem": "The word closest in the meaning to on father's demise. py",
+      "page": 131,
+      "score": 0,
+      "stem_score": 1,
+      "matched": [],
+      "missed": [
+        "accidental"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "NUMS-Dogars-solved-papers#132~2",
+      "source_file": "NUMS-Dogars-solved-papers",
+      "source_page": 148,
+      "q_no": 132,
+      "letter": "D",
+      "text": "Diesel fuel",
+      "stem": "How many electrons do hydrogen, ato ill produce it benzene is. ... : : m 137. What product",
+      "page": 147,
+      "score": 0,
+      "stem_score": 0.909,
+      "matched": [],
+      "missed": [
+        "diesel",
+        "fuel"
+      ],
+      "verdict": "not-found"
+    },
+    {
+      "id": "STEP-FLP2-marked#4",
+      "source_file": "STEP-FLP2-marked",
+      "source_page": 1,
+      "q_no": 4,
+      "letter": "C",
+      "text": "Epistasis",
+      "stem": "The process of joining two monomers, resulting in;the-remoyal.of a water molecule, is * kn",
+      "page": 2,
+      "score": 1,
+      "stem_score": 1,
+      "matched": [
+        "epistasis"
+      ],
+      "missed": [],
+      "verdict": "confirmed"
+    }
+  ]
+}

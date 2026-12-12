@@ -1,0 +1,117 @@
+SKIP  uhs-past-papers/UHS-2024-pastpaper-with-key.pdf
+START uhs-past-papers/UHS-2023-pastpaper-with-key.pdf
+START uhs-past-papers/UHS-2022-pastpaper-with-key.pdf
+START uhs-past-papers/UHS-2018-pastpaper-with-key.pdf
+{"base":"UHS-2022-pastpaper-with-key","pages":15,"ocr_pages":15,"chars":52664}
+DONE  uhs-past-papers/UHS-2022-pastpaper-with-key.pdf
+START uhs-past-papers/UHS-2016-pastpaper-with-key.pdf
+{"base":"UHS-2018-pastpaper-with-key","pages":24,"ocr_pages":24,"chars":81366}
+DONE  uhs-past-papers/UHS-2018-pastpaper-with-key.pdf
+START uhs-past-papers/UHS-2015-pastpaper-with-key.pdf
+{"base":"UHS-2016-pastpaper-with-key","pages":23,"ocr_pages":23,"chars":62160}
+DONE  uhs-past-papers/UHS-2016-pastpaper-with-key.pdf
+SKIP  uhs-past-papers/UHS-2014-pastpaper-with-key.pdf
+SKIP  uhs-past-papers/UHS-2013-pastpaper-with-key.pdf
+SKIP  uhs-past-papers/UHS-2012-pastpaper-with-key.pdf
+SKIP  uhs-past-papers/UHS-2011-pastpaper-with-key.pdf
+SKIP  uhs-past-papers/UHS-2010-pastpaper-with-key.pdf
+SKIP  uhs-past-papers/UHS-2009-pastpaper-with-key.pdf
+SKIP  uhs-past-papers/UHS-2008-pastpaper-with-key.pdf
+START uhs-past-papers/UHS-year-wise-compilation-with-key.pdf
+{"base":"UHS-2015-pastpaper-with-key","pages":24,"ocr_pages":24,"chars":62678}
+DONE  uhs-past-papers/UHS-2015-pastpaper-with-key.pdf
+SKIP  kips-freshers/physics/P-U01-force-and-motion.pdf
+SKIP  kips-freshers/physics/P-U02-work-and-energy.pdf
+SKIP  kips-freshers/physics/P-U03-rotational-circular-fluid.pdf
+SKIP  kips-freshers/physics/P-U04-waves-vectors-equilibrium.pdf
+SKIP  kips-freshers/physics/P-U05-thermodynamics.pdf
+SKIP  kips-freshers/physics/P-U06-electrostatics.pdf
+SKIP  kips-freshers/physics/P-U07-current-electricity-ac.pdf
+SKIP  kips-freshers/physics/P-U08-electromagnetism-emi.pdf
+SKIP  kips-freshers/physics/P-U09-electronics-modern-physics.pdf
+SKIP  kips-freshers/physics/P-U10-atomic-spectra-nuclear.pdf
+SKIP  kips-freshers/chemistry/C-U02-atomic-structure-bonding.pdf
+SKIP  kips-freshers/chemistry/C-U03-states-of-matter.pdf
+SKIP  kips-freshers/chemistry/C-U04-equilibrium-kinetics.pdf
+SKIP  kips-freshers/chemistry/C-U05-thermochem-electrochem.pdf
+SKIP  kips-freshers/chemistry/C-U06-s-p-block-transition.pdf
+SKIP  kips-freshers/chemistry/C-U01-fundamental-concepts.pdf
+SKIP  kips-freshers/chemistry/C-U08-benzene-alkyl-halides.pdf
+SKIP  kips-freshers/chemistry/C-U09-alcohols-phenols-aldehydes.pdf
+SKIP  kips-freshers/chemistry/C-U07-organic-hydrocarbons.pdf
+SKIP  kips-freshers/chemistry/C-U10-carboxylic-macromolecules.pdf
+SKIP  kips-freshers/biology/B-U01-cell-structure-function.pdf
+SKIP  kips-freshers/biology/B-U03-bioenergetics.pdf
+SKIP  kips-freshers/biology/B-U04-biodiversity-biotech.pdf
+SKIP  kips-freshers/biology/B-U02-biological-molecules-enzymes.pdf
+START kips-freshers/biology/B-U06-digestion-respiration.pdf
+{"base":"B-U06-digestion-respiration","pages":7,"ocr_pages":5,"chars":17131}
+DONE  kips-freshers/biology/B-U06-digestion-respiration.pdf
+START kips-freshers/biology/B-U07-circulation-immunity.pdf
+{"base":"B-U07-circulation-immunity","pages":7,"ocr_pages":5,"chars":16416}
+DONE  kips-freshers/biology/B-U07-circulation-immunity.pdf
+START kips-freshers/biology/B-U09-reproduction-support-movement.pdf
+{"base":"B-U09-reproduction-support-movement","pages":7,"ocr_pages":5,"chars":19831}
+DONE  kips-freshers/biology/B-U09-reproduction-support-movement.pdf
+START kips-freshers/biology/B-U08-coordination-control.pdf
+{"base":"UHS-2023-pastpaper-with-key","pages":46,"ocr_pages":46,"chars":115467}
+DONE  uhs-past-papers/UHS-2023-pastpaper-with-key.pdf
+START kips-freshers/biology/B-U05-homeostasis.pdf
+{"base":"B-U05-homeostasis","pages":7,"ocr_pages":5,"chars":16612}
+DONE  kips-freshers/biology/B-U05-homeostasis.pdf
+START kips-freshers/biology/B-U10-variation-genetics-evolution.pdf
+{"base":"B-U08-coordination-control","pages":7,"ocr_pages":5,"chars":17210}
+DONE  kips-freshers/biology/B-U08-coordination-control.pdf
+SKIP  kips-freshers/english/E-U01-subject-verb-agreement.pdf
+SKIP  kips-freshers/english/E-U02-clauses-conjunctions.pdf
+SKIP  kips-freshers/english/E-U05-misc-mistakes-modifiers.pdf
+SKIP  kips-freshers/english/E-U07-active-passive-voice.pdf
+SKIP  kips-freshers/english/E-U04-combination-mistakes.pdf
+SKIP  kips-freshers/english/E-U09-nouns-determiners.pdf
+SKIP  kips-freshers/english/E-U08-narration-punctuation.pdf
+SKIP  kips-freshers/english/E-U10-pronouns-comprehension.pdf
+SKIP  kips-freshers/english/E-U06-prepositions.pdf
+SKIP  kips-freshers/english/E-U03-tenses-verb-forms.pdf
+SKIP  kips-freshers/lr/LR-U02-logical-problems.pdf
+SKIP  kips-freshers/lr/LR-U03-logical-deductions.pdf
+SKIP  kips-freshers/lr/LR-U05-cause-and-effect.pdf
+SKIP  kips-freshers/lr/LR-U01-letter-symbol-series.pdf
+SKIP  kips-freshers/lr/LR-U06-critical-thinking.pdf
+SKIP  kips-freshers/lr/LR-U04-course-of-action.pdf
+SKIP  kips-freshers/swifts/SW-lr.pdf
+SKIP  kips-freshers/swifts/SW-physics.pdf
+SKIP  kips-freshers/swifts/SW-english.pdf
+SKIP  kips-freshers/swifts/SW-biology.pdf
+SKIP  kips-freshers/swifts/SW-chemistry.pdf
+SKIP  kips-freshers/combined/COMB-3-phy-eng-lr.pdf
+SKIP  kips-freshers/combined/COMB-2-bio-chem.pdf
+SKIP  kips-repeaters/lr/LR-U01-letter-number-series.pdf
+SKIP  kips-repeaters/lr/LR-U02-logical-problems.pdf
+SKIP  kips-repeaters/SOS-regular.pdf
+SKIP  kips-repeaters/SOS-early-prep.pdf
+SKIP  kips-repeaters/complete-sets/EP-chemistry-u1-10.pdf
+SKIP  kips-repeaters/complete-sets/EP-biology-u1-10.pdf
+START kips-repeaters/complete-sets/EP-physics-u1-10.pdf
+{"base":"B-U10-variation-genetics-evolution","pages":7,"ocr_pages":5,"chars":17542}
+DONE  kips-freshers/biology/B-U10-variation-genetics-evolution.pdf
+SKIP  kips-repeaters/complete-sets/EP-english-u1-10.pdf
+START shortlistings/SL-physics-one-page.pdf
+{"base":"SL-physics-one-page","pages":15,"ocr_pages":15,"chars":50095}
+DONE  shortlistings/SL-physics-one-page.pdf
+START shortlistings/SL-chemistry-one-page.pdf
+{"base":"EP-physics-u1-10","pages":51,"ocr_pages":50,"chars":152431}
+DONE  kips-repeaters/complete-sets/EP-physics-u1-10.pdf
+START shortlistings/SL-organic-one-page-remaining.pdf
+{"base":"SL-organic-one-page-remaining","pages":5,"ocr_pages":5,"chars":18651}
+DONE  shortlistings/SL-organic-one-page-remaining.pdf
+START shortlistings/SL-biology-national-ultimatum.pdf
+Line cannot be recognized!!
+DONE  shortlistings/SL-chemistry-one-page.pdf
+START shortlistings/SL-imp-mdcat.pdf
+{"base":"SL-imp-mdcat","pages":1,"ocr_pages":0,"chars":298}
+DONE  shortlistings/SL-imp-mdcat.pdf
+Line cannot be recognized!!
+DONE  shortlistings/SL-biology-national-ultimatum.pdf
+{"base":"UHS-year-wise-compilation-with-key","pages":182,"ocr_pages":182,"chars":546223}
+DONE  uhs-past-papers/UHS-year-wise-compilation-with-key.pdf
+QUEUE-COMPLETE

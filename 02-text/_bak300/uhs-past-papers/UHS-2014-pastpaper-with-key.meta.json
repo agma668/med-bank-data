@@ -1,0 +1,162 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/uhs-past-papers/UHS-2014-pastpaper-with-key.pdf",
+  "base": "UHS-2014-pastpaper-with-key",
+  "total_pages": 25,
+  "extracted_pages": 25,
+  "ocr_pages": 25,
+  "total_chars": 64747,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 2304
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 2722
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 2011
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 1975
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 2582
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 3158
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 2623
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 3385
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 2536
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3362
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 2720
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 3007
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 2980
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=94",
+      "chars": 3156
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 2897
+    },
+    {
+      "page": 16,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3484
+    },
+    {
+      "page": 17,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 3578
+    },
+    {
+      "page": 18,
+      "method": "ocr",
+      "note": "ocr_conf=93",
+      "chars": 3595
+    },
+    {
+      "page": 19,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3817
+    },
+    {
+      "page": 20,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 3425
+    },
+    {
+      "page": 21,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 2158
+    },
+    {
+      "page": 22,
+      "method": "ocr",
+      "note": "ocr_conf=61",
+      "chars": 2830
+    },
+    {
+      "page": 23,
+      "method": "ocr",
+      "note": "ocr_conf=94",
+      "chars": 73
+    },
+    {
+      "page": 24,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 184
+    },
+    {
+      "page": 25,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 185
+    }
+  ],
+  "generated_at": "2026-12-04T23:34:32.828Z"
+}

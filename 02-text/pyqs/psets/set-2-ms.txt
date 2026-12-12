@@ -1,0 +1,240 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/psets/set-2-ms.pdf
+# pages: 1-2 of 2
+
+
+===== PAGE 1 [text] =====
+Answer Key
+ Fluid Dynamics
+ Main Questions
+ 1. B
+2. B
+3. C
+4. C
+5. C
+6. A
+7. A
+8. A
+9. B
+10. C
+11. A
+12. A
+13. A
+14. D
+15. B
+ Additional Questions
+ 1. A
+2. C
+3. A
+4. C
+5. D
+6. C
+7. C
+8. A
+9. C
+10. C
+ Simple Harmonic Motion
+ Main Questions
+ 1. D
+2. D
+3. B
+4. A
+5. B
+6. B
+7. C
+8. D
+9. A
+10. B
+11. A
+12. D
+13. B
+14. E
+15. B
+16. E
+17. A
+18. D
+19. B
+20. B
+21. D
+22. D
+23. C
+24. B
+ Additional Questions
+ 1. A
+2. C
+3. C
+4. C
+5. C
+6. C
+7. C
+8. C
+9. A
+10. A
+ Waves
+ Main Questions
+ 1. D
+2. B
+3. D
+4. B
+5. C
+6. C
+7. C
+8. C
+9. A
+10. D
+11. B
+12. D
+13. A
+14. B
+15. C
+16. A
+17. B
+18. A
+19. D
+20. D
+21. C
+22. B
+23. B
+24. A
+25. B
+26. C
+27. C
+28. C
+29. A
+30. B
+31. A
+32. D
+33. B
+34. B
+35. C
+36. C
+37. C
+38. B
+39. C
+40. A
+41. B
+42. A
+43. A
+44. B
+45. D
+46. B
+47. C
+48. B
+49. C
+50. B
+51. A
+52. C
+53. A
+54. C
+55. B
+56. D
+57. D
+58. C
+59. D
+60. B
+61. A
+62.
+N/A
+63. A
+64. B
+65. D
+66. B
+67. C
+68. A
+69. A
+70. B
+71. A
+72. D
+73. D
+74. A
+75. B
+76. A
+77. D
+78. B
+79. D
+80. A
+81. C
+82. C
+83. A
+84. C
+85. C
+86. D
+87. B
+ Additional Questions
+ 1. C
+2. C
+3. A
+4. A
+5. A
+6. A
+7. A
+8. A
+9. A
+10. A
+11. A
+12. A
+13. A
+14. A
+15. A
+ Thermodynamics
+ Main Questions
+ 1. A
+2. B
+3. B
+4. A
+5. D
+6. C
+7. A
+8. B
+9. D
+10. D
+11. A
+12. C
+13. B
+14. C
+15. A
+16. B
+17. B
+18. B
+19. A
+20. B
+21. E
+22. A
+23. C
+24. D
+25. C
+26. C
+27. B
+28. D
+29. C
+30. B
+1
+
+===== PAGE 2 [text] =====
+31. C
+32. D
+33. C
+34. E
+35. C
+36. C
+37. B
+38. D
+39. A
+40. C
+41. C
+42. D
+43. C
+44. A
+ Additional Questions
+ 1. A
+2. A
+3. A
+4. A
+5. A
+6. A
+7. A
+8. A
+9. A
+10. A
+11. A
+12. A
+2

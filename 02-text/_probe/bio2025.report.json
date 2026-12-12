@@ -1,0 +1,18 @@
+{
+  "perFile": [
+    {
+      "file": "BIO-past-paper-2025.txt",
+      "questions": 382,
+      "answered": 300,
+      "key_page": 28,
+      "key_entries": 300,
+      "key_conflicts": 0
+    }
+  ],
+  "totals": {
+    "questions": 382,
+    "answered": 300,
+    "complete_options": 343,
+    "flagged": 39
+  }
+}

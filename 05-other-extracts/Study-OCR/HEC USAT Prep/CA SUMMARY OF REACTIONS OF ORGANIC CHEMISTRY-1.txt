@@ -1,0 +1,462 @@
+STUDY MATERIAL — EXTRACTED TEXT
+CA SUMMARY OF REACTIONS OF ORGANIC CHEMISTRY-1
+Source: C:/Users/admin/Downloads/EDWEB KNOWLEDGE BASE/USAT-M-Prep/CA SUMMARY OF REACTIONS OF ORGANIC CHEMISTRY-1.pdf
+PDF pages: 9
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+--- PDF page 1 ---
+
+ANEES HUSSAIN
+
+              SUMMARY OF REACTIONS OF ORGANIC CHEMISTRY
+
+i. Combustion Reaction:
+
+CxHy + (x+𝑦) O2             xCO2 + 𝑦 H2O
+
+                   4                      2
+
+ii. Oxidation Reaction:
+
+Alkane               Alcohol
+               (Conditions: Cu/200atm/400oC)
+
+Alcohol             Aldehyde from 1o Alcohol/Ketone from 2o Alcohol
+               (Conditions: Cu/200atm/400oC, KMnO4, K2Cr2O7/H2SO4)
+
+Aldehyde/Ketone             Carboxylic acid
+
+               (Conditions: Cu/200atm/400oC, KMnO4, K2Cr2O7/H2SO4)
+
+Alkene                     Glycol/Diol,          Epoxide,       Ozonide
+
+               (Conditions: KMnO4) (Conditions: O2, Ag2O/300oC) (Conditions: O3,Zn/H2O)
+
+Alkyne                Carboxylic acid
+               (Conditions: KMnO4/ O3)
+
+Benzene               Maleic anhydride,              Benzene triozonide
+               (Conditions: O2, V2O5/450oC)      (Conditions: O3,Zn/H2O)
+
+Alkyl Benzene               Benzoic acid
+
+               (Conditions: KMnO4, K2Cr2O7/H2SO4)
+
+Cumene              Phenol + Acetone
+               (Conditions: O2, 60-80oC, H2SO4)
+
+iii. Reduction/Hydrogenation Reaction:
+
+Alkene/Alkyne               Alkane
+
+               [Conditions: H2, Ni(heat)/Pt/Pd]
+
+Alkyne (Partial reduction)            Cis-Alkene,                       Trans-alkene
+                            (Conditions: Lindlar’s catalyst)    (Conditions: Na, liq. NH3)
+
+Alkyl halide               Alkane
+
+         [Conditions: H2, Ni(heat)/Pt/Pd or Metal/Acid]
+
+Nitrile                                   Amine
+               [Conditions: LiAlH4/H2, Rh. Al2O3/H2, Ni(heat)]
+
+         Nitro compounds    Amine
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)
+
+--- PDF page 2 ---
+
+Amide                   ANEES HUSSAIN
+Benzene
+         (Conditions: Metal, Acid)
+               Amine
+
+         (Conditions: LiAlH4/Br2, KOH)
+                 Cyclohexane
+
+         [Conditions: H2, Ni(heat)/Pt/Pd]
+
+Phenol                     Cyclohexanol,         Benzene
+                                          [Conditions: Zn(dust)]
+        [Conditions: H2, Ni(heat)/Pt/Pd]
+
+Toluene        Benzene
+         (Conditions: 580-760oC, Co-Mo)
+
+Aldehyde/Ketone (Complete reduction)                           Alkane
+
+         [Conditions: Zn-Hg, HCl (Clemmenson’s red), N2H4, KOH (Wolf-kishner red)]
+
+Aldehyde/Ketone (Partial reduction)                Alcohol
+                                          (Conditions: NaBH4/LiAlH4)
+
+Carboxylic acid (Partial reduction)               Alcohol
+                                          (Conditions: LiAlH4)
+
+Carboxylic acid (Complete reduction)               Alkane
+                                          (Conditions: HI, red Phosphorous)
+
+Ester           Alcohol
+         (Conditions: LiAlH4)
+
+iv. Substitution Reaction:
+   • Free radical substitution reaction:
+
+Alkane                     Alkyl halide
+
+         (Conditions: X2, Sunlight)
+
+Order of reactivity of X2,
+
+                                          F2 > Cl2 > Br2 > I2
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)
+
+--- PDF page 3 ---
+
+ANEES HUSSAIN
+
+• Electrophilic substitution reaction:
+
+                           Sulphonation   Benzene sulphonic acid
+
+                           (Conditions: Concentrated H2SO4)
+
+                           Nitration      Nitro benzene
+
+                           (Conditions: Concentrated HNO3, Concentrated H2SO4)
+
+Benzene                    Alkylation     Alkyl benzene
+
+                                          (Conditions: R-X, AlCl3)
+
+                           Acylation           Acyl benzene
+                           Halogenation   (Conditions: R-CO-X, AlCl3)
+
+                                                  Halo benzene
+                                           (Conditions: X2, FeCl3)
+
+                           (ortho major at 15-20oC, para major at 100oC)
+
+                           Sulphonation   o,p-phenol sulphonic acid
+
+                                          (Conditions: Concentrated H2SO4)
+
+                           Nitration      o,p-nitro phenol/ picric acid
+
+                                      (Conditions: Diltue HNO3/ Concentrated HNO3)
+
+Phenol                     Nitrosation     o,p-nitroso phenol (o=minor, p=major)
+                                          (Conditions: HNO2)
+
+                           Bromination           o,p bromo phenol/ 2,4,6-tribromo phenol
+                                          (Conditions: Br2, CS2/ Br2, H2O)
+
+                                        (ortho major at 120-140oC, para major at 240oC)
+
+                           Carboxylation  o,p-hydroxy benzoate
+
+                           (Kolbe’s Schmitt Reaction)
+
+• p-niroso phenol show tautomerism with para benzoquinone monoxime (yellow crystals)
+• o-hydroxy benzoate also known as sodium salicylate (salt of salicylic acid=4-hydroxy
+
+    benzoic acid)
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)
+
+--- PDF page 4 ---
+
+ANEES HUSSAIN
+
+• Nucleophilic substitution reaction:
+
+                                         OH-(aq)          Alcohol
+
+                                         OR-      Ether
+
+Alkyl halide                             SH-      Thioalcohol/ Mercaptan
+                                         NH2-     Amine
+
+                                         COOR-            Ester
+
+                                         CN-      Cynaide/Nitrile
+
+                                    HX            Alkyl halide
+
+                                    (Lucas’s test to distinguish b/w 1o,2o & 3o Alcohol)
+
+Alcohol                             SOCl2(pyridine)/ PCl3/ PCl5       Alkyl halide
+
+                                    NH3           Amine
+
+Order of reactivity of Alcohol,
+
+                                                  1o < 2o < 3o
+
+                                         SOCl2(pyridine)           Acyl/Acid halide
+
+Carboxylic acid                         Alcohol           Ester
+
+                                         NH3      Amide
+
+v. Hydration/Hydrolysis:
+
+Alkene                     Alcohol
+
+        (Conditions: H2O, Concentrated H2SO4)
+
+Alkyne                     Aldehyde (Ethyne), Ketone (Other Alkynes)
+                            (Conditions: H2O, HgSO4, H2SO4, 75oC)
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)
+
+--- PDF page 5 ---
+
+Grignard’s reagent           ANEES HUSSAIN
+
+                              Alkane
+                    (Conditions: H2O)
+
+Acyl/ Acid halide
+
+Acid anhydride
+
+Ester                                            Carboxylic acid
+
+Amide
+
+Nitrile
+
+Calcium carbide             Ethyne
+
+Benzene diazonium chloride                       Phenol
+
+                               (Conditions: T > 10oC)
+
+vi. Elimination reaction:
+
+Mono halide (Dehydrohalogenation)                        Alkene
+
+                                    (Conditions: Alcoholic KOH)
+
+Di halide (Dehalogenation)             Alkene
+                                    [Conditions: Zn(dust)]
+
+Alcohol (Dehydration)               Alkene
+
+                    (Conditions: H2SO4, 170-180oC)
+
+Di halide (Dehydrohalogenation)                 Alkyne
+                                    (Conditions: Alcoholic KOHexcess)
+
+Tetra halide (Dehalogenation)                    Alkyne [Conditions: Zn(dust/excess)]
+
+Methanol (Dehydrogenation)                       Formaldehyde
+
+                    (Conditions: CuO, MoO, 300oC )
+
+Ethanol (Dehydrogenation)                        Acetaldehyde
+
+                    (Conditions: Cu, Ni, 180oC )
+
+• Other dehydrating agent includes Al2O3 (360oC), Al2O3/H3PO4 (250oC) and P2O5
+• Dehydration of alcohol also produces Alkyl hydrogen sulphate (Room Temperature) and
+
+    Ether (Excess of alcohol at 140oC)
+• Dehydration of carboxylic acid give Acid anhydride using P2O5
+
+                                                 Using quick lime          Alkane
+
+         Carboxylic acid salt (Decarboxylation)          Dry distillation  Carbonyl compound
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)
+
+--- PDF page 6 ---
+
+ANEES HUSSAIN
+
+vii. Addition reaction:
+   • Electrophilic addition reaction:
+
+                           X2 (Halogenation)           Vicinal dihalide
+
+                           Order of reactivity of X2,
+
+                                              F2 > Cl2 > Br2 > I2
+
+Alkene                     HX (Hydrohalogenation)      Mono halide
+
+        Order of reactivity of HX,
+
+                                              HF < HCl < HBr < HI
+
+                           HOX (Halohydration)         Halohydrin
+
+                           X2 (Halogenation)           Tetra halide
+
+                           Order of reactivity of X2,
+
+                                              F2 > Cl2 > Br2 > I2
+
+Alkyne                     HX (Hydrohalogenation)      Geminal dihalide (A/c to Markownikof’s rule)
+
+        Order of reactivity of HX,
+
+                                              HF < HCl < HBr < HI
+
+                           HCN         Vinyl cyanide/ Acrylonitrile
+
+• Hydrogenation and Hydration of alkene and alkyne are also electrophilic addition which are
+    already discussed above
+
+• Hydrogenation of alkene and alkyne also known as Sabatier-Sendern’s reaction. Its application
+    includes conversion of vegetable oil into vegetable ghee
+
+•
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)
+
+--- PDF page 7 ---
+
+ANEES HUSSAIN
+
+• Nucleophilic addition reaction:
+
+                           HCN (Base catalyzed)               Cyanohydrin
+
+                           Grignard’s reagent (Base catalyzed)             Alcohol
+
+                                 (Formaldehyde = 1o, Other Aldehyde = 2o, Ketone=3o)
+
+                           NaHSO3 (Base catalyzed)              Bisulphite addition product (white ppt)
+
+                                 (Test to distinguish b/w carbonyl and non-carbonyl compounds)
+
+                                 Aldol condensation             Given by those containing α-hydrogen
+
+                           Base
+
+                                 Cannizaro’s reaction Given by those containing no α-hydrogen
+
+                                 (Disproportion reaction)
+
+                           Iodoform reaction (Base catalyzed) Given by methyl Aldehyde/Ketone
+
+Carbonyl
+compound
+
+                           Hydroxyl amine (Acid catalyzed)         Oxime
+
+                           Hydrazene (Acid catalyzed)         Hydrazone
+
+                           Phenyl hydrazene (Acid catalyzed)       Phenyl hydrazone
+
+                2,4-dinitro phenyl hydrazene 2,4-dinitro phenyl hydrazone(yellow/orange ppt)
+              (Acid catalyzed) (Test to distinguish b/w carbonyl and non-carbonyl compound)
+
+                           Alcohol (Acid catalyzed)    Hemiacetal          Acetal
+
+                                 (Ketone does not give this reaction)
+
+• Cyanohydrin on hydrolysis gives α-hydroxy carboxylic acid
+• Bisulphite addition product on hydrolysis gives corresponding carbonyl compounds
+
+viii. Polymerization reaction:
+
+Ethene                     Polythene (Conditions: 400oC(FTB)/200oC (STB), 100 atm, Traces of O2)
+
+• For good quality polythene use TiCl4 & Al(C2H5)3
+
+                           Divinyl acetylene (Conditions: NH4Cl, Cu2Cl2)
+
+Ethyne
+
+                           Benzene [Conditions: Cu tube, 300oC (PTB)/ Organo Ni (STB)]
+
+• Vinyl acetylene on reacting with HCl gives Chloroprene which on polymerization gives Neoprene
+    (Synthetic rubber)
+                                       Bakelite (On reacting with phenol)
+
+Formaldehyde
+
+                                 Meta formaldehyde (Conditions: Dil. H2SO4)
+
+         Acetaldehyde           Para-aldehyde (Conditions: Dil. H2SO4)
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)
+
+--- PDF page 8 ---
+
+ANEES HUSSAIN
+
+ix. Acidic nature:
+
+                           Na, NH3         Sodium alkynide (white ppt)
+
+Terminal Alkyne            AgNO3, NH3        Silver alkynide (white ppt)
+
+                           Cu2Cl2, NH3       Copper alkynide (red ppt)
+
+• Alkynides on reacting with dilute acids give corresponding alkyne so alkynides are used for
+    Preparation, Purification, Separation and Identification of alkynes
+
+Alcohol +                  Metal            Liberates H2 gas
+Phenol +                   Base            Salt & Water
+
+                                    Metal           Liberates H2 gas
+
+Carboxylic acid            Base            Salt & Water
+
+                           Carbonates and Bicarbonates                Liberates CO2 gas
+
+Order of acidic strength,
+                                 Carboxylic acid > Phenol > Water > Alcohol
+
+x. Other reactions:
+      • Wurtz & Frankland reaction:
+
+Alkyl halide + Na                          Longer chain alkane (Wurtz reaction)
+                                             (Conditions: Dry ether)
+
+Alkyl halide + Zn                          Longer chain alkane (Frankland reaction)
+                                            (Conditions: Dry ether)
+
+• Kolbe’s Electrolytic method:
+
+Salt of mono carboxylic acid (Electrolysis)                           Alkane
+
+Salt of saturated dicarboxylic acid (Electrolysis)                    Alkene
+
+Salt of unsaturated dicarboxylic acid (Electrolysis)                          Alkyne
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)
+
+--- PDF page 9 ---
+
+ANEES HUSSAIN
+
+• Williamson’s synthesis:
+
+Alcohol                    Ether
+                                   (Conditions: Na, R-X)
+
+• Dow’s process:
+
+Chlorobenzene              Phenol
+                            (Conditions: NaOHexcess, 300oC, 200 atm)
+
+Prepared By: Tayyab Nisar
+B.E Chemical (NED)

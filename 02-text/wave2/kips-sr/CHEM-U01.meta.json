@@ -1,0 +1,72 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-sr/CHEM-U01.pdf",
+  "base": "CHEM-U01",
+  "total_pages": 10,
+  "extracted_pages": 10,
+  "ocr_pages": 9,
+  "total_chars": 32012,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1087
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3238
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3417
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 4001
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3114
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 3951
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 4927
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 4253
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 3074
+    }
+  ],
+  "generated_at": "2026-12-05T00:56:51.265Z"
+}

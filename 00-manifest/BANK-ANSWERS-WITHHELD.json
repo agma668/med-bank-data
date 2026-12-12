@@ -1,0 +1,541 @@
+{
+ "withheld": 106,
+ "bank": {
+  "rows": 14428,
+  "four_option": 11985,
+  "incomplete": 2443,
+  "answered": 4422
+ },
+ "rows": [
+  {
+   "id": "BIO-past-paper-2022#7",
+   "letter": "B",
+   "stem": "Long term control such as rate of growth and sexual maturity"
+  },
+  {
+   "id": "BIO-past-paper-2022#20",
+   "letter": "B",
+   "stem": "How many phenotypes are possible for human ABO blood groups?"
+  },
+  {
+   "id": "BIO-past-paper-2022#46",
+   "letter": "B",
+   "stem": "Which of the following is NOT an example of disuse of organs"
+  },
+  {
+   "id": "BIO-past-paper-2022#99",
+   "letter": "D",
+   "stem": "Cell become dead due to the deposition of:"
+  },
+  {
+   "id": "BIO-past-paper-2022#121",
+   "letter": "B",
+   "stem": "When substrate combines the active site of an enzyme it indu"
+  },
+  {
+   "id": "BIO-past-paper-2022#132",
+   "letter": "B",
+   "stem": "The vacated vesicular follicle forms a fatty yellow structur"
+  },
+  {
+   "id": "BIO-past-paper-2022#156",
+   "letter": "D",
+   "stem": "Which one of the following part of human respiratory system "
+  },
+  {
+   "id": "BIO-past-paper-2022#162",
+   "letter": "D",
+   "stem": "A man of blood group A marries a woman of blood group B and "
+  },
+  {
+   "id": "BIO-past-paper-2022#201",
+   "letter": "B",
+   "stem": "The most common protein in nature is:"
+  },
+  {
+   "id": "BIO-past-paper-2022#220",
+   "letter": "C",
+   "stem": "Which of the following is an example of a joint called sutur"
+  },
+  {
+   "id": "BIO-past-paper-2024#36",
+   "letter": "C",
+   "stem": "Which of the following increases variation within a gene poo"
+  },
+  {
+   "id": "BIO-past-paper-2024#71",
+   "letter": "C",
+   "stem": "Which one of the following monosaccharides is a hexose-aldeh"
+  },
+  {
+   "id": "BIO-past-paper-2024#113",
+   "letter": "D",
+   "stem": "Lungs are covered with double layered thin membranous sacs c"
+  },
+  {
+   "id": "BIO-past-paper-2024#190",
+   "letter": "C",
+   "stem": "Name the protein complex that stabilizes the separated stran"
+  },
+  {
+   "id": "BIO-past-paper-2024#213",
+   "letter": "D",
+   "stem": "The site of maturation and storage of sperms is:"
+  },
+  {
+   "id": "BIO-past-paper-2024#236",
+   "letter": "C",
+   "stem": "This process inhibits the metabolism and growth of anaerobic"
+  },
+  {
+   "id": "BIO-past-paper-2024#267",
+   "letter": "C",
+   "stem": "Activation of all of the following enzymes need a regulatory"
+  },
+  {
+   "id": "BIO-past-paper-2025#6",
+   "letter": "C",
+   "stem": "Which organelle gives rise to primary lysosomes through budd"
+  },
+  {
+   "id": "BIO-past-paper-2025#86",
+   "letter": "C",
+   "stem": "What happens to the pressure and volume of the thoracic cavi"
+  },
+  {
+   "id": "BIO-past-paper-2025#126",
+   "letter": "D",
+   "stem": "Which of the following is the causative agent of Gonorrhea?"
+  },
+  {
+   "id": "BIO-past-paper-2025#131",
+   "letter": "D",
+   "stem": "Cholesterol and phospholipids are mainly synthesized in live"
+  },
+  {
+   "id": "BIO-past-paper-2025#237",
+   "letter": "D",
+   "stem": "The complementary base pairing in DNA is important because i"
+  },
+  {
+   "id": "PYQ-circular-motion#15",
+   "letter": "B",
+   "stem": "The number of r evolutions in 3π radians is:"
+  },
+  {
+   "id": "PYQ-circular-motion#34",
+   "letter": "C",
+   "stem": "In cir cular motion, if angular displacement is kept constan"
+  },
+  {
+   "id": "PYQ-circular-motion#39",
+   "letter": "B",
+   "stem": "Which of the following is the corr ect set of r elations?"
+  },
+  {
+   "id": "PYQ-circular-motion#48",
+   "letter": "C",
+   "stem": "One wheel has a diameter of 30 inches and a second wheel has"
+  },
+  {
+   "id": "PYQ-circular-motion#79",
+   "letter": "D",
+   "stem": "Centrifugal for ce ="
+  },
+  {
+   "id": "PYQ-circular-motion#92",
+   "letter": "B",
+   "stem": "Every particle of a r otating disc moves with:"
+  },
+  {
+   "id": "PYQ-circular-motion#96",
+   "letter": "B",
+   "stem": "In r otatory motion, angular momentum plays a r ole which is"
+  },
+  {
+   "id": "Physics-set2-test#30",
+   "letter": "C",
+   "stem": "For an ideal gas, the relationship between Cp and Cv is:"
+  },
+  {
+   "id": "Physics-set2-test#53",
+   "letter": "D",
+   "stem": "During an adiabatic expansion of a gas:"
+  },
+  {
+   "id": "Physics-set2-test#68",
+   "letter": "D",
+   "stem": "What is the velocity of a transverse wave travelling along a"
+  },
+  {
+   "id": "Physics-set2-test#106",
+   "letter": "C",
+   "stem": "A simple harmonic oscillator has a time period of 10 seconds"
+  },
+  {
+   "id": "Physics-set2-test#167",
+   "letter": "D",
+   "stem": "After 1α and 2β emissions:"
+  },
+  {
+   "id": "UHS-2009-pastpaper-with-key#42",
+   "letter": "C",
+   "stem": "A tiny droplet of oil of density 'p’ and radius 'r’ falls th"
+  },
+  {
+   "id": "UHS-2009-pastpaper-with-key#128",
+   "letter": "B",
+   "stem": "He has been working in this department since the last five y"
+  },
+  {
+   "id": "UHS-2011-pastpaper-with-key#14",
+   "letter": "A",
+   "stem": "What is the period of mass spring system during SHM if the r"
+  },
+  {
+   "id": "UHS-2012-pastpaper-with-key#39",
+   "letter": "C",
+   "stem": "First law of thermodynamics under adiabatic conditions can b"
+  },
+  {
+   "id": "UHS-2012-pastpaper-with-key#44",
+   "letter": "B",
+   "stem": "Which one of the following is I-V curve of a junction diode?"
+  },
+  {
+   "id": "UHS-2012-pastpaper-with-key#52",
+   "letter": "B",
+   "stem": "Structure of dipeptide is 0 | HN SOE Secon) CH, This is call"
+  },
+  {
+   "id": "UHS-2012-pastpaper-with-key#109",
+   "letter": "A",
+   "stem": "Aslam was badly cudgeled from his step-brother. He received "
+  },
+  {
+   "id": "UHS-2013-pastpaper-with-key#16",
+   "letter": "C",
+   "stem": "A 4.0 m long wire is subjected to stretching force and its l"
+  },
+  {
+   "id": "UHS-2015-pastpaper-with-key#35",
+   "letter": "C",
+   "stem": "If a resistor having resistance 'R’ is cut into three equal "
+  },
+  {
+   "id": "UHS-2015-pastpaper-with-key#101",
+   "letter": "B",
+   "stem": "What is the correct relation between pH and pK?"
+  },
+  {
+   "id": "UHS-2016-pastpaper-with-key#108",
+   "letter": "B",
+   "stem": "When he was a child, every time he were naughty, his foster-"
+  },
+  {
+   "id": "BIO-U04#6",
+   "letter": "D",
+   "stem": "Which one is a cell-encoded protein formed;in response to in"
+  },
+  {
+   "id": "BIO-U04#9",
+   "letter": "C",
+   "stem": "Restrictionjendonucle are nes of bacteria” which they use fo"
+  },
+  {
+   "id": "BIO-U04#45",
+   "letter": "A",
+   "stem": "Following is the diagram o A ria, identify the oture from 1 "
+  },
+  {
+   "id": "BIO-U08#28",
+   "letter": "A",
+   "stem": "A nerve impulse will travel through a nerve fibre only if it"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__AKU PAST PAPER 2013#3",
+   "letter": "C",
+   "stem": "Angular momentum has the same unit as of : c-. Plank’s Conta"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__AKU Recreated Exam#11~2",
+   "letter": "D",
+   "stem": "For perfect destructive interference, the angle should be:"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#4~4",
+   "letter": "C",
+   "stem": ". Sophisticated C) Slow"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#8~5",
+   "letter": "C",
+   "stem": ". Tenacious"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#14~5",
+   "letter": "D",
+   "stem": ". Candid Page 17 of 141"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#15~5",
+   "letter": "C",
+   "stem": ". Exuberant"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#16~5",
+   "letter": "C",
+   "stem": ". Fastidious C) Meticulous"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#17~5",
+   "letter": "D",
+   "stem": ". Inscrutable D) Mysterious"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#20~4",
+   "letter": "D",
+   "stem": ". Mellifluous D) Discordant"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#27~2",
+   "letter": "D",
+   "stem": ". Ebullient D) Dishonest"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#28~2",
+   "letter": "C",
+   "stem": ". Perfidious"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#36",
+   "letter": "D",
+   "stem": ". Jocularity"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#50",
+   "letter": "C",
+   "stem": ". Kaleidoscopic"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#57",
+   "letter": "D",
+   "stem": ". Reclusive"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#59",
+   "letter": "D",
+   "stem": ". Tenuous D) Fragile"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#64",
+   "letter": "C",
+   "stem": ". Ephemeral"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#73",
+   "letter": "D",
+   "stem": ". Nefarious D) Wicked"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#77",
+   "letter": "D",
+   "stem": ". Reclusive"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#32~2",
+   "letter": "C",
+   "stem": ". Beautiful C) Huge"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#37~2",
+   "letter": "D",
+   "stem": ". Clean D) Immaculate"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#39~2",
+   "letter": "C",
+   "stem": ". Cold C) Dull"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#47~2",
+   "letter": "D",
+   "stem": ". Dry D) Premature"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#51~2",
+   "letter": "D",
+   "stem": ". Expensive D) Pricey"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#54~2",
+   "letter": "D",
+   "stem": ". Funny D) Jubilant"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#57~2",
+   "letter": "C",
+   "stem": ". Heavy C) Massive"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#58~2",
+   "letter": "D",
+   "stem": ". Helpful D) Useful"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#61~2",
+   "letter": "D",
+   "stem": ". Abstruse D) Symphony"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#62~2",
+   "letter": "C",
+   "stem": ". Cacophony"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#63~2",
+   "letter": "D",
+   "stem": ". Defenestration"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#64~2",
+   "letter": "C",
+   "stem": ". Ephemeral C) Transient"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#69~2",
+   "letter": "C",
+   "stem": ". Inscrutable"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#76~2",
+   "letter": "C",
+   "stem": ". Meritorious"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#77~2",
+   "letter": "D",
+   "stem": ". Nefarious"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#81~2",
+   "letter": "C",
+   "stem": ". Placid C) Secure"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#87~2",
+   "letter": "D",
+   "stem": ". Tenuous D) Nowhere"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#1~2",
+   "letter": "C",
+   "stem": ". Antonym of \"Perspicacious\" is: C) Obtuse"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#13~7",
+   "letter": "C",
+   "stem": ". Antonym of \"Torpid\" is: Page 48 of 141"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#14~6",
+   "letter": "C",
+   "stem": ". Antonym of \"Vacillate\" is:"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#15~7",
+   "letter": "C",
+   "stem": ". Antonym of \"Vigilant\" is: C) Negligent"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#7~6",
+   "letter": "B",
+   "stem": "She has been working on her C) from"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#10~9",
+   "letter": "B",
+   "stem": "I'm satisfied __ the service I D) of received. with"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__HEC English Notes#7~15",
+   "letter": "C",
+   "stem": "He ___the terms of the contract. C) accepted"
+  },
+  {
+   "id": "OTHER-MCQ-OCR__USAT_Pre_Medical_Sample#5",
+   "letter": "D",
+   "stem": "If you are UNFAMILIAR to something it means you are not ____"
+  },
+  {
+   "id": "ETEA-MDCAT-2024#77",
+   "letter": "C",
+   "stem": "Forward reaction is the one that"
+  },
+  {
+   "id": "ETEA-MDCAT-2024#88",
+   "letter": "B",
+   "stem": "AH can be measured indirectly by applying"
+  },
+  {
+   "id": "ETEA-MDCAT-2024#94",
+   "letter": "C",
+   "stem": "Which of the following alkali metal forms only normal oxide "
+  },
+  {
+   "id": "ETEA-MDCAT-2024#182",
+   "letter": "C",
+   "stem": "Punctuate the following sentence correctly. Lets meet at Sar"
+  },
+  {
+   "id": "ETEA-MDCAT-2024#199",
+   "letter": "C",
+   "stem": "Find out the missing term in the sequence: 15, 14, 12, 9?"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#19",
+   "letter": "B",
+   "stem": "Mendel's law of independent assortment b) Aid B cells in the"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#33",
+   "letter": "B",
+   "stem": "The cells of the endoderm of ¢) Heat of ionization"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#77",
+   "letter": "C",
+   "stem": "Which of the following organic acid does b) 4.761 A° NOT hav"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#135",
+   "letter": "B",
+   "stem": "Atthe end of 14 min, 1/16 of a sample of c) Q=W/V"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#138",
+   "letter": "C",
+   "stem": "Angular displacement is measured in Coordinate system (x,y,z"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#139",
+   "letter": "B",
+   "stem": "Centrifugal force component Bx=1, By=5 and Bz=-2. What"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#151",
+   "letter": "D",
+   "stem": "Ohm's law states that the current is 156) The compton’s effe"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#152",
+   "letter": "C",
+   "stem": "The ability to produce an electromotive d) The creation of i"
+  },
+  {
+   "id": "ETEA-RECONDUCTED-2023#182",
+   "letter": "C",
+   "stem": "The synonyms for promptly is 188) The queen of English besto"
+  }
+ ]
+}

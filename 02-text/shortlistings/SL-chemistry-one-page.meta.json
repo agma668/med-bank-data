@@ -1,0 +1,114 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/shortlistings/SL-chemistry-one-page.pdf",
+  "base": "SL-chemistry-one-page",
+  "total_pages": 17,
+  "extracted_pages": 17,
+  "ocr_pages": 16,
+  "total_chars": 48070,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text+ocr",
+      "note": "ocr_conf=48",
+      "chars": 49
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=30",
+      "chars": 2319
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=37",
+      "chars": 3147
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=34",
+      "chars": 3593
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=30",
+      "chars": 2888
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=32",
+      "chars": 3909
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=33",
+      "chars": 3086
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=32",
+      "chars": 3798
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=30",
+      "chars": 2289
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=28",
+      "chars": 1416
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=30",
+      "chars": 3258
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=33",
+      "chars": 3496
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=31",
+      "chars": 3424
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=33",
+      "chars": 3702
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=32",
+      "chars": 4305
+    },
+    {
+      "page": 16,
+      "method": "ocr",
+      "note": "ocr_conf=33",
+      "chars": 3057
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 334
+    }
+  ],
+  "generated_at": "2026-12-05T00:25:45.674Z"
+}

@@ -1,0 +1,197 @@
+# source: D:/MED-BANK/01-pdfs/kips-repeaters/complete-sets/EP-physics-u1-10.pdf
+# pages: 1-51 of 51
+
+
+===== PAGE 48 [ocr] =====
+|
+    bd   ,                ’      v. S
+? 80  1   <)  J    Ey Co       TT.
+Wf KIPSIMTERE "aS LS, of 3 gt
+tl a             NE ml) xSP    1 8.
+().17 The expression for the radius of the nth circular allowed orbit in the hydrogen atom is
+A ta tr                                   C.tr = nro
+Bra n’ a                             D.th =n/r,
+Q.18 First excitation potential energy of H-atom is
+A. 10.2 eV                            C.12.1eV
+B.13.6eV                                D.6¢V
+Q.19 The clectric charge on neutrino is
+A Positive                           C'. No charge
+B. Negative                                 D. None of these
+Q.20 The beta particles are ejected from the nucleus
+A. At same speed                             C. At different speed
+B. With constant speeds                       D. None of these
+Q.21 The emission of a gamma ray by radium-226 results
+A. thorium-236                               C. Radon-226
+B. cobalt-226                                           D. Radium-226
+Q.22 Cancerous tissue in a thyroid gland can be detected by the intake of
+A. Radio iodine                                    C. Radio carbon
+B. Radio sodium                                   D. Radio phosphors
+Q.23 During radioactive series parent nucleus is 2>X and last daughter nucleus is ,;'Y.
+How many a and B-particles are emitted during this change
+A. 6a. 3p      C. 40. 4p
+B. 6a, 23                               :           D. 4a, 6p
+Q.24 Which of given is correct relation for measuring the value of decay constant.
+UR Ree                                  J 3 2200
+NAt        :                                    N
+B.A= a                                    D. A= se
+ANAt                        At
+Q25 1S8Sv=
+         A.1GyxRBE                              C. 1 Gy/RBE
+B.2 Gy x RBE                                 D. RBE/1 Gy
+Q.26 The half-life of “Bi is 5 days, if we start with 50, 000 atoms of this isotopes, the
+number of atoms left over after 10 daysis                                             :
+             A. 50,000                                               C. 25,000
+:         B. 12,500           :                     D. 20,000            ;
+Q.27 During nuclear changes which of the following laws remain applicable
+:          A. Law of conservation of energy               C. Law of conservation of momentum
+B. Law of conservation of mass                   D. All of these
+Q.28 The rate of decay of radioactive element at a given instant of time is 10°
+"  disintegration/second. If the half-life of this element is 1 second, then the rate of
+decay after 2 second will be
+                                  A. 12 disintegration per sec           C. 500 disintegration per sec
+1                        B. 250 disintegration per sec                      D. 125 disintegration per sec
+Q.29 There is no change in A and Z of any radioactive element by the emission of
+A. a-particle                                       C. y-particle
+B. B-particle             :                        D. X-rays.
+Q.30 The quark named strange (s) having the charge of
+A. +273                           C.-23
+B.+1/3            D.-1/3
+Q.31 Neutron and proton are commonly known as
+|              A. Nucleon                                       C. Meson
+B. Boson                        + D.Quartz     .
+Q.32 An archaeologist analyses the wood in a prehistoric structure and finds that C"
+(Half-life = 5700 years) to C'? is only one- fourth of that found in the cells buried
+                   plants. The age of the wood is about
+A. 5700 years          C. 2850 years
+B. 11,400 years                                      D. 22,800 years
+PHYSICS MDCAT EARLIER PREP (A+ SERIES) (UNIT-10)                       PAGE 2 OF 4
+ CamScanner
+
+===== PAGE 49 [ocr] =====
+y    tf      /                            — :
+\                     mrss ml? & 4
+Y KIPS| Nr TrsTS        Mes ®  "    / y   / y  4   <p
+COL TP Ao
+oA HE 20 gala raclinnetive substance reduces to 10 g In 4 minutes, then in what time will       )
+RO of the sume subatance reduce to 10g?
+A Kmin                                  C 12min
+Io mm                             1.20 min
+OM Different pudionctive materinls huve
+A Same half-life                           C' Different half life
+I Same toil life                          (Both 'B & ‘C'
+OM] he unit of decay constant fu:
+Ase                          (sec
+I osee                            D. sec!
+O36 Which of the following is an example of continuous spectra?
+A. Black body radiation spectrum           C. Molecular spectrum
+13. Atomic spectrum                        D. Nitrogen spectrum
+Q.37 Lyman series contains the wavelength given by the formula:
+|        [I                            |        1
+Alpe)         C Ral)
+B lr a]              D. lor Eas
+Ey  37               ELE  =d
+Q.38 For Paschen Series, the value of 'n' starts from:         :
+A. 2                                        C.8
+B.6                                      -D.4
+Q.39 The radius of 1" Bohr’s orbit for hydrogen atom is: =                      :
+A. 0.053m                       C. 0.053mm
+B. 0.053nm                                      D. 0.053um        :                     "
+Q.40 In the state n = oo of hydrogen atom, total energy of electron is:                   |
+A. 52¢V                       :               C.98¢eV
+B. Zero                               D. 10.5eV
+Q.41 A photon  is emitted when an electron transitions from n = 3 to n ="2. This
+corresponds to:                                     |      :               Hg
+A. Lyman series                            C. Balmer series             ET
+B. Paschen series                                    D. Brackett series
+Q.42 The ionization energy of hydrogen is:                |            PF
+A.34eV                             C.13.6eV      ® J        3
+B.27.2¢eV                                  D. 54.4 eV                   va
+Q.43 The shortest wavelength in the Lyman series occurs when an electron transitions:
+A.n=2ton=l             C.n= wo ton=1   |      :
+B.n=3ton=1"            "D.n=1ton=2        0
+Q.44 The orbital speed ratio for n=1 to n=2 is:
+A. 1:2                                  C.2:1
+B. 1:4        LER                       D. 4:1            ;
+Q45 Sr decaysto jy Yby =       Cw                 |
+"A. Emission of o-particles                          C. Emission of B-particles
+B. Emission of 1a and 2f particles          D. Absorption of electrons
+Q.46 Half-life of a radioactive substance is T. The time taken for all the nuclei to
+disintegrate will be                           |          La
+A.2T               |                          C. Infinite
+B.4T                                       D. T?
+Q.47 The half-life of polonium is 140 days. After how many days, 16 gm polonium will be
+reduced to 1 gm (or 15g will decay)
+A. 700 days                           a            C. 280 days
+B. 560 days        D. 420 days
+Q.48 What is the respective number of a and fp particles emitted in the following
+radioactive decay 90X20—yY'®®
+A.6and 8                       ~ C.8and8
+B. 6 and 6    |            :         D. 8 and 6
+PHYSICS MDCAT EARLIER PREP (A+ SERIES) (UNIT-10)                       PAGE 3 OF 4
+ CamScanner
+
+===== PAGE 50 [ocr] =====
+:                                               J
+JEST                      |
+Wf KIPSImms 70m a   y 4    ‘    «&   |
+-~ "0   5   8
+Q 4% Helinm nucled are similar to
+\ Aha particles                               C Pern particles
+[F Camma particles                         1 Al of these
+Q 80 Radioactivity is purely a
+A Nuclear phenomena                      (Chemical phenomena
+B Physical phenomena                       1). None of these
+Q.51 The spontancous emission occurs in the atom which has atomic number
+A Greater then 82                           C. Smaller then 82
+B Equal to X2                          D. Greater then 92
+Q.82 The process of radioactive decay cannot be speeded up or slowed down by
+A. Physical methods                          C. Chemical methods
+B. Both ‘A" and *("                                 D. None of these
+Q.83 The decay rate is defined as
+A. Decay per second                              C. Decay of atoms
+B. Decayed no. of atoms                       D. Un-decayed no. of atoms
+Q.54 The half-life is a measurement of stability of
+A. Atoms                                        C. Element
+B. Radioactive elements                           D. Isotopes
+Q.55 Activity is proportional to number of
+A. Daughter nuclei                                    C. Decayed nuclei
+B. Undecayed nuclei           D. Father nuclei
+Q.56 The decay constant of the end product of radioactive series is
+A. Zero                                             C. Infinity
+B.12                                D. Less than 1
+Q.57 The equation of Rydberg constant is given by: ~~ .
+MN =A RH     A     -
+A. Ry =—        B. R, = .        C R=        D. p=
+Q.58 1 milli Curie of radioactivity is equal to
+A. 1 micro Becquerel           |            C. 3.7% 107 Becquerel
+B. 3.7 x 10? Becquerel                  ~ D.3.7 x10" Becquerel
+Q.59 A Radioactive Isotope %U decays consecutively to U the particles emitted are
+A.Oneaandonefp                          C. One a and two                          :
+B. Two a and one                                  D. Two a and two p
+Q.60 Half-life of radon gas is
+A. 1620years                                C. 23.5 minutes
+B. 3.8 days                               D. 4.5 x 10%years
+ CamScanner
+
+===== PAGE 51 [ocr] =====
+0.
+     "& A KIPS ons 0                  >®®   poll V    /
+2O® 8  © ®@        2)”
+1, D000 1-000 NTBERLL 7 OO  ololof Yc er
+GOOD 1 000 332 OQ  as_O OZ D  ODOOODC —
+T0080 wI800R a Boe 1 9000 ®OOTE SS
++ C008 080 \EhkPOE   OIE  DUD @®@@
+e560   P00e 1 BOC 2    Oe®®   0883660
+6  ®         37. @ ® ©          ®
+®@O® 22 ®0®O0®    53 @® © ®       ®@
+15850 nge0n 2 808 LPe0e 0000093
+9% O@®O® 22 B®OOO® ra  ® sLPheo® OG  ®®®®
+10 O@O®  25, / @OOQ  0 Gi     En @OO® GOO®    >
+11.000 ® 26 O@OD      z     7, PO ® OOO®®
+2. OEe® 22 000® 2.C    DO ® ©
+| B5g880 Heese nnoe8s tN 00RD rm em
+|     LA OBOD BOOS BOs WL PeO®: Re
+      E                     a Din: Wohoate Amie 1a A+] I  In The Example Below. Otherwise
+IN a crv 10 Joi Us Fi Fie, Whiatsag Us Al Empl
+:    Sh) NO.(INWORDS): SF GETS pap eer =~ ==                    NOS ®x
+(8 camScanner

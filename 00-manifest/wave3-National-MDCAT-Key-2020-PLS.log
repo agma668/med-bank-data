@@ -1,0 +1,69 @@
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+Warning: Knockout groups not supported.
+  p1/26 ocr 2906ch
+Warning: Knockout groups not supported.
+  p2/26 ocr 2241ch
+Warning: Knockout groups not supported.
+  p3/26 ocr 2797ch
+Warning: Knockout groups not supported.
+  p4/26 ocr 2464ch
+Warning: Knockout groups not supported.
+  p5/26 ocr 2319ch
+Warning: Knockout groups not supported.
+  p6/26 ocr 2628ch
+Warning: Knockout groups not supported.
+  p7/26 ocr 2899ch
+Warning: Knockout groups not supported.
+  p8/26 ocr 2745ch
+Warning: Knockout groups not supported.
+  p9/26 ocr 2123ch
+Warning: Knockout groups not supported.
+  p10/26 ocr 2751ch
+Warning: Knockout groups not supported.
+  p11/26 ocr 2462ch
+Warning: Knockout groups not supported.
+  p12/26 ocr 2889ch
+Warning: Knockout groups not supported.
+  p13/26 ocr 2856ch
+Warning: Knockout groups not supported.
+  p14/26 ocr-2col 1197ch
+Warning: Knockout groups not supported.
+Estimating resolution as 745
+  p15/26 ocr 2438ch
+Warning: Knockout groups not supported.
+Estimating resolution as 749
+  p16/26 ocr 1510ch
+Warning: Knockout groups not supported.
+Estimating resolution as 765
+  p17/26 ocr 2689ch
+Warning: Knockout groups not supported.
+Estimating resolution as 754
+  p18/26 ocr 1627ch
+Warning: Knockout groups not supported.
+Estimating resolution as 746
+  p19/26 ocr 1194ch
+Warning: Knockout groups not supported.
+Estimating resolution as 749
+  p20/26 ocr 2119ch
+Warning: Knockout groups not supported.
+Estimating resolution as 750
+  p21/26 ocr 2639ch
+Warning: Knockout groups not supported.
+Estimating resolution as 745
+  p22/26 ocr 1425ch
+Warning: Knockout groups not supported.
+Estimating resolution as 752
+  p23/26 ocr 2242ch
+Warning: Knockout groups not supported.
+Estimating resolution as 754
+  p24/26 ocr 1666ch
+Warning: Knockout groups not supported.
+Estimating resolution as 762
+  p25/26 ocr 1944ch
+Warning: Knockout groups not supported.
+Estimating resolution as 747
+  p26/26 ocr 841ch
+{"base":"National-MDCAT-Key-2020-PLS","pages":26,"ocr_pages":26,"chars":57611}

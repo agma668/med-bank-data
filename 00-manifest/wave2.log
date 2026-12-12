@@ -1,0 +1,612 @@
+== wave2 extract Sat Dec  5 05:41:31 PST 2026 ==
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/16 ocr 1087ch
+  p2/16 text 950ch
+  p3/25 ocr 29ch
+  p4/25 ocr 3207ch
+  p5/25 ocr 3525ch
+  p6/25 ocr 3720ch
+  p7/25 ocr 3199ch
+  p8/25 ocr 3179ch
+  p9/25 ocr 3160ch
+  p10/25 ocr 3031ch
+  p11/25 ocr 3378ch
+  p12/25 ocr 2516ch
+  p13/25 ocr 2747ch
+  p14/25 ocr 2737ch
+  p15/25 ocr 2104ch
+  p16/25 ocr 89ch
+  p17/25 ocr 874ch
+  p18/25 ocr 3013ch
+  p19/25 ocr 2814ch
+  p20/25 ocr 2532ch
+  p21/25 ocr 2345ch
+  p22/25 ocr 2719ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p23/25 ocr 2751ch
+Line cannot be recognized!!
+  p24/25 ocr 2967ch
+  p25/25 ocr 3355ch
+{"base":"KIPS-NUMS-FLP1-academic-with-key","pages":25,"ocr_pages":24,"chars":62045}
+  p5/14 ocr 3077ch
+  p6/14 ocr 3109ch
+  p7/14 ocr 2751ch
+  p8/14 ocr 2656ch
+  p9/14 ocr 3267ch
+  p10/14 ocr 3386ch
+  p11/14 ocr 3423ch
+  p12/14 ocr 3449ch
+  p13/14 ocr 3447ch
+  p14/14 ocr 1829ch
+{"base":"KIPS-NUMS-FLP2-academic-with-key","pages":14,"ocr_pages":13,"chars":38616}
+done: wave2/kips-nums-flps/KIPS-NUMS-FLP2-academic-with-key.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/17 ocr 1087ch
+  p2/17 text 950ch
+  p3/17 text 2416ch
+  p4/17 text 2288ch
+  p5/17 text 3053ch
+  p6/17 text 2718ch
+  p7/17 text 2874ch
+  p8/17 text 2312ch
+  p9/17 text 3018ch
+  p10/17 text 2934ch
+  p11/17 text 3034ch
+  p12/17 text 2695ch
+  p13/17 text 2921ch
+  p14/17 text 2830ch
+  p15/17 text 2537ch
+  p16/17 text 2396ch
+  p17/17 text 1997ch
+{"base":"KIPS-NUMS-FLP2-teachers","pages":17,"ocr_pages":1,"chars":42060}
+done: wave2/kips-nums-flps/KIPS-NUMS-FLP2-teachers.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/22 ocr 1125ch
+  p2/22 text 950ch
+  p3/22 ocr 3246ch
+  p4/22 ocr 2989ch
+  p5/22 ocr 3529ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p6/22 ocr 3375ch
+Line cannot be recognized!!
+  p7/22 ocr 3239ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p8/22 ocr 3400ch
+Line cannot be recognized!!
+  p9/22 ocr 3115ch
+  p10/22 ocr 2840ch
+  p11/22 ocr 2475ch
+  p12/22 ocr 2873ch
+  p13/22 ocr 2313ch
+  p14/22 ocr 1986ch
+  p15/22 ocr 1639ch
+  p16/22 text 1949ch
+  p17/22 text 1978ch
+  p18/22 text 1650ch
+  p19/22 text 1787ch
+  p20/22 text 1982ch
+  p21/22 text 2175ch
+  p22/22 text 2210ch
+{"base":"KIPS-NUMS-FLP3-academic-with-key","pages":22,"ocr_pages":14,"chars":52825}
+h
+  p11/15 text 3240ch
+  p12/15 text 2895ch
+  p13/15 text 2561ch
+  p14/15 text 2920ch
+  p15/15 text 3034ch
+{"base":"KIPS-NUMS-FLP3-teachers","pages":15,"ocr_pages":1,"chars":42678}
+done: wave2/kips-nums-flps/KIPS-NUMS-FLP3-teachers.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/22 ocr 1087ch
+  p2/22 text 950ch
+Warning: TT: undefined function: 32
+  p3/22 text 2406ch
+  p4/22 text 2653ch
+  p5/22 text 2775ch
+  p6/22 text 2646ch
+  p7/22 text 2347ch
+  p8/22 text 2437ch
+  p9/22 text 2652ch
+  p10/22 text 2805ch
+  p11/22 text 2299ch
+  p12/22 text 2179ch
+  p13/22 ocr 1989ch
+  p14/22 ocr 89ch
+  p15/22 ocr 874ch
+  p16/22 ocr 3370ch
+  p17/22 ocr 3390ch
+  p18/22 ocr 3120ch
+  p19/22 ocr 3272ch
+  p20/22 ocr 3582ch
+  p21/22 ocr 3771ch
+  p22/22 ocr 2722ch
+{"base":"KIPS-NUMS-FLP4-academic-with-key","pages":22,"ocr_pages":11,"chars":53415}
+age traineddata
+[tess] initializing api
+  p1/16 ocr 1087ch
+  p2/16 text 950ch
+  p3/16 text 2486ch
+  p4/16 text 3031ch
+  p5/16 text 3099ch
+  p6/16 text 3292ch
+  p7/16 text 3046ch
+  p8/16 text 2899ch
+  p9/16 text 3301ch
+  p10/16 text 3213ch
+  p11/16 text 2946ch
+  p12/16 text 2351ch
+  p13/16 text 2300ch
+  p14/16 text 2281ch
+  p15/16 text 2324ch
+  p16/16 text 2087ch
+{"base":"KIPS-NUMS-FLP4-teachers","pages":16,"ocr_pages":1,"chars":40693}
+done: wave2/kips-nums-flps/KIPS-NUMS-FLP4-teachers.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/24 ocr 1087ch
+  p2/24 text 950ch
+  p3/24 ocr 29ch
+  p4/24 ocr 3425ch
+  p5/24 ocr 3986ch
+  p6/24 ocr 3988ch
+  p7/24 ocr 3542ch
+  p8/24 ocr 3244ch
+  p9/24 ocr 3007ch
+  p10/24 ocr 3547ch
+  p11/24 ocr 2564ch
+  p12/24 ocr 3301ch
+  p13/24 ocr 2583ch
+  p14/24 ocr 2375ch
+  p15/24 ocr 1900ch
+  p16/24 ocr 87ch
+  p17/24 ocr 873ch
+  p18/24 text 1847ch
+  p19/24 text 1775ch
+  p20/24 text 1713ch
+  p21/24 text 1740ch
+  p22/24 text 1841ch
+  p23/24 text 1722ch
+  p24/24 text 1371ch
+{"base":"KIPS-NUMS-FLP5-academic-with-key","pages":24,"ocr_pages":16,"chars":52497}
+1841ch
+  p17/18 text 1722ch
+  p18/18 text 1371ch
+{"base":"KIPS-NUMS-FLP5-teachers","pages":18,"ocr_pages":1,"chars":39963}
+done: wave2/kips-nums-flps/KIPS-NUMS-FLP5-teachers.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/4 ocr 3782ch
+  p2/4 ocr 3762ch
+  p3/4 ocr 3694ch
+  p4/4 ocr 1167ch
+{"base":"BIO-U01","pages":4,"ocr_pages":4,"chars":12405}
+done: wave2/kips-reconduct/BIO-U01.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/5 ocr 3396ch
+  p2/5 ocr 3317ch
+  p3/5 ocr 3433ch
+  p4/5 ocr 3107ch
+  p5/5 ocr 787ch
+{"base":"BIO-U02","pages":5,"ocr_pages":5,"chars":14040}
+done: wave2/kips-reconduct/BIO-U02.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/5 ocr 3049ch
+  p2/5 ocr 3042ch
+  p3/5 ocr 3654ch
+  p4/5 ocr 3719ch
+  p5/5 ocr 1078ch
+{"base":"BIO-U03","pages":5,"ocr_pages":5,"chars":14542}
+done: wave2/kips-nums-flps/KIPS-NUMS-FLP5-academic-with-key.pdf
+done: wave2/kips-reconduct/BIO-U03.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/4 ocr 3676ch
+  p2/4 ocr 3903ch
+  p3/4 ocr 3226ch
+  p4/4 ocr 2821ch
+{"base":"BIO-U04","pages":4,"ocr_pages":4,"chars":13422}
+done: wave2/kips-reconduct/BIO-U05.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/5 ocr 3555ch
+  p2/5 ocr 3026ch
+  p3/5 ocr 2871ch
+  p4/5 ocr 3615ch
+  p5/5 ocr 1317ch
+{"base":"BIO-U06","pages":5,"ocr_pages":5,"chars":14384}
+554ch
+  p4/4 ocr 3137ch
+{"base":"BIO-U07","pages":4,"ocr_pages":4,"chars":13784}
+done: wave2/kips-reconduct/BIO-U07.pdf
+done: wave2/kips-reconduct/BIO-U06.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/4 ocr 3705ch
+  p2/4 ocr 3953ch
+  p3/4 ocr 3974ch
+  p4/4 ocr 2388ch
+{"base":"BIO-U08","pages":4,"ocr_pages":4,"chars":14020}
+done: wave2/kips-reconduct/BIO-U09.pdf
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/4 ocr 3570ch
+  p2/4 ocr 3779ch
+  p3/4 ocr 3571ch
+  p4/4 ocr 3361ch
+{"base":"BIO-U10","pages":4,"ocr_pages":4,"chars":14281}
+ddata
+[tess] initializing api
+  p1/10 ocr 1087ch
+  p2/10 text 950ch
+  p3/10 ocr 3238ch
+  p4/10 ocr 3417ch
+  p5/10 ocr 4001ch
+  p6/10 ocr 3114ch
+  p7/10 ocr 3951ch
+  p8/10 ocr 4927ch
+  p9/10 ocr 4253ch
+  p10/10 ocr 3074ch
+{"base":"CHEM-U01","pages":10,"ocr_pages":9,"chars":32012}
+7ch
+  p2/10 text 950ch
+  p3/10 ocr 2925ch
+  p4/10 ocr 3512ch
+  p5/10 ocr 3369ch
+  p6/10 ocr 3610ch
+  p7/10 ocr 3708ch
+  p8/10 ocr 4141ch
+  p9/10 ocr 3525ch
+  p10/10 ocr 3709ch
+{"base":"CHEM-U02","pages":10,"ocr_pages":9,"chars":30536}
+initializing api
+  p1/6 ocr 1087ch
+  p2/6 text 950ch
+  p3/6 ocr 3714ch
+  p4/6 ocr 3375ch
+  p5/6 ocr 3662ch
+  p6/6 ocr 3483ch
+{"base":"ENG-U01","pages":6,"ocr_pages":5,"chars":16271}
+[tess] loading language traineddata
+[tess] initializing api
+  p1/6 ocr 1087ch
+  p2/6 text 950ch
+  p3/6 ocr 2364ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p4/6 ocr 1574ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p5/6 ocr 2  p3/10 ocr 4095ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p4/10 ocr 3463ch
+Line cannot be recognized!!
+  p5/10 ocr 4764ch
+  p6/10 ocr 4452ch
+  p7/10 ocr 5340ch
+  p8/10 ocr 4425ch
+  p9/10 ocr 6452ch
+  p10/10 ocr 5141ch
+{"base":"PHY-U01","pages":10,"ocr_pages":9,"chars":40169}
+4/10 ocr 3894ch
+  p5/10 ocr 3268ch
+  p6/10 ocr 4320ch
+  p7/10 ocr 5612ch
+  p8/10 ocr 4738ch
+  p9/10 ocr 5057ch
+  p10/10 ocr 5689ch
+{"base":"PHY-U02","pages":10,"ocr_pages":9,"chars":37869}
+ing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/177 ocr 543ch
+Image too small to scale!! (2x36[tess] loading tesseract core
+[tess] inLine cannot be recogn[tess] loading language traineddata
+[tess] initializing api
+  p1/26 ocr 3784ch
+  p2/26 ocr 4575ch
+  p3/26 ocr 4658ch
+  p4/26 ocr 4026ch
+  p5/26 ocr 4247ch
+  p6/26 ocr 3733ch
+  p7/26 ocr 4240ch
+  p8/26 ocr 3682ch
+  p9/26 ocr 3707ch
+  p10/26 ocr 4434ch
+  p11/26 ocr 3729ch
+  p12/26 ocr 4748ch
+  p13/26 ocr 3354ch
+  p14/26 ocr 4247ch
+  p15/26 ocr 4984ch
+  p16/26 ocr 4649ch
+  p17/26 ocr 4052ch
+  p18/26 ocr 4191ch
+  p19/26 ocr 4263ch
+  p20/26 ocr 4401ch
+  p21/26 ocr 3811ch
+  p22/26 ocr 4042ch
+  p23/26 ocr 4689ch
+  p24/26 ocr 5221ch
+  p25/26 ocr 5035ch
+  p26/26 ocr 3954ch
+{"base":"STEP-FLP1-marked","pages":26,"ocr_pages":26,"chars":110456}
+ed!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p7/177 ocr 2081ch
+  p8/177 ocr 203ch
+  p9/177 ocr 3701ch
+  p10/177 ocr 933ch
+  p11/177 ocr 79ch
+  p12/177 ocr 2603ch
+  p13/177 ocr 856ch
+  p14/177 ocr 4651ch
+  p15/177 ocr 4200ch
+  p16/177 ocr 4037ch
+  p17/177 ocr 3843ch
+  p18/177 ocr 4793ch
+  p19/177 ocr 4309ch
+  p20/177 ocr 4023ch
+  p21/177 ocr 4219ch
+  p22/177 ocr 4006ch
+  p23/177 ocr 2522ch
+  p24/177 ocr 3309ch
+  p25/177 ocr 4134ch
+  p26/177 ocr 4181ch
+  p27/177 ocr 2995ch
+  p28/177 ocr 4364ch
+  p29/177 ocr 2801ch
+  p30/177 ocr 3414ch
+  p31/177 ocr 3528ch
+  p32/177 ocr 3873ch
+  p33/177 ocr 3245ch
+  p34/177 ocr 3235ch
+  p35/177 ocr 3182ch
+  p36/177 ocr 3602ch
+  p37/177 ocr 3788ch
+  p38/177 ocr 1893ch
+  p39/177 ocr 3862ch
+  p40/177 ocr 4986ch
+  p41/177 ocr 4662ch
+  p42/177 ocr 3471ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p43/177 ocr 2262ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+  p44/177 ocr 2985ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+  p45/177 ocr 3325ch
+Line cannot be recognized!!
+  p46/177 ocr 4007ch
+  p47/177 ocr   p23/2  p48/177 ocr  p24/28  p49/177 oc  p25/28   p50/177 o  p26/28 ocr 4989ch
+  p27/28 ocr 4462ch
+  p28/28 ocr 6811ch
+{"base":"STEP-FLP2-marked","pages":28,"ocr_pages":28,"chars":123871}
+ cannot be recognized!!
+  p54/177 ocr 2741ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p55/177 ocr 4125ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+  p56/177 ocr 3062ch
+Line cannot be recognized!!
+  p57/177 ocr 2167ch
+  p58/177 ocr 2309ch
+  p59/177 ocr 2448ch
+  p60/177 ocr 2077ch
+  p61/177 ocr 2063ch
+  p62/177 ocr 2432ch
+  p63/177 ocr 4124ch
+  p64/177 ocr 1510ch
+  p65/177 ocr 3181ch
+  p66/177 ocr 1275ch
+  p67/177 ocr 5065ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p68/177 ocr 4334ch
+Line cannot be recognized!!
+  p69/177 ocr 4697ch
+  p70/177 ocr 4715ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p71/177 ocr 3604ch
+Line cannot be recognized!!
+  p72/177 ocr 2752ch
+  p73/177 ocr 4618ch
+  p74/177 ocr 1865ch
+  p75/177 ocr 1790ch
+  p76/177 ocr 4848ch
+  p77/177 ocr 3801ch
+  p78/177 ocr 5389ch
+  p79/177 ocr 4504ch
+  p80/177 ocr 729ch
+  p81/177 ocr 1144ch
+  p82/177 ocr 2231ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p83/177 ocr 1623ch
+Line cannot be recognized!!
+  p84/177 ocr 4705ch
+  p85/177 ocr 4914ch
+  p86/177 ocr 4778ch
+  p87/177 ocr 5390ch
+  p88/177 ocr 4537ch
+  p89/177 ocr 4743ch
+  p90/177 ocr 6522ch
+  p91/177 ocr 3624ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p92/177 ocr 4592ch
+Line cannot be recognized!!
+  p93/177 ocr 2964ch
+  p94/177 ocr 4075ch
+  p95/177 ocr 4840ch
+  p96/177 ocr 2947ch
+  p97/177 ocr 3202ch
+  p98/177 ocr 3774ch
+  p99/177 ocr 3724ch
+  p100/177 ocr 2482ch
+  p101/177 ocr 1914ch
+  p102/177 ocr 3598ch
+  p103/177 ocr 4337ch
+  p104/177 ocr 2909ch
+  p105/177 ocr 2963ch
+  p106/177 ocr 3811ch
+  p107/177 ocr 2625ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p108/177 ocr 2485ch
+Line cannot be recognized!!
+  p109/177 ocr 2665ch
+  p110/177 ocr 3029ch
+  p111/177 ocr 2951ch
+  p112/177 ocr 4047ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p113/177 ocr 1932ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p114/177 ocr 3150ch
+  p115/177 ocr 3794ch
+  p116/177 ocr 4047ch
+  p117/177 ocr 2820ch
+  p118/177 ocr 2919ch
+  p119/177 ocr 2365ch
+  p120/177 ocr 1913ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p121/177 ocr 1279ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p122/177 ocr 1894ch
+  p123/177 ocr 945ch
+  p124/177 ocr 3666ch
+  p125/177 ocr 4061ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p126/177 ocr 3681ch
+Line cannot be recognized!!
+  p127/177 ocr 3112ch
+  p128/177 ocr 3043ch
+  p129/177 ocr 2262ch
+  p130/177 ocr 2553ch
+  p131/177 ocr 2879ch
+  p132/177 ocr 3140ch
+  p133/177 ocr 1874ch
+  p134/177 ocr 2780ch
+  p135/177 ocr 2312ch
+  p136/177 ocr 3868ch
+  p137/177 ocr 3088ch
+  p138/177 ocr 4086ch
+  p139/177 ocr 3574ch
+  p140/177 ocr 2998ch
+  p141/177 ocr 2804ch
+  p142/177 ocr 3511ch
+  p143/177 ocr 3275ch
+  p144/177 ocr 3591ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p145/177 ocr 4332ch
+Line cannot be recognized!!
+  p146/177 ocr 3130ch
+  p147/177 ocr 4605ch
+  p148/177 ocr 3409ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p149/177 ocr 3804ch
+Line cannot be recognized!!
+Image too small to scale!! (1x36 vs min width of 3)
+  p150/177 ocr 3078ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+  p151/177 ocr 3302ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+  p152/177 ocr 3280ch
+Line cannot be recognized!!
+  p153/177 ocr 3011ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p154/177 ocr 2316ch
+Line cannot be recognized!!
+  p155/177 ocr 3670ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p156/177 ocr 1857ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p157/177 ocr 2954ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p158/177 ocr 3950ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+  p159/177 ocr 3389ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+  p160/177 ocr 3247ch
+Line cannot be recognized!!
+  p161/177 ocr 3717ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p162/177 ocr 2399ch
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+Image too small to scale!! (2x36 vs min width of 3)
+  p163/177 ocr 2745ch
+Line cannot be recognized!!
+  p164/177 ocr 2864ch
+  p165/177 ocr 3541ch
+  p166/177 ocr 2782ch
+  p167/177 ocr 3791ch
+  p168/177 ocr 2171ch
+  p169/177 ocr 3855ch
+  p170/177 ocr 3558ch
+  p171/177 ocr 2950ch
+  p172/177 ocr 2708ch
+  p173/177 ocr 3252ch
+  p174/177 ocr 2649ch
+  p175/177 ocr 2915ch
+  p176/177 ocr 1699ch
+  p177/177 ocr 2070ch
+{"base":"NUMS-Dogars-solved-papers","pages":177,"ocr_pages":177,"chars":557878}
+done: wave2/nums-solved/NUMS-Dogars-solved-papers.pdf
+== wave2 extraction finished Sat Dec  5 06:40:25 PST 2026 ==

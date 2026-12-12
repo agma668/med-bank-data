@@ -1,0 +1,383 @@
+STUDY MATERIAL — EXTRACTED TEXT
+AKU Recreated Exam 3
+Source: C:/Users/admin/OneDrive/Desktop/EXISTING AKU/AKU Material/AKU Recreated Exam 3.pdf
+PDF pages: 10
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+===== PAGE 1 [ocr:Study-OCR] =====
+
+AKU MBBS TEST PAPER 2020
+
+                                         Compiled by SAJJAN RAJA
+
+                           (Successfully compiled 51 out of 85 questions)
+
+BIOLOGY(15 Questions)
+
+Q1. If the DNA sample of the unborn baby was matched with mother. The following
+conclusions are right:
+
+    A. If X chromosome is present its a girl.
+    B. If Y chromosome is present its a boy.
+    C. If X chromosome is present its a boy.
+    D. If Y chromosome is present its a girl.
+
+Q2. Why are reptiles ansectoral to aves?
+
+    A. Calcareous shells.
+    B. Scales on hindlimbs
+    C. Crop & gizzard in intestine
+    D.
+
+Q3. Animals and bird do not have in common:
+
+    A. Warm Blooded
+    B. Viviparity
+    C. Lungs
+    D.
+
+Q4. Plants are killed in winter by frost ____________________.
+
+    A. Because of desiccation and mechanical damage to the tissue
+    B. Because no photosynthesis take place at such a low temperature
+    C. Because respiration ceases at such low temperature
+    D. Because there is no transpiration
+
+Q5. Lymphatic vessels carry:
+
+I. Proteins
+
+II. Fat soluble vitamins
+
+III. RBCs
+
+    A. II and III
+    B. I and II
+    C. I and III
+    D. I only
+
+Q6. What helps fish to swim in water?
+
+I. Swim bladder
+
+II. Air sac
+
+III. Air bladder
+
+IV. Air in bones
+
+    A. I only
+    B. I and II only
+    C. I, II and III only
+    D. I, II, III and IV
+
+===== PAGE 2 [ocr:Study-OCR] =====
+
+Q7. What is the importance of the first step of Glycolysis?
+Step diagram given
+A. Makes glucose more reactive
+B. Produce a single ATP
+C. Produce reduced NADP
+D. Increase the concentration of glucose
+
+Q8. Given above is a diagrammatic cross section of a single loop of human cochlea. Which
+one of the following options correctly represents the names of three different parts?
+
+D: Sensory hair cells, A: Endolymph, B: Tectorial membrane, C: Perilymph
+A: Perilymph, B: Tectorial membrane, C: Endolymph, D: Sensory hair cells
+B: Tectorial membrane, C: Perilymph, D: Secretory cells, A: Endolymph
+C: Endolymph, D: Sensory hair cells, A: Serum, B: Secretory cells
+
+Q9. Why does water have so many unique properties?
+    A. It is the only substance found in three phases naturally
+    B. It is universal solvent
+    C. It has high polarity
+    D. It exhibits hydrogen bonding
+
+Q10. The diagram shows guard cells from leafs of monocot and dicot plant. What
+are the parts labelled A,B and C.
+
+A
+C
+B
+KEY
+
+    A. Epidermal cells
+    B. Guard cells
+    C. Subsidiary cells
+
+===== PAGE 3 [ocr:Study-OCR] =====
+
+Questions without options:
+
+Q11. What defines a pseudocoelomates? (Answer was the one having triploblastic
+haemocoel)
+
+Q12. How chromosomes look in a haploid cell after meiosis? (Diagrams showing
+nucleus)
+
+Q13. When the action potential is generated during the nerve impulse, during
+depolarisation which of the following occur? (A. Some sodium ions rush in and
+some potassium ion rush out B. All sodium ions rush in and all potassium ion
+rush out simultaneously C. Some potassium ions rush in and some sodium ion
+rush out D. All potassium ions rush in all sodium ion rush out simultaneously)
+
+Q14.
+
+===== PAGE 4 [ocr:Study-OCR] =====
+
+CHEMISTRY(15 Questions)
+
+Q1. Which element from period three when reacts with oxygen burns with white
+flame and produces white smoke ?
+
+    A. Sulphur
+    B. Silicon
+    C. Phosphorous
+    D. Magnesium
+
+Q2.
+
+                                [𝑋𝑋(𝐻𝐻2𝑂𝑂)6]+2 + 2𝑂𝑂𝑂𝑂−1 = [𝑋𝑋(𝐻𝐻2𝑂𝑂)4(𝑂𝑂𝑂𝑂)2]
+
+Which ion could be X?
+
+    A. Fe3+
+    B. Cu2+
+    C. Mg2+
+    D. Zn2+
+
+Q3. For NH2−, the best three-dimensional view is:
+
+A  B  C  D
+
+Questions without a key:
+
+Q4. Compound giving a colour change with KMnO4 and AgNO3 and Bromine
+decolourisation and acidic (answer was acetylene, other options were propene,
+butyne or ethylene)
+
+Q5. HCl and H2SO4 can differentiate between which salts? (I. Sodium carbonate II.
+Sodium bicarbonate III. Sodium chloride then options had different combinations)
+
+Q6. Which would give a positive result with Osanozone? (Maltose, Sucrose, Lactose
+or Galactose, answer was I think sucrose as it is non-reducing sugar)
+
+Q6. On the ozonolysis of which of the following compound would formaldehyde be
+formed? (answer was ethene other options include propene, ethane, and ethylene)
+
+Q7. A question related to which electronic configuration is correct, actually tested
+the Cr and Cu exception cases.
+
+Q8. Compounds exhibiting optical isomerism. (straight forward question)
+
+===== PAGE 5 [ocr:Study-OCR] =====
+
+PHYSICS (15 Questions)
+Q1. Which EM radiation is absorbed by coloured compounds?
+
+              A) Infrared Radiation
+              B) Ultraviolet Radiation
+              C) Visible Light
+              D) Microwaves
+Q2.
+
+The image that is formed by the object has the following characteristics?
+    A. Inverted and Magnified
+    B. Real and Upright
+    C. Upright and Magnified
+    D. Real and Inverted
+
+Q3. The diagram shows the arrangement of three small uniformly charged
+spheres A,B and C. The arrows indicate the direction of the electrostatic forces acting
+between the spheres (for example, the left arrow on sphere A indicates the electrostatic
+force on sphere A due to sphere B). At least two of the spheres are positively charged.
+Which sphere, if any, could be negatively charged?
+
+ A. Sphere A
+ B. Sphere B
+ C. Sphere C
+ D. No sphere
+
+Q4. In the given diagram, if no current flows through the galvanometer, then the
+value of resistor P will be?
+
+    A. 10 ohms
+    B. 20 ohms
+    C. 30 ohms
+    D. 40 ohms
+
+Q5. If Earth's magnetic field lines pass through Hall probe in opposite direction, then
+change in reading of voltmeter is:
+
+         A. Thrice Earth's magnetic flux density
+         B. Four times Earth's magnetic flux density
+         C. Five times Earth's magnetic flux density
+         D. Twice Earth's magnetic flux density
+
+===== PAGE 6 [ocr:Study-OCR] =====
+
+Q6. Newton’s second law of motion states that the acceleration of an
+object is dependent on the object’s mass and the amount of force applied
+to the object. The table shows data from an investigation of Newton’s
+second law.
+
+ Net Force (N)   Mass (kg)    Acceleration (m/s2
+8               2           4
+8               4           2
+16              2           8
+16              4           4
+
+Which statement describes the pattern established in the data included
+in the chart?
+
+A. A doubling of the net force increases acceleration 4 times when the object’s mass
+is constant.
+B. A doubling of the net force decreases acceleration 2 times when the object’s
+mass is constant.
+C. A doubling of the mass decreases the acceleration of the object by half when the
+net force is constant.
+D. A doubling of the mass increases the acceleration of the object 2 times when the
+net force is constant.
+
+Questions without options:
+
+Q6. How to increase fringe spacing? (Options related to slit separation, width of
+slits, length between screen and slits)
+
+Q7. A ray is reflected on a plane mirror. The mirror is tilted by an angle of theta,
+by what angle has the separation of between the angle of incidence and angle of
+reflection has increased? (answer was 2 theta)
+
+Q8. You are moving with velocity 20, you throw an object in same direction with
+velocity of 4. What is its velocity with respect to you?
+
+Q9. Question about what is true during reflection (I. Snells law II. Irradiance III.
+Angle of reflection formula )(options having different combinations of I, II, III)(It
+had printing error)
+
+Q10. Two gases A and B, one was compressed so its temperature rises from T to
+2T, and the other was expanded hence its temperature decreased from T to T ½.
+Question asked the direction of heat flow.
+
+Q11. A circuit diagram in which one resistor was in series the other two were
+parallel. Options comparing the voltages through the resistors. (straight forward)
+
+===== PAGE 7 [ocr:Study-OCR] =====
+
+SCIENCE REASONING (20 Questions)
+
+Q1. Red light falls through a green filter on a blue object. What is the colour of the
+object as viewed through the filter?
+
+              A) Blue
+              B) Black
+              C) Red
+              D) Green
+
+Q2. Some researchers are studying parasitic fungi for use as insecticides
+due to their natural ability to penetrate and destroy insect tissues. Other
+researchers argue that there are few potential uses for the fungi as
+insecticides with multiple targets.
+
+Which fact from the passage supports the argument that parasitic fungi
+offer, at best, severely limited potential as insecticides that target many
+kinds of insects?
+
+    A. The fungi reproduce inside an insect’s body.
+    B. The fungi entirely control the insect’s behaviour.
+    C. Some of the fungi may be host-specific parasites.
+    D. Some of the fungi produce pods that grow from an insect’s head.
+
+Q3. Students voting on a uniform change. There were 3 questions on it and were
+straight forward. The data was given, you just had tabulate the data like total number
+of students, number of boys and number of girls voting for change was given and
+they would ask number of girls voting against the change.
+
+Q4. 3 Figures showing different faces of dices. If the 5 side of the dice is up which
+one would be down?
+
+Q5. Four statements related each of W,X,Y and Z were given. Which one is a green
+car? (W,X,Y and Z were the options) (straight forward question)
+
+Q6. 4 children, 2 must stand together together. What are the possible ways in
+which you can arrange them in a line?
+
+Q7. A carton is filled with apples by the same amount as in another carton every
+minute, it takes 24 minutes to completely fill. When is it ¼ full?
+
+===== PAGE 8 [ocr:Study-OCR] =====
+
+MATH REASONING (20 Questions)
+Q1. A cube which is 6×6×6 in dimensions is cut up into smaller squares all of
+which are 1×1×1. The original big cube was painted. How many surfaces have
+atleast 2 painted sides?
+
+              A) 56
+              B) 48
+              C) 32
+              D) 96
+
+Q2. Look at the number line below.
+
+Which point represents the value of − 3 1 ?
+
+                                                                                8
+
+    A. Point A
+    B. Point B
+    C. Point C
+    D. Point D
+Q3.
+
+What is the height of the table ?
+    A. 125
+    B. 135
+    C. 150
+    D. 160
+
+Q4. In a group of cows and hens, the number of legs are 14 more than twice the number
+of heads. The number of cows is ?
+
+    A. 5
+    B. 7
+    C. 10
+    D. 12
+
+===== PAGE 9 [ocr:Study-OCR] =====
+
+Q5.          50 m
+       35 m
+
+4.5 kg fertilizer is used per m3. What is the total amount of fertilizer needed for the
+land?
+A. 10,000
+B. 12,000
+C. 8,000
+D. 5,000
+Q6.
+
+How many triangles are there in the figure?
+
+    A. 9
+    B. 10
+    C. 12
+    D. 13
+
+Q7. Akram buys 6 books, gives away half the books he has and now has 8 books.
+How many did he have to begin with?
+
+Q8. Boats on either side of the lighthouse have angles of depression 45° each
+viewed from a 200m tall lighthouse. what is the distance between them?
+
+Q9. Careem fare question. Had to make two simultaneous equation comparing a
+base fare system with fixed rate system.
+
+Q10.
+
+===== PAGE 10 [ocr:Study-OCR] =====
+
+

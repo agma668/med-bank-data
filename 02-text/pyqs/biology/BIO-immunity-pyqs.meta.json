@@ -1,0 +1,60 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/biology/BIO-immunity-pyqs.pdf",
+  "base": "BIO-immunity-pyqs",
+  "total_pages": 8,
+  "extracted_pages": 8,
+  "ocr_pages": 0,
+  "total_chars": 10977,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 1234
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 956
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 1686
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1434
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 1877
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 1574
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 1852
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 364
+    }
+  ],
+  "generated_at": "2026-12-04T23:46:47.672Z"
+}

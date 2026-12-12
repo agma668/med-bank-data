@@ -1,0 +1,66 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/combined/COMB-2-bio-chem.pdf",
+  "base": "COMB-2-bio-chem",
+  "total_pages": 9,
+  "extracted_pages": 9,
+  "ocr_pages": 7,
+  "total_chars": 34815,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 5169
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 6751
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 5586
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 5811
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 5992
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 2986
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=39",
+      "chars": 1298
+    }
+  ],
+  "generated_at": "2026-12-04T23:29:28.371Z"
+}

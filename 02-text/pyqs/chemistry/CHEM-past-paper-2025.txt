@@ -1,0 +1,2049 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/chemistry/CHEM-past-paper-2025.pdf
+# pages: 1-34 of 34
+
+
+===== PAGE 1 [text] =====
+1.  The molecules that has non zero dipole moment is?
+A. CO 2
+ B. CO
+C. BF 3
+ D. AlCl 3
+ 2.  Unit of rate constant for a particular reaction depends upon the:
+A. Temperature of reaction
+B. Activation energy of reaction
+C. Molecularity of reaction
+D. Order of reaction
+ 3.  The activation energy of a reaction is usually:
+A. Unaffected by the process of a catalyst
+B. Low for the reaction that takes place slowly
+C. Different for the forward and backward reaction
+D. Increases with rise in temperature
+ 4.  Common name of pentanoic acid is
+A. Valeric acid
+B. Caproic acid
+C. Stearic acid
+D. Oxalic acid
+ 5.  Which monomer is used for synthesis of nylon 6,6?
+A. Sobacoyl chloride
+B. Methylene diamine
+C. Heptane-1, 7-dioic acid
+D. Hexamethylene diamine
+ 6.  NO 2
+−
+→  NO 3
+−
++ ne
+−
+. Value of ”n” by the oxidation number method is:
+A. 1
+B. 2
+C. 3
+D. 6
+ 7.  Ketones when treated with LiAlH 4  in the presence of dry ether, they are converted to:
+A. Primary Alcohol
+B. Monohydric alcohol
+C. Secondary alcohol
+D. Dihydric alcohol
+ 8.  Which of the following has lower vapour pressure?
+A. CHCl 3
+ B. CCl 4
+ C. H 2 O
+D. CH 3 COCH 3
+ 9.  When liquids are heated, volume
+A. Decreases
+B. Increases
+C. Remains same
+D. Cannot be measured
+1
+
+===== PAGE 2 [text] =====
+10.  Toluene reacts with bromine in the presence of UV light to produce:
+A. M-bromotoluene
+B. Benzyl bromide
+C. O-bromotoluene
+D. Bromobenzene
+ 11.  terminal alkyne is treated with lindler catalyst and Hydrogen. The major product is:
+A. Trans-alkene
+B. Cis-alkene
+C. Alkane
+D. Vinyl chloride
+ 12.  Dehydration of alcohol to form ethene is an example of:
+A. substitution reaction
+B. Addition reaction
+C. dehydration reaction
+D. Redox reaction
+ 13.  Reaction of Phenol with Acetyl chloride will yield:
+A. Alcohol
+B. Ester
+C. Carboxylic acid
+D. Ether
+ 14.  When hydrochloric acid is added to brine, solubility of sodium chloride
+A. Decreases
+B. Increases
+C. Remains same
+D. Become equal to HCl
+ 15.  Consider the given reaction: 2Na + Cl 2  →  2NaClIf 4 moles of Na and 2 moles of Cl 2  are
+reacted, how much Cl 2  will remain unreacted?
+A. 1 mol
+B. 0.5 mol
+C. 0 mol
+D. 1.5 mol
+ 16.  If molecules have strong dipole dipole force, then they have high?
+A. Heat of neutralization
+B. Heat of combustion
+C. Heat of vaporization
+D. Heat of atomization
+ 17.  A triatomic molecule must be either linear with bond angle of 180
+◦
+or
+A. T-shape
+B. bent
+C. pyramidal
+D. tetrahedral
+ 18.  At constant temperature, when the pressure of gas is increased three times then its volume
+becomes
+A. 2V/3
+B. 3V
+C. V/3
+D. 5V
+2
+
+===== PAGE 3 [text] =====
+19.  Which one of the following is an exothermic process?
+A. Evaporation
+B. Sublimation
+C. Respiration
+D. Boiling
+ 20.  If an electrophile is the attacking reagent, which one is the most reactive?
+A. R-I
+B. R-F
+C. R-Br
+D. R-Cl
+ 21.  A student starts a reaction expecting to get 28g of product.  After isolating and drying
+the product she obtains 18g. Later it was found that 4g was lost due to spillage. What is
+the actual and percentage yield?
+A. 14g and 50%
+B. 22g and 78%
+C. 28g and 80%
+D. 24g and 86%
+ 22.  Which one has strongest metallic bond?
+A. Sodium
+B. Magnesium
+C. Aluminium
+D. Phosphorus
+ 23.  What is formed by homolysis of covalent bond?
+A. Free radical
+B. Molecule
+C. Ion
+D. Atom
+ 24.  Which hydride of group VIIA has lowest boiling point?
+A. HF
+B. HCl
+C. HBr
+D. HI
+ 25.  Which metal hydroxide is stable to heat?
+A. Li
+B. Na
+C. Mg
+D. Ca
+ 26.  The electrons will enter which of these orbitals after filling the 3d orbital
+A. 4d
+B. 4f
+C. 4s
+D. 4p
+ 27.  Kc value will change, if we change
+A. Pressure
+B. Temperature
+C. Concentration
+D. Any one
+3
+
+===== PAGE 4 [text] =====
+28.  Which of the following reaction is the characteristic of alkene?
+A. Electrophilic Addition
+B. Nucleophilic Substitution
+C. Free Radical Substitution
+D. Elimination
+ 29.  The IUPAC name for CH 3 CH 2 COCH 2 CHO is
+A. Three-one Pentanal
+B. Three-oxo Pentanal
+C. Three-one Pentanol
+D. Three-oxo Pentanol
+ 30.  Expression for Boyle’s law is:-
+A. Van
+B. V  α  P
+− 1
+ C. T  α  P
+D. Pan
+ 31.  Which of the following group acts as chromophore?
+A. Amino Group
+B. Azo Group
+C. Hydroxyl Group
+D. Sulfonic Acid Group
+ 32.  A molecule will be chiral, if it has
+A. Three Different Groups
+B. No Element Of Symmetry
+C. Superimposed
+D. Mirror Image
+ 33.  Which one is the most volatile liquid?
+A. Water
+B. Methanol
+C. Benzene
+D. Diethylether
+ 34.  Zn-Hg/conc. HCl reduces acetaldehyde to
+A. Ethane
+B. Ethene
+C. Acetic Acid
+D. Para Aldehyde
+ 35.  Aromatic compound that is more likely to undergo Friedel-Craft alkylation is
+A. Benzene
+B. Toluene
+C. Nitrobenzene
+D. Benzaldehyde
+ 36.  Reaction of toluene with chlorine in presence of Lewis catalyst, the major product will
+be:
+A. O-chlorotoluene
+B. M-chlorotoluene
+C. P-chlorotoluene
+D. Equal mixture of o and p toluene
+4
+
+===== PAGE 5 [text] =====
+37.  Which element has smallest ionic radius?
+A. Li
++
+1
+B. Na
++
+1
+C. K
++
+1
+D. Rb
++
+1
+ 38.  If intermolecular forces between gas molecules disappear suddenly, which of the following
+would happen?
+A. Pressure decreases
+B. Gas collapses
+C. Pressure increases
+D. Pressure remains unchanged
+ 39.  Rate constant depends upon:
+A. Volume
+B. Temperature
+C. Concentration
+D. Pressure
+ 40.  Which one of the following reactions involve either oxidation or reduction EXCEPT:
+A. CH4 + 2O2  →  CO2 + 2H2O
+B. Cu++ + Zn  →  Zn++ + Cu
+C. CuO + H2SO4  →  CuSO4 + H2O
+D. Zn + H2SO4  →  ZnSO4 + H2
+ 41.  Number of electron with 1=2 in an atom having atomic number 23 is:
+A. 2
+B. 3
+C. 4
+D. 5
+ 42.  Reaction having high activation energy are:
+A. Spontaneous
+B. Fast
+C. Slow
+D. Always exothermic
+ 43.  Which of the following reagents is used to convert benzene to 2-chloro methyl benzene?
+A. CH 3 Cl/AlCl 3  followed by Cl 2  in the presence of anhydrous FeCl 3
+ B. CH 3 Cl/AlCl 3  followed by Cl 2  in the presence of diffused sunlight
+C. Cl 2 /FeCl 3  followed by CH 3 Cl in the presence of diffused sunlight
+D. Cl 2 /UV followed by CH 3 Cl in the presence of anhydrous FeCl 3
+ 44.  According to the Kinetic molecular theory, the kinetic energy of gas molecules increases
+when they are
+A. Melted from solid to liquid state
+B. Mixed with other molecules at lower temperature
+C. Frozen into solids
+D. Condensed into liquids
+ 45.  According to Le Chatelier’s principle, in Haber’s process yield of ammonia can be increased
+by:
+A. Decreasing pressure and increasing temperature
+B. Increasing pressure and decreasing temperature
+C. Increasing volume and decreasing temperature
+D. Decreasing concentration of H 2
+ 5
+
+===== PAGE 6 [text] =====
+46.  Hyperbola isotherm is obtained when graph is plotted between:
+A. P and 1/V
+B. PV and V
+C. P and V
+D. V and 1/P
+ 47.  Highest energy for one quantum among radiation is:
+A. Microwave
+B. Infrared
+C. Ultra violet
+D. Visible
+ 48.  If the equilibrium expression of a reversible reaction is [C]
+2
+/[A][B].The balanced chemical
+equation should be
+A. C ⇀ ↽ A+B
+B. 2C ⇀ ↽ A+B
+C. A+B ⇀ ↽ C
+D. A+B ⇀ ↽ 2C
+ 49.  Which species contain an element with an oxidation number of +4?
+A. CrO 4
+2 −
+ B. MnO 4
+2 −
+ C. H 2 SO 4
+ D. Na 2 CO 3
+ 50.  The rate of reaction
+A. Increases as the reaction proceeds
+B. Decreases as the reaction proceeds
+C. Remains the same as the reaction proceeds
+D. May decrease or increase as the reaction proceeds
+ 51.  The order of chemical reaction is defined as:
+A. The number of reactants involved in balanced equation
+B. The number of products formed in balanced equation
+C. The power to which the concentration of a reactant is raised in the rate equation
+D. The rate constant of the reaction
+ 52.  Real gases show more positive deviation as pressure increases because of
+A. Ionic nature
+B. Repulsive force
+C. Attractive forces
+D. Non polar nature
+ 53.  Common name of 1,3 benzene diol is:
+A. Pyrogallol
+B. Cresol
+C. Resorcinol
+D. Catechol
+ 54.  Addition of three molecules of chlorine intro benzene prove that benzene has
+A. 3 double bonds
+B. Non polar
+C. Polar
+D. Non planar
+6
+
+===== PAGE 7 [text] =====
+55.  How many sigma and pi bonds are present in maleic anhydride?
+A. 5 sigma 3 pi
+B. 6 sigma 3 pi
+C. 7 sigma 2 pi
+D. 9 sigma 3 pi
+ 56.  Which of the following reagent is commonly used to prepare alkyne form vicinal dihalide?
+A. H 2  and catalyst
+B. KOH/NaNH 2
+ C. KMnO 4
+ D. LiAlH 4
+ 57.  In a standard hydrogen electrode, the platinum electrode:
+A. Reacts with hydrogen
+B. Provides a surface for oxidation and reduction
+C. Acts as a salt bridge
+D. Provides voltage to the circuit
+ 58.  Propyne is allowed to react with hydrochloric acid two times then final product is
+A. 1,1-dichloropropane
+B. 1,2-dichloropropane
+C. 2,2-dichloropropane
+D. 1,2-dichloropropene
+ 59.  Reduction of carboxylic acid by using lithium aluminohydride produce
+A. Alcohol
+B. Acid halide
+C. Ester
+D. Alkane
+ 60.  In separate vessel of volume 2000 cm
+3
+and 1500cm
+3
+, 6g of bydrogen and 28g of nitrogen
+are mixed in each vessel at 25
+◦
+C, ammonia formed is? N2+ 3H2 ⇀ ↽ 2NH3
+A. More in 2 L vessel
+B. More in 1500 cm
+3
+vessel
+C. Equal in both vessel
+D. Cannot be predicted
+ 61.  The weakest intermolecular force fresent in liquid is?
+A. Dipole dipole forces
+B. Induced dipole force
+C. Instantaneous dipole induced dipole force
+D. Hydrogen bonding
+ 62.  Number of sigma bond in acetylene and ethylene are?
+A. 3 & 5
+B. 3 & 3
+C. 6 & 5
+D. 5 & 6
+ 63.  Diethyl ether and Methyl n-propyl ether are
+A. Position isomers
+B. Functional group isomers
+C. Metamers
+D. Tautomer
+7
+
+===== PAGE 8 [text] =====
+64.  Which of the following has smallest bond angle?
+A. C 2 H 2
+ B. NH 3
+ C. H 2 S
+D. BeCl 2
+ 65.  Which one of the following has highest ionic character?
+A. AlCl 3
+ B. BCl 3
+ C. PCl 3
+ D. NaH
+ 66.  In the given reaction CH 3 OH  →  HCOOH, oxidation state of carbon changes from:
+A. -2 to 0
+B. -2 to +2
+C. -3 to +2
+D. 0 to +2
+ 67.  For endothermic reaction, enthalpy change is:
+A. ∆Hreactant  >  ∆Hproduct
+B. ∆Hreactant  <  ∆Hproduct
+C. ∆Hreactant = ∆Hproduct
+D. ∆Hreactant = ∆Hproduct = 0
+ 68.  The structure of four Chloroalkanes W X, Y and Z are shown: (CH 3 ) 2 CHCH(Cl)CH 3  W,
+CH2(Cl)CH3 X, (CH 3 )3CHCH 2 Cl Y, (CH 3 ) 2 CHC(CH 3 ) 2 Cl Z. Select the Chloroalkane
+classified as tertiary
+A. W only
+B. X only
+C. Y only
+D. Z only
+ 69.  Which one has highest bond energy?
+A. sp-s
+B. sp
+3
+-s
+C. sp
+2
+-s
+D. sp
+3
+-p
+ 70.  What is the IUPAC name of C 6 H 5 OCH 3 ?
+A. Methoxybenzene
+B. Phenoxymethane
+C. Methyl phenyl ether
+D. Phenyl methyl ether
+ 71.  During reaction of aldehyde with HCN, the hybridization of carbon atom of carbonyl
+group changes to:
+A. sp  →  sp
+2
+ B. sp
+3
+→  sp
+2
+ C. sp
+2
+→  sp
+3
+ D. dsp
+2
+→  sp
+3
+ 72.  Acetone reacts with water in presence of catalyst produces:
+A. propan-2-ol
+B. propan-1,2-diol
+C. propan-2,2-diol
+D. propanol
+8
+
+===== PAGE 9 [text] =====
+73.  Which one show positive test with Fehling solution:
+A. Acetophenone
+B. Metaformaldehyde
+C. Acetaldehyde
+D. Benzaldehyde
+ 74.  Oxidation state of Tungsten in Na 2 W 4 O 13 .H 2 O is:
+A. +5
+B. +6
+C. +8
+D. Zero
+ 75.  The relationship of (+) tartaric acid and (-) Tartaric acid are:
+A. Geometric isomers
+B. Enantiomers
+C. Diastereomers
+D. Planar
+ 76.  Which of the following compound has lower Lattice Energy?
+A. LiCl
+B. KCl
+C. CaCl 2
+ D. C 6 H 12 O
+ 77.  Which statement applies to both ideal and real gases
+A. Collision between molecules are elastic
+B. Molecules are in constant random motion
+C. Molecules attract each other
+D. Molecules have zero size
+ 78.  Reaction of 2-Bromobutane with alcoholic KOH yields:
+A. 2-Butanol
+B. 2-Butene
+C. 2-Butyne
+D. 1-Butanol
+ 79.  The smallest repeating pattern from which the lattice is built in a crystalline solid is called
+A. Crystallite
+B. Amorphous region
+C. Unit cell
+D. Crystal lattice
+ 80.  Keeping temperature constant, if pressure is increased, density of gas will
+A. Increases
+B. Decreases
+C. Gets doubled
+D. Remains same
+ 81.  Orientation of molecule is more important in following cases except:
+A. High Pressure
+B. Complex molecules
+C. Polyatomic molecules
+D. Low pressure
+9
+
+===== PAGE 10 [text] =====
+82.  IUPAC name of chloroform is:
+A. Methylchloride
+B. Methyltrichloride
+C. Trichloromethane
+D. Chloromethane
+ 83.  Which among the following will react with ammonical cuprous chloride:
+A. 1-butene
+B. 1-butyne
+C. 2-butene
+D. 2-butyne
+ 84.  Which of the following is not a crystalline solid?
+A. KCl
+B. Fe metal
+C. Glass
+D. Rhombic S
+ 85.  Which of the following structural change in water molecule leads to the low density of ice?
+A. Formation of ionic bonds
+B. Expansion due to hydrogen bonding
+C. Increased kinetic energy
+D. Loss of polarity in molecules
+ 86.  Which of the following reaction will move backward by decreasing pressure?
+A. A  ⇀ ↽  T + S
+B. 2A  ⇀ ↽  3C
+C. K  ⇀ ↽  L
+D. H + 2M  ⇀ ↽  2B + 2D
+ 87.  Which set of quantum numbers is not allowed for an electron.
+A.  { n } =1,  { l } =0,  { m } =0,  { s } =+1/2
+B.  { n } =3,  { l } =0, { m } =0, { s } =-1/2
+C.  { n } =2, { l } =2,  { m } =1,  { s } =+1/2
+D.  { n } =1, { l } =0,  { m } =0,  { s } =+1/2
+ 88.  In a molecule of phenol, the carbon atom which is attached to -OH group is:
+A. sp hybridized
+B. sp
+2
+hybridized
+C. sp
+3
+hybridized
+D. Unhybridized
+ 89.  The value of R in atm.dm3.mol-1.K-1 is:
+A. 0.0821
+B. 0.821
+C. 62.4
+D. 8.314
+ 90.  Which one of the following is a planar molecule?
+A. NH 3
+ B. H 2 O
+C. BF 3
+ D. CH 4
+ 10
+
+===== PAGE 11 [text] =====
+91.  The rate of a chemical reaction changes with:
+A. Concentration of reactant molecules
+B. Concentration of product molecules
+C. Concentration of both reactant and product
+D. Rate constant
+ 92.  According to Planck’s quantum theory, if the frequency of photon is doubled, the value
+of ”h” will be?
+A. Doubled
+B. Increased 3 times
+C. Increased 4 times
+D. Unchanged
+ 93.  The specific rate constant (k) of a reaction is related to the concentration of reactants:
+A. Directly
+B. Inversely
+C. Exponentially
+D. Independently
+ 94.  Which of the following is NOT a postulate of kinetic molecular theory of gases?
+A. Gas molecules undergo elastic collision
+B. Gas molecules are in continuous random motion
+C. Gas molecules do not exert pressure when molecules collide with wall of container
+D. Gas molecules are far away from each other
+ 95.  Spectral series for hydrogen spectrum are
+A. 2
+B. 3
+C. 5
+D. 7
+ 96.  The most electronegative element in periodic table is:
+A. F
+B. Cl
+C. O
+D. N
+ 97.  An experiment shows that heating a ’protein’ disrupts the alpha helix structure. Which
+protein structure is mainly affected?
+A. Primary
+B. Secondary
+C. Tertiary
+D. Quaternary
+ 98.  Which of the following has highest bond energy?
+A. HCl
+B. HI
+C. HF
+D. HBr
+ 99.  In which case does a chemical reaction proceed nearly to completion?
+A. When Kc is large but positive
+B. When Kc is small but positive
+C. When Kc is approximately equals to 1
+D. When Kc is negative
+11
+
+===== PAGE 12 [text] =====
+100.  The addition of water to propene in the presence of sulfuric acid produces:
+A. Propanol
+B. Propan-2-ol
+C. Butanol
+D. Ethanol
+ 101.  Consider the chlorination of methane to methyl chloride, the attack of chlorine free radical
+on methane, occurs in which phase?
+A. Before initiation
+B. Initiation
+C. Propagation
+D. Termination
+ 102.  A patient with pancreatic insufficiency shows reduced activity of an enzyme that hy-
+drolyzes the first peptide bond at the carboxyl end of proteins and peptides, which enzyme
+is deficient?
+A. Elastase
+B. Pepsin
+C. Carboxypeptidase
+D. Collagenase
+ 103.  The force of attraction due to temporary dipoles is
+A. Dipole-dipole
+B. Dispersion force
+C. Debye force
+D. Ion dipole force
+ 104.  A student adds bromine water to ethene and observes decolourisation. What makes ethene
+more reactive than ethane in this reaction?
+A. Ethene has a higher molecular mass
+B. Ethene contains a weak and exposed pi bond
+C. Ethane contains fewer sigma bonds
+D. Ethene undergoes substitution more readily
+ 105.  What best describes the overall reaction in electrophilic aromatic substitution in benzene?
+A. Addition of an electrophile across a double bond
+B. Substitution of a halogen by a nucleophile
+C. Substitution of a proton (H+) by an electrophile on the aromatic ring
+D. Substitution of a methyl group by a nucleophile
+ 106.  Real gases DO NOT reach absolute zero in practice because
+A. Molecular collisions become inelastic due to increased kinetic energy
+B. Intermolecular forces become negligible and molecules disperse
+C. Kinetic energy of molecules increases due to compression
+D. Intermolecular forces exceed kinetic energy of molecules
+ 107.  IUPAC name is: CH3CH2CH2CCH
+A. Hex-1-yne
+B. Pent-2-yne
+C. Pent-4-yne
+D. Pent-1-yne
+12
+
+===== PAGE 13 [text] =====
+108.  If 10 moles of magnesium react with excess of oxygen. Calculate the theoretical yield of
+magnesium oxide (MgO). (Molar mass of Magnesium=24g/mol, Oxygen=16g/mol)
+A. 160g
+B. 240 g
+C. 320 g
+D. 400 g
+ 109.  IUPAC name of given compound Br - CH 2  - CH 2  - CO - CH 3  is?
+A. 1-bromobutan-1-one
+B. 1-bromobutan-2-one
+C. 1-bromobutan-3-one
+D. 1-bromobutan-4-one
+ 110.  Consider the given reaction: 2Na + Cl 2  →  2NaCl If 4 moles of Na and 2 moles of Cl 2  are
+reacted, how much Cl 2  will remain unreacted?
+A. 0 mol
+B. 0.5 mol
+C. 1 mol
+D. 1.5 mol
+ 111.  According to Le Chatelier’s Principle, when the pressure of a gaseous equilibrium system
+is increased, the equilibrium shifts towards:
+A. No change in equilibrium position
+B. The side with greater volume
+C. The side with lower volume
+D. The side with more moles of gas
+ 112.  If 4g of H 2  reacts with 2 moles of O 2  to form water, which one is the excess reagent?
+A. H 2  only
+B. O 2  only
+C. H 2 O only
+D. Both O 2  and H 2
+ 113.  The molecular orbitals in benzene are:
+A. Localized
+B. Delocalized
+C. Hybridized
+D. Polarized
+ 114.  Consider a reaction 2A + B 2  →  2AB. Which of the following mixtures would make A the
+limiting reagent
+A. 300 atoms of A and 400 molecules of B 2
+ B. 100 atoms of A and 50 molecules of B 2
+ C. 2 mol of A and 1 mol of B 2
+ D. 5 mol of A and 2.5 mol of B 2
+ 115.  Heat of sublimation of Na= 108kJ/mol, Ionization energy of Na = 496 kJ/mol, Bond dis-
+sociation energy of Cl2 = 121 kJ/mol, Electron affinity of Cl= -349 kJ/mol and Enthalpy
+of formation of NaCl= -411 kJ/mol. Calculate the lattice energy of NaCl:
+A. 678 kJ/mol
+B. -727 kJ/mol
+C. -819 kJ/mol
+D. -832 kJ/mol
+13
+
+===== PAGE 14 [text] =====
+116.  Acetaldehyde reacts with ethanol in presence of acid and initially produces:
+A. Acetal
+B. Hemiacetal
+C. Diol
+D. Diethoxyethane
+ 117.  If pressure and temperature of a gas are doubled, the new volume will be:
+A. Doubled
+B. Halved
+C. Tripled
+D. Same
+ 118.  The electronic configuration of Fe
+3+
+(Z=26) is:
+A. [Ar]4s
+2
+,3d
+3
+ B. [Ar]4s
+1
+,3d
+4
+ C. [Ar]4s
+0
+,3d
+5
+ D. [Ar]4s
+0
+,3d
+6
+ 119.  On increasing the temperature, the rate of reaction increases mainly because:
+A. The activation energy of the reaction increases
+B. The concentration of the reacting molecules increases
+C. The collisions frequency increases
+D. The energy of molecules decreases
+ 120.  The compound that reacts with phenyl hydrazine to form a crystalline phenyl hydrazone
+derivative is:
+A. Butanal
+B. 1,3-butadiene
+C. Ethyl acetate
+D. Ethanol
+ 121.  Balance the equation, using the oxidation number method for: Cu + H 2 SO 4  →  CuSO 4  +
+SO 2  + H 2 O
+A. Cu + H 2 SO 4  →  CuSO 4  + SO 2  + H 2 O
+B. Cu + H 2 SO 4  →  CuSO 4  + SO 2  + H 2
+ C. Cu + 2H 2 SO 4  →  CuSO 4  + SO 2  + 2H 2 O
+D. 2Cu + 2H 2 SO 4  →  2CuSO 4  + SO 2  + 2H 2 O
+ 122.  Which of the following best explains the reaction between Beryllium (Be) and Oxygen
+(O2)?
+A. Be burns vigorously with oxygen forming a layer of BeO, which accelerates the oxidation
+of remaining metal
+B. Be reacts with oxygen forming a layer of BeO, which protects the metal from further
+oxidation
+C. Be reacts slowly with oxygen to form a volatile oxide BeO, which evaporates quickly
+D. Be is the only alkaline earth metal that doesn’t react with oxygen
+ 123.  The energy of an orbital is determined by
+A. Hund’s rule
+B. Pauli exclusion principle
+C. n+l rule
+D. Boyle’s principle
+14
+
+===== PAGE 15 [text] =====
+124.  The KSP value of salt AB — A+ + B- is 9  ×  10-6 , its molar solubility will be
+A. 3  ×  10-6
+B. 9  ×  10-3
+C. 3  ×  10-3
+D. 9  ×  10-6
+ 125.  For an exothermic reaction, the energy level of reactant is
+A. Less than the product
+B. More than the product
+C. Equal to the product
+D. Zero
+ 126.  Water changes from a liquid at 4
+◦
+C to ice at 0
+◦
+C. What is the change in volume?
+A. 9% increase
+B. 9% decrease
+C. 19% increase
+D. 19% decrease
+ 127.  In which of the following molecules does the central atom use sp
+2
+hybridization?
+A. PH 3
+ B. NH 3
+ C. CH3
+D. SbH 3
+ 128.  In an electrolytic cell, the current passes through a solution, the anode is
+A. A positive electrode where oxidation occurs
+B. A positive electrode where reduction occurs
+C. A negative electrode where oxidation occurs
+D. A negative electrode where reduction occurs
+ 129.  An increase in the internal energy of a chemical system can lead to all EXCEPT
+A. Increase in temperature due to rise in kinetic energy of particles
+B. A phase change such as melting or evaporation
+C. A chemical reaction if energy supplied is sufficient to break bonds
+D. Increase in temperature due to drop in kinetic energy of particles
+ 130.  In ethene molecule, each carbon atom has three hybridized sp3 oorbitals which are:
+A. Coplanar
+B. Tetrahedral
+C. Linear
+D. Pyramidal
+ 131.  Identify the CORRECT electronic configuration for an element with atomic number 24?
+A. 1s2 2s2 2p6 3s2 3p6 3d6
+B. 1s2 2s2 2p6 3s2 3p6 4s2 3d6
+C. 1s22s22p63s23p64s13d5
+D. 1s2 2s2 p6 3s2 3p6 4s2 3d6
+ 132.  Which of the following alcohols will give oily layer upon heating?
+A. 3-Methyl-2-butanol
+B. 2-Methyl-2-butanol
+C. 2-Butanol
+D. Ethyl alcohol
+15
+
+===== PAGE 16 [text] =====
+133.  Formalin is a mixture of:
+A. 40% HCHO, 8% CH3OH, 52% H2O
+B. 40% CH3CHO, 8% CH3OH, 50% H2O
+C. 40% CH3CHO,8% C2H5OH, 50% H2O
+D. 45% HCHO, 8% C2H5OH, 50%H2O
+ 134.  Polymerization of HCHO and CH3CHO occurs in the presence of:
+A. Conc.H2SO4
+B. DIL.H2SO4
+C. Conc.H2CO3
+D. DIL.H2CO3
+ 135.  The boiling point of carboxylic acids are relatively high due to:
+A. Increased molecular mass
+B. Intermolecular carbon bonding
+C. Intermolecular oxygen bonding
+D. Intermolecular hydrogen bonding
+ 136.  Carboxylic acid reacts with metal carbonate. The colorless gas evolved is:
+A. H2
+B. O2
+C. CO2
+D. CO
+ 137.  Which of the following compound will react with 2,2-dimethyl propanoic acid to produce
+ester?
+A. Ethanoic acid
+B. Propane
+C. Ethanol
+D. Propanone
+ 138.  The most abundant protein in animal kingdom forming 25-35% of body proteins islare
+A. Derived proteins
+B. Simple proteins
+C. Compound proteins
+D. Conjugated proteins
+ 139.  Protein presents in connective tissues of human body is:
+A. Phosphoprotein
+B. Collagen
+C. Lecithin
+D. Cholesterol
+ 140.  In human body Ferritin is used to store
+A. P
+B. Ca
+C. Fe
+D. Zn
+ 141.  In Human body Ceruloplasmin acts as a carrier of:
+A. O2
+B. Zn
+C. Cu
+D. Fe
+16
+
+===== PAGE 17 [text] =====
+142.  Select the group ii elements which has the highest atomic radius?
+A. Be
+B. Ca
+C. Ba
+D. Sr
+ 143.  2-pentanone and 3-pentanone are examples of:
+A. Metamers
+B. Functional group isomers
+C. Tautomerism
+D. Position isomers
+ 144.  Which of the following will show optical isomerism?
+A. 2,2-Dihydroxy propanoic acid
+B. Hydroxy butanedioic acid
+C. Butanoic acid
+D. 2-Hydroxy propanoic acid
+ 145.  Which of the following is an electrophile in sulphonation?
+A. SO3H
+B. SO3
+C. SO2
+D. SO3+
+ 146.  Acetylene reacts with hydrogen bromide to form:
+A. 2,2-Dibromoethane
+B. 1,1-Dibromoethane
+C. 1,2-Dibromoethane
+D. 1,1,2,2-Tetrabromoethane
+ 147.  Racemic mixture formed in SN1 reaction is due to presence of empty:
+A. s orbital
+B. p orbital
+C. sp
+3
+orbital
+D. sp
+2
+orbital
+ 148.  The fourth state of matter is:
+A. Solid
+B. Liquid
+C. Gaseous Liquid
+D. Plasma
+ 149.  Predict the element with lowest ionization energy:
+A. Mg
+B. Ar
+C. Si
+D. P
+ 150.  Which of the following element has least boiling point?
+A. Li
+B. K
+C. Na
+D. Cs
+17
+
+===== PAGE 18 [text] =====
+151.  Most molecular crystals melt below:
+A. 200
+◦
+C
+B. 280
+◦
+C
+C. 330
+◦
+C
+D. 480
+◦
+C
+ 152.  How much heavier is the H-atom as compared to electron?
+A. 1937
+B. 1737
+C. 1837
+D. 1637
+ 153.  The value of equilibrium constant for the decomposition of ozone at 25
+◦
+C:
+A. 1055
+B. 1065
+C. 1025
+D. 1050
+ 154.  A reaction is first order with respect to A and third order with respect to B, the rate
+equation is:
+A. Rate = K[A][B]2
+B. Rate = K[A]2[B]
+C. Rate = K[A][B]3
+D. Rate = K[A]
+ 155.  For a reaction A  →  Product, if concentration of A is doubled, product increases 4 times.
+The order of reaction will be:
+A. Zero
+B. 1st
+C. 2nd
+D. 3rd
+ 156.  Select the spontaneous reaction from the following:
+A. Reaction of nitrogen and oxygen
+B. Emission of  α -particles from polonium
+C. Thermal decomposition of marble
+D. Burning of paper
+ 157.  Select the exothermic reaction among the following:
+A. Thermal composition of P2O5
+B. Formation of atmospheric nitric oxide
+C. Burning of methane
+D. Sublimation of dry ice
+ 158.  The oxidation number of Cl in HClO2 is:
+A. +1
+B. +3
+C. +5
+D. +7
+ 159.  Bond order is equal to:
+A. Difference between number of bonding electrons and antibonding electrons
+B. The sum of number of bonding electrons and antibonding electrons
+C. Half of the difference between number of bonding electrons and antibonding electrons
+D. Quarter of the difference between number of bonding electrons and antibonding elec-
+trons
+18
+
+===== PAGE 19 [text] =====
+160.  Which of the following molecule has non-polar covalent bond?
+A. Methyl chloride
+B. Methanol
+C. Carbon dioxide
+D. Tetrachloromethane
+ 161.  Generally the decreasing order of reactivity is:
+A. Alkane  >  Alkynes  >  Alkene
+B. Alkene  >  Alkynes  >  Alkanes
+C. Alkyne  >  Alkenes  >  Alkanes
+D. Alkynes  <  Alkanes  <  Alkane
+ 162.  The order of reactivity of alcohol with respect to cleavage of C-O bond:
+A. Tertiary alcohol  >  Secondary alcohol  >  Primary alcohol
+B. Primary alcohol  >  Tertiary alcohol  >  Secondary alcohol
+C. Secondary alcohol  >  Tertiary alcohol  >  Primary alcohol
+D. Tertiary alcohol  <  Secondary alcohol  <  Primary alcohol
+ 163.  Consider the following reaction NaOH + H2SO4  →  Na2SO4 + H2O When 40g of NaOH
+reacts with 49g of H2SO4. The number of water molecules produced are:
+A. 6.02 x 1023
+B. 6.02 x 1024
+C. 1.2044 x 1023
+D. 1.204 x 1024
+ 164.  The number of electrons in a subshell can be calculated by the formula:
+A. 2l+1
+B. 2l+2
+C. 2(2l+1)
+D. 2(2l + 1)
+ 165.  When 5d orbital is complete, the entering electron goes into:
+A. 6s
+B. 6p
+C. 6d
+D. 6f
+ 166.  Which of the following relationship is correct for kinetic energy of gases?
+A. K.E = 2RT/3NA
+B. K.E= 3RT/2NA
+C. K.E=3m NT/2R
+D. K.E=2NA/RT
+ 167.  Which factor does not effect the rate of evaporation?
+A. Amount of liquid
+B. Surface area
+C. Temperature
+D. Inter-molecular forces
+ 168.  Which of the following is responsible for the low boiling point of diethyl ether as compared
+to water?
+A. Weak intermolecular forces
+B. High surface tension
+C. Low vapour pressure
+D. High vapour pressure
+19
+
+===== PAGE 20 [text] =====
+169.  The factor that affects the lattice energy is:
+A. Charge to size ratio
+B. Shielding effect
+C. Crystal structure
+D. Atomic radius
+ 170.  The shape of the crystal lattice depends upon:
+A. Size of particles
+B. Nature of particles
+C. Arrangement of particles
+D. Size of unit cell
+ 171.  FISCHER ESTERIFICATION is which type of reaction
+A. Condensation
+B. Substitution
+C. Elimination
+D. Hydrogenation
+ 172.  Pick the order of ease of reduction of H+1,Cu+2 and Ag+1
+A. H+1  >  Ag+1  >  Cu+2
+B. Ag+1  >  Cu+2  >  H+1
+C. Ag+1  >  H+1  >  Cu+2
+D. H+1  >  Cu+2  >  Ag+1
+ 173.  Acetaldehyde undergoes oxidation to produce acetic acid, In this reaction oxidizing agent
+used is
+A. LiAlH4
+B. K2Cr2O7
+C. LiNH2
+D. NaBH4
+ 174.  Which one of the following has higher vapour pressure?
+A. Acetone
+B. Acetaldehyde
+C. Isopentane
+D. Benzene
+ 175.  Terminal alkynes show acidic character due to:
+A. Terminal carbon atoms are sp3 hybridized
+B. Terminal carbon atoms are sp hybridized
+C. Terminal carbon atoms are sp2 hybridized
+D. Terminal carbon atoms show hydrogen bonding.
+ 176.  Shape of orbital is determined by quantum number:
+A. n
+B. l
+C. m
+D. s
+ 177.  The theories which explain the formation of sigma and pi bond are EXCEPT:
+A. MOT
+B. VBT
+C. VSEPR
+D. CFT
+20
+
+===== PAGE 21 [text] =====
+178.  The value of Planck’s constant is:
+A. 6.6262 x 10-30 J.sec
+B. 6.6262 x 10-32 J.sec
+C. 6.6262 x 10+34 J.sec
+D. 6.6262 x 10-34 J.sec
+ 179.  Final equation for the representation of rate of reaction in term of concentration is called
+A. Rate law
+B. Rate constant
+C. Reaction rate
+D. Reaction order
+ 180.  Poly vinyl chloride (PVC) is the type of?
+A. Homopolymer
+B. Thermosetting polymer
+C. Thermoplastic polymer
+D. Copolymer
+ 181.  Which of the following is true about pressure for an ideal gas at -273
+◦
+C?
+A. P = 1 atm
+B. P = 2 atm
+C. P = 3 atm
+D. P = 0 atm
+ 182.  Which of the following is a basic buffer?
+A. NH4OH / NH4Cl
+B. NaOH / NaCl
+C. NaOH / HCl
+D. H2CO3 / NaHCO3
+ 183.  What happens when H+ is added to ammonium hydroxide and ammonium chloride buffer?
+A. More ammonium hydroxide is formed
+B. The reaction will move reverse
+C. The reaction will move forward
+D. No effect on equilibrium
+ 184.  What is general requirement for free radical substitution reaction of ethane and halogen?
+A. Low pressure
+B. Low temperature
+C. High pressure
+D. Heat and UV light
+ 185.  Which one of the following is not a characteristic of benzene?
+A. Aromaticity
+B. Stability
+C. to follow Huckle rule
+D. High reactivity
+ 186.  Correct arrangement of orbital according to size of hybridized orbitals
+A. sp  >  sp2  >  sp3
+B. sp2  >  sp  >  sp3
+C. sp3  >  sp2  >  sp
+D. sp3  >  sp  >  sp2
+21
+
+===== PAGE 22 [text] =====
+187.  Consider the equation H2 + O2 – >  H2O, what volume of hydrogen gas is required to
+produce 1 mol of water at standard temperature & pressure?
+A. 11.2 dm3
+B. 22.4 dm3
+C. 18 dm3
+D. 58 dm3
+ 188.  A chemical reaction has a theoretical yield of 25g, but only 20g of product was obtained.
+What is the percentage yield of the reaction?
+A. 20%
+B. 25%
+C. 45%
+D. 80%
+ 189.  Which of the following situations most clearly demonstrates a key characteristic of a Redox
+reaction?
+A. Water boiling to steam
+B. Hydrogen gas reacting with chlorine to form hydrogen chloride gas
+C. Sodium chloride dissolving in water
+D. Ethanol evaporating at room temperature
+ 190.  Number of unpaired electrons in Boron in ground state is/are:
+A. 1
+B. 2
+C. 3
+D. 4
+ 191.  Chlorination of benzene in the presence of iron (III) chloride involves mechanism of:
+A. Electrophilic addition
+B. Electrophilic Substitution
+C. Free radical Substitution
+D. Free radical halogenation
+ 192.  If 100 kJ of heat is absorbed by the system and 40 kJ of work is done on the system what
+is the change of internal energy?
+A. -60 kJ
+B. +60 kJ
+C. -140 kJ
+D. +140 kJ
+ 193.  The element with smallest value of Ionization energy is
+A. Li
+B. Al
+C. Ca
+D. Ba
+ 194.  Carboxylic acid reacts with ammonia to form ammonium salts which on heating produces
+A. Carbonates
+B. Alkane
+C. Ester
+D. Amide
+22
+
+===== PAGE 23 [text] =====
+195.  Number of unpaired electrons present in the ground state of Fe3+ (Atomic number of
+Fe=26):
+A. Three
+B. Four
+C. Five
+D. Six
+ 196.  If % yield and actual yield is 80 and 20 g respectively, what will be theoretical yield?
+A. 20 g
+B. 25 g
+C. 30 g
+D. 40 g
+ 197.  Which of the following best identifies the redox reaction?
+A. transfer of proton
+B. transfer of electron
+C. absorption of light
+D. exchange of ions
+ 198.  Molecules having one lone pair and three bond pairs have geometrical shape
+A. Bent or angular
+B. Trigonal
+C. Trigonal pyramidal
+D. Trigonal planar
+ 199.  Conversion of dihaloalkane into alkyne does not involve
+A. Addition
+B. Elimination
+C. Base
+D. Heat
+ 200.  Majority of reactions taking place at ordinary temperatures with -∆H are
+A. Endothermic
+B. Exothermic
+C. Thermally unstable
+D. Reversible
+ 201.  Which one of the following is a coinage metal
+A. Pd
+B. Cd
+C. Hg
+D. Cu
+ 202.  Value of R gas constant in  { J mol }
+− 1
+{ K }
+− 1
+is
+A. 8.314
+B. 62.4
+C. 0.821
+D. 62400
+ 203.  Which of the following best explains why phenol reacts with aqueous NaOH, but alcohols
+do not?
+A. Phenol has a lower boiling point than alcohol.
+B. Alcohols contain a strong OH bond that cannot be broken by weak bases.
+C. Phenol forms hydrogen bonding that facilitates ionization.
+D. Phenol is weakly acidic due to resonance stabilization of phenoxide ion.
+23
+
+===== PAGE 24 [text] =====
+204.  In propene pi-bond is formed by sideway overlap of
+A. s-orbitals
+B. p-orbitals
+C. sp3 hybrid orbitals
+D. sp2 hybrid orbitals
+ 205.  Oxidation numbers of X,Y,Z are +6, -2, & -1 respectively, possible molecular formula
+when atoms combine:
+A. XYZ2
+B. XY2Z
+C. XY2Z2
+D. XYZ
+ 206.  An enzyme used to decompose the lipids into fatty acids in our alimentary canal is
+A. Amylase
+B. Protease
+C. Lipase
+D. Urease
+ 207.  Methanol is produced by reduction of
+A. Formaldehyde
+B. Acetaldehyde
+C. Propanal
+D. Propanone
+ 208.  Consider the given balanced chemical equation: 2H2+O2 → 2H2O If 4 g of H 2  reacts with
+32 g of O 2  to produce 28 g of H 2 O, what is the percentage yield of the reaction? (Molar
+mass of H 2  = 2 g/mol, O 2  = 32 g/mol, and H 2 O = 18 g/mol)
+A. 63%
+B. 77.8%
+C. 87.5%
+D. 92.5%
+ 209.  The amount of energy needed to weaken the existing bonds to an extent that can be
+broken through collision is called:
+A. Bond energy
+B. Activation energy
+C. Average energy
+D. Enthalpy
+ 210.  For 2A + 2B  →  3C, which of the following does not express the reaction rate?
+A. dC/dt
+B. -dB/dt
+C. -1/2dA/dt
+D. -1/3dC/dt
+ 211.  IUPAC name of(CH3)3CCH2Br is
+A. 1-bromopentane
+B. 1-bromo-2,2-trimethylethane
+C. 1-bromo-2,2-dimethylpropane
+D. 2-bromopentane
+24
+
+===== PAGE 25 [text] =====
+212.  Which one shows anisotropic behavior?
+A. Wood
+B. Gemstone
+C. Coke
+D. Graphite
+ 213.  In a unit cell of a crystal lattice the angle  β  is between faces:
+A. a and b
+B. b and c
+C. c and a
+D. not specified
+ 214.  Pick the crystalline solid:
+A. Cement
+B. Ceramics
+C. Concrete
+D. Copper
+ 215.  For which reaction, the value of Kc increases with increase in temperature?
+A. CH4 + O2  →  CO2 + H2O
+B. NaOH + HCl  →  NaCl + H2O
+C. 2SO2 + O2  → 2SO3
+D. H2 + I2 → 2HI
+ 216.  Correct order of bond energy will be
+A. HCl >  HBr >  HI
+B. HBr >  HCl >  HI
+C. HI >  HCl >  HBr
+D. HCl >  HI >  HBr
+ 217.  IUPAC name of the compound is CH3(CH2)4CH(CH3)2:
+A. 2-methylheptane
+B. 3-methylheptane
+C. 4-methylheptane
+D. Octane
+ 218.  IUPAC name of the compound C2H5CH=C(C3H) C2H5 is:
+A. 1,2-diethyl-2-propylethene
+B. 3-ethylhept-3-ene
+C. 4-ethylhept-3-ene
+D. 4-ethylhept-2-ene
+ 219.  Among the following compound, the most susceptible to nucleophilic attack ont carbonyl
+carbon is:
+A. CH3COCl
+B. CH3CHO
+C. CH3COOCH3
+D. CH3COOCOCH3
+ 220.  Which of the following is expected to be the most paramagnetic?
+A. 3Li
+B. 4Be
+C. 5B
+D. 6C
+25
+
+===== PAGE 26 [text] =====
+221.  The formation of activated complex in a reaction is:
+A. Exothermic process
+B. Endothermic process
+C. Either endo or exo
+D. Always energy released
+ 222.  The maximum probability of finding an electron is at a distance of
+A. 0.53 nm
+B. 0.35 nm
+C. 0.053 nm
+D. 0.0053 nm
+ 223.  The IUPAC name of Vinyl acetylene is:
+A. But-1-en-3-yne
+B. But-3-en-1-yne
+C. Pent-3-en-I-yne
+D. Pent-2-en-4-yne
+ 224.  Which atom has at least single electron in dumbell shape orbital?
+A. H
+B. He
+C. Li
+D. B
+ 225.  Which of following adhesive is used to bond broken pieces of jewelry?
+A. Super glue
+B. Epoxy resin
+C. Silicon resin
+D. Starch
+ 226.  Ratio of sigma bonds and pi bonds present in benzene are:
+A. 4:1
+B. 1:4
+C. 2:3
+D. 6:1
+ 227.  Which one is addition polymer?
+A. polyvinyl chloride
+B. nylon 6,6
+C. nylon 6,10
+D. polyester
+ 228.  When one mole of a substance is decomposed preferably as comparod to evaporation then
+decomposition has:
+A. Low energy
+B. High energy
+C. Equal energy
+D. Cannot be predicted
+ 229.  At start of reaction:
+A. Average rate is high
+B. Instantaneous rate is high
+C. Both rates are same
+D. Both rates are slow
+26
+
+===== PAGE 27 [text] =====
+230.  During Clemmenson reduction of aldehyde and ketone, carbonyl group into alkane roup
+is carried out with:
+A. H2 and Pd
+B. LiAlH4
+C. Zn/Hg conc.HCl
+D. NH2-NH3KOH
+ 231.  Consider the given reaction N2+ 3H2 — 2NH3 If 56g of N reacts with 12 g of H and
+produces 51g of NH3, what is the theoretical yield (TY)of NH3 and the percentage yield
+(PY) of the reaction? (Molar mass of N2 = 28.g/mol, H2= 2 g/mol and NH3= 17 g/mol)
+A. TY = 68 g and PY = 75%
+B. TY = 34 g and PY = 67%
+C. TY = 68 g and PY = 33%
+D. TY = 34 g and PY = 75%
+ 232.  When SHE is connected with Cu electrode using salt bridge and external wire:
+A. Cu reduces
+B. Cu+2 reduces
+C. H- reduces
+D. H2 reduces
+ 233.  The ionic compound among the following with the highest lattice energy is
+A. LiF
+B. NaCl
+C. KCl
+D. CsI
+ 234.  Which compound will not show geometrical isomerism?
+A. But-2-ene
+B. 1,2-dimethylcyclopropane
+C. Pent-1-ene
+D. 1,3-dimethylcyclopentane
+ 235.  Which of the following is least volatile?
+A. Glycerol
+B. Water
+C. Acetic acid
+D. Diethyl ether
+ 236.  All of following have two bond pairs and show linear geometry except:
+A. SnCl2
+B. CS2
+C. HCN
+D. CO2
+ 237.  Which of the following molecules have s´ ımilar molecular shape?
+A. NH3 & AlCl3
+B. BCl3 & NH3
+C. AlCl3 and PCl3
+D. H2O & SnCl2
+ 238.  Valuc of electronegativity of atoms A and B are 1.20 and 4.0 respectively, the percent
+ionic character wvill be:
+A. 0.43
+B. 0.5
+C. 0.55
+D. 0.73
+27
+
+===== PAGE 28 [text] =====
+239.  Phenol differs from ethanol because it:
+A. Forms stronger hydrogen bonds to its aromatic ring
+B. Is more acidic because of resonance stabilized conjugate base
+C. Readily undergoes nucleophilic substitution at the -OH group
+D. Is completely insoluble in water due to its benzene ring
+ 240.  WIhich reagent and condition are used to bring about the reaction shown? Toluene  → p-
+chloro toluene
+A. Cl2 in the dark
+B. Cl2 in the presence of AlCl3
+C. Cl2 in the presence of UV light
+D. Concentrated HCl heated under reflux
+ 241.  What is 50% yield when actual yield and theoretical yield are 2g and 4g respectively?
+A. 0.25
+B. 0.5
+C. 0.75
+D. 0.85
+ 242.  IUPAC name of CHCCl is
+A. Chloroethane
+B. Chloroethyne
+C. Chloroethene
+D. Ethyl chloride
+ 243.  The order of reactivity of following R-X for SN2 reaction is
+A. RF >  RCl >  RBr >  RI
+B. RBr >  RF >  RCl >  RI
+C. RCl >  RF >  RBr >  RI
+D. RF >  RBr >  RCl >  RF
+ 244.  Which is not true about benzene:
+A. Sp2 hybridization
+B. Fractional bond order
+C. No elimination reaction
+D. 6 sites for monosubstitution
+ 245.  If ionization energy of an element is greater then:
+A. More is its reducing power
+B. More is its electropositivity
+C. Less is its metallic character
+D. More is its atomic radius
+ 246.  The mass of hydrogen gas needed to produce 51g ammonia:
+A. 6 g
+B. 9 g
+C. 12 g
+D. 15 g
+ 247.  Select the standard condition for temperature and pressure:
+A. 1 atm and 0 K
+B. 760 torr and 25
+◦
+C
+C. 2 bar and 25
+◦
+C
+D. 14.7 psi and 0
+◦
+C
+28
+
+===== PAGE 29 [text] =====
+248.  Which of the following is NOT a state function?
+A. Enthalpy
+B. Work
+C. Internal energy
+D. Pressure
+ 249.  Which one is not a type of stereoisomerism?
+A. Conformational isomerism
+B. Optical isomerism
+C. Geometrical isomerism
+D. Metamerism
+ 250.  Formic acid reacts with ethanol in presence of acid catalyst producing:
+A. Ester
+B. Ether
+C. Acid anhydride
+D. Phenol
+ 251.  K is called specific rate constant because it is:
+A. Rate per unit concentration
+B. Temperature independent
+C. Depends on concentration
+D. Unitless
+ 252.  Number of sigma bonds in methyl chloride is due to sp3-s overlap is/are:
+A. 1
+B. 2
+C. 3
+D. 4
+ 253.  When pressure is 1520 torr then density of oxygen gas will be:
+A. 64/RT
+B. 32/RT
+C. 16/RT
+D. 128/RT
+ 254.  Which equation is used to calculate concentration for n mole of an ideal gas?
+A. PV/RT
+B. P/RT
+C. PCM/RT
+D. PM/RT
+ 255.  Which carbonyl carbon is more electrophilic
+A. HCOOH
+B. HCHO
+C. CH3COCH3
+D. CH3COOH
+ 256.  50g of Mg is burnt with 32g of oxygen to form MgO, amount of excess reagent left is?
+A. 6g Mg
+B. 2g Mg
+C. 8g O2
+D. 16g O2
+29
+
+===== PAGE 30 [text] =====
+257.  The heat of formation of CO and CO2 are -26.4 Kcal and -94.0 Kcal respectively.  The
+heat of combustion of carbon monoxide according to Hess’s Law will be:
+A. +26.4 Kcal
+B. -67.6 Kcal
+C. +94.0 Kcal
+D. -120.4 Kcal
+ 258.  Rate of dehydration of alcohol is
+A. 3
+◦
+>  2
+◦
+>  1
+◦
+ B. 1
+◦
+>  3
+◦
+>  2
+◦
+ C. 2
+◦
+>  3
+◦
+>  1
+◦
+ D. 3
+◦
+>  1
+◦
+>  2
+◦
+ 259.  Which of the following is natural adhesive?
+A. silicones
+B. polyvinylacetate
+C. casein glue
+D. polyamide
+ 260.  NH3 has net dipole moment but BF3 has zero net dipole moment because of?
+A. B is less E.N than N
+B. F is more E.N than N
+C. BF3 is pyramidal
+D. NH3 is pyramidal
+ 261.  Which of the following mechanism involves a carbocation intermediate?
+A. E1 mechanism
+B. SN1 mechanism
+C. SN2 mechanism
+D. E2 mechanism
+ 262.  The N-F-N bond in NF3 is 101.9 - 102.4, much lesser than in ammonia due to
+A. Presence of lone pair on F
+B. high electronegativity of F
+C. large size of F
+D. Its drawback of VSEPR
+ 263.  n l value for 4d orbital is
+A. 4
+B. 5
+C. 6
+D. 7
+ 264.  Hydrogen bonding does not exist in:
+A. Proteins
+B. Alcohols
+C. Liq HF
+D. SiH4
+ 265.  Which of the following is an unsaturated hydrocarbon?
+A. Ethane
+B. Propane
+C. Ethene
+D. Butane
+30
+
+===== PAGE 31 [text] =====
+266.  The catalyst used in the hydrogenation of alkenes is:
+A. Ni
+B. Pt
+C. Pd
+D. All of these
+ 267.  Which of the following has the highest ionization energy?
+A. Na
+B. Mg
+C. Al
+D. Si
+ 268.  The reaction between an acid and a base to form salt and water is called:
+A. Combustion
+B. Neutralization
+C. Oxidation
+D. Reduction
+ 269.  Which of the following is a strong electrolyte?
+A. CH 3 COOH
+B. NH 4 OH
+C. NaCl
+D. H 2 CO 3
+ 270.  The oxidation state of sulfur in H 2 SO 4  is:
+A. 4
+B. 6
+C. -2
+D. 0
+ 271.  Which of the following is a Lewis base?
+A. BF 3
+ B. AlCl 3
+ C. NH 3
+ D. FeCl 3
+ 272.  The IUPAC name of CH 3 CH 2 CH 2 CHO is:
+A. Butanal
+B. Butanol
+C. Butanone
+D. Butanoic acid
+ 273.  Which of the following is a carboxylic acid?
+A. Methanol
+B. Formaldehyde
+C. Acetic acid
+D. Acetone
+ 274.  The process of conversion of a solid directly into gas is called:
+A. Sublimation
+B. Evaporation
+C. Condensation
+D. Deposition
+31
+
+===== PAGE 32 [text] =====
+275.  The SI unit of pressure is:
+A. Pascal
+B. Newton
+C. Joule
+D. Watt
+ 276.  Which of the following is a noble gas?
+A. Helium
+B. Nitrogen
+C. Oxygen
+D. Chlorine
+ 277.  The most abundant gas in the Earth’s atmosphere is:
+A. Oxygen
+B. Carbon dioxide
+C. Nitrogen
+D. Argon
+ 278.  Which of the following is a renewable source of energy?
+A. Coal
+B. Natural gas
+C. Solar energy
+D. Petroleum
+ 279.  Which of the following is not a fossil fuel?
+A. Coal
+B. Petroleum
+C. Natural gas
+D. Biogas
+ 280.  2A + B  →  3C + D which of the following does not express the reaction rate?
+A. -d[B]/dt
+B. d[D]/dt
+C. -1/2 d[A]/dt
+D. -1/3 d[C]/dt
+ 281.  The process of conversion of alkyl halide into alkane by reaction with metal in presence
+of dry ether is called:
+A. Wurtz reaction
+B. Frankland reaction
+C. Grignard reaction
+D. Kolbe’s reaction
+ 282.  Which of the following is an example of electrophilic substitution reaction?
+A. Addition of HBr to ethene
+B. Nitration of benzene
+C. Hydrolysis of ethyl chloride
+D. Halogenation of methane
+ 283.  The specific rate constant (k) of a reaction is related to the concentration of reactants:
+A. Directly
+B. Inversely
+C. Exponentially
+D. Independently
+32
+
+===== PAGE 33 [text] =====
+284.  Spectral series for hydrogen spectrum are:
+A. 2
+B. 3
+C. 5
+D. 7
+ 285.  If ∆H for a reaction is positive, then by decreasing temperature, the reaction will:
+A. Move forward
+B. Move in reverse
+C. Have no effect
+D. Be both forward and reverse
+ 286.  In which of the following molecules does the central atom use sp
+2
+hybridization?
+A. PH3
+B. NH3
+C. CH4
+D. SbH3
+ 287.  Which of the following is an example of a buffer solution?
+A. NaCl + H 2 O
+B. CH 3 COOH + CH 3 COONa
+C. HCl + NaOH
+D. NH 3  + H 2 O
+ 288.  The pH of a 0.001 M HCl solution is:
+A. 1
+B. 2
+C. 3
+D. 4
+ 289.  Which of the following is an endothermic process?
+A. Burning of fuel
+B. Melting of ice
+C. Condensation of steam
+D. Freezing of water
+ 290.  The number of moles in 22 g of CO 2  is:
+A. 0.5
+B. 1
+C. 1.5
+D. 2
+ 291.  Which of the following is a reducing agent?
+A. KMnO 4
+ B. K 2 Cr 2 O 7
+ C. H 2
+ D. O 3
+ 292.  The functional group of aldehyde is:
+A. -OH
+B. -CHO
+C. -COOH
+D. -CO-
+33
+
+===== PAGE 34 [text] =====
+293.  Which of the following is a primary alcohol?
+A. Methanol
+B. Ethanol
+C. Propan-2-ol
+D. Both A and B
+ 294.  The number of sigma bonds in benzene is:
+A. 6
+B. 9
+C. 12
+D. 3
+ 295.  Which hydride of group VIIA has lowest boiling point?
+A. HF
+B. HCl
+C. HBr
+D. HI
+ Answer Key
+ 1. B
+2. D
+3. C
+4. A
+5. D
+6. B
+7. C
+8. C
+9. B
+10. B
+11. B
+12. C
+13. B
+14. A
+15. C
+16. C
+17. B
+18. C
+19. C
+20. B
+21. B
+22. C
+23. A
+24. D
+25. C
+26. B
+27. D
+28. A
+29. B
+30. B
+31. B
+32. B
+33. D
+34. A
+35. B
+36. C
+37. A
+38. B
+39. B
+40. C
+41. B
+42. C
+43. D
+44. A
+45. B
+46. C
+47. C
+48. D
+49. D
+50. C
+51. C
+52. B
+53. C
+54. A
+55. C
+56. D
+57. B
+58. B
+59. A
+60. B
+61. C
+62. B
+63. C
+64. C
+65. D
+66. B
+67. B
+68. D
+69. A
+70. A
+71. C
+72. B
+73. C
+74. B
+75. B
+76. B
+77. B
+78. B
+79. C
+80. A
+81. D
+82. C
+83. B
+84. C
+85. B
+86. A
+87. C
+88. B
+89. A
+90. C
+91. A
+92. D
+93. C
+94. C
+95. B
+96. A
+97. B
+98. C
+99. A
+100. B
+101. C
+102. C
+103. B
+104. B
+105. C
+106. D
+107. D
+108. D
+109. B
+110. A
+111. C
+112. B
+113. B
+114. A
+115. B
+116. B
+117. D
+118. D
+119. C
+120. A
+121. C
+122. B
+123. C
+124. C
+125. B
+126. A
+127. C
+128. A
+129. D
+130. A
+131. C
+132. B
+133. A
+134. B
+135. D
+136. C
+137. C
+138. B
+139. B
+140. C
+141. C
+142. C
+143. D
+144. D
+145. B
+146. B
+147. B
+148. D
+149. A
+150. D
+151. A
+152. C
+153. A
+154. C
+155. C
+156. B
+157. C
+158. B
+159. C
+160. D
+161. B
+162. A
+163. A
+164. D
+165. B
+166. B
+167. A
+168. A
+169. A
+170. C
+171. A
+172. B
+173. B
+174. C
+175. B
+176. B
+177. D
+178. D
+179. A
+180. C
+181. D
+182. A
+183. C
+184. D
+185. D
+186. C
+187. B
+188. D
+189. B
+190. A
+191. B
+192. D
+193. D
+194. D
+195. C
+196. B
+197. B
+198. C
+199. A
+200. B
+201. D
+202. A
+203. D
+204. B
+205. C
+206. C
+207. A
+208. B
+209. B
+210. D
+211. C
+212. D
+213. C
+214. D
+215. D
+216. A
+217. A
+218. C
+219. A
+220. C
+221. B
+222. C
+223. A
+224. D
+225. A
+226. A
+227. A
+228. A
+229. B
+230. C
+231. A
+232. B
+233. A
+234. C
+235. A
+236. A
+237. D
+238. D
+239. B
+240. B
+241. B
+242. B
+243. A
+244. D
+245. C
+246. B
+247. D
+248. B
+249. D
+250. A
+251. A
+252. D
+253. A
+254. A
+255. B
+256. B
+257. B
+258. A
+259. C
+260. D
+261. B
+262. B
+263. C
+264. D
+265. C
+266. D
+267. D
+268. B
+269. C
+270. B
+271. C
+272. A
+273. C
+274. A
+275. A
+276. A
+277. C
+278. C
+279. D
+280. D
+281. A
+282. B
+283. D
+284. C
+285. B
+286. C
+287. B
+288. C
+289. B
+290. A
+291. C
+292. B
+293. D
+294. B
+295. B
+34

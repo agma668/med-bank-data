@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/biology/B-U09-reproduction-support-movement.pdf",
+  "base": "B-U09-reproduction-support-movement",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 19831,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=71",
+      "chars": 3365
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 4368
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 4171
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 5654
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=46",
+      "chars": 1051
+    }
+  ],
+  "generated_at": "2026-12-05T00:01:21.122Z"
+}

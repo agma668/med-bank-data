@@ -1,0 +1,101 @@
+MCQ OCR LIBRARY — INDEX
+========================
+
+92 MCQ files, 2318 pages.
+Only MCQ books, question banks and practice tests. Textbooks, notes and syllabi are excluded.
+
+  2 pp     5 KB  AKU\AKU PAST PAPER 1.txt
+  3 pp     4 KB  AKU\AKU PAST PAPER 2.txt
+ 27 pp    38 KB  AKU\AKU PAST PAPER 2012.txt
+  3 pp     9 KB  AKU\AKU PAST PAPER 2013.txt
+ 13 pp    15 KB  AKU\AKU PAST PAPER 2024 (recreated).txt
+  3 pp     4 KB  AKU\AKU PAST PAPER 3.txt
+  5 pp     7 KB  AKU\AKU PAST PAPER 4.txt
+  4 pp     6 KB  AKU\AKU PAST PAPER 6.txt
+141 pp   186 KB  AKU\AKU Past Papers - Anees Hussain.txt
+ 10 pp    11 KB  AKU\AKU Recreated Exam 3.txt
+ 14 pp    23 KB  AKU\AKU Recreated Exam.txt
+ 77 pp   105 KB  Biology\Anees 11 Biology MCQs.txt
+ 17 pp    14 KB  Biology\pr-mbbs-biology AKU.txt
+ 57 pp    98 KB  Chemistry\Anees 11 Chemistry MCQs.txt
+ 76 pp   110 KB  Chemistry\Anees 12 Chemistry MCQs.txt
+ 14 pp    12 KB  Chemistry\pr-mbbs-chemistry AKU.txt
+  3 pp     4 KB  English Verbal\HEC Active Passive.txt
+ 13 pp     9 KB  English Verbal\HEC Analogy.txt
+  3 pp     4 KB  English Verbal\HEC Antonyms.txt
+141 pp   212 KB  English Verbal\HEC English Notes.txt
+ 28 pp    34 KB  English Verbal\HEC Parts of Speech.txt
+  6 pp     8 KB  English Verbal\HEC Sentence Completion.txt
+  6 pp    12 KB  English Verbal\HEC Synonyms.txt
+310 pp   825 KB  HEC USAT\Dogar USAT Preparation Book.txt
+ 21 pp    12 KB  HEC USAT\HEC 2022 paper.txt
+ 25 pp    19 KB  HEC USAT\HEC Complete paper pre medical 2023 (1).txt
+ 35 pp    35 KB  HEC USAT\HEC FATA BALOCHISTAN SCHOLARSHIP PAST PAPERS OF 2022 AND 2023 BY TaHir BalOch (1).txt
+  4 pp    13 KB  HEC USAT\HEC Model QCA Key.txt
+ 20 pp    14 KB  HEC USAT\HEC PAST PAPER 2019 with Answer Keys_.txt
+ 48 pp   119 KB  HEC USAT\HEC PAST PAPER BY NK ACADEMY.txt
+ 67 pp    53 KB  HEC USAT\HEC Past Papers.txt
+ 25 pp    17 KB  HEC USAT\HEC Test 2024 .. Dawar 🩺-1.txt
+ 18 pp    14 KB  HEC USAT\HEC past papers (5bdf8d).txt
+ 17 pp    14 KB  HEC USAT\HEC past papers 2019-1.txt
+ 19 pp     5 KB  HEC USAT\HEC test 2022 2023.txt
+ 17 pp    13 KB  HEC USAT\HEC_2018_past_paper_with_answer_key-1.txt
+  7 pp     7 KB  HEC USAT\USAT_Arts_Humanities_Sample.txt
+  8 pp     9 KB  HEC USAT\USAT_Commerce_Sample.txt
+  7 pp     8 KB  HEC USAT\USAT_Computer_Science_Sample.txt
+  8 pp     9 KB  HEC USAT\USAT_Pre_Engineering_Sample.txt
+  8 pp     7 KB  HEC USAT\USAT_Pre_Medical_Sample.txt
+  9 pp    21 KB  KIPS - Biology\Chapters\Chapter 01 - Bio-Diversity.txt
+ 22 pp    51 KB  KIPS - Biology\Chapters\Chapter 02 - Bioenergetics.txt
+ 28 pp    63 KB  KIPS - Biology\Chapters\Chapter 03 - Biological Molecules.txt
+ 28 pp    75 KB  KIPS - Biology\Chapters\Chapter 04 - Cell Structure and Function.txt
+ 32 pp    87 KB  KIPS - Biology\Chapters\Chapter 05 - Coordination and Control.txt
+ 14 pp    38 KB  KIPS - Biology\Chapters\Chapter 06 - Diversity Among Animals.txt
+ 16 pp    43 KB  KIPS - Biology\Chapters\Chapter 07 - Enzymes.txt
+ 15 pp    38 KB  KIPS - Biology\Chapters\Chapter 08 - Evolution.txt
+ 50 pp   120 KB  KIPS - Biology\Chapters\Chapter 09 - Life Processes in Animals and Plants.txt
+ 16 pp    39 KB  KIPS - Biology\Chapters\Chapter 10 - Prokaryotes.txt
+ 20 pp    50 KB  KIPS - Biology\Chapters\Chapter 11 - Reproduction.txt
+ 19 pp    47 KB  KIPS - Biology\Chapters\Chapter 12 - Support and Movement.txt
+ 21 pp    57 KB  KIPS - Biology\Chapters\Chapter 13 - Variation and Genetics.txt
+ 46 pp    94 KB  KIPS - Biology\KIPS Complete Set.txt
+  7 pp    10 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#05 Diversity Among Animals , Kingdom Animalia - Early Prep Session - Prep Titans.txt
+  7 pp    12 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#1 Cell Structure and Function - Early Prep Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#10 Variation and Genetics, Inheritance & Evolution -  Early Prep Session .txt
+  7 pp    10 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#2 Biological Molecules & Enzymes - Early Prep Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#3 Bioenergetics - Early Prep Session - Prep Titans.txt
+  7 pp    10 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#4 Acellular Life, Viruses,Prokaryotes and Bacteria - Early Prep Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#6 Life Processes in Animals and Plants (Nutrition and Gaseous Exchange) - Early Prep Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#7 Life Processes in Animals and Plants (Transport and Immunity) - Early Prep Session - Prep Titans.txt
+  7 pp    12 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#8 Coordination and Control (Nervous and Chemical Coordination) - Early Prep Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Early prep session repeaters - KIPS Biology Unit#9 Reproduction & Support and Movement - Early Prep Session - Prep Titans.txt
+  7 pp    12 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#1 Cell Structure and Function - CTS (A+) - Regular Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#10 Variation and Genetics (Inheritance) & Evolution - CTS (A+) - Regular Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#2 Biological Molecules & Enzymes - CTS (A+) - Regular Session - Prep Titans (1).txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#3 Bioenergetics - CTS(A+) - Regular Session - Prep Titans.txt
+  7 pp    10 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#4 Biodiversity (Acellular Life, Viruses, Variety of Life) & Biotechnology  - CTS (A+) - Regular Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#5 Homeostasis - Regular Session - Prep Titans.txt
+  7 pp     9 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#6 Digestion and Respiration (Nutrition and Gaseous Exchange) - CTS (A+) - Regular Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#7 Circulation (Transport) and Immunity - CTS (A+) Session - Regular Session - Prep Titans.txt
+  7 pp    10 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#8 Coordination and Control - CTS (A+) - Regular Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Fresher session regular - KIPS Biology Unit#9 Reproduction & Support and Movement - CTS (A+) - Regular Session - Prep Titans.txt
+  7 pp    12 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#1 Cell Structure and Function - Regular Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#10 Variation and Genetics (Inheritance) & Evolution - Regular Session - Prep Titans.txt
+  7 pp    10 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#2 Biological Molecules & Enzymes - Regular Session - Prep Titans.txt
+  7 pp    12 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#3 Bioenergetics - Regular Session - Prep Titans.txt
+ 10 pp    20 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#4 Acellular Life (Viruses) & Biotechnology - Regular Session - Prep Titans.txt
+ 10 pp    20 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#5 Homeostasis - Regular Session - Prep Titans.txt
+ 10 pp    19 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#6 Life Processes (Nutrition & Gaseous Exchange) - Regular Session - Prep Titans.txt
+ 10 pp    23 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#7 Circulation & Immunity - Regular Session - Prep Titans.txt
+  7 pp    11 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#8 Coordination and Control (Nervous and Chemical Coordination) - Regular Session - Prep Titans.txt
+  7 pp    10 KB  KIPS - Biology\Unit Tests\2025 KIPS - Regular session Freshers - KIPS Biology Unit#9 Reproduction & Support and Movement - Regular Session - Prep Titans.txt
+  2 pp     5 KB  Math\AKU Math Practice Worksheet.txt
+  8 pp     6 KB  Math\G. maths PI class9.txt
+315 pp   379 KB  Math\MADS SAT Math.txt
+ 16 pp    17 KB  Math\pr-mbbs-mathematics-reasoning AKU.txt
+ 17 pp    13 KB  Physics\pr-mbbs-physics AKU.txt
+ 50 pp    43 KB  Reasoning\AKU Science Reasoning - Anees Hussain.txt
+ 22 pp    21 KB  Reasoning\pr-mbbs-science-reasoning AKU.txt
+
+KIPS source: C:/Users/admin/Downloads/KIPS OCR
+Other sources: C:/Users/admin/Downloads/Study OCR

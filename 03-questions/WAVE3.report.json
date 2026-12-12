@@ -1,0 +1,74 @@
+{
+  "perFile": [
+    {
+      "file": "AKU-PAST-PAPERS-PLS-2.txt",
+      "questions": 285,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "AKU-PastPaper-Solved-PLS-1.txt",
+      "questions": 608,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "ETEA-MDCAT-2023.txt",
+      "questions": 54,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "ETEA-MDCAT-2024.txt",
+      "questions": 198,
+      "answered": 198,
+      "key_page": 11,
+      "key_entries": 200,
+      "key_conflicts": 0
+    },
+    {
+      "file": "ETEA-RECONDUCTED-2023.txt",
+      "questions": 94,
+      "answered": 94,
+      "key_page": 16,
+      "key_entries": 200,
+      "key_conflicts": 0
+    },
+    {
+      "file": "National-MDCAT-Key-2020-PLS.txt",
+      "questions": 3,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SZABMU-MDCAT-RECONDUCT-2024.txt",
+      "questions": 105,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "SZABMU-RECONDUCTED-MDCAT-2024.txt",
+      "questions": 156,
+      "answered": 0,
+      "key_page": 26,
+      "key_entries": 0,
+      "key_conflicts": 0
+    }
+  ],
+  "totals": {
+    "questions": 1503,
+    "answered": 292,
+    "complete_options": 497,
+    "flagged": 1013
+  }
+}

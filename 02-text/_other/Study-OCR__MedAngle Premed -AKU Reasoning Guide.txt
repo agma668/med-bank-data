@@ -1,0 +1,1332 @@
+STUDY MATERIAL — EXTRACTED TEXT
+MedAngle Premed -AKU Reasoning Guide
+Source: C:/Users/admin/OneDrive/Desktop/EXISTING AKU/AKU_Files/MedAngle Premed -AKU Reasoning Guide.pdf
+PDF pages: 32
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+===== PAGE 1 [ocr:Study-OCR] =====
+
+The best revision tool to
+    ACE YOUR MDCAT
+
+@medangle_premed  premed.medangle.com  @medanglepremed
+
+===== PAGE 2 [ocr:Study-OCR] =====
+
+Numbers                            4
+
+Rules of Divisibility              5
+
+Sum of Numbers                     7
+
+Statistics                         8
+
+Logarithms                         9
+
+sets                               10
+
+Sequence and Series                12
+
+Coordinate Geometry                13
+
+Power of 'i'                       15
+
+Conjugate Pairs                    16
+
+Complex Inequalities               17
+
+Functions                          18
+
+Lets practice functions!           19
+
+Modulus Function & Absolute Value  20
+
+===== PAGE 3 [ocr:Study-OCR] =====
+
+Discriminants            21
+
+Probability              22
+
+Matrices                 23
+
+Area and Perimeter       25
+
+Volume and Surface Area  26
+
+Polygon                  27
+
+Trignometric Ratios      28
+
+Circles                  30
+
+Transformation           32
+
+===== PAGE 4 [ocr:Study-OCR] =====
+
+Let's interact with different types of numbers.
+
+Real numbers:                                                                                                                                                                                                                                                                                                                                   Whole numbers:
+
+Real numbers are like a big family of                                                                                                                                                                                                                                                                                                           They include all the positive
+numbers that can be placed on a                                                                                                                                                                                                                                                                                                                 numbers, starting from 0 and going
+number line. They include different                                                                                                                                                                                                                                                                                                             on like 0, 1, 2, 3, and so on.
+types of numbers:
+                                                                                                                                                                                                                                                                                                                                                Natural numbers:
+  1.Whole numbers
+  2. Decimals                                                                                                                                                                                                                                                                                                                                   Natural numbers are for counting, and
+  3.Rational Numbers                                                                                                                                                                                                                                                                                                                            except zero, they include all the
+  4. Irrational Numbers                                                                                                                                                                                                                                                                                                                         positive numbers.
+  5. Integers
+
+                                                                                                                                                                                                                   Real numbers are like a big family of numbers that can be placed on a number line. They include different types of numbers:  Integers:
+
+Rational numbers:                                                                                                                                                                                                                                                                                                                               Integers are numbers that include
+                                                                                                                                                                                                                                                                                                                                                both positive and negative values,
+Numbers that can be expressed as                                                                                                                                                                                                                                                                                                                along with zero.
+fractions of two integers. Their
+decimal parts either end or repeat in a                                                                                                                                                                                                                                                                                                              Positive integers are numbers
+pattern. Examples are 0.5, -2.75, 3.142                                                                                                                                                                                                                                                                                                              greater than zero, like 1, 2, 3, and
+and -3, which can be written as 1/2,                                                                                                                                                                                                                                                                                                                 so on.
+-11/4, 22/7 and -3/1.                                                                                                                                                                                                                                                                                                                                Negative integers are numbers less
+                                                                                                                                                                                                                                                                                                                                                     than zero, like -1, -2, -3, and so on.
+Irrational numbers:
+                                                                                                                                                                                                                                                                                                                                                Odd and Even Integers:
+Numbers that cannot be expressed as
+simple fractions. Their decimal parts                                                                                                                                                                                                                                                                                                            Odd numbers are integers that are not
+go on forever without repeating in any                                                                                                                                                                                                                                                                                                           divisible evenly by 2. When divided by
+pattern. Examples include the square                                                                                                                                                                                                                                                                                                             2, there is always a remainder of 1.
+root of 2 (√2) and pi (π)                                                                                                                                                                                                                                                                                                                        Even numbers, on the other hand, are
+                                                                                                                                                                                                                                                                                                                                                 integers that are divisible evenly by 2.
+Prime numbers:
+                                                                                                                                                                                                                                                                                                                                                Composite numbers:
+Special numbers greater than 1 that
+can only be divided evenly by 1 and                                                                                                                                                                                                                                                                                                             Are numbers greater than 1 that have
+themselves.                                                                                                                                                                                                                                                                                                                                     factors other than 1 and themselves.
+
+1 is neither a prime, nor a composite number.
+
+===== PAGE 5 [ocr:Study-OCR] =====
+
+Let's follow the rules of divisibility to make everything delightfully divisible.
+
+              Look at the last digit of the number. If the last digit is any of the
+              even numbers (0,2,4,6,8), then the number is divisible. For
+              example, 14, 36, and 502 are divisible by 2.
+
+                 Add up all the digits of a number. If the sum is divisible by 3.
+                 then the number itself is divisible by 3. For example, consider
+                 the number 315. The sum of its digits is 3 + 1 + 5 = 9, which is
+                 divisible by 3. Hence, the number 315 is divisible by 3.
+
+                 Examine the last two digits of a number. If these two digits form
+                 a multiple of 4, then the original number is divisible by 4. For
+                 example, 652 is divisible by 4, because 52 is a multiple of 4.
+
+                 If the last digit of a number is either 0 or 5, then the number is
+                 divisible by 5. For example, 130 and 75 are divisible by 5, because
+                 their last digits are 0 and 5 respectively.
+
+                  If a number is divisible, both by 2 and 3, then only a number
+                  can be divisible by 6. For example, the number 42 is
+                  divisible both by 2 and 3, hence, it is also a multiple of 6.
+
+                   Double the last digit of a number, and subtract it from the
+                   remaining part of the number (excluding the last digit). If the
+                   resulting difference is divisible by 7, then the original number is
+                   divisible by 7. For example, let's take the number 308. Double the
+                   last digit ( 8 x 2 = 16), and subtract it from the remaining part
+                    (30 - 16 = 14). Since, 14 is divisible by 7, 308 is divisible by 7.
+
+===== PAGE 6 [ocr:Study-OCR] =====
+
+Examine the last three digits of a number. If these three digits
+form a multiple of 8, then the original number is divisible by 8. For
+example, 4352 is divisible by 8, because 352 is a multiple of 8.
+
+Add up all the digits of a number. If the sum is divisible by 9,
+then the number itself is divisible by 3. For example, consider
+the number 342. The sum of its digits is 3 + 4 + 2 = 9, which is
+divisible by 9. Hence, the number 342 is divisible by 9.
+
+  If a number ends with a 0, then only a number can be
+divisible by 10. For example, the number 90 is divisible by
+
+                    10, because it ends with a 0.
+
+    Find the alternating sum of the digits of a number.
+ Subtract the sums from each other. If the resulting sum
+is divisble by 11, then the original number is divisible by
+ 11. Let's take the example, 36,718. The alternating sums
+would be: 3 + 7 + 8 = 18, and 6 + 1 = 7. Now, subtract the
+
+     second sum from the first, 18 - 7 = 11, the result is
+       divisible by 11, hence 36, 718 is a multiple of 11.
+
+   If a number is divisible, both by 3 and 4, then only a
+number can be divisible by 12. For example, the number
+24 is divisible both by 3 and 4, hence, it is also a multiple
+
+                                    of 12.
+
+A divisibility test!!                     First double the last digit, 7 x 2 = 14. Now subtract
+                                          it, 365 - 14 = 351. 351 is not divisible by 7, hence,
+A. Is the number 3,657 divisible by 7?    3657 is not a multiple of 7.
+Answer: No                                Now, calculate the alternating sums in 10,111, which
+B. Is the number 10,111 divisible by 11?  would be 1 + 1 + 1 = 3 and 0 + 1 = 1, now subtract
+Answer: No                                the two sums, the result would be 2. Since 2, is not
+                                          divisible by 11, the number is not a multiple of 11.
+
+===== PAGE 7 [ocr:Study-OCR] =====
+
+Familiarize yourself with the basic formulas for calculating the
+
+                             sum of numbers.
+
+ Meanest Sum!!                     SUM                Summing up
+                             OF NUMBERS                opposites!!
+The mean and median are
+ same for a set of equally   "The arithmetic      If you want to find the sum
+spaced numbers, hence to        total of the       in a mixed set of positive
+  find the numbers , if the   numbers in a        and negative consecutive
+                                  series."
+     sum of consecutive                             numbers, only add the
+ numbers is given, we can                         remanining numbers, and
+                                                   cancel out the like terms.
+      first find the mean.
+
+Finding sum of                Finding sum of      Example: Find the
+    integers                    consecutive           sum of first
+                                  numbers
+ ( n + 1) x n/2                                   natural numbers
+                              (average of first   Sum = (1 + 20) / 2
+                             and last numbers)
+                              x no. of integers            x 20
+                                                       Sum = 210
+
+ Finding sum of              Finding the sum of   Example: Find the
+ first 'n' positive              positive odd      sum of first five
+  even integers                    numbers:
+                                                     positive odd
+       n (n + 1)                          n²            numbers
+General Formula of            General formula of        Sum = 5²
+even numbers: 2n              odd numbers: 2n-1         Sum = 25
+
+Test Your Knowledge!!
+
+The smallest integer of a set of consecutive odd integers is -31. If the sum of
+
+these is also -31, how many integers are in this set?
+
+A) 34 B) 33 C) 32 D) 31 Answer : D
+
+-31, -29, ------------------------, 29
+We can calculate the number of terms in the set using the formula: 2n - 1
+29 = 2n - 1
+n = 15 (15 numbers are present from 0-29)
+The number of integers from -31 to 0 would be 15 + 1 = 16), so in total, we have 31
+integers in this set (15 + 16 = 31).
+
+===== PAGE 8 [ocr:Study-OCR] =====
+
+Meet the Bunny Family to understand the basic concepts of mean,
+                                   median and mode.
+
+  Mr. Mean                                     Mr. Mode
+
+     loves to call himself as "average of         is the most loved child in the
+     numbers"                                     family.
+     Does not like to share his property          Can be called the "most
+     with others                                  frequent number in a series"
+     Can be calculated using a formula.
+      Mean = sum / n                          Sample Question: What is the mode
+(where n is the total number of objects       of this set of numbers: 2, 4, 4, 6, 8,
+in a set)                                     9, 14, 20, 25, 30
+Sample Question: Calculate the                Answer: 4
+mean of the numbers: 2,4, 5, 7, 10.
+Answer: 5.6                                   Mode is the number that
+Mean = sum / n                                has the highest frequency
+Mean = (2 + 4 + 5 + 7 + 10) / 5               in a number set.
+Mean = 28 / 5 = 5.6                           Every other number, apart
+                                              from 4, has occurred only
+  Mr. Median                                  once in this series,
+                                              therefore 4 has the highest
+    is the "middle child" of the family.      frequency.
+    His position can be calculated using
+    the following steps:                      Test your Knowledge!!
+    STEP 1 : Arrange the set of numbers in
+    an ascending order (from low to high).    Ahmed collected values of
+    STEP 2 : Use the formula: Medianth        temperatures (in Fahrenheit)
+    term = (n + 1) / 2 th term                recorded for 7 consecutive days in
+    STEP 3 : The term having the mediath      Brazil. The temperatures were: 37,
+    term position is equal to the median.     38, 27, 26, 30, 37, 37. If Quantity A is
+                                              mode, and Quantity B is median,
+Sample Question : Calculate the median        which of the following options is
+of the following set of numbers: 6, 2, 4, 9,  correct? (Answer : C)
+3, 2, 7                                       A. Quantity A is greater
+Answer : 4                                    B. Quantity B is greater
+STEP 1: 2, 2, 3, 4, 6, 7, 9 (7 numbers)       C. Both quantities are
+STEP 2: Medianth term = 7+1 / 2 = 4th         equal
+term (4th term in the sequence is 4).         D. Relationship cannot be
+                                              determined
+
+===== PAGE 9 [ocr:Study-OCR] =====
+
+Log in to unveil the world of logarithms
+
+Logging into logarithms:                  Laws of logarithm:
+
+  Logarithms = Power                      1. log of 1 to any base = 0
+  Represented by (log)                                         -----(because b⁰ = 1)
+
+   Base Argument Power                    2. log of base to itself = 1
+                                                               -----(because b¹ = b)
+
+                                          3. log of multiplication = sum of
+                                          logs
+
+Logarithmic                               4. log of division = difference
+form:                                     between logs
+Index form:
+                                          5. log of x to the power of n = n
+Points to remember:                       times log of x
+     b = positive, never equal to 1
+                                          6. Change of base law
+(any number raised to power of 1 = 1)
+
+     x > 0
+
+Types of logarithms:                   ⁻
+
+Common log      Natural log
+
+                (e = 2.718)               QUICK TEST:
+
+                                          1.              , then:
+
+FOR YOUR PRACTICE!                        A) a = b
+                                          B) a + b = 1
+1.    Working:                            C) a - b = 1
+A) 4                                      D) a² - b² = 1
+B) 3                                      Working:
+C) 2
+D) 1
+
+                      (B)                 a + b = 1 --- Correct Answer: B
+
+IMPORTANT MISCONCEPTIONS:
+
+===== PAGE 10 [ocr:Study-OCR] =====
+
+Organize things in sets to make your life easier
+
+Describing sets:                                       Quiz:
+
+   Universal Set (U) -- comprised of all the possible  Find A ∪ B.
+   sets and their elements                             A∪B = {2, 4, 5, 6}
+   Subsets -- a portion of any major set               Find n (A ∩ B).
+   Empty set -- null set, which has no elements        A ∩ B = {6},
+   Singleton set -- set having one element             so n (A ∩ B) = 1
+   Equal sets -- sets having exactly same elements     Find (A∪ B)'
+   Equivalent sets -- sets having the same number
+   of elements                                         Every element besides those
+   Complement of set -- every element except that
+   set                                                 in A and B so (A∪ B)' = {1, 3}
+   Power set -- a collection of all possible subsets
+   of a set
+
+Symbols:
+
+  Empty / null set = Φ , {}
+  (subset of every set)
+
+ Union = ∪
+
+   (each element of both the sets is included)
+
+ Intersection = ∩
+
+  (common element in both the sets)
+  Number of elements in set A = n (A)
+
+ " is an element of.." = ∈
+
+  Complement of set A = A' or Aᶜ
+  (represent all elements except those in A)
+  Equivalent sets = same number of elements
+  Equal sets = having the same elements
+
+ Set A is a subset of Set B = A ⊆ B
+
+  (subset has few or all elements equal to the set)
+  Set A is a proper subset of Set B = A
+   (proper subset has all the elements same as the set)
+
+ Set A is not a proper subset of Set B = A ⊄ B
+
+  No of subsets = 2^ (no of elements)
+  No of proper subsets = 2^ (no of elements) - 1
+
+===== PAGE 11 [ocr:Study-OCR] =====
+
+Important laws:
+1.(A ∪ B)' = A' ∩ B' 2. (A ∩ B)' = A' ∪ B' 3. A - B ≠ B - A
+                                         (A ∪ B)' = {h, i, j}
+Example:
+
+                                         A' = { f, g, h, i, j}
+
+A                                        B B' = { a, b, c, h, i, j}
+
+       a                                    A' ∩ B' = {h, i, j} so (A ∪ B)' = A' ∩ B'
+       b
+       c     df                          (A ∩ B)' = {a, b, c, f, g, h, i, j}
+             e g                         A' ∪ B' = {a, b, c, f, g, h, i, j}
+                                         so (A ∩ B)' = A' ∪ B'
+
+h         i                                   A = {a, b, c, d, e}, B = {d, e, f, g}
+
+                                              A - B = elements in A not in B = {a, b, c}
+
+                                         j B - A = elements in B not in A = {f, g}, so
+
+                                              A - B ≠ B - A
+
+Test your concept:                       Working:
+
+Q. A flower shop sells three kinds of 40                        Lilies (L)
+flowers in a larger quantity than
+
+others. These include: Daisies,                                    67
+
+Sunflowers and Lilies                    Daisies (D)                          Sunflowers (S)
+If this is the sales distribution, find
+the following:                                                  3      8
+
+                                                                   2
+
+80 purchased lilies                                            28 62
+100 purchased sunflowers                           17
+20 purchased daisies
+
+50 purchased lilies and sunflowers
+
+5 purchased lilies and daisies           First, fill in the intersection part between
+
+10 purchased sunflowers and daisies the three sets which equals to 2
+
+2 purchased all the three flowers        Next fill in the intersection between the
+
+40 purchased flowers other than              pairs
+these
+                                           D ∩ S = 10, L∩ S = 30, L∩ D = 5
+  1.How many purchases comprised           (L∪D∪S)'= 40 (other flowers)
+     of lilies only?
+                                             Last step is to fill in the remaining parts of
+  2.How many purchases were                  the L, D and S sets
+     sunflowers only?                     1.Only lilies = 17, 2. Only sunflowers = 62,
+                                             3. Lilies and daisies = 3
+  3.How many purchases were lilies        4. Total purchases =
+     and daisies?                        40+17+62+8+2+28+3+67 = 227
+
+  4.What is the total number of
+     purchases?
+
+===== PAGE 12 [ocr:Study-OCR] =====
+
+Explore what's next in the series of events.
+
+Arithmetic Progression                     Geometric Progression
+
+Can you guess the next two                                                         Ahhh, the trickier of the two
+numbers for this 11, 15, 19,
+23, _, _?                                 Can you guess the next two numbers
+                                          for this sequence? 20, 10, 5, 2.5, _, _,
+     In solving this, we must
+     employ the arithmetic                  First notice how the difference
+     sequence.                              between two consecutive numbers
+     In the arithmetic sequence the         is not constant. This is our clue to
+     difference between each                consider it as a geometric
+     consecutive number does NOT            progression
+     change                                 Here, notice the common ratio. You
+     Here's a handy formula:                can find this by dividing two
+    an= a + (n-1)d                          consecutive numbers such as 10/20
+To find the nth term, identify 2 things:    = 0.5 and 5/10 = 0.5. Our common
+the first term of the sequence (a), and     ratio is 0.5.
+the common difference (d).                  Here's a formula:
+
+For the given sequence, a=11 and d=4,                        n-1
+so the 5th term shall be 11 + (4)4 = 27
+Try finding the 6th term! ⁻                 an= a(r)
+                                          a is the first term and r is the common
+                                          ratio.
+                                          For this sequence, a=20, r=0.5 so the
+                                          5th term shall be 20(0.5)⁴ = 1.25
+
+                Sum of all terms in sequence
+
+Arithmetic Progression:                   Geometric Progression:
+
+QUICK TEST
+
+Consider the series 2, 4, 8, 16, 32. Find the next term and the sum of the
+
+first 8 terms:                            Working:
+
+A) 64, 64       The difference is not constant between the numbers so this is
+B) 64, 510      a geometric progression. Here the first term is 2. The common
+C) 64, 254      ratio is 4/2 = 2. Each number is obtained by doubling the
+D) 48, 254      number before. By plugging these in the above formulae; the
+                next term is 2(2)⁵ = 64, the sum is 2(2⁶ - 1)/(2-1) = 510
+
+===== PAGE 13 [ocr:Study-OCR] =====
+
+Locate yourself using the coordinates of a map.
+
+The Co-ordinate Plane                     A straight line graph
+
+It is a two-dimensional plane, having     It is a linear graph having a constant
+four quadrants and two axes.              gradient or slope.
+
+- ve x            + ve x                  y = mx + c
++ ve y            + ve y
+                                                                            y-intercept
+
+- ve x            + ve x                  y -         gradient  x -
+- ve y            - ve y                  coordinate  of the    coordinate
+                                          of a point  line      of a point
+
+(x , y) is the position of the co-                                          B
+                                                      A
+ordinate on a plane.
+
+Now, write the co-ordinates for the
+
+red and green points.
+
+Red : (2 , 1)
+
+Green : (-3 , 1)                       ⁻
+
+Intercepts:               Gradient of a Line:
+
+ x - intercept (x,0):     First we have to see the slope of the graph:
+ Where the line                If the slope is zero, the line will be
+ crosses the x-axis            horizontal and will have a constant
+ and y is equal to             value of y for every x. For example, y =
+ zero.                         3.
+ y - intercept (0,y):          If the slope is infinite or undefined, the
+ Where the line                line will be vertical, and have a constant
+ crosses the y-axis            value of x for every value of y. For
+ and x is equal to             example, x =2.
+ zero. Also called             If the slope is constant, the graph will
+ "c".                          be a straight line with a gradient of:
+ A line passing
+ through origin has
+ no y-intercept, and
+ is therefore y=mx.
+
+===== PAGE 14 [ocr:Study-OCR] =====
+
+Midpoint of the line:                          Parallel Lines:
+
+We calculate the midpoint of the               Parallel lines are two or
+straight line using the formula:               more lines that lie in the
+                                               same plane but never
+                                               intersect. The slopes of
+                                               parallel lines are equal,
+                                               that is m₁ = m₂.
+
+                            B                  Perpendicular Lines:
+
+A                                              Perpendicular lines are two
+                                               lines that intersect at a 90-
+Let's calculate the midpoint of this line.     degree angle, forming right
+                                               angles. The slopes of
+First write down the co-ordinates.             perpendicular line are a
+                                               negative reciprocal of each
+A (-3 , -2) B (3 , 4)                       ⁻  other, that is m₁ x m₂ = -1.
+
+                                               Length/Distance of the Line:
+
+                                               Given two points (x₁, y₁) and (x₂, y₂),
+                                               the distance between them can be
+                                               found using the following formula:
+
+Midpoint = (0,1)
+
+TEST YOURSELF!!
+
+Find the area of a rectangle with vertices at the points P(1, 2), Q(4, 2), R(4, 5),
+
+and S(1, 5).
+
+Let's calculate the length of the sides, which can be the distance between points
+
+P and Q and P and S respectively.              S  R
+d = √((x₂ - x₁)² + (y₂ - y₁)²)
+
+d = √((4 - 1)² + (2 - 2)²)                     P  Q
+d = 3cm
+
+Let's calculate the length of the other side.
+
+d = √((1 - 1)² + (5 - 2)²) = 3cm
+
+Area of the rectangle = 3cm x 3cm = 9cm²
+
+===== PAGE 15 [ocr:Study-OCR] =====
+
+Welcome to the imaginary world of iota.
+
+What is iota (i)?                           Imaginary numbers??
+
+Presence of iota in any mathematical        A pure imaginary number is the
+term signifies presence of imaginary/       square root of a negative real
+non real component.                         number.
+                                            √-2, √-5 are both pure imaginary
+                 √-1 =i                     numbers.
+
+Calculating integral powers                    Try it yourself!!
+of 'i'
+                                                 Find the value of i⁵¹.
+by using √-1 =i , we can easily calculate   A. -i
+                                            B. 1
+the integral powers of i                    C. i
+                                            D. -1
+i 2 = -1                                    Correct answer: A
+
+3         2                                      Simplify i²¹⁵⁶
+i = i x i = -i                              A. i
+422                                         B. -1
+i = i x i = -1x-1 = 1                       C.1
+                                            D.-i
+Now lets solve a hard one!                  Correct answer: C
+
+A trick to solve large powers is to divide       Evaluate (-i)⁶
+the power by 2.                             A. i
+                                            B. -1
+     If the result is an odd number, then   C. 1
+     the value of i will be -1              D. 0
+     If it is a even number then the value  Correct answer: C
+     of i will be 1.
+for eg. i²⁶
+To solve this we first divide 26/2 = 13
+
+                 (i²)¹³ = (-1)¹³ = -1
+     If the power is not divisible by 2
+for eg. i³¹
+To solve this we first divide by 2
+
+              31/2 = 15 remainder 1
+                        (i²)¹⁵ x i
+
+            (-1)¹⁵ x i = -1i or simply -i
+
+===== PAGE 16 [ocr:Study-OCR] =====
+
+Pairing up things together..
+
+Complex Numbers                           Conjugate pairs
+
+    complex numbers are denoted by z.      A conjugate of complex number is
+    All complex numbers are written in     formed if the sign of the imaginary
+    the form;                              part is switched.
+
+                     z = a + bi                 z = a + bi will have a conjugate
+           a and b = real numbers
+           i = imaginary part (√-1 )        -z = a - bi
+
+Facts to remember                               Only the sign of the imaginary
+                                                part will change from (+)to (-) or
+  Every real number is also a complex           vice versa.
+  number, but every complex number is           The sign of the real part will
+  not a real number.                             remain the same.
+  If a = 0, then a + bi reduces to a        For example:
+  purely imaginary number bi.               -1 + 2i and -1 - 2i are a conjugate
+  If a = b = 0, then it is called the       pair but, -1 +2i and -1 -2i are not a
+  complex number 0.                         conjugate pair.
+  while adding and subtracting the real     Tip: The sum of conjugates is
+  and imaginary parts are solved            always a real number.
+  separately.
+                                          Lets solve some
+ Sample Question : write the given        problems!
+complex number in standard form.
+                                               Simplify (3i +2) (2i+4)
+                    (2 + 3i)+(7 -2i)      Solution: 3i (2i +4) + 2(2i +4)
+Answer : 9 + i
+To solve this question we simply need to                    6i²+12i+4i+8
+add real and imaginary parts;                             6(-1)+12i+4i+8
+real parts = 2 + 7 = 9
+imaginary parts = 3i + (- 2i) = i                           -6+8+12i+4i
+therefore, z = 9 + i                                             2+16i
+
+Try it out!!                              Answer = 16i+2
+                                               Calculate z+z for -4+3i
+Simplify √-27 + √-3.
+√-27 = √-1 x 3 x 3 x 3 = 3√3 i                                -
+√-3 = √-1 x 3 = 3i
+3√3 i + 3i = 3(1 + √3)i                   Solution: z = -4 -3i
+                                          z+z= (-4+3i)+(-4-3i) = -8
+                                          Answer = -8
+
+                                          An easy one!!
+
+                                          Express 8i in terms of square root.
+                                          Answer: √-8
+
+===== PAGE 17 [ocr:Study-OCR] =====
+
+Why does it seem heavier and complex?
+
+What are inequalities?                    Rules of inequalities.
+
+   Inequalities of complex numbers        When comparing two complex
+   refer to the comparison of             numbers, such as z1 and z2 , we
+   magnitudes or sizes of different       can use the following rules for
+   complex numbers.                       inequalities:
+
+Magnitudes?                                                z1 = a1 + b1i
+                                                           z2 = a2 +b2i
+   Magnitude of a complex number is            Two complex numbers are equal
+   denoted as |z|.                             only if their real parts and
+   To calculate the magnitude of any           imaginary parts are equal. z1 =
+   complex number we use the formula           z2 if a1 = a2 and b1 = b2.
+   |z| = √(a²+ b²)                             If |z1| = |z2|, the magnitudes of
+                                               both numbers are equal.
+Let's calculate the magnitude of 2 + 6i.       The complex number with
+                    |z| = √(a² + b²)           greater magnitude will be farther
+                                               from the origin.
+             √2² + 6² = √4 + 36= √40           The magnitude of the sum of two
+Answer = √40                                   complex numbers is always less
+                                               than or equal to the sum of their
+Test yourself!!                                magnitudes.
+
+Solve questions 1 and 2 using;            Now let's solve some questions!
+
+       z1 = 6 + 8i and z2 = 8 + 6i.              z1 = 2 + 3i and z2 = -1 + 4i
+                                          Which complex number will be the
+Q1. What relationship is found between    farthest from the origin?
+                                          Magnitude calculation:
+z1 and z2.
+                                                         |z1| = √(2²+ 3²)
+A. z1 > z2                                          = √(4 + 9) = √13 ≈ 3.61
+
+B. z2 > z1                                             |z2| = √((-1)² + 4²)
+                                                   = √(1 + 16) = √17 ≈ 4.12
+C. |z1| = |z2|                            Answer = z2 because the greater
+                                          the magnitude the farther it will be
+D.z1 = z2                                 from the origin.
+
+Answer = C
+
+Q2. Which number will be on the right
+
+side on graph.
+
+A. z1       C. none
+
+B.z2        D.0      Answer = C
+
+===== PAGE 18 [ocr:Study-OCR] =====
+
+Explore the world where everything has a function.
+
+Function ? Lets learn about it!!
+
+                                                                       Relation is said to be a function if every
+                                                                      element of set A has one and only one
+                                                                      image in set B.
+
+ Types of functions           Domain: all possible inputs.
+                              Codomain: all possible outputs.
+INTO FUNCTION: at least       Range: The actual output of a function
+one element in the
+codomain which is not the      QUADRATIC FUNCTION: The
+image of any element in the    general form of a quadratic
+domain.                        function is f(x)=ax2+bx+c,
+ONE TO ONE: each element       where a, b, c are real numbers
+of a domain has a distinct     and a≠0. Graph for f(x)= ax2
+image in the codomain. It is   CONSTANT FUNCTION:- The
+also called the injective      value of output is the same for
+function.                      every input. f(x)=c or f=c.
+MANY TO ONE: two or            MODULUS FUNCTION: It gives
+more elements of a domain      the absolute value for a
+have the same image in the     variable. Let x be -2, 0, 2 then
+codomain.                      f(x)= 2, 0, 2. Output is always
+ONTO FUNCTION:-each            positive. Check the graph for
+element of set Y has at        this example.
+least one-pre image in the     INVERSE FUNCTION: When all
+domain.                        the elements of the domain
+CUBIC FUNCTION: a              become the range, and vice-
+function that has a            versa.
+polynomial o3f degree three.
+eg:- f(x)= ax                  IDENTICAL FUNCTION:The
+                               two functions f(x) and g(x) are
+                               said to be identical if and only
+                               if they satisfy the following
+                               two conditions:
+
+                                    Domain of f(x) = Domain of
+                                    g(x)=x
+                                    Range of f(x) = Range of
+
+                                 g(x) or f(x)=g(x) ∀ x ϵ X
+
+===== PAGE 19 [ocr:Study-OCR] =====
+
+HMM ..... AN EASY ONE                                                  CHECK THIS OUT !!
+
+ The function f is graphed in the xy-plane                             If f(x)=x2−9 and g(x)=16x−73, for which
+ shown.                                                                of the following values does f(x)=g(x)?
+ If f(c) = f(3), which of the following could be
+ the value of 'c'?                                                     (a)-27
+ A) -3                                                                 (b)-8
+ B) -2                                                                 (c)0
+ C) -1                                                                 (d)8
+ D) 2                                                                  (e) data is insufficient
+                                                                       A﻿NSWER(D)
+ ANSWER(C)
+ It is given that f(c) = f(3).                                         f f(x)=g(x), you can simply set the two
+ Substitute 2 for f(3). f(c) = 2.                                      items equal: x2−9=16x−73. From here,
+ In the graph above, f(x) = 2 when x = -1 or x                         combine both which now is x2−16x+64=0.
+ = 3.                                                                  This now looks familiar as a common
+ Therefore, c = -1 or 3.In the given options,                          algebraic equation; it factors to (x−8)(x-
+ we have -1 only.                                                      8)=0.
+ The correct answer choice is (C) -1.                                  Accordingly, the solution must be x=8.
+
+CAN U SOLVE THIS !!                                                    NOW TRY YOURSELF?
+
+1. Let the function f be defined bye                                   The function f(x) is defined by
+                                                                       f(x)=100−2x. If f(x)=6, then which of the
+f(x)=5x−2a, where a is a constant. If                                  following is true about the value of x?
+                                                                       (A)16<x≤32
+f(10)+f(5)=55, what is the value of a?                                 (B)8<x≤16
+                                                                       (C)0≤x≤4
+(A) -5                                                                 (D)4<x≤8.
+                                                                       ANSWER(D)
+(B) 0
+
+(C) 5
+
+(D) 10                                          ANSWER(C)
+
+So let us find our outputs for each input we                           NOW TRY YOURSELF?
+are given.
+
+f(x)=5x−2a                                      Now, let us set the    If f(x) = 2x 2 + 4 for all real numbers x , which
+f(10)=5(10)−2a                                  sum of our two
+f(10)=50−2a                                     outputs equal to 55    of the following is equal to f(3) + f(5) ?
+And                                             (as was stipulated in
+f(x)=5x−2a                                      the question).         (A) f (4)   To find the value of f(3) + f(5), find the
+                                                50−2a+25−2a=55         (B) f (6)   values of f (3) and f (5) separately: f(3) =
+                                             3  75−4a=55               (C) f (10)  2(3) 2 + 4 = 22 and f(5) = 2(5) 2 + 4 = 54 .
+                                                −4a=−20                            So f(3) + 5(5) = 76. You can tell that f (4)
+f(5)=5(5)−2a                                    a=5
+f(5)=25−2a                                                             D) f (15)   will be between 22 and 54, so you can
+                                                                       ANSWER(B)   cross out (A). If you estimate (C) and (D),
+                                                                                   putting 10 or 15 in the function will give
+
+                                                                                   you a number bigger than 100, and you're
+
+                                                                                   looking for 76, so (C) and (D) are too big.
+
+                                                                                   That means the answer is (B) by process
+
+                                                                                   of elimination.
+
+===== PAGE 20 [ocr:Study-OCR] =====
+
+Modulus (mod) function                                      Quiz:
+
+   A modulus function is a function which gives the       Solve |x + 4| = 9 using mod
+   absolute value of a number or variable.                function definition.
+   The outcome of this function is always positive,
+   no matter what input has been given to the             We know that the modulus
+   function.                                              function output is always
+   If(x) = |x| Or y = |x| and |x| states modulus or       non-negative, Hence we will
+   mod of x.                                              have two cases:
+   f x = -5, then y = f(x) = – (-5) = 5, since x is less
+   than zero                                              Case 1: If x + 4 > 0, we have
+   If x = 10, then y = f(x) = 10, since x is greater      |x + 4| = x + 4
+   than zero
+   If x = 0, then y = f(x) = 0, since x is equal to zero  ⇒ x + 4 = 9
+                                                          ⇒ x = 9- 4 = 5
+Range , domain and function
+                                                          Case 2: If x + 4 < 0, we have
+   The range of the modulus function is defined as        |x + 4| = -(x + 4)
+   the collection of non-negative real quantities
+   and is expressed as [0,∞)                              ⇒ -(x + 4) = 9
+   The domain of the function is R, where R relates       ⇒ -x – 4 = 9
+   to the collection of all positive real numbers.        ⇒ x = -4 – 9 = -13
+   A function is a relationship between two sets of
+   data, one input, and the other output.                 Answer: Therefore, the
+                                                          solution is x = 5, -13.
+  EXAMPLE
+                                                           Quiz:
+   Consider the relation {(0,7),(0,8),(1,7),(1,8),
+   (1,9),(2,10)}                                          Obtain the domain and range of
+                                                          the given function
+   The domain is the set of x-coordinates, {0,1,2}        y = 3 − |2 − x|.
+   and the range is the set of y -coordinates,
+   {7,8,9,10}.                                            function is defined for x ∈ R.
+   the domain elements 1 and 2 are associated with
+   more than one range element, so this is not a          So the domain of the given
+   function.                                              function is R(real numbers).
+
+                                                          |2−x|≥0 for all x∈R or −|2−x|≤0
+                                                          3−|2−x|≤3 for all x∈R
+
+                                                          the range is (−∞,3]
+
+===== PAGE 21 [ocr:Study-OCR] =====
+
+Discriminants (Δ or D)                                          TRY THESE OUT:
+
+     Discriminant of a polynomial in math is a function        Example: Find the
+     of the coefficients of the polynomial.                    discriminant of the quadratic
+     The value of the discriminant can be any real
+     number (i.e., either positive, negative, or 0).                                    2
+
+FOR QUADRATIC EQUATION (ax2+ bx + c = 0 )                      equation 2x- 3x + 8 = 0.
+
+                         Δ OR D = b2− 4ac                      Comparing the equation with
+
+                                   3         2                      2
+FOR CUBIC EQUATION (ax+ bx+ cx + d = 0)
+                                                               ax + bx + c = 0, we get a = 2,
+                     22      3  3               22             b = -3, and c = 8. So the
+Δ or D = b c −4 ac − 4b d − 27a d + 18abcd                     discriminant is,
+
+                                                                                      22
+
+                                                               Δ OR D = b − 4ac = (-3)- 4(2)
+                                                               (8) = 9 - 64 = -55.
+
+TEST YOUR KNOWLEDGE?                                           Example: Find the discriminant
+
+                                                               of the cubic equation
+
+                                                                 3
+
+                                                               x - 3x + 2 = 0.
+
+                                  2
+
+  In the equation, 2x - 3x =t, where t is a constant. If the equation has
+
+nonreal roots then which of the following best explains the value of t? a = 1, b = 0, c = -3, and d = 2.
+
+(a) greater than - 9/8                                         So its discriminant is,
+
+(b) less than - 9/8
+
+(c) greater than 9/8 but less than - 9/8                                22     3           3
+(d)Insufficient data to determine the value                    Δ or D = b c − 4ac − 4b d −
+                                                                    22
+                                                               27a d + 18abcd
+
+ANSWER:- (b) less than -9/8                                         2   2               3     3
+An equation can have no real roots only if D<0 .               = (0) (-3) − 4(1)(-3) − 4(0)
+
+    2                                                          (2) − 27(1)2(2)2 + 18(1)(0)(-3)
+
+2x - 3x - t =0 (a=2 , b=-3 , c=-t)                             (2)
+now apply the formula that is
+                                                               = 0 + 108 - 0 - 108 + 0
+       2                                                       = 0
+
+D= b -4ac < 0
+
+      2
+
+(-3) - 4(2) (-t) <0
+9+ 8t < 0
+taking 9 on the other side of the equation
+8t < -9
+
+t < -9/8 thus value of t should be less than - 9/8
+
+NOW CHALLENGE YOURSELF ?                                       NATURE OF ROOTS:
+
+                                2                                A quadratic equation with
+                                                               discriminant D has:
+If an equation 2x - 10x + k = 0 where k is a constant has two
+                                                                   (i) two unequal real roots
+solutions m and n where m>n and m - n = 9 . What is the            when D > 0
+                                                                   (ii) only one real root when
+value of n?                                     ( ANSWER = b)      D = 0
+(a)-5                                                              (iii) no real roots or two
+(b)-2                                                              complex roots when D < 0
+(c)4
+(d)7
+(e) It cannot be determined
+
+===== PAGE 22 [ocr:Study-OCR] =====
+
+Predict the outcome
+
+What is probability?
+
+Probability is a measure of how likely an event is to occur. It is impossible to
+predict events with absolute accuracy. We can only predict the possibility
+of an event taking place i.e. determine how likely they are to occur, using it.
+
+      Probability can range from 0 to 1, with 0 indicating an impossible event
+     and 1 indicating a certain event.
+     The sum of probability of all events occurring in a particular space is
+     equal to
+
+Let's solve a practice question!                              Try it yourself!
+
+A container is full of red, blue, yellow and green balls.     1.There are 2 blue
+There are 100 children and each picked a ball, after all      spoons, 3 pink
+children picked 1 ball each the results were as follows:      spoons and 1 white.
+red ball = 20 children                                        Which color has the
+blue ball = 30 children                                       higher possibility of
+yellow ball = 40 children                                     being picked?
+green ball = 10 children                                      A. blue
+                                                              B. pink
+Use the data given above to solve questions 1 and 2.          C. white
+Q.1 What is the probability that a child will pick red ball?  D. All have the same
+Answer = 20%                                                  possibility.
+Solution: probability = number of red balls picked            Answer = B
+                                                              2. In a class of 20
+                                       total number of balls  girls and 30 boys
+Probability = 20/100 = 0.20 or 20%                            what is the
+                                                              probability that a girl
+Q.2 If there are 500 balls in the container how many          will become prefect?
+balls are likely to be blue?                                  A. 0.05 B. 0.1
+Answer = 150                                                  C. 0.4 D. 0.6
+                                                              Aswer= C
+                       if 100 : 30 then 500 : ?
+                          30 x 500 = ? = 150
+                             100
+
+===== PAGE 23 [ocr:Study-OCR] =====
+
+Dive into the world of rows and columns....
+
+Order of matrix:                   Position of an element:
+
+Represented by:                    Represented by:
+
+  Row x Column                                                      Column
+
+                          Column        Row
+
+ Row                               For referring to 4
+                                   which is row 1 and
+Rows: 2                            column 2, we will write
+Column: 3                          the position as:
+Order of matrix: (2 x 3)
+
+Types of matrices:
+
+Order: 2 x 3         Order: 3 x 3  Order: 3 x 3  Order: 3 x 3     Order: 3 x 3
+Rectangular             Square        Squa⁻ re      Square           Square
+                                     diagonal                       diagonal
+
+                                                 diagonal (scalar) identity (I)
+
+All elements are in   All elements are not         All elements are
+ the diagonal, so      in the diagonal, so             same in the
+ this is a diagonal
+        matrix            this is a NOT a        diagonal, so this is a
+                         diagonal matrix              scalar matrix
+
+Inverse of a matrix:                             Adjunct
+
+A =
+                                                                                           A x A⁻¹ =
+
+                                                              Determinant Identity matrix
+
+===== PAGE 24 [ocr:Study-OCR] =====
+
+TEST IT YOURSELF:                                                                                                                      Transpose
+
+Q: Find out the order and inverse                                                                                                      of matrix:
+
+for this matrix.                                                                                                                       Row becomes
+Order: Row x column = 2 x 2                                                                                                            column and
+Inverse:                                                                                                                               column becomes
+                                                                                                                                       row
+
+                                   Determinant: -8
+                                        (det A)/ |A|
+
+                                   Adjunct﻿:
+                                     (adj A)
+
+Addition and subtraction with matrices:
+
+Order remains unchanged            Subtract the elements at the
+Add the elements at the same       same position
+position
+
+                                                                                                                                    ⁻
+
+Multiplication in matrices:
+
+Order of matrix 1: r₁ x c₁ Order of matrix 2: r₂ x c₂
+Multiplication is only possible if c₁ = r₂ and
+product matrix order = r₁ x c₂
+
+===== PAGE 25 [ocr:Study-OCR] =====
+
+Look at the region occupied by objects around you and
+              the boundaries of those objects.....
+
+Shape         Area                                    Perimeter
+
+          Region occupied                           Sum of boundaries
+
+          A = (1/2) × base ×                        P = side₁ + side₂ +
+          height                                    side₃
+
+          A = length × width                        P = 2(length + width)
+
+          A = side length × side                    P = 4 × side length (all
+          length (or A = side²)                     four sides are equal)
+
+  Square  A = π × radius²                           C = 2π × radius (or C =
+                                                    π × diameter)
+Rhombus                                          ⁻
+  Kite                                              Perimeter =
+          A = base × height                         circumference of a circle
+
+                                                    P = 2 × (side₁ + side₂)
+                                                    (sum of all sides)
+
+          A = (1/2) × (base₁ +                      P = side₁ + side₂ + side₃
+          base₂) × height                           + side₄ (sum of all
+                                                    sides)
+
+          A = (1/2) × diagonal₁ ×                   P = 4 × side length (all
+          diagonal₂                                 four sides are equal)
+
+          A = (1/2) × diagonal₁ ×                   P = 2 × (side₁ + side₂)
+          diagonal₂                                 (sum of all sides)
+
+===== PAGE 26 [ocr:Study-OCR] =====
+
+Find out the volume of your room.
+
+SHAPES  VOLUME  SURFACE AREA
+
+===== PAGE 27 [ocr:Study-OCR] =====
+
+Ahh, its more complex..       triangle
+
+POLYGON:-A closed figure with 3 or more                   Sum of interior
+sides, angles and corners with no curves.                 angles is 180
+                                                          but sum of
+EQUILATERAL POLYGON:-All sides are                        exterior angle
+congruent(same length).                                   remains 360.
+
+EQUIANGULAR POLYGON:- All angles are
+congruent(same measure).
+REGULAR POLYGON:-all sides an angles are
+congruent.
+
+INTERIOR ANGLE SUM THEORY        EXTERIOR ANGLE
+                                   SUM THEORY
+Sum of all interior angles of a
+polygon is                       Sum of all interior
+                                  angles of a polygon
+                (n-2)×180        is 360.
+where n is the no of sides of a  Measure of one
+polygon.                          angle =360/n
+
+AREA OF A REGULAR
+POLYGON;
+
+A=(1/2) × a × P
+
+where a is
+apothem and P is
+the perimeter.
+
+===== PAGE 28 [ocr:Study-OCR] =====
+
+Trignometric ratio:
+
+The ratios of sides of a right-
+angled triangle with respect
+to any of its acute angles are
+known as the trigonometric
+ratios of that particular angle.
+
+===== PAGE 29 [ocr:Study-OCR] =====
+
+si
+                                               tan (180°- θ) -t
+
+CHECK THIS OUT:                                TRY IT YOUR SELF?
+
+In a triangle, ABC, what is the measure of     Q..If 90° < α < 180° and 270° < β <
+angle A if the side opposite of angle A is 3   360°, then which of the following
+and the adjacent side to angle A is 4?         cannot be true?
+(Round the answer to the nearest tenth of a    A. sin α = sin β
+degree.)                                       B. tan α = sin β
+                                               C. tan α= tan β
+(A)34.7                                        D. sin α = cos β
+(B)36.9                                        E. sec α = cosec β
+(C)32
+(D)40. ANSWER(B)                               Answer:( A)
+
+To find the measure of angle of A we will use
+tangent to solve for A. We know that
+
+              tanA=opposite / adjacent
+In our case opposite = 3 and adjacent = 4, we
+substitute these values in and get:
+
+                          tanA=34
+Now we take the inverse tangent of each side
+to find the degree value of A.
+
+                       A=tan−1(34)
+                             A=36.9
+
+===== PAGE 30 [ocr:Study-OCR] =====
+
+Explore the world of circles where everything is round and complex....
+
+Glossary of terms:                  Tangent:  Line that passes by the circle
+                                              by touching it at one point and
+                                              does not intersect it
+
+                      Tangent       Radius: Half the diameter of a circle
+          θ
+Chord                               Diameter: Line through the centre of the
+                  Radius                            circle that touches two points
+                Secant                              on its boundary
+
+                                    Secant:   A straight line intersecting
+                                              circle at two points
+
+                                    Chord:    A straight line joining two
+                                              points in the circumference of
+                                              a circle, does not pass through
+                                              the circle
+
+Difference between                   Circle Theorem # 1:
+sector and segment:
+                                      A perpendicular dropped from the
+                                      center of the circle onto the chord
+                                    ⁻ bisects the chord
+
+                                                  r
+
+Circle Theorem # 2 :                Circle Theorem # 3 :
+
+Angle in a semicircle = 90 degrees  The sum of the opposite angles in a
+
+                                    cyclic quadilateral equals 180
+
+                                    degrees
+
+                                    a + b = 180°     a
+                                    c + d = 180°               d
+
+       r  r                                       c
+
+                                                     b
+
+===== PAGE 31 [ocr:Study-OCR] =====
+
+Circle Theorem # 4:                                                                                                                        Circle Theorem # 5:
+
+The angle at the center of the circle is                                                                                                  The line of radius dropped onto a
+twice the angle at the circumference                                                                                                      tangent makes an angle of 90
+                                                                                                                                          degrees with the tangent
+                           x°
+                                                                                                                                                                     r
+                                  r                                                                                                                                     90°
+                       r 2x°
+
+Circle Theorem # 6 :                                                                                                                      Circle Theorem # 7:
+
+Angles in the same segment are equal                                                                                                      Angle between a chord subtended
+(butterfly shape touching corners of a                                                                                                    by a tangent and the tangent is
+circle)                                                                                                                                   equal to the angle subtended by
+                                                                                                                                          the same chord in a different
+                        z°                                                                                                                segment
+                                  z°
+                                                                                                                                                                              a°
+                                                                                                                                       ⁻     a and b are
+                                                                                                                                             alternate
+                                                                                                                                             angles b°
+
+Circle Theorem # 8:                                                                                                                       TEST YOUR CONCEPT:
+
+Two tangents subtended from the                                                                                                                            D
+radius if extended and meet
+together at a point, are equal in                                                                                                            O
+length.
+                                                                                                                                          A        C
+                 r
+                                                                                                                                             100°
+                 r
+                                                                                                                                                       B
+
+                                                                                                                                          Find angle AOC, given that
+
+                                                                                                                                          ABC = 100°
+
+                                                                                                                                          ADC + ABC = 180° (cyclic
+                                                                                                                                          quadrilateral), ADC = 180 - 100 = 80°
+                                                                                                                                          AOC = 80 x 2 = 160° (angle at center
+                                                                                                                                          is twice angle at the circumference)
+
+===== PAGE 32 [ocr:Study-OCR] =====
+
+Transformations                                                           Reflection
+
+A geometric transformation is a bijection                                 Reflection is the transformation
+of a set or another set that has a                                        in the x or y axis, or across a
+geometric structure.                                                      line.
+There are 4 types of transformations
+translation, reflection, rotation and                                          In y-axis: The x-coordinate
+dilation.                                                                      is unchanged, the y-
+                                                                               coordinate becomes
+  Try it Yourself!!                                                            negative.
+                                                                               In x-axis: The x-coordinate
+                                           What type of transformation         becomes negative, the y-
+                                           is found in shapes a ,c and         coordinate is unchanged.
+                                           a,b ?
+                                           A. Reflection and translation
+                                           B. Translation and reflection
+                                           C. Both are translations
+                                           D. Both are reflections
+                                           Answer = B
+
+Translation                                                               Test your Knowledge!
+
+Translation can be defined as moving                                      Question: If the coordinates of
+                                                                          point A are (3 , -5), what will be
+an item in space while maintaining its                                    the new coordinates when it is
+                                                                          translated by , and reflected
+size, shape, or orientation.                                              about the line
+                                                                          x = 8?
+Translation Factor: the distance by                                       Answer: First, find the new
+                                                                          translated coordinates, which
+which the object is translated.                                           would be (5 , 1), and now find the
+                                                                          reflected coordinates. First we
+x: units on x -axis                                                       would find the distance of the line
+                                                                          from the coordinate. It would be d
+y: units on y-axis                                                        = 8 - 5 = 3cm. Now add the
+                                                                          distance to the x-coordinate. The
+You add the translation factor to the                                     new co-ordinates would, therefore
+                                                                          be, (8 , 1).
+point which needs to be translated.
+
+For example: A (3 , 5) needs to be
+
+translated by            , the coordinates
+
+for A' will be (1 , 8).

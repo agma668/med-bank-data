@@ -1,0 +1,139 @@
+{
+  "stats": {
+    "generated_at": "2026-12-05T23:18:41.439Z",
+    "parsed_rows": 246,
+    "unique_questions": 14428,
+    "duplicates_exact_this_batch": 102,
+    "duplicates_near_this_batch": 42,
+    "with_all_four_options": 11977,
+    "answered_total": 3919,
+    "answered_pct": 27.2,
+    "sources": 165,
+    "last_batch": {
+      "name": "reocr",
+      "added": 7,
+      "added_answered": 0,
+      "added_all_four_options": 2,
+      "dropped_column_merge": 24,
+      "files_accepted": 8,
+      "files_rejected": [
+        "HEC-ANTONYMS-2025-NK",
+        "HEC-Complete-Guidance-Inxii",
+        "KIPS-BIO-U02-CTS-Aplus",
+        "KIPS-BIO-U04-CTS-Aplus"
+      ],
+      "min_four_option_ratio": 0.2
+    },
+    "answers_withheld": 707
+  },
+  "perFile": [
+    {
+      "file": "HEC-2018-past-paper-with-key",
+      "rows": 36,
+      "questions": 32,
+      "four_options": 9,
+      "answered": 0,
+      "ratio": 0.28,
+      "accepted": true
+    },
+    {
+      "file": "HEC-ANTONYMS-2025-NK",
+      "rows": 10,
+      "questions": 0,
+      "four_options": 0,
+      "answered": 0,
+      "ratio": 0,
+      "accepted": false
+    },
+    {
+      "file": "HEC-Complete-Guidance-Inxii",
+      "rows": 9,
+      "questions": 0,
+      "four_options": 0,
+      "answered": 0,
+      "ratio": 0,
+      "accepted": false
+    },
+    {
+      "file": "HEC-past-papers",
+      "rows": 53,
+      "questions": 48,
+      "four_options": 14,
+      "answered": 0,
+      "ratio": 0.29,
+      "accepted": true
+    },
+    {
+      "file": "HEC-past-papers-2019",
+      "rows": 5,
+      "questions": 4,
+      "four_options": 1,
+      "answered": 0,
+      "ratio": 0.25,
+      "accepted": true
+    },
+    {
+      "file": "KIPS-BIO-U01-CTS-Aplus",
+      "rows": 17,
+      "questions": 14,
+      "four_options": 11,
+      "answered": 0,
+      "ratio": 0.79,
+      "accepted": true
+    },
+    {
+      "file": "KIPS-BIO-U02-CTS-Aplus",
+      "rows": 23,
+      "questions": 16,
+      "four_options": 3,
+      "answered": 0,
+      "ratio": 0.19,
+      "accepted": false
+    },
+    {
+      "file": "KIPS-BIO-U04-CTS-Aplus",
+      "rows": 21,
+      "questions": 17,
+      "four_options": 3,
+      "answered": 0,
+      "ratio": 0.18,
+      "accepted": false
+    },
+    {
+      "file": "KIPS-BIO-U06-CTS-Aplus",
+      "rows": 20,
+      "questions": 14,
+      "four_options": 4,
+      "answered": 0,
+      "ratio": 0.29,
+      "accepted": true
+    },
+    {
+      "file": "KIPS-BIO-U07-CTS-Aplus",
+      "rows": 10,
+      "questions": 6,
+      "four_options": 3,
+      "answered": 0,
+      "ratio": 0.5,
+      "accepted": true
+    },
+    {
+      "file": "KIPS-BIO-U08-CTS-Aplus",
+      "rows": 15,
+      "questions": 9,
+      "four_options": 5,
+      "answered": 0,
+      "ratio": 0.56,
+      "accepted": true
+    },
+    {
+      "file": "KIPS-BIO-U09-CTS-Aplus",
+      "rows": 27,
+      "questions": 24,
+      "four_options": 15,
+      "answered": 0,
+      "ratio": 0.63,
+      "accepted": true
+    }
+  ]
+}

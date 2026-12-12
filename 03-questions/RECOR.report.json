@@ -1,0 +1,106 @@
+{
+  "perFile": [
+    {
+      "file": "HEC-2018-past-paper-with-key.txt",
+      "questions": 36,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "HEC-ANTONYMS-2025-NK.txt",
+      "questions": 10,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "HEC-Complete-Guidance-Inxii.txt",
+      "questions": 9,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "HEC-past-papers-2019.txt",
+      "questions": 5,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "HEC-past-papers.txt",
+      "questions": 53,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-BIO-U01-CTS-Aplus.txt",
+      "questions": 17,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-BIO-U02-CTS-Aplus.txt",
+      "questions": 23,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-BIO-U04-CTS-Aplus.txt",
+      "questions": 21,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-BIO-U06-CTS-Aplus.txt",
+      "questions": 20,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-BIO-U07-CTS-Aplus.txt",
+      "questions": 10,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-BIO-U08-CTS-Aplus.txt",
+      "questions": 15,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    },
+    {
+      "file": "KIPS-BIO-U09-CTS-Aplus.txt",
+      "questions": 27,
+      "answered": 0,
+      "key_page": null,
+      "key_entries": 0,
+      "key_conflicts": 0
+    }
+  ],
+  "totals": {
+    "questions": 246,
+    "answered": 0,
+    "complete_options": 90,
+    "flagged": 161
+  }
+}

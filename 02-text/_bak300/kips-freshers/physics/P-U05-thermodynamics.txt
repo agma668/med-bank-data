@@ -1,0 +1,355 @@
+# source: D:/MED-BANK/01-pdfs/kips-freshers/physics/P-U05-thermodynamics.pdf
+# pages: 1-8 of 8
+
+
+===== PAGE 1 [text] =====
+@ preptitans
+ Follow
+ ELEVATE YOUR MDCAT PREP WITH  PREPTITANS
+ DIVE INTO A COMMUNITY OF ASPIRING MEDICAL MINDS
+ ON INSTAGRAM AND WHATSAPP.
+ Comment  Share
+ contact us:
+ prep like  pros!
+ STAY AHEAD WITH THE LATEST UPDATES, STUDY STRATERGIES AND
+ NAVIGATE THE MEDICAL JOURNEY TO SUCCESS WITH US!
+ LETS TURN DREAMS INTO  STETHOSCOPE!
+ @preptitans
+ +92-3417964379
+ preptitans@gmail.com  SCAN THE QR CODE TO JOIN US
+
+===== PAGE 2 [text] =====
+Follow
+ Comment
+Share
+ Follow our official Instagram account:
+ INSTAGRAM
+ Follow our Official WhatsApp Channel:
+ WHATSAPP CHANNEL
+ @ preptitans
+ prep like  pros!
+ LETS TURN DREAMS INTO  STETHOSCOPES!
+ FOUNDERS: Muhammad Tayyab Ali & Mellow
+ Join our WhatsApp community groups:
+ PREPTITANS  1
+ PREPTITANS 2
+ PREPTITANS  3
+ NOTE : If you have already joined one of our communities, please avoid joining
+ others, as the same material is shared across all of them
+ If all community groups are full or the links are not working, please contact us and
+ we will add you manually.
+ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ  ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ  ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ  ᵉᵛᵉʳ ᵉᵛᵉʳ ᵉᵛᵉʳ
+ Click Here Click Here Click Here
+ tͤ eͣ sͨ tͪ  Sͣ eͨ sͣ sͩ ıͤ oͫ nⷱ s drive
+ Click Here
+ Our Youtube Channel:
+ Click Here
+ Our Facebook platform:
+ ClicK Here
+
+===== PAGE 3 [ocr] =====
+A I                              a SJ    he    .        Wl                 or
+dF KIPSIETET “ons EE
+"            Deny Sic we 5   &Q   23
+PHYSICS MDCAT
+TOPIC WISE TEST (UNIT-5)                                        ¢
+TOPIC:
+v      Thermodynamics
+Q.1      No net heat transfer occurs between objects in thermal equilibrium because:
+A. Their masses differ                           C. Their volumes are equal
+B. Their temperatures are equal               I). Their pressures are equal
+Q.2      During an adiabatic process, which of the following is true?
+A. No heat is exchanged with the surroundings
+B. The temperature remains constant
+C. The pressure remains constant
+D. Work done is zero
+QJ3       In which process does the system exchange heat with the surroundings?
+A. Adiabatic                                C. Isochoric
+B. Isobaric                                   D. Both "Band *C”
+Q4      If C= 12.5 J/molK for a gas, its Cp is approximately:
+|              A. 12.5 J/molK                         C. 16.6 J/molK
+                  B. 20.8 J/molK                                D. 8.3 J/molK
+i        Q.5      If the heat capacity of a 10g of a substance is 300 JK! then the heat capacity of 100g
+                    of same substance would be equal to
+                 A.300 JK                                  C.3IK!
+B. 3000 JK!                       D.30JK
+Q.6      A system undergoes an  adiabatic process in which its internal energy increases
+by 20J.  Which of the following statements is true?
+A. 20) of work was done on the system
+B. The system received 20J of energy as heat
+C207 of work was done by the system
+DD The system lost 20) of energy as heat
+0.7      Internal energy is a:
+A Path-dependent quantity                  C. State function
+BB. Measure of heat transfer                  D. Type of work
+08      The zeroth law justifies the use of:
+A. Pressure gauges                         (", Lhermomelers
+13. Calorimeters                            1). Voluncters
+09       An open beaker of water is an example of:
+A. Open system                                C, Closed system
+B [solated system                         1). None
+0.10     If n moles of a gas absorb 100 J at constant volume, the rise in internal energy is
+A100 J                                (504
+13.200)                                      D.0J
+0.11      Work done in thermodynamics is a:
+A. State function                              C. Path dependent
+13. Constant                                  0. Scalar quantity with fixed magnitude
+0.12     A gay absorbs 500 of heat at constant pressure, 1 its internal energy increases by
+                     200 J. the work done by the gas is:
+A700)                          C300)
+B-3061                        12, 200 J
+).13     Which thermody namic quantity remains constant in aa isobaric process?
+i          A. Vole                           CC Pemperatury
+|      Jad     i eps mpressed isphari :          ;  : fatal ener)
+:  4 pf  ymprrensed iso  dct sign of with done on the pas is:
+; ;       oo 1 Zero        :   HORE    )    i ole dL
+i (I          CAT UNIT-5 (ARSBRINR 1 li dos PAGRAORA
+RSE ra BN Ee as
+ CamScanner
+
+===== PAGE 4 [ocr] =====
+wf KIPSlracraaamon     Ce RRR KY ga RY
+ED sic) 9 a.
+a                                            ox          €H
+Q.15 An ideal gas expands from | m’ 10 3m’ at 100 kPa. The work done 5:
+A 100K)                            C. - 0
+3. 300 kl                                     D. 400 8                 "
+Q.16  Ifagas does 1500 J of work at constant pressure while absorbing 3000 J of heal, the
+change in internal energy is:
+A. 4500)                                     C. 13001
+B. 1500                                 D. 3000 J
+Q.17      For an ideal gas, the slope of the P-V curve in an isobaric process 15:
+A. Zero (horizontal line)                   C Infinity (vertical hne)
+RB. Depends on temperature                 1. Nonlinear
+Q.18 The area under a P-V curve for an isobaric process represents:
+A. Work done                                 C. Heat transfer
+B. Change wm entropy                         D. E-nthalpy change
+Q.19     If the internal energy of a system decreases by 200 J while 150 J of work is done on
+the system, the heat transfer is:
+A. +350)                                    C.-3564
+B. +301                                    D.-50)
+Q.20     The first law of thermodynamics states that AU = Q = W. If a system loses 400 J of
+heat and does 200 J of work, AU is:
+|        A600)                                           C.-200J
+B. 600]                                    D. 200)
+Q.21      When work is done on a system and no heat is exchanged, the internal energy:
+A. Decreases                                C. Increases
+BB. Remains constant                          D. Becomes 2€10
+Q.22 A gas undergoes an isochoric process and absorbs 400 J of heat. What is AU and
+work done?
+A AU=4001 W = 0                       C.AU = 0, W = 400 J
+B.AU=200J.W = 200)                    D.AU = 400). W = 400 J
+Q.23     In a cyclic process, the net work done by the system is 250 J. What is the net heat
+absorbed?
+A.0J                                               C.2501)
+B.-2501                                       D125)
+Q.24    A system’s internal energy decreases by 300 J while performing 200 J of work.
+What is the heat exchange?
+A. 500 J released                             C. 100 J absorbed
+B. 100 J released                             D. 500 J absorbed
+Q.25      For an ideal gas at constant pressure, which statement is true?
+A. All heat added does work                         .
+B. All heat increases internal energy
+|              C. Part of the heat increases AU and part does work
+D. No heat is exchanged
+26    A monatomic gas at constant volume is he                  °    ;    .
+Q      As ould, 2                 is heated from 25°C to 50°C. What is Q?
+A. 312.5 Jmol                                      C. 625 Jmol
+B. 25 J/mol                                       D. 0 J/mol
+27     Process A: AU = +300 J, Q = +      3            :     =             2             g
+By       . involves more work on by i B Powoeis Is 43) = 008 8 5.5 HH 4. Whi
+A. Process A           :                          C. Process B                   .
+a       4 wb same                  ”                    D. Cannot determine
+$      )     P88        W=                       §
+                    Q.         RTE compresses gas (       150 ? on oh - 5 releases 50 J heat. What is AL?
+3            © B.200J                          CRD. -200)
+E  2        29 Ratio of work done in isothermal expansion at 300 K vs. 600 K?                  :
+Ee             :          FE 19 SSA  RR fe ed
+iby:          :     B. 2:1    Agel Hegaa Tice BR BEL i      ;              :
+EE                           JE hr CR WEA S CTR                       ;
+i EE           ;               Be re SR ph pndle OT      /
+A      REFRORGE           MET (Ar SE     | ERAS Ep SORELY [Ieee
+i rovmeswocH ie: iam RU yo         PAGE 2 OF 4
+Ec Re Re Ea
+fo bs SI AR EAR CET    :
+ CamScanner
+
+===== PAGE 5 [ocr] =====
+54   RIF Draeran ATION                   TEVRY | see cp aREeR” | Red lS RSE
+0.30     200 J of heat raises the temperature of 50g of a substance (¢ = 0.45 J/g°C). What is
+2
+A 889°C                                            C. 4.44°C
+B. 2.22°C                                        D. 045°C
+Q.31       For an adiabatic expansion of an ideal diatomic gas, the molar heat capacity is:
+AO                                             C.Cy
+B.C,                                          D. x
+Q.32      A gas has (Cy = 12.5 J/mol °C). What is Cp?                                                                        :
+A. 125+R                          C.125-R
+B.12.5+2R                               D. 1235
+Q.33      Ratio gamma = Cy/Cs for monoatomic gas:
+Ri 2  2                                    !
+3                                                 b)
+B.  ’                                             D  3
+R}                                                 2
+Q.34  GiventhatP= 10° Nm-2, area of the piston is equal to 0.1 m? and distance moved by
+the piston is equal to 10-' cm, then work done by the gas is:
+All                                    C. 104)
+B. 105)                                  D. 10]
+Q.35      When compressed gas is  suddenly  allowed to expand,  which of the  following
+equation determines the P — V relationship with y being the gas constant?
+A.PV=y                                          C. PV7= constant
+B. VP*= constant                                  D. PV/y = constant
+Q.36      The curve represents isothermal process is called
+A. Isotherm                                  C. Adiabatic
+B. Both "A" and 'B’                           D. Either A or B
+Q.37      100 W heater is used to heat 500 g of water from 20°C to 50°C. How long should the
+heater be switched on? Specific heat capacity of water is 4.2 J/g °C.
+A. 63 sec                                     C.63 min
+B. 630 sec                                    D. 6.3 min
+Q.38      If the system goes from two different paths to same final state, then change in
+internal energy of the systems is:
+A. Same        C. Different
+B. Maybe same                                    D. Not enough information
+Q.3Y       Compressed air coming from a punctured football.
+A. Becomes hotter
+B. Becomes cooler
+C. Remains at same temperature
+D.May bc Aor B depending on humidity of surrounding air
+Q.40    When a gas is compressed isothermally, the product of its pressure and volume
+during the process is:
+A. Not constant                                      C. Constant
+:          B. Zero                                                 D. Proportional to entropy
+Q.41       Write temperature difference in terms of heat capacity and heat energy”
+A. AT =Q/C                                       CAN EO
+B.AT=C/Q                                         D. AT = Qm/C
+Q.42      What is the relation between heat supplied in the 3 processes?                :
+B                            1   i    ¥
+;                         Vv
+A Qi» Q> Qs  :              C.Qi<Q<Qs
+B.Qi=Q=Qs     ;             pee Dh = Qa Qo
+       QA. If volume of gas is doubled without changing its temperature, the pressure of gas is
+A. Doubled                   REA prs li Reduced 10 one fourth of original value
+Be.               1. Reduced to half of original value t 0 Not changed                      5
+TR                            Sod os RRR RAR
+To     PHYSICS MDCAT UNITSA SERIES) jie ae                   PAGE 3 OF 4
+         HRS ES RICE AG          8 he
+ CamScanner
+
+===== PAGE 6 [ocr] =====
+?  Fe’ y J |! ~    os;     3       L         Ld    {       MERRY
+of KISIM TOSS EY gg 8
+                        PREPA                                                 NEY go 2  wl 5     J     ba
+nr
+:                                                                   don           closure.  Whose  walls  are
+Q44 Two thermometers X and Y are placed inside 2 i tablished, % and ¥
+maintained at a steady temperature T. When equi
+“11 give the same reading T.                        i            PSR,
+% tio faery                       C. Only if both oe pueibat St
+B. Only if they absorb radiation at equal rates D- Only if they have pe oe agsing, obeys
+Q45  Therapid expansion and compression of air through which a sound wave is passifig, THE
+A. Isothermal process                        C. Isochoric process
+B. Adiabatic process                        D. Isobaric process        RPE
+Q.46     The quantity of matter or region of space whose behavior is being studied is
+A. Closed system                             C. Isolated system
+B. Open system                                D. System               p            E     ow
+Q.47    Consider a gas contained in a rigid container of volume 20m’. What will be ‘ ¢
+change in internal energy if 504 of heat is provided to it? Assume the gas exerts a
+pressure of latm on the walls.
+A. 50]                                        £.8
+B. 70J                                        D. 20)
+Q.48      The internal energy of the gas increases in:                           :
+A. Adiabatic expansion                        C. Adiabatic compression
+B. Isothermal expansion                       D. Isothermal compression
+Q.49      If P=Poand V = Vo gas compressed isothermally to P = 3P, then Volume is
+A.3V,                                       C.2V,
+B. V/3                                   D. Vy2
+Q.50      In which terms, hotness or coldness of an object can be expressed?
+A. Temperature                      C. Heat
+B. Chemical energy                           D. Thermal energy
+Q.51      The internal energy of piece of lead when beaten by a hammer will.
+A. Increase                                  C. Remain constant
+i                                      B. Decrease                                                D. Sometimes increase and sometime decrease
+Q.52     Out of solid, liquid and gas of the same mass and at the same temperature, which
+one has the greatest internal energy?
+A. Solid                                 C. Liquid
+B. Gas                                      D. All three have the same internal energy
+.      Q.53      AU + AW = 0 is valid for:
+A. Adiabatic process                          C. Isothermal process
+BB. Isobaric process                          D. Isochoric process
+Q.54      Internal Energy of a body is maximum, when its temperature is:
+A.0K                                      C.273K
+B. 100 K                              D.-273°C
+Q.55      For a polyatomic gas, the value of ¥ (Cp/C\) is
+A. 1.67                                 C. 1.40
+B. Less than 1.40                          D. Greater than 1.67
+Q.56       The slope of an adiabatic curve on a P-V diagram compared to an isothermal curve is
+A. Less steeper                                       C. Steeper
+B. The same                                        D. Zero
+0.57      For a diatomic ideal gas at room temperature, Cvis
+2                                             2
+J                                             7
+B. Zh                            Ex a    h
+().58 The heat capacity of a substance depends on
+1                           A. Mass only                ;                    C. Temperature only
+dh      hn mass and nature of the substance     D. Pressure only
+3           e specific heat capacity of a gas during an isothermal process is:
+A. Zero                      :                 C. Positive
+      B. Negative                                D. Infinite
+Q.60      In an isothermal change an ideal gas obeys
+:    Jeger Law                    © C. Both “A” and “13”
+be                        . Boyle's Law          id       gra None of these
+S|  PHYSICS MDCAT UNIT-5 (A+ SERIE  Wor 0 CE
+Ea 0 ur REE                           Lie
+ CamScanner
+
+===== PAGE 7 [ocr] =====
+gy Cp-cerkt                              |
+;   | |           Cp =  (uv od Iq    |
+:     (p=12°8 rE §
+ e—— =   4 8    mod K ia      lg
+    =< specie heat =  K-~  w fl   |
+nl EE ET
+ry              EEE           |
+.         .           etme
+    MSH =   3  = t1-C_    HC #nf
+Lal (3                                |
+ [PR  WA Qa T             |  |
+;   { pr                py         i     ry.   _—
+2;       in, +    = 300 | (2 ) |
+NB @ecmaT BT: Go = 20 = fia]
+pial; Wap                     halal is            |
++H ©.    NZPA. = N= PAL)              |
+i  |                   w=  Io" Cf) (1c)
+td]   i                                 |
+ei         | ESE FT   |
+4
+(8 camscanner
+
+===== PAGE 8 [ocr] =====
+se © > KIPS  | OR
+
+2 PREPARATIONS                          Class Te
+1 O0O® 168 POO 31 QOOEOGE 4 POO®   Roll No.
+
+2 @PO® TV QO 2 @EPOO® 4 @EO® [[[ [TI
+3 OOO 13 @GPOO® 33 OOOO 48 EPOO® OCOOOOOO
+4 OOO 19 PEO 3 GOOG H» EO OOHOOOOO®
+5 WOO® 20 OOOO 33 OOOO® 550 OOE® OOOOOOO®
+6 @OOCE® 21 OOOO® 33 @EOOO® 51 PEOOE® OOLGOOHOOG
+7 ®OOO® 22 @OO® 337 COO 52 OOO OOOOOO®
+8 MWO0® 23 GOEOEOO® 323 OOO 53 @OOEG® OOOOOO®
+9 ®@E®OO® 22 OOOO® 39 OOOO 552 OE CEEEEOO®
+100 @OOO® 25 OEOOO® 440 OOOO® 55 OOOO OOLOLOOOG
+1 ®OO00® 2 @EOOO® 41 @OOO® 555 OE EOOEOOE
+12 O00 27 OECOO® 2 EOE 57 EPO OOOOOO®GE
+13 POOO0O® 28 @OOO® 83 OOOO® 53 OOOO
+
+14   0JoX IO)    29   OI0X IO)   a4   C JOIGIO)   59   OJOIOX | 1. Use Blue Ball Point Pen Onl
+5 GO80 » O000 & OOOO w OOOO: re
+SUBJECT:  P hy ¢ ICS    cHjunimg__ OJ (pt ser e )  or Soe. Beasts. Moras ied
+NAME: Re ee Correct Example:  O 5) O
+~ R.NO. (IN WORDS):
+CLASS:                                     SESSION:    Regul                 Incorrect Examples 33%
+GPT 1 SU NRRSORIRIE, DI SCHON LA       ER EEE
+
+(8 camscanner

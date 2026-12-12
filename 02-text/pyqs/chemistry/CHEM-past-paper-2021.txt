@@ -1,0 +1,958 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/chemistry/CHEM-past-paper-2021.pdf
+# pages: 1-17 of 17
+
+
+===== PAGE 1 [text] =====
+1.  The most ideal gas among the following is:
+A. H 2
+ B. He
+C. N 2
+ D. CO
+ 2.  Two ice blocks stick together due to:
+A. London dispersion forces
+B. Dipole-dipole forces
+C. Hydrogen bonding
+D. All of the above options are correct
+ 3.  Reduction occurs at:
+A. Anode
+B. Cathode
+C. Salt bridge
+D. None of these options are correct
+ 4.  Which increases down the group for alkali metals?
+A. Electron affinity
+B. Reactivity
+C. Ionization energy
+D. All of the above options are correct
+ 5.  Electron affinity decreases down the group due to:
+A. Increase in atomic radius
+B. Decrease in atomic radius
+C. Increase in electronegativity
+D. All of the above options are correct
+ 6.  Which one is least ionic?
+A. NaCl
+B. AlCl 3
+ C. MgCl 2
+ D. KCl
+ 7.  Diamond is:
+A. Covalent solid
+B. Molecular solid
+C. Metallic solid
+D. Ionic solid
+ 8.  Stoichiometry is:
+A. Relationship between quantities of substances in a chemical reaction
+B. Relationship between concentration of substances
+C. Relationship between amount of substances in a chemical equation
+D. All of the above options are correct
+ 9.  What is the most common gas in the environment?
+A. Oxygen
+B. Nitrogen
+C. Carbon dioxide
+D. Helium
+1
+
+===== PAGE 2 [text] =====
+10.  Which quantum number tells the shape of the orbital?
+A. Magnetic quantum number
+B. Spin quantum number
+C. Azimuthal quantum number
+D. Principal quantum number
+ 11.  Which one of the following has greater bond energy?
+A. HF
+B. HCl
+C. HBr
+D. HI
+ 12.  The oxidation number of an element in free state is:
+A. 1
+B. 2
+C. 0
+D.  − 1
+ 13.  Which of the following is light as a feather and strong as iron?
+A. Graphene
+B. Graphite
+C. Diamond
+D. Mercury
+ 14.  Which contains sp
+2
+hybridization?
+A. Methane
+B. Ethane
+C. Alkyne
+D. None of these options are correct
+ 15.  Geometric isomerism is shown by:
+A. Alkanes
+B. Alkenes
+C. Alkynes
+D. All of the above options are correct
+ 16.  C n H 2 n O 2  is the general formula of:
+A. Alcohols
+B. Ketones
+C. Carboxylic Acid
+D. Ethers
+ 17.  Alcohols and phenols can be differentiated by which reaction?
+A. Lucas test
+B. Halogenation
+C. Nitration
+D. Iodoform
+ 18.  50% NaOH is used in:
+A. Aldol condensation reaction
+B. Cannizaro reaction
+C. Clemenson condensation reaction
+D. Wolff-Kishner reaction
+2
+
+===== PAGE 3 [text] =====
+19.  Carboxylic acids are soluble in water due to:
+A. Dipole-dipole forces
+B. London dispersion forces
+C. Hydrogen bonding
+D. Covalent bonding
+ 20.  Esterification occurs in the presence of:
+A. Aldehydes and ketones
+B. Alcohols and ketones
+C. Carboxylic acids and alcohols
+D. Carboxylic acids and aldehydes
+ 21.  Benzene can be prepared from sodium benzoate by reaction with:
+A. AlCl 3
+ B. NaOH
+C. Chlorobenzenes
+D. Cumene
+ 22.  Empirical formula is related to molecular formula by:
+A. Molecular formula = empirical formula/ n
+ B. Molecular formula =  n (empirical formula)
+C. Molecular formula = 2 n (empirical formula)
+D. Molecular formula =  n  + (molecular formula)
+ 23.  Which one is more reactive among halogens?
+A. F 2
+ B. Cl 2
+ C. Br 2
+ D. I 2
+ 24.  One calorie is equal to:
+A. 4 . 18 kJ
+B. 4 . 18 J
+C. 18 J
+D. 18 kJ
+ 25.  The net enthalpy change in a chemical reaction is the same whether it is brought about
+in two or more different ways in one or several steps. This is known as:
+A. Joule’s law
+B. Law of conservation of energy
+C. Hess’s law
+D. Henry’s law
+ 26.  Which is not true about the rate of reaction?
+A. It is independent of the concentration of reactants.
+B. It depends upon the temperature.
+C. It does not depend upon the order of reaction.
+D. All of the above options are correct.
+ 27.  Which one is an s-block element?
+A. B
+B. K
+C. Ca
+D. Cumene
+3
+
+===== PAGE 4 [text] =====
+28.  Bond angle is 120
+◦
+in:
+A. ethane
+B. Ethyne
+C. Ethene
+D. Cyclopropane
+ 29.  Two ice blocks stick together due to:
+A. London dispersion forces
+B. Dipole-dipole forces
+C. Hydrogen bonding
+D. All of the above options are correct
+ 30.  The unit of rate constant is the same as for:
+A. First order reaction
+B. Second order reaction
+C. Third order reaction
+D. Zero order reaction
+ 31.  Reduction occurs at:
+A. Anode
+B. Cathode
+C. Salt bridge
+D. None of these options are correct
+ 32.  Electron affinity decreases down the group due to:
+A. Increase in atomic radius
+B. Decrease in atomic radius
+C. Increase in electronegativity
+D. All of the above options are correct
+ 33.  Which one is least ionic?
+A. NaCl
+B. AlCl 3
+ C. MgCl 2
+ D. KCl
+ 34.  Diamond is:
+A. Covalent solid
+B. Molecular solid
+C. Metallic solid
+D. Ionic solid
+ 35.  What is the most common gas in the environment?
+A. Oxygen
+B. Nitrogen
+C. Carbon dioxide
+D. Helium
+ 36.  Which one of the following has greater bond energy?
+A. HF
+B. HCl
+C. HBr
+D. HI
+4
+
+===== PAGE 5 [text] =====
+37.  The oxidation number of an element in free state is:
+A. 1
+B. 2
+C. 0
+D.  − 1
+ 38.  Homocyclic hydrocarbons are further divided into:
+A. Alicyclic and aromatic
+B. Carbocyclic and heterocyclic
+C. Acyclic and heterocyclic
+D. Heterocyclic and aromatic
+ 39.  Which contains sp
+2
+hybridization?
+A. Methane
+B. Ethane
+C. Alkyne
+D. None of these options are correct
+ 40.  Geometric isomerism is shown by:
+A. Alkanes
+B. Alkenes
+C. Alkynes
+D. All of the above options are correct
+ 41.  C n H 2 n O 2  is the general formula of:
+A. Alcohols
+B. Ketones
+C. Carboxylic Acid
+D. Ethers
+ 42.  50% NaOH is used in:
+A. Aldol condensation reaction
+B. Cannizaro reaction
+C. Clemenson condensation reaction
+D. Wolff-Kishner reaction
+ 43.  Carboxylic acids are soluble in water due to:
+A. Dipole-dipole forces
+B. London dispersion forces
+C. Hydrogen bonding
+D. Covalent bonding
+ 44.  Esterification occurs in the presence of:
+A. Aldehydes and ketones
+B. Alcohols and ketones
+C. Carboxylic acids and alcohols
+D. Carboxylic acids and aldehydes
+ 45.  Benzene can be prepared from sodium benzoate by reaction with:
+A. AlCl 3
+ B. NaOH
+C. Chlorobenzenes
+D. Cumene
+5
+
+===== PAGE 6 [text] =====
+46.  Empirical formula is related to molecular formula by:
+A. Molecular formula = empirical formula/ n
+ B. Molecular formula =  n (empirical formula)
+C. Molecular formula = 2 n (empirical formula)
+D. Molecular formula =  n  + (molecular formula)
+ 47.  Which one is more reactive among halogens?
+A. F 2
+ B. Cl 2
+ C. Br 2
+ D. I 2
+ 48.  One calorie is equal to:
+A. 4 . 18 kJ
+B. 4 . 18 J
+C. 18 J
+D. 18 kJ
+ 49.  The net enthalpy change in a chemical reaction is the same whether it is brought about
+in two or more different ways in one or several steps. This is known as:
+A. Joule’s law
+B. Law of conservation of energy
+C. Hess’s law
+D. Henry’s law
+ 50.  Which is not true about the rate of reaction?
+A. It is independent of the concentration of reactants.
+B. It depends upon the temperature.
+C. It does not depend upon the order of reaction.
+D. All of the above options are correct.
+ 51.  Which one is an s-block element?
+A. B
+B. K
+C. Ca
+D. Cumene
+ 52.  Bond angle is 120
+◦
+in:
+A. ethane
+B. Ethyne
+C. Ethene
+D. Cyclopropane
+ 53.  Two ice blocks stick together due to:
+A. London dispersion forces
+B. Dipole-dipole forces
+C. Hydrogen bonding
+D. All of the above options are correct
+ 54.  Reduction occurs at:
+A. Anode
+B. Cathode
+C. Salt bridge
+D. None of these options are correct
+6
+
+===== PAGE 7 [text] =====
+55.  Electron affinity decreases down the group due to:
+A. Increase in atomic radius
+B. Decrease in atomic radius
+C. Increase in electronegativity
+D. All of the above options are correct
+ 56.  Which one is least ionic?
+A. NaCl
+B. AlCl 3
+ C. MgCl 2
+ D. KCl
+ 57.  Diamond is:
+A. Covalent solid
+B. Molecular solid
+C. Metallic solid
+D. Ionic solid
+ 58.  What is the most common gas in the environment?
+A. Oxygen
+B. Nitrogen
+C. Carbon dioxide
+D. Helium
+ 59.  The number of electrons in the p subshell is:
+A. 2
+B. 14
+C. 10
+D. 6
+ 60.  Which one of the following has greater bond energy?
+A. HF
+B. HCl
+C. HBr
+D. HI
+ 61.  The oxidation number of an element in free state is:
+A. 1
+B. 2
+C. 0
+D.  − 1
+ 62.  Which contains sp
+2
+hybridization?
+A. Methane
+B. Ethane
+C. Alkyne
+D. None of these options are correct
+ 63.  Formula of wood spirit is:
+A. C 2 H 5 OH
+B. CH 3 OH
+C. HCHO
+D. CH 3 COOH
+7
+
+===== PAGE 8 [text] =====
+64.  Geometric isomerism is shown by:
+A. Alkanes
+B. Alkenes
+C. Alkynes
+D. All of the above options are correct
+ 65.  C n H 2 n O 2  is the general formula of:
+A. Alcohols
+B. Ketones
+C. Carboxylic Acid
+D. Ethers
+ 66.  50% NaOH is used in:
+A. Aldol condensation reaction
+B. Cannizaro reaction
+C. Clemenson condensation reaction
+D. Wolff-Kishner reaction
+ 67.  Carboxylic acids are soluble in water due to:
+A. Dipole-dipole forces
+B. London dispersion forces
+C. Hydrogen bonding
+D. Covalent bonding
+ 68.  Esterification occurs in the presence of:
+A. Aldehydes and ketones
+B. Alcohols and ketones
+C. Carboxylic acids and alcohols
+D. Carboxylic acids and aldehydes
+ 69.  Benzene can be prepared from sodium benzoate by reaction with:
+A. AlCl 3
+ B. NaOH
+C. Chlorobenzenes
+D. Cumene
+ 70.  Empirical formula is related to molecular formula by:
+A. Molecular formula = empirical formula/ n
+ B. Molecular formula =  n (empirical formula)
+C. Molecular formula = 2 n (empirical formula)
+D. Molecular formula =  n  + (molecular formula)
+ 71.  Which one is more reactive among halogens?
+A. F 2
+ B. Cl 2
+ C. Br 2
+ D. I 2
+ 72.  One calorie is equal to:
+A. 4 . 18 kJ
+B. 4 . 18 J
+C. 18 J
+D. 18 kJ
+8
+
+===== PAGE 9 [text] =====
+73.  The net enthalpy change in a chemical reaction is the same whether it is brought about
+in two or more different ways in one or several steps. This is known as:
+A. Joule’s law
+B. Law of conservation of energy
+C. Hess’s law
+D. Henry’s law
+ 74.  Which is not true about the rate of reaction?
+A. It is independent of the concentration of reactants.
+B. It depends upon the temperature.
+C. It does not depend upon the order of reaction.
+D. All of the above options are correct.
+ 75.  Which one is an s-block element?
+A. B
+B. K
+C. Ca
+D. Cumene
+ 76.  Bond angle is 120
+◦
+in:
+A. ethane
+B. Ethyne
+C. Ethene
+D. Cyclopropane
+ 77.  Two ice blocks stick together due to:
+A. London dispersion forces
+B. Dipole-dipole forces
+C. Hydrogen bonding
+D. All of the above options are correct
+ 78.  Reduction occurs at:
+A. Anode
+B. Cathode
+C. Salt bridge
+D. None of these options are correct
+ 79.  Electron affinity decreases down the group due to:
+A. Increase in atomic radius
+B. Decrease in atomic radius
+C. Increase in electronegativity
+D. All of the above options are correct
+ 80.  It is impossible for two electrons to have the same value of the spin quantum number in
+the same orbital, according to:
+A. Hund’s rule
+B. Aufbau principle
+C. Pauli’s exclusion principle
+D. All of the above options are correct
+ 81.  Which one is least ionic?
+A. NaCl
+B. AlCl 3
+ C. MgCl 2
+ D. KCl
+9
+
+===== PAGE 10 [text] =====
+82.  Diamond is:
+A. Covalent solid
+B. Molecular solid
+C. Metallic solid
+D. Ionic solid
+ 83.  How many moles of CO contain 16 g of oxygen?
+A. 5 mol
+B. 2 mol
+C. 0 . 5 mol
+D. 1 mol
+ 84.  What is the most common gas in the environment?
+A. Oxygen
+B. Nitrogen
+C. Carbon dioxide
+D. Helium
+ 85.  Proton is how many times heavier than an electron?
+A. 1842
+B. 1/1836
+C. 1836
+D. 1840
+ 86.  Which one of the following has greater bond energy?
+A. HF
+B. HCl
+C. HBr
+D. HI
+ 87.  The oxidation number of an element in free state is:
+A. 1
+B. 2
+C. 0
+D.  − 1
+ 88.  The maximum density of water is at:
+A. 298
+◦
+C
+B. 398
+◦
+C
+C. 4
+◦
+C
+D. 498
+◦
+C
+ 89.  Which contains sp
+2
+hybridization?
+A. Methane
+B. Ethane
+C. Alkyne
+D. None of these options are correct
+ 90.  Geometric isomerism is shown by:
+A. Alkanes
+B. Alkenes
+C. Alkynes
+D. All of the above options are correct
+10
+
+===== PAGE 11 [text] =====
+91.  C n H 2 n O 2  is the general formula of:
+A. Alcohols
+B. Ketones
+C. Carboxylic Acid
+D. Ethers
+ 92.  50% NaOH is used in:
+A. Aldol condensation reaction
+B. Cannizaro reaction
+C. Clemenson condensation reaction
+D. Wolff-Kishner reaction
+ 93.  Carboxylic acids are soluble in water due to:
+A. Dipole-dipole forces
+B. London dispersion forces
+C. Hydrogen bonding
+D. Covalent bonding
+ 94.  Esterification occurs in the presence of:
+A. Aldehydes and ketones
+B. Alcohols and ketones
+C. Carboxylic acids and alcohols
+D. Carboxylic acids and aldehydes
+ 95.  Benzene can be prepared from sodium benzoate by reaction with:
+A. AlCl 3
+ B. NaOH
+C. Chlorobenzenes
+D. Cumene
+ 96.  Empirical formula is related to molecular formula by:
+A. Molecular formula = empirical formula/ n
+ B. Molecular formula =  n (empirical formula)
+C. Molecular formula = 2 n (empirical formula)
+D. Molecular formula =  n  + (molecular formula)
+ 97.  Which one is more reactive among halogens?
+A. F 2
+ B. Cl 2
+ C. Br 2
+ D. I 2
+ 98.  One calorie is equal to:
+A. 4 . 18 kJ
+B. 4 . 18 J
+C. 18 J
+D. 18 kJ
+ 99.  The net enthalpy change in a chemical reaction is the same whether it is brought about
+in two or more different ways in one or several steps. This is known as:
+A. Joule’s law
+B. Law of conservation of energy
+C. Hess’s law
+D. Henry’s law
+11
+
+===== PAGE 12 [text] =====
+100.  Which is not true about the rate of reaction?
+A. It is independent of the concentration of reactants.
+B. It depends upon the temperature.
+C. It does not depend upon the order of reaction.
+D. All of the above options are correct.
+ 101.  Which one is an s-block element?
+A. B
+B. K
+C. Ca
+D. Cumene
+ 102.  Water is a universal solvent due to:
+A. London dispersion forces
+B. Hydrogen bonding
+C. Dipole-dipole forces
+D. Covalent bonding
+ 103.  Bond angle is 120
+◦
+in:
+A. ethane
+B. Ethyne
+C. Ethene
+D. Cyclopropane
+ 104.  Vapor pressure is independent of:
+A. Temperature
+B. Intermolecular forces
+C. Density of liquid
+D. Surface area of liquid
+ 105.  Boiling point of ether less than alcohols due to:
+A. Functional group
+B. Intermolecular forces
+C. Nature of alkyl groups
+D. Isomerism
+ 106.  Ice cubes unite when pressed due to:
+A. Dipole-dipole
+B. Covalent attraction
+C. Van Der Waal’s forces
+D. H-bonding
+ 107.  NaCl crystal: each Na
++
+surrounded by:
+A. 6 Cl
+−
+and each Cl
+−
+by 6 Na
++
+ B. Face centred cubic only
+C. 3 Cl
+−
+and 3 Na
++
+ D. Intermolecular forces
+ 108.  Greater lattice energy shown by:
+A. NaCl
+B. NaBr
+C. NaI
+D. NaF
+12
+
+===== PAGE 13 [text] =====
+109.  Thermal conductivity of metals due to:
+A. Freely moving electrons
+B. Loosely held atoms
+C. Vibrational movement
+D. Layered structure
+ 110.  200 atm pressure in Haber’s process used for:
+A. Better yield
+B. Lower yield
+C. Lower rate
+D. Cost decrease
+ 111.  Equilibrium attained earlier by using:
+A. Temperature
+B. Pressure
+C. Concentration
+D. Catalyst
+ 112.  Temperature raised 10 K — reaction rate increases to:
+A. Double
+B. Three times
+C. Four times
+D. Five times
+ 113.  Minimum energy for effective collisions:
+A. Activation energy
+B. Lattice energy
+C. Bond energy
+D. Hydration energy
+ 114.  Which is NOT a state function?
+A. Pressure ( P  )
+B. Work ( W  )
+C. Volume ( V  )
+D. Temperature ( T  )
+ 115.  Mg
+2+
+(g) + O
+2 −
+(g)  →  MgO(s) represents:
+A. Atomization
+B. Neutralization
+C. Lattice energy
+D. Solution
+ 116.  When nitric oxide reacts with ozone, order of reaction is:
+A. 1st
+B. Zero
+C. 2nd
+D. 3rd
+ 117.  During electrolysis, reduction always occurs at:
+A. Anode
+B. Cathode
+C. SHE
+D. Salt bridge
+13
+
+===== PAGE 14 [text] =====
+118.  Highest electronegativity of Fluorine due to:
+A. Complete outer shell
+B. Forms negative ion
+C. Diatomic molecule
+D. Smaller size and higher nuclear charge
+ 119.  VSEPR theory explains:
+A. Bond Energy
+B. Bond Length
+C. Shapes and Bond Energy
+D. Shapes
+ 120.  sp
+3
+hybridization is shown by:
+A. BF 3
+ B. C 2 H 4
+ C. BeCl 2
+ D. CH 4
+ 121.  Factor NOT affecting bond length:
+A. Multiple bonds
+B. Nature of hybridization
+C. Difference in electronegativity
+D. Ionization energies of bonded atoms
+ 122.  Malleable and ductile substance:
+A. Sodium chloride
+B. Copper sulphate
+C. Mercury
+D. Aluminum
+ 123.  Coordination number of Na in metallic BCC structure:
+A. 10
+B. 9
+C. 8
+D. 12
+ 124.  Cracking method for better quality gasoline:
+A. Thermal
+B. Catalytic
+C. Steam
+D. Radiations
+ 125.  Homocyclic organic compounds divided into:
+A. Alicyclic and Aromatic
+B. Open and branched chain
+C. Aromatic and non-aromatic
+D. Antiaromatic and antialicyclic
+ 126.  Acetophenone formed from benzene by:
+A. Alkylation
+B. Acylation
+C. Halogenation
+D. Nitration
+14
+
+===== PAGE 15 [text] =====
+127.  Generic formula of cycloalkane is:
+A. C n H 2 n +2
+ B. C n H 2 n
+ C. C n H 2 n − 1
+ D. C n CH 2 n − 2
+ 128.  Test that differentiates alcohol from phenol:
+A. Lucas test
+B. Halogenation
+C. Nitration
+D. Iodoform test
+ 129.  Order of reactivity of alcohol when C-O bond breaks:
+A. Tertiary  >  secondary  >  Primary
+B. Secondary  >  primary  >  tertiary
+C. Primary  >  secondary  >  tertiary
+D. Tertiary  >  primary  >  secondary
+ 130.  C n H 2 n O is general formula of:
+A. Ether
+B. Carboxylic acid
+C. Ketones
+D. Carbolic acid
+ 131.  Catalytic reduction of aldehyde and ketone forms:
+A. Alcohol
+B. Carboxylic acid
+C. Alkane
+D. Aldehyde
+ 132.  Reacts with carboxylic acid to form ester:
+A. Aldehyde
+B. Alkyl Halide
+C. Ketones
+D. Alcohol
+ 133.  Hydrolysis of nitriles produces:
+A. Carboxylic acid
+B. Aldehydes
+C. Ketones
+D. Esters
+ 134.  Mass of sulphur in 24 . 5 g of H 2 SO 4 :
+A. 32 g
+B. 24 g
+C. 16 g
+D. 8 g
+ 135.  Moles of NH 3  from 2 . 5 moles N 2  (N 2  + 3H 2  →  2NH 3 ):
+A. 2.5 moles
+B. 2 moles
+C. 5 moles
+D. 7.5 moles
+15
+
+===== PAGE 16 [text] =====
+136.  Quantum energy directly proportional to:
+A. Photon
+B. Wavelength
+C. Frequency
+D. Velocity
+ 137.  For  l  = 2, total values of magnetic quantum number:
+A. 3
+B. 5
+C. 7
+D. 10
+ 138.  Total directions of f-orbitals in space:
+A. 5
+B. 3
+C. 7
+D. 6
+ 139.  NOT obtained from Schr¨ odinger wave equation:
+A. Principal QN
+B. Spin QN
+C. Azimuthal QN
+D. Magnetic QN
+ 140.  Degenerate orbitals explained by:
+A. Aufbau Principle
+B.  n  +  l  Rule
+C. Hund’s Rule
+D. Pauli Exclusion
+ 141.  Molecules in gases in constant movement — called:
+A. Kinetic theory of gases
+B. Crystal field theory
+C. Molecular orbital theory
+D. Transition state theory
+ 142.  SI unit of pressure:
+A. mm of Hg
+B. Pascal
+C. Bar
+D. Torr
+ 143.  Both temperature and volume doubled — pressure:
+A. Cannot be predicted
+B. Reduced to 1 / 2
+C. Remains unchanged
+D. Is doubled
+ Answer Key
+ 1. B
+2. C
+3. B
+4. B
+5. A
+6. B
+7. A
+8. D
+9. B
+10. C
+11. A
+12. C
+13. A
+14. D
+15. B
+16. C
+17. B
+18. B
+19. C
+20. C
+21. B
+22. B
+23. A
+24. B
+25. C
+26. A
+27. B
+28. C
+29. C
+30. D
+31. B
+32. A
+33. B
+34. A
+35. B
+36. A
+37. C
+38. A
+39. D
+40. B
+41. C
+42. B
+43. C
+44. C
+45. B
+46. B
+47. A
+48. B
+49. C
+50. A
+16
+
+===== PAGE 17 [text] =====
+51. B
+52. C
+53. C
+54. B
+55. A
+56. B
+57. A
+58. B
+59. D
+60. A
+61. C
+62. D
+63. B
+64. B
+65. C
+66. B
+67. C
+68. C
+69. B
+70. B
+71. A
+72. B
+73. C
+74. A
+75. B
+76. C
+77. C
+78. B
+79. A
+80. C
+81. B
+82. A
+83. D
+84. B
+85. C
+86. A
+87. C
+88. C
+89. D
+90. B
+91. C
+92. B
+93. C
+94. C
+95. B
+96. B
+97. A
+98. B
+99. C
+100. A
+101. B
+102. B
+103. C
+104. D
+105. B
+106. D
+107. A
+108. D
+109. A
+110. A
+111. D
+112. A
+113. A
+114. B
+115. C
+116. C
+117. B
+118. D
+119. D
+120. D
+121. D
+122. D
+123. C
+124. B
+125. A
+126. B
+127. B
+128. A
+129. A
+130. C
+131. A
+132. D
+133. A
+134. D
+135. C
+136. C
+137. B
+138. C
+139. B
+140. C
+141. A
+142. B
+143. C
+17

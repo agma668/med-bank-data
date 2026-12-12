@@ -1,0 +1,156 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/physics/PYQ-circular-motion.pdf",
+  "base": "PYQ-circular-motion",
+  "total_pages": 24,
+  "extracted_pages": 24,
+  "ocr_pages": 0,
+  "total_chars": 23552,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 819
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 1094
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 610
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 635
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 777
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 991
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 991
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 988
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 888
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 1131
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 1024
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 941
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 1593
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 1422
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 1026
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1524
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 930
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 730
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 941
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 1038
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 806
+    },
+    {
+      "page": 23,
+      "method": "text",
+      "note": "",
+      "chars": 947
+    },
+    {
+      "page": 24,
+      "method": "text",
+      "note": "",
+      "chars": 896
+    }
+  ],
+  "generated_at": "2026-12-04T23:46:05.691Z"
+}

@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-repeaters/lr/LR-U02-logical-problems.pdf",
+  "base": "LR-U02-logical-problems",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 7,
+  "total_chars": 11985,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 1101
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 775
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 2248
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 2586
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 2653
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 1443
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=42",
+      "chars": 1179
+    }
+  ],
+  "generated_at": "2026-12-04T23:30:27.642Z"
+}

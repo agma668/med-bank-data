@@ -1,0 +1,30 @@
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/20 ocr 4032ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p2/20 ocr 3416ch
+Line cannot be recognized!!
+  p3/20 ocr 3828ch
+  p4/20 ocr 4017ch
+  p5/20 ocr 3684ch
+  p6/20 ocr 3912ch
+  p7/20 ocr 3811ch
+  p8/20 ocr 4088ch
+  p9/20 ocr 4414ch
+  p10/20 ocr 3910ch
+  p11/20 ocr 4266ch
+  p12/20 ocr 4194ch
+Image too small to scale!! (2x36 vs min width of 3)
+  p13/20 ocr 3896ch
+Line cannot be recognized!!
+  p14/20 ocr 4476ch
+  p15/20 ocr 384ch
+Warning: TT: undefined function: 21
+  p16/20 text 804ch
+  p17/20 text 829ch
+  p18/20 text 868ch
+  p19/20 text 880ch
+  p20/20 text 388ch
+{"base":"ETEA-RECONDUCTED-2023","pages":20,"ocr_pages":15,"chars":60097}

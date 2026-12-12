@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/lr/LR-U03-logical-deductions.pdf",
+  "base": "LR-U03-logical-deductions",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 10139,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 1936
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 2360
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 2419
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 1263
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=43",
+      "chars": 939
+    }
+  ],
+  "generated_at": "2026-12-05T02:02:49.998Z"
+}

@@ -1,0 +1,2737 @@
+{
+ "date": "2026-12-12",
+ "notes_moved": [
+  {
+   "file": "OTHER-MCQ-OCR__HEC English Notes.jsonl",
+   "rows": 407
+  },
+  {
+   "file": "OTHER-Study-OCR__MedAngle Premed -AKU Reasoning Guide.jsonl",
+   "rows": 4
+  },
+  {
+   "file": "OTHER-Study-OCR__curriculum-biology.jsonl",
+   "rows": 20
+  },
+  {
+   "file": "OTHER-Study-OCR__curriculum-chemistry.jsonl",
+   "rows": 15
+  }
+ ],
+ "files_moved": [
+  {
+   "from": "bank\\Other\\Physics-set1-part2.jsonl",
+   "to": "bank\\Physics\\Physics-set1-part2.jsonl"
+  },
+  {
+   "from": "bank\\Other\\Physics-set1-test.jsonl",
+   "to": "bank\\Physics\\Physics-set1-test.jsonl"
+  },
+  {
+   "from": "bank\\Other\\Physics-set2-test.jsonl",
+   "to": "bank\\Physics\\Physics-set2-test.jsonl"
+  },
+  {
+   "from": "bank\\Other\\OTHER-MCQ-OCR__HEC Sentence Completion.jsonl",
+   "to": "bank\\English\\OTHER-MCQ-OCR__HEC Sentence Completion.jsonl"
+  },
+  {
+   "from": "bank\\Other\\OTHER-MCQ-OCR__HEC Synonyms.jsonl",
+   "to": "bank\\English\\OTHER-MCQ-OCR__HEC Synonyms.jsonl"
+  }
+ ],
+ "mixed_paper_split": [
+  {
+   "file": "bank\\Biology\\SET1-bio-chem-biology.jsonl",
+   "rows": 111
+  },
+  {
+   "file": "bank\\_unsorted\\SET1-bio-chem-untagged.jsonl",
+   "rows": 234
+  }
+ ],
+ "option_labels_stripped": 36,
+ "duplicate_option_text_nulled": 1056,
+ "markdown_fixes": 14,
+ "answers_withheld_empty_slot": 10,
+ "quarantined": 531,
+ "quarantine_by_reason": {
+  "one_option_only": 347,
+  "stem_not_text": 167,
+  "options_not_text": 7,
+  "no_options": 10
+ },
+ "bank": {
+  "files": 169,
+  "rows": 13495
+ },
+ "med_website": {
+  "files": 84,
+  "rows": 17282
+ },
+ "notes": {
+  "files": 4,
+  "rows": 446
+ },
+ "quarantine": {
+  "files": 127,
+  "rows": 531
+ },
+ "quarantine_rows": [
+  {
+   "file": "bank/Biology/B-U02-biological-molecules-enzymes.jsonl",
+   "id": "B-U02-biological-molecules-enzymes#11",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U02-biological-molecules-enzymes.jsonl",
+   "id": "B-U02-biological-molecules-enzymes#14",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U02-biological-molecules-enzymes.jsonl",
+   "id": "B-U02-biological-molecules-enzymes#17",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U02-biological-molecules-enzymes.jsonl",
+   "id": "B-U02-biological-molecules-enzymes#18",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U03-bioenergetics.jsonl",
+   "id": "B-U03-bioenergetics#10",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U03-bioenergetics.jsonl",
+   "id": "B-U03-bioenergetics#15",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U03-bioenergetics.jsonl",
+   "id": "B-U03-bioenergetics#50",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U03-bioenergetics.jsonl",
+   "id": "B-U03-bioenergetics#57",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U04-biodiversity-biotech.jsonl",
+   "id": "B-U04-biodiversity-biotech#4",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U04-biodiversity-biotech.jsonl",
+   "id": "B-U04-biodiversity-biotech#5",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U04-biodiversity-biotech.jsonl",
+   "id": "B-U04-biodiversity-biotech#11",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U04-biodiversity-biotech.jsonl",
+   "id": "B-U04-biodiversity-biotech#15",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U04-biodiversity-biotech.jsonl",
+   "id": "B-U04-biodiversity-biotech#16",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U04-biodiversity-biotech.jsonl",
+   "id": "B-U04-biodiversity-biotech#53",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U06-digestion-respiration.jsonl",
+   "id": "B-U06-digestion-respiration#0~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U07-circulation-immunity.jsonl",
+   "id": "B-U07-circulation-immunity#0",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U07-circulation-immunity.jsonl",
+   "id": "B-U07-circulation-immunity#31",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/B-U09-reproduction-support-movement.jsonl",
+   "id": "B-U09-reproduction-support-movement#9",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/EP-biology-u1-10.jsonl",
+   "id": "EP-biology-u1-10#10~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/EP-biology-u1-10.jsonl",
+   "id": "EP-biology-u1-10#0~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/EP-biology-u1-10.jsonl",
+   "id": "EP-biology-u1-10#20~10",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/EP-biology-u1-10.jsonl",
+   "id": "EP-biology-u1-10#1~9",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2022.jsonl",
+   "id": "BIO-past-paper-2022#7",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2022.jsonl",
+   "id": "BIO-past-paper-2022#20",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2022.jsonl",
+   "id": "BIO-past-paper-2022#46",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2022.jsonl",
+   "id": "BIO-past-paper-2022#121",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2022.jsonl",
+   "id": "BIO-past-paper-2022#132",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2022.jsonl",
+   "id": "BIO-past-paper-2022#201",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2022.jsonl",
+   "id": "BIO-past-paper-2022#220",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2024.jsonl",
+   "id": "BIO-past-paper-2024#164",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2024.jsonl",
+   "id": "BIO-past-paper-2024#190",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2024.jsonl",
+   "id": "BIO-past-paper-2024#198",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2024.jsonl",
+   "id": "BIO-past-paper-2024#213",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-past-paper-2024.jsonl",
+   "id": "BIO-past-paper-2024#354",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U01.jsonl",
+   "id": "BIO-U01#11",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U01.jsonl",
+   "id": "BIO-U01#31",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U01.jsonl",
+   "id": "BIO-U01#50",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U02.jsonl",
+   "id": "BIO-U02#24",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U04.jsonl",
+   "id": "BIO-U04#10",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U05.jsonl",
+   "id": "BIO-U05#29",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U05.jsonl",
+   "id": "BIO-U05#48",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U09.jsonl",
+   "id": "BIO-U09#10",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U09.jsonl",
+   "id": "BIO-U09#27",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U09.jsonl",
+   "id": "BIO-U09#28",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U10.jsonl",
+   "id": "BIO-U10#9",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U10.jsonl",
+   "id": "BIO-U10#13",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U10.jsonl",
+   "id": "BIO-U10#19",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U10.jsonl",
+   "id": "BIO-U10#24",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/BIO-U10.jsonl",
+   "id": "BIO-U10#25",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/_past-papers/UHS-2024-pastpaper-with-key.jsonl",
+   "id": "UHS-2024-pastpaper-with-key#110",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/_past-papers/UHS-2024-pastpaper-with-key.jsonl",
+   "id": "UHS-2024-pastpaper-with-key#129",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Biology/SET1-bio-chem-biology.jsonl",
+   "id": "SET1-bio-chem#8",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/SET1-bio-chem-biology.jsonl",
+   "id": "SET1-bio-chem#16",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/SET1-bio-chem-biology.jsonl",
+   "id": "SET1-bio-chem#41",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Biology/SET1-bio-chem-biology.jsonl",
+   "id": "SET1-bio-chem#125",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U01-fundamental-concepts.jsonl",
+   "id": "C-U01-fundamental-concepts#20",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U02-atomic-structure-bonding.jsonl",
+   "id": "C-U02-atomic-structure-bonding#6",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U02-atomic-structure-bonding.jsonl",
+   "id": "C-U02-atomic-structure-bonding#18",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U02-atomic-structure-bonding.jsonl",
+   "id": "C-U02-atomic-structure-bonding#34",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U02-atomic-structure-bonding.jsonl",
+   "id": "C-U02-atomic-structure-bonding#47",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U04-equilibrium-kinetics.jsonl",
+   "id": "C-U04-equilibrium-kinetics#16",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U04-equilibrium-kinetics.jsonl",
+   "id": "C-U04-equilibrium-kinetics#30",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U04-equilibrium-kinetics.jsonl",
+   "id": "C-U04-equilibrium-kinetics#33",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U05-thermochem-electrochem.jsonl",
+   "id": "C-U05-thermochem-electrochem#3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U05-thermochem-electrochem.jsonl",
+   "id": "C-U05-thermochem-electrochem#58",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U05-thermochem-electrochem.jsonl",
+   "id": "C-U05-thermochem-electrochem#59",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U06-s-p-block-transition.jsonl",
+   "id": "C-U06-s-p-block-transition#3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U06-s-p-block-transition.jsonl",
+   "id": "C-U06-s-p-block-transition#8",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U06-s-p-block-transition.jsonl",
+   "id": "C-U06-s-p-block-transition#45",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U07-organic-hydrocarbons.jsonl",
+   "id": "C-U07-organic-hydrocarbons#13",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U07-organic-hydrocarbons.jsonl",
+   "id": "C-U07-organic-hydrocarbons#18",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U07-organic-hydrocarbons.jsonl",
+   "id": "C-U07-organic-hydrocarbons#59",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/C-U08-benzene-alkyl-halides.jsonl",
+   "id": "C-U08-benzene-alkyl-halides#44",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#46",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#56~3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#21~3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#4~5",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#13~6",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#27~5",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#32~8",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#40~8",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#42~8",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/EP-chemistry-u1-10.jsonl",
+   "id": "EP-chemistry-u1-10#40~9",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/CHEM-past-paper-2023.jsonl",
+   "id": "CHEM-past-paper-2023#51",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/CHEM-past-paper-2023.jsonl",
+   "id": "CHEM-past-paper-2023#52",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/CHEM-past-paper-2023.jsonl",
+   "id": "CHEM-past-paper-2023#96",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/CHEM-past-paper-2024.jsonl",
+   "id": "CHEM-past-paper-2024#74",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/CHEM-U01.jsonl",
+   "id": "CHEM-U01#28~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/CHEM-U02.jsonl",
+   "id": "CHEM-U02#26~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/CHEM-U02.jsonl",
+   "id": "CHEM-U02#32~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/CHEM-U02.jsonl",
+   "id": "CHEM-U02#38~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/_past-papers/KIPS-NUMS-FLP1-teachers.jsonl",
+   "id": "KIPS-NUMS-FLP1-teachers#78",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/_past-papers/ETEA-MDCAT-2024.jsonl",
+   "id": "ETEA-MDCAT-2024#88",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Chemistry/_past-papers/ETEA-MDCAT-2024.jsonl",
+   "id": "ETEA-MDCAT-2024#181",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Combined/COMB-2-bio-chem.jsonl",
+   "id": "COMB-2-bio-chem#25",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Combined/COMB-2-bio-chem.jsonl",
+   "id": "COMB-2-bio-chem#83",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Combined/COMB-2-bio-chem.jsonl",
+   "id": "COMB-2-bio-chem#122",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Combined/COMB-3-phy-eng-lr.jsonl",
+   "id": "COMB-3-phy-eng-lr#7",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U02-clauses-conjunctions.jsonl",
+   "id": "E-U02-clauses-conjunctions#3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U02-clauses-conjunctions.jsonl",
+   "id": "E-U02-clauses-conjunctions#10",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U02-clauses-conjunctions.jsonl",
+   "id": "E-U02-clauses-conjunctions#13",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U04-combination-mistakes.jsonl",
+   "id": "E-U04-combination-mistakes#3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U04-combination-mistakes.jsonl",
+   "id": "E-U04-combination-mistakes#15",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U04-combination-mistakes.jsonl",
+   "id": "E-U04-combination-mistakes#26",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U04-combination-mistakes.jsonl",
+   "id": "E-U04-combination-mistakes#28",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U05-misc-mistakes-modifiers.jsonl",
+   "id": "E-U05-misc-mistakes-modifiers#16",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U06-prepositions.jsonl",
+   "id": "E-U06-prepositions#5",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U10-pronouns-comprehension.jsonl",
+   "id": "E-U10-pronouns-comprehension#1",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/E-U10-pronouns-comprehension.jsonl",
+   "id": "E-U10-pronouns-comprehension#2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/EP-english-u1-10.jsonl",
+   "id": "EP-english-u1-10#10",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/English/EP-english-u1-10.jsonl",
+   "id": "EP-english-u1-10#24~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/English/EP-english-u1-10.jsonl",
+   "id": "EP-english-u1-10#29~4",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/ENG-U01.jsonl",
+   "id": "ENG-U01#26~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/_past-papers/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#181~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/_past-papers/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#182",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/English/_past-papers/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#191~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-symbol-series.jsonl",
+   "id": "LR-U01-letter-symbol-series#1",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-symbol-series.jsonl",
+   "id": "LR-U01-letter-symbol-series#4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-symbol-series.jsonl",
+   "id": "LR-U01-letter-symbol-series#6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U02-logical-problems.jsonl",
+   "id": "LR-U02-logical-problems#16",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U02-logical-problems.jsonl",
+   "id": "LR-U02-logical-problems#17",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U03-logical-deductions.jsonl",
+   "id": "LR-U03-logical-deductions#17",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U04-course-of-action.jsonl",
+   "id": "LR-U04-course-of-action#17",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U05-cause-and-effect.jsonl",
+   "id": "LR-U05-cause-and-effect#4",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U05-cause-and-effect.jsonl",
+   "id": "LR-U05-cause-and-effect#5",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-number-series.jsonl",
+   "id": "LR-U01-letter-number-series#1~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-number-series.jsonl",
+   "id": "LR-U01-letter-number-series#2~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-number-series.jsonl",
+   "id": "LR-U01-letter-number-series#4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-number-series.jsonl",
+   "id": "LR-U01-letter-number-series#10",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-number-series.jsonl",
+   "id": "LR-U01-letter-number-series#11",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01-letter-number-series.jsonl",
+   "id": "LR-U01-letter-number-series#16",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01.jsonl",
+   "id": "LR-U01#2~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01.jsonl",
+   "id": "LR-U01#4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01.jsonl",
+   "id": "LR-U01#2~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01.jsonl",
+   "id": "LR-U01#4~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Logical Reasoning/LR-U01.jsonl",
+   "id": "LR-U01#8~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Physics/P-U01-force-and-motion.jsonl",
+   "id": "P-U01-force-and-motion#27",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U02-work-and-energy.jsonl",
+   "id": "P-U02-work-and-energy#32",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U02-work-and-energy.jsonl",
+   "id": "P-U02-work-and-energy#47",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U03-rotational-circular-fluid.jsonl",
+   "id": "P-U03-rotational-circular-fluid#0",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U04-waves-vectors-equilibrium.jsonl",
+   "id": "P-U04-waves-vectors-equilibrium#32",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U04-waves-vectors-equilibrium.jsonl",
+   "id": "P-U04-waves-vectors-equilibrium#34",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U04-waves-vectors-equilibrium.jsonl",
+   "id": "P-U04-waves-vectors-equilibrium#42",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U04-waves-vectors-equilibrium.jsonl",
+   "id": "P-U04-waves-vectors-equilibrium#57",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U05-thermodynamics.jsonl",
+   "id": "P-U05-thermodynamics#33",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U05-thermodynamics.jsonl",
+   "id": "P-U05-thermodynamics#57",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U06-electrostatics.jsonl",
+   "id": "P-U06-electrostatics#9",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U06-electrostatics.jsonl",
+   "id": "P-U06-electrostatics#33",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U07-current-electricity-ac.jsonl",
+   "id": "P-U07-current-electricity-ac#1",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U07-current-electricity-ac.jsonl",
+   "id": "P-U07-current-electricity-ac#35",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/P-U08-electromagnetism-emi.jsonl",
+   "id": "P-U08-electromagnetism-emi#0~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/PHY-U01.jsonl",
+   "id": "PHY-U01#17",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/PHY-U01.jsonl",
+   "id": "PHY-U01#17~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2009-pastpaper-with-key.jsonl",
+   "id": "UHS-2009-pastpaper-with-key#29",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2009-pastpaper-with-key.jsonl",
+   "id": "UHS-2009-pastpaper-with-key#32",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2009-pastpaper-with-key.jsonl",
+   "id": "UHS-2009-pastpaper-with-key#64",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2009-pastpaper-with-key.jsonl",
+   "id": "UHS-2009-pastpaper-with-key#130",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2013-pastpaper-with-key.jsonl",
+   "id": "UHS-2013-pastpaper-with-key#17",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2013-pastpaper-with-key.jsonl",
+   "id": "UHS-2013-pastpaper-with-key#27",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2013-pastpaper-with-key.jsonl",
+   "id": "UHS-2013-pastpaper-with-key#109",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2013-pastpaper-with-key.jsonl",
+   "id": "UHS-2013-pastpaper-with-key#110",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2013-pastpaper-with-key.jsonl",
+   "id": "UHS-2013-pastpaper-with-key#112",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2016-pastpaper-with-key.jsonl",
+   "id": "UHS-2016-pastpaper-with-key#28",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2016-pastpaper-with-key.jsonl",
+   "id": "UHS-2016-pastpaper-with-key#33",
+   "reason": "options_not_text"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2016-pastpaper-with-key.jsonl",
+   "id": "UHS-2016-pastpaper-with-key#107",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2016-pastpaper-with-key.jsonl",
+   "id": "UHS-2016-pastpaper-with-key#109",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2016-pastpaper-with-key.jsonl",
+   "id": "UHS-2016-pastpaper-with-key#110",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/UHS-2016-pastpaper-with-key.jsonl",
+   "id": "UHS-2016-pastpaper-with-key#111",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/KIPS-NUMS-FLP2-teachers.jsonl",
+   "id": "KIPS-NUMS-FLP2-teachers#14",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/KIPS-NUMS-FLP3-teachers.jsonl",
+   "id": "KIPS-NUMS-FLP3-teachers#37",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/KIPS-NUMS-FLP3-teachers.jsonl",
+   "id": "KIPS-NUMS-FLP3-teachers#150",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/_past-papers/KIPS-NUMS-FLP4-teachers.jsonl",
+   "id": "KIPS-NUMS-FLP4-teachers#27",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set1-part2.jsonl",
+   "id": "Physics-set1-part2#7",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set1-part2.jsonl",
+   "id": "Physics-set1-part2#8~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set1-test.jsonl",
+   "id": "Physics-set1-test#485",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set1-test.jsonl",
+   "id": "Physics-set1-test#572",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set2-test.jsonl",
+   "id": "Physics-set2-test#8",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set2-test.jsonl",
+   "id": "Physics-set2-test#30",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set2-test.jsonl",
+   "id": "Physics-set2-test#53",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set2-test.jsonl",
+   "id": "Physics-set2-test#62",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set2-test.jsonl",
+   "id": "Physics-set2-test#68",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set2-test.jsonl",
+   "id": "Physics-set2-test#84",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set2-test.jsonl",
+   "id": "Physics-set2-test#106",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Physics/Physics-set2-test.jsonl",
+   "id": "Physics-set2-test#125",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Short (SW)/SW-chemistry.jsonl",
+   "id": "SW-chemistry#92",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Short (SW)/SW-english.jsonl",
+   "id": "SW-english#49",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Short (SW)/SW-english.jsonl",
+   "id": "SW-english#11~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Short (SW)/SW-lr.jsonl",
+   "id": "SW-lr#8",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Short (SW)/SW-lr.jsonl",
+   "id": "SW-lr#20",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Short (SW)/SW-lr.jsonl",
+   "id": "SW-lr#1~3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Short (SW)/SW-physics.jsonl",
+   "id": "SW-physics#87",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Short (SW)/SW-physics.jsonl",
+   "id": "SW-physics#101",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__AKU PAST PAPER 1.jsonl",
+   "id": "OTHER-MCQ-OCR__AKU PAST PAPER 1#20",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__AKU PAST PAPER 2012.jsonl",
+   "id": "OTHER-MCQ-OCR__AKU PAST PAPER 2012#7",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__AKU PAST PAPER 2012.jsonl",
+   "id": "OTHER-MCQ-OCR__AKU PAST PAPER 2012#10",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__AKU PAST PAPER 2024 (recreated).jsonl",
+   "id": "OTHER-MCQ-OCR__AKU PAST PAPER 2024 (recreated)#52",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__AKU PAST PAPER 4.jsonl",
+   "id": "OTHER-MCQ-OCR__AKU PAST PAPER 4#8",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__AKU PAST PAPER 6.jsonl",
+   "id": "OTHER-MCQ-OCR__AKU PAST PAPER 6#8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__AKU Recreated Exam 3.jsonl",
+   "id": "OTHER-MCQ-OCR__AKU Recreated Exam 3#2~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC FATA BALOCHISTAN SCHOLARSHIP PAST PAPERS OF 2022 AND 2023 BY TaHir BalOch (1).jsonl",
+   "id": "OTHER-MCQ-OCR__HEC FATA BALOCHISTAN SCHOLARSHIP PAST PAPERS OF 2022 AND 2023 BY TaHir BalOch (1)#3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#12",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#24",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#9~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#20~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#10~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#28",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#1~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#8~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#10~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY.jsonl",
+   "id": "OTHER-MCQ-OCR__HEC PAST PAPER BY NK ACADEMY#20~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__USAT_Commerce_Sample.jsonl",
+   "id": "OTHER-MCQ-OCR__USAT_Commerce_Sample#9",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__USAT_Commerce_Sample.jsonl",
+   "id": "OTHER-MCQ-OCR__USAT_Commerce_Sample#10",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__USAT_Pre_Medical_Sample.jsonl",
+   "id": "OTHER-MCQ-OCR__USAT_Pre_Medical_Sample#10",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__pr-mbbs-biology AKU.jsonl",
+   "id": "OTHER-MCQ-OCR__pr-mbbs-biology AKU#13",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/Other/OTHER-MCQ-OCR__pr-mbbs-mathematics-reasoning AKU.jsonl",
+   "id": "OTHER-MCQ-OCR__pr-mbbs-mathematics-reasoning AKU#37",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#15",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#20",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#22",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#32",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#33",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#39",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#48",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#63",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#74",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#79",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#92",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-circular-motion.jsonl",
+   "id": "PYQ-circular-motion#96",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-forces-motion.jsonl",
+   "id": "PYQ-forces-motion#4",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-forces-motion.jsonl",
+   "id": "PYQ-forces-motion#17",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-forces-motion.jsonl",
+   "id": "PYQ-forces-motion#21",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-forces-motion.jsonl",
+   "id": "PYQ-forces-motion#26",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-forces-motion.jsonl",
+   "id": "PYQ-forces-motion#5~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-forces-motion.jsonl",
+   "id": "PYQ-forces-motion#8~3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#9",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#2~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#2~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#2~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#3~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#3~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#3~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#4~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#4~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#4~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#5~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#5~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#5~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#6~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#6~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#9~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#7~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#7~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#7~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#8~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#8~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#8~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#9~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#9~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#9~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~9",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~10",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~11",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~12",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~13",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~14",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~15",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~16",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~17",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~18",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~19",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~20",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~21",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~22",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/PYQ-work-power-energy.jsonl",
+   "id": "PYQ-work-power-energy#1~23",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#1",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#9",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#1~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#2~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#3~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#4~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#5~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#6~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#7~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#9~2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#1~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#2~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#3~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#4~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#5~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#7~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#9~3",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#1~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#2~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#3~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#4~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#5~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#6~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#7~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#9~4",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#1~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#2~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#3~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#4~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#5~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#6~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#7~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#9~5",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#1~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#2~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#3~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#4~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#5~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#6~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#7~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#9~6",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#1~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#2~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#3~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#4~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#5~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#6~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#7~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#9~7",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#1~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#2~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#3~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#4~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#5~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#6~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#7~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#8~9",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/set-2.jsonl",
+   "id": "set-2#9~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/SL-biology-national-ultimatum.jsonl",
+   "id": "SL-biology-national-ultimatum#1~4",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SL-biology-national-ultimatum.jsonl",
+   "id": "SL-biology-national-ultimatum#0~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SL-chemistry-one-page.jsonl",
+   "id": "SL-chemistry-one-page#8~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SL-physics-one-page.jsonl",
+   "id": "SL-physics-one-page#119",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2008-pastpaper-with-key.jsonl",
+   "id": "UHS-2008-pastpaper-with-key#127",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2010-pastpaper-with-key.jsonl",
+   "id": "UHS-2010-pastpaper-with-key#28",
+   "reason": "options_not_text"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2010-pastpaper-with-key.jsonl",
+   "id": "UHS-2010-pastpaper-with-key#125",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2010-pastpaper-with-key.jsonl",
+   "id": "UHS-2010-pastpaper-with-key#127",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2010-pastpaper-with-key.jsonl",
+   "id": "UHS-2010-pastpaper-with-key#128",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2010-pastpaper-with-key.jsonl",
+   "id": "UHS-2010-pastpaper-with-key#129",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2011-pastpaper-with-key.jsonl",
+   "id": "UHS-2011-pastpaper-with-key#8",
+   "reason": "options_not_text"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2011-pastpaper-with-key.jsonl",
+   "id": "UHS-2011-pastpaper-with-key#23",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2011-pastpaper-with-key.jsonl",
+   "id": "UHS-2011-pastpaper-with-key#24",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2011-pastpaper-with-key.jsonl",
+   "id": "UHS-2011-pastpaper-with-key#108",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2011-pastpaper-with-key.jsonl",
+   "id": "UHS-2011-pastpaper-with-key#112",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2012-pastpaper-with-key.jsonl",
+   "id": "UHS-2012-pastpaper-with-key#32",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2012-pastpaper-with-key.jsonl",
+   "id": "UHS-2012-pastpaper-with-key#100",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2012-pastpaper-with-key.jsonl",
+   "id": "UHS-2012-pastpaper-with-key#107",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2012-pastpaper-with-key.jsonl",
+   "id": "UHS-2012-pastpaper-with-key#109",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2012-pastpaper-with-key.jsonl",
+   "id": "UHS-2012-pastpaper-with-key#110",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2014-pastpaper-with-key.jsonl",
+   "id": "UHS-2014-pastpaper-with-key#5",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2014-pastpaper-with-key.jsonl",
+   "id": "UHS-2014-pastpaper-with-key#15",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2014-pastpaper-with-key.jsonl",
+   "id": "UHS-2014-pastpaper-with-key#73",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2014-pastpaper-with-key.jsonl",
+   "id": "UHS-2014-pastpaper-with-key#109",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2014-pastpaper-with-key.jsonl",
+   "id": "UHS-2014-pastpaper-with-key#111",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2015-pastpaper-with-key.jsonl",
+   "id": "UHS-2015-pastpaper-with-key#20",
+   "reason": "options_not_text"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2015-pastpaper-with-key.jsonl",
+   "id": "UHS-2015-pastpaper-with-key#27",
+   "reason": "options_not_text"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2015-pastpaper-with-key.jsonl",
+   "id": "UHS-2015-pastpaper-with-key#33",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2015-pastpaper-with-key.jsonl",
+   "id": "UHS-2015-pastpaper-with-key#35",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2015-pastpaper-with-key.jsonl",
+   "id": "UHS-2015-pastpaper-with-key#58",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2015-pastpaper-with-key.jsonl",
+   "id": "UHS-2015-pastpaper-with-key#110",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#15",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#28",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#31",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#43",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#51",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#52",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#68",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#70",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#98",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#100",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#107",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#108",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#110",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#112",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#117",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#126",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#128",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#130",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#131",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#138",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#140",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#143",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#152",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#153",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#157",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#158",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#169",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#173",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#174",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#181",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#186",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#190",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#192",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#194",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2018-pastpaper-with-key.jsonl",
+   "id": "UHS-2018-pastpaper-with-key#207",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#124",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#170",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#16~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#24~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#28~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#48~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#53~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#77",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#99",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#104~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#108~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#111~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#131",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#152~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#156~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/UHS-2023-pastpaper-with-key.jsonl",
+   "id": "UHS-2023-pastpaper-with-key#172~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-NUMS-FLP2-academic-with-key.jsonl",
+   "id": "KIPS-NUMS-FLP2-academic-with-key#114",
+   "reason": "options_not_text"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-NUMS-FLP2-academic-with-key.jsonl",
+   "id": "KIPS-NUMS-FLP2-academic-with-key#118",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-NUMS-FLP3-academic-with-key.jsonl",
+   "id": "KIPS-NUMS-FLP3-academic-with-key#25",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-NUMS-FLP3-academic-with-key.jsonl",
+   "id": "KIPS-NUMS-FLP3-academic-with-key#46",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-NUMS-FLP3-academic-with-key.jsonl",
+   "id": "KIPS-NUMS-FLP3-academic-with-key#108",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-NUMS-FLP5-academic-with-key.jsonl",
+   "id": "KIPS-NUMS-FLP5-academic-with-key#113",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#3~3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#1~4",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#19",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#119",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#121",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#123",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#187~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#1~8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#43~2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/NUMS-Dogars-solved-papers.jsonl",
+   "id": "NUMS-Dogars-solved-papers#7~7",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/STEP-FLP1-marked.jsonl",
+   "id": "STEP-FLP1-marked#118",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/STEP-FLP2-marked.jsonl",
+   "id": "STEP-FLP2-marked#112",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/STEP-FLP2-marked.jsonl",
+   "id": "STEP-FLP2-marked#141",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/STEP-FLP2-marked.jsonl",
+   "id": "STEP-FLP2-marked#160",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/STEP-FLP2-marked.jsonl",
+   "id": "STEP-FLP2-marked#178",
+   "reason": "options_not_text"
+  },
+  {
+   "file": "bank/_unsorted/ETEA-RECONDUCTED-2023.jsonl",
+   "id": "ETEA-RECONDUCTED-2023#167",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SZABMU-MDCAT-RECONDUCT-2024.jsonl",
+   "id": "SZABMU-MDCAT-RECONDUCT-2024#3",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SZABMU-MDCAT-RECONDUCT-2024.jsonl",
+   "id": "SZABMU-MDCAT-RECONDUCT-2024#8",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "bank/_unsorted/SZABMU-MDCAT-RECONDUCT-2024.jsonl",
+   "id": "SZABMU-MDCAT-RECONDUCT-2024#83",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SZABMU-MDCAT-RECONDUCT-2024.jsonl",
+   "id": "SZABMU-MDCAT-RECONDUCT-2024#138",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SZABMU-MDCAT-RECONDUCT-2024.jsonl",
+   "id": "SZABMU-MDCAT-RECONDUCT-2024#192",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/HEC-2018-past-paper-with-key.jsonl",
+   "id": "HEC-2018-past-paper-with-key#1",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/HEC-2018-past-paper-with-key.jsonl",
+   "id": "HEC-2018-past-paper-with-key#25",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/HEC-2018-past-paper-with-key.jsonl",
+   "id": "HEC-2018-past-paper-with-key#27",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/HEC-2018-past-paper-with-key.jsonl",
+   "id": "HEC-2018-past-paper-with-key#69",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U02-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U02-CTS-Aplus#18",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U02-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U02-CTS-Aplus#19",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U02-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U02-CTS-Aplus#34",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U02-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U02-CTS-Aplus#40",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U04-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U04-CTS-Aplus#11",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U04-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U04-CTS-Aplus#13",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U04-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U04-CTS-Aplus#22",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U06-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U06-CTS-Aplus#15",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/KIPS-BIO-U09-CTS-Aplus.jsonl",
+   "id": "KIPS-BIO-U09-CTS-Aplus#2",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SET1-bio-chem-untagged.jsonl",
+   "id": "SET1-bio-chem#212",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SET1-bio-chem-untagged.jsonl",
+   "id": "SET1-bio-chem#233",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SET1-bio-chem-untagged.jsonl",
+   "id": "SET1-bio-chem#335",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SET1-bio-chem-untagged.jsonl",
+   "id": "SET1-bio-chem#391",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "bank/_unsorted/SET1-bio-chem-untagged.jsonl",
+   "id": "SET1-bio-chem#394",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/hec-usat-m/physics/misc.jsonl",
+   "id": "MW-usat-el-p-029",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/hec-usat-m/physics/2022.jsonl",
+   "id": "MW-hecsch-2022-phy-68",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/hec-usat-m/quantitative/misc.jsonl",
+   "id": "MW-usat-el-q-064",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "med-website/hec-usat-m/quantitative/misc.jsonl",
+   "id": "MW-usat-hec3-224",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/hec-usat-m/quantitative/2022.jsonl",
+   "id": "MW-hecsch-2022-qua-30",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "med-website/mdcat/biology/inheritance.jsonl",
+   "id": "MW-acadprac-9c5d3b5b",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/chemistry/2023.jsonl",
+   "id": "MW-top-2795",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/chemistry/2023.jsonl",
+   "id": "MW-top-2796",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/chemistry/2023.jsonl",
+   "id": "MW-top-2840",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/chemistry/2024.jsonl",
+   "id": "MW-top-3464",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/mathematics/_unfiled.jsonl",
+   "id": "MW-acadprac-b4ba8a50",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "med-website/mdcat/mathematics/_unfiled.jsonl",
+   "id": "MW-usat-5916ffe2",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "med-website/mdcat/physics/current-electricity.jsonl",
+   "id": "MW-top-463",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/current-electricity.jsonl",
+   "id": "MW-top-524",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/dynamics.jsonl",
+   "id": "MW-acad-b21b0cc1",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "med-website/mdcat/physics/modern-physics.jsonl",
+   "id": "MW-pipe-51eb6620",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "med-website/mdcat/physics/rotational-and-circular-motion.jsonl",
+   "id": "MW-top-1284",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/rotational-and-circular-motion.jsonl",
+   "id": "MW-top-1306",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/rotational-and-circular-motion.jsonl",
+   "id": "MW-top-1341",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/rotational-and-circular-motion.jsonl",
+   "id": "MW-top-1354",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/rotational-and-circular-motion.jsonl",
+   "id": "MW-top-1355",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-acad-54b05b41",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-pipe-0ec8b58a",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1469",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1485",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1491",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1497",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1502",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1510",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1514",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1529",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/physics/work-and-energy.jsonl",
+   "id": "MW-top-1534",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/mdcat/reasoning/_unfiled.jsonl",
+   "id": "MW-usat-a76d0578",
+   "reason": "stem_not_text"
+  },
+  {
+   "file": "med-website/nust-net/chemistry/misc.jsonl",
+   "id": "MW-nust-c-017",
+   "reason": "one_option_only"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-001",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-002",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-003",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-004",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-005",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-006",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-007",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-008",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-009",
+   "reason": "no_options"
+  },
+  {
+   "file": "med-website/pma/non-verbal/misc.jsonl",
+   "id": "MW-pma-nv-010",
+   "reason": "no_options"
+  }
+ ]
+}

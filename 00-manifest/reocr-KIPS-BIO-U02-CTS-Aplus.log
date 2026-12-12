@@ -1,0 +1,14 @@
+  p1/7 text 412ch
+  p2/7 text 810ch
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p3/7 ocr 3280ch
+  p4/7 ocr 5414ch
+  p5/7 ocr 3199ch
+Image too small to scale!! (1x36 vs min width of 3)
+  p6/7 ocr 5416ch
+Line cannot be recognized!!
+  p7/7 ocr 1189ch
+{"base":"KIPS-BIO-U02-CTS-Aplus","pages":7,"ocr_pages":5,"chars":19720}

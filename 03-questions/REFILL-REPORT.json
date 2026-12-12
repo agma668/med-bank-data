@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-06T00:01:20.773Z",
+  "dry_run": false,
+  "with_answers": true,
+  "rows_touched": 2204,
+  "options_filled": 4573,
+  "answers_filled": 0,
+  "refused_ambiguous_number": 84,
+  "four_options_before": 10106,
+  "four_options_after": 11977,
+  "answered_before": 3919,
+  "answered_after": 3919,
+  "sources_touched": 103,
+  "top_sources": [
+    [
+      "BIO-past-paper-2025",
+      357
+    ],
+    [
+      "KIPS-NUMS-FLP1-teachers",
+      179
+    ],
+    [
+      "KIPS-NUMS-FLP3-teachers",
+      172
+    ],
+    [
+      "KIPS-NUMS-FLP2-teachers",
+      170
+    ],
+    [
+      "KIPS-NUMS-FLP5-teachers",
+      163
+    ],
+    [
+      "KIPS-NUMS-FLP4-teachers",
+      153
+    ],
+    [
+      "KIPS-NUMS-FLP4-academic-with-key",
+      121
+    ],
+    [
+      "KIPS-NUMS-FLP3-academic-with-key",
+      88
+    ],
+    [
+      "EP-chemistry-u1-10",
+      74
+    ],
+    [
+      "EP-biology-u1-10",
+      66
+    ]
+  ],
+  "note": "before/after corrected: backup BANK-prerefill had 10106 four-option; current bank has 11977."
+}

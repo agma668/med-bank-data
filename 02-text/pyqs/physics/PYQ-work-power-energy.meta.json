@@ -1,0 +1,276 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/physics/PYQ-work-power-energy.pdf",
+  "base": "PYQ-work-power-energy",
+  "total_pages": 44,
+  "extracted_pages": 44,
+  "ocr_pages": 1,
+  "total_chars": 58252,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 1214
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 1400
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 1857
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1371
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 1390
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 1675
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 1284
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 1380
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 1343
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 1283
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 1211
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1594
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 1085
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 1024
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 1378
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 774
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 1347
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 1463
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 2026
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 1453
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 897
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 1138
+    },
+    {
+      "page": 23,
+      "method": "text",
+      "note": "",
+      "chars": 905
+    },
+    {
+      "page": 24,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 25,
+      "method": "text",
+      "note": "",
+      "chars": 885
+    },
+    {
+      "page": 26,
+      "method": "text",
+      "note": "",
+      "chars": 1299
+    },
+    {
+      "page": 27,
+      "method": "text",
+      "note": "",
+      "chars": 2003
+    },
+    {
+      "page": 28,
+      "method": "text",
+      "note": "",
+      "chars": 1222
+    },
+    {
+      "page": 29,
+      "method": "text",
+      "note": "",
+      "chars": 1443
+    },
+    {
+      "page": 30,
+      "method": "text",
+      "note": "",
+      "chars": 1474
+    },
+    {
+      "page": 31,
+      "method": "text",
+      "note": "",
+      "chars": 1629
+    },
+    {
+      "page": 32,
+      "method": "text",
+      "note": "",
+      "chars": 1482
+    },
+    {
+      "page": 33,
+      "method": "text",
+      "note": "",
+      "chars": 1564
+    },
+    {
+      "page": 34,
+      "method": "text",
+      "note": "",
+      "chars": 1791
+    },
+    {
+      "page": 35,
+      "method": "text",
+      "note": "",
+      "chars": 1131
+    },
+    {
+      "page": 36,
+      "method": "text",
+      "note": "",
+      "chars": 1103
+    },
+    {
+      "page": 37,
+      "method": "text",
+      "note": "",
+      "chars": 1461
+    },
+    {
+      "page": 38,
+      "method": "text",
+      "note": "",
+      "chars": 1683
+    },
+    {
+      "page": 39,
+      "method": "text",
+      "note": "",
+      "chars": 1537
+    },
+    {
+      "page": 40,
+      "method": "text",
+      "note": "",
+      "chars": 1381
+    },
+    {
+      "page": 41,
+      "method": "text",
+      "note": "",
+      "chars": 1308
+    },
+    {
+      "page": 42,
+      "method": "text",
+      "note": "",
+      "chars": 1250
+    },
+    {
+      "page": 43,
+      "method": "text",
+      "note": "",
+      "chars": 1304
+    },
+    {
+      "page": 44,
+      "method": "ocr",
+      "note": "ocr_conf=0",
+      "chars": 0
+    }
+  ],
+  "generated_at": "2026-12-04T23:46:28.543Z"
+}

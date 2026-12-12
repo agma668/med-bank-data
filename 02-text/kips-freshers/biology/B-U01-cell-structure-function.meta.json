@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/biology/B-U01-cell-structure-function.pdf",
+  "base": "B-U01-cell-structure-function",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 21243,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=71",
+      "chars": 4783
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 5363
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 4273
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=70",
+      "chars": 4267
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=50",
+      "chars": 1335
+    }
+  ],
+  "generated_at": "2026-12-04T23:16:07.059Z"
+}

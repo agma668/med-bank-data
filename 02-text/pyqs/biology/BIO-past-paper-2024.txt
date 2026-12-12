@@ -1,0 +1,3507 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/biology/BIO-past-paper-2024.pdf
+# pages: 1-63 of 63
+
+
+===== PAGE 1 [text] =====
+1.  Example of viruses having a polyhedral capsid that is with 252 capsomeres is:
+A. Adenovirus
+B. Tobacco Mosaic Virus
+C. Influenza virus
+D. Bacteriophage
+ 2.  The complete, mature & infectious particle of virus is known as:
+A. Genome
+B. Capsomere
+C. Prion
+D. Envelope
+ 3.  The causative organism of measles is
+A. Poxivirus
+B. Paporivirus
+C. Picornovirus
+D. Paramyxovirus
+ 4.  In the life cycle of a bacteriophage, the lysozymes are required in which of the following
+steps of infection process?
+A. Genome injection
+B. Penetration
+C. Replication
+D. Adsorption
+ 5.  ______ is transmitted through infected blood and hypodermic syringes
+A. HIV
+B. Influenza Virus
+C. Morbilli Virus (Measles)
+D. Vibrio Cholerae (Cholera)
+ 6.  In Calvin cycle CO2 reacts with RuBP to produce ______
+A. 3-PGA
+B. G3P
+C. 6-Carbon unstable intermediate
+D. 1,3 bisphosphglycerate
+ 7.  Which option is correct about a chlorophyll molecule?
+A. Chemical formula C55 H70 O6 N4Mg
+B. Porphyrin ring with nitrogen in centre
+C. Methyl group on second pyrrole ring
+D. Aldehyde group on second pyrrole ring
+ 8.  In the journey of electrons from photosystem II to photosystem I plastocyanine is reduced
+by
+A. Plastoquinone
+B. Cytochrome complex
+C. P700
+D. Primary electron acceptor of PSI
+ 9.  Enzyme NADP reductase is responsible for:
+A. Reducing NADP+
+B. Oxidizing NADP+
+1
+
+===== PAGE 2 [text] =====
+C. Reducing Ferredoxin
+D. Reducing P700
+ 10.  The PS II during light reactions receives electrons from splitting
+A. Water
+B. Plastoquinone
+C. Plastocyanin
+D. Ferridoxin
+ 11.  Mono-saccharides have a general formula represented by
+A. Cn(H2O)n
+B. C(H2O)n
+C. C2(H2O)n
+D. Cn(H2O)n
+ 12.  What is the percentage of H2O in bone cells?
+A. 70 %
+B. 20 %
+C. 99 %
+D. 60 %
+ 13.  When glycerol reacts with fatty acid, which type of chemical bond will form?
+A. Ester Bond
+B. Ether Linkage
+C. Hydrogen Bond
+D. Ionic Bond
+ 14.  Polysaccharides in plants are synthesized by the process of
+A. Hydrolysis
+B. Oxidation
+C. Condensation
+D. Glycolysis
+ 15.  Which of the following process is involved in breakdown of protein into Amino acids?
+A. Condensation
+B. Hydrolysis
+C. Glycolysis
+D. Fixation
+ 16.  The hydrophilic end of phospholipid molecule is polar because of the presence of
+A. Glycerol
+B. Amine group
+C. Fatty Acid
+D. Phosphate group
+ 17.  Which monosaccharide will from a gluco pyranose ring in solution?
+A. Fructose
+B. Glucose
+C. Ribose
+D. Deoxyribose
+ 18.  Chloroplast are membrane bound bodies containing
+A. Enzymes
+B. Cisternae
+2
+
+===== PAGE 3 [text] =====
+C. Pigment
+D. Cristae
+ 19.  Which of the following is the function of Golgi Complex?
+A. Intracellular digestion
+B. Autophagy
+C. Autolysis
+D. Processing of cell secretions
+ 20.  The nucleus takes dyes due to the presence of
+A. Chromatin
+B. Lipid
+C. Metal ions
+D. Thylakoids
+ 21.  The organelles only found at seeding stage in oil seed plants are
+A. Peroxiosomes
+B. Glyoxiosomes
+C. Microbodies
+D. Vacuoles
+ 22.  Posterior lobe of pituitary produce
+A. Antidiuretic Hormone (ADH)
+B. Thyroid Stimulating Hormone (TSH)
+C. Adreno Corticutrotric Hormone (ACH)
+D. Follicle Stimulating Hormone (FSH)
+ 23.  In human myelinated fibers nerve impulse travels at ______ meters per second.
+A. 100-120
+B. 130-150
+C. 160-180
+D. 190-210
+ 24.  Nissl’s granules are groups of
+A. Mesosomes
+B. Lysosomes
+C. Ribosomes
+D. Chromosome
+ 25.  During non-conducting state, the neuron membrane is permeable to efflux of
+A. K+
+B. Na+
+C. Ca+
+D. Cl-
+ 26.  Which of the following neurotransmitters is lying outside the central nervous system?
+A. Acetylcholine
+B. Endorphins
+C. Dopamine
+D. Gamma - aminobutyric acid
+ 27.  Depolarization during conduction of nerve impulse is due to
+A. Inward movement of Na+
+B. Inward movement of K+
+3
+
+===== PAGE 4 [text] =====
+C. Outward movement of K+
+D. Outward movement of Na+
+ 28.  Which of the following is NOT a feature of Autonomic Nervous System?
+A. Regulate response of visceral organs
+B. Regulate response of skeletal muscles
+C. Regulate response of glands
+D. Regulate response of smooth muscles
+ 29.  Taste receptor is an example of
+A. Mechano receptors
+B. Nociceptors
+C. Photo receptors
+D. Chemo receptors
+ 30.  Which of the following belongs to chordates
+A. Spider
+B. Earthworm
+C. Trout Fish
+D. Star Fish
+ 31.  Which of the following statement is incorrect regarding rate of enzymatic action
+A. Increase in enzyme concentration increases the rate
+B. Increase in enzyme concentration reduces the rate
+C. All enzymes work at their maximum rate at optimum temperature
+D. All enzymes work at their maximum rate at optimum pH
+ 32.  Induced fit model of enzyme activity suggests that an enzyme
+A. Cannot modify its active sites
+B. Can bind to a single substrate
+C. Can catalyze related reaction
+D. Usually belongs to non-regulatory enzyme
+ 33.  Chromosomal abnormality in Turner syndrome is represented by?
+A. XXX
+B. XYY
+C. XO
+D. XXY
+ 34.  The change in frequency of alleles at a locus that occurs by chance is known as:
+A. Mutation
+B. Genetic Drift
+C. Non Random mating
+D. Speciation
+ 35.  Identify the correct pair of vestigial organs:
+A. Ear Muscles & Vermiform appendix
+B. Heart & Liver
+C. Ear Muscles & Liver
+D. Vermiform appendix & Heart
+ 36.  Which of the following increases variation within a gene pool?
+A. Chromosome inversion
+B. Crossing over
+4
+
+===== PAGE 5 [text] =====
+C. Gene mutation
+D. Random fusion of gametes
+ 37.  Which of the following statements about natural selection is not true?
+A. It affects variations that are heritable
+B. It is selected by a breeder
+C. It can improve the adaptation of species
+D. It is regional in nature
+ 38.  The formula calculating the frequency of genotypes and alleles in a population gene pool
+is known as:
+A. Hardy-Weinberg Equation
+B. Lamarck Equation
+C. Darwin Equation
+D. James Hutton Equation
+ 39.  The idea of inheritance of acquired characteristics was presented by:
+A. Jean Baptist Lamarck
+B. Charles Darwin
+C. Thomas Malthus
+D. Alfred Wallace
+ 40.  According to endosymbiosis theory, flagella may have derived by the ingestion of prokary-
+otes similar to
+A. Amoeboid prokaryote
+B. Aerobic bacterium
+C. Spirochete
+D. Spirillum
+ 41.  Insulin converts glucose into
+A. Vitamins
+B. Minerals
+C. Lipids
+D. Cortisone
+ 42.  About 70% of the carbon dioxide is carried in blood as:
+A. Carbonate
+B. Bicarbonate
+C. Tricarbonate
+D. Carbonic anhydrase
+ 43.  Range of normal total lung capacity in humans is
+A. 5-6 liter
+B. 8-9 liter
+C. 10-11 liter
+D. 12-13 liter
+ 44.  Respiration in Pseudomonas bacteria is
+A. Aerobic
+B. Anaerobic
+C. Facultative
+D. Microaerophili
+ 45.  Autotrophic mode of nutrition in organism depends upon
+5
+
+===== PAGE 6 [text] =====
+A. Saprotrophic mode
+B. Parasitic mode
+C. Photosynthesis mode
+D. Obligate mode
+ 46.  Prokaryotic cells lack
+A. Mesosomes
+B. Ribosomes
+C. Storage bodies
+D. Membrane bound organelles
+ 47.  Bacterial genome becomes diploid:
+A. After fertilization of gametes
+B. Before spore formation
+C. During binary fission
+D. After binary fission
+ 48.  One of the following is CORRECT regarding flagella:
+A. Made up of macrofilaments
+B. Contains centriole
+C. Originates from basal bodies
+D. They are immotile
+ 49.  Which option is CORRECT about endospore?
+A. Has a short dormant period
+B. Contains moisture for survival
+C. Metabolically actively
+D. Endures extreme condition
+ 50.  Bacteria divide at exponential rate during which growth phase?
+A. Lag
+B. Log
+C. Stationary
+D. Decline
+ 51.  Mesosomes are the invagination of bacterial cell structure
+A. Cell wall
+B. Cell membrane
+C. Plasmid
+D. Cysts
+ 52.  Female reproductive system consists all of the following EXCEPT
+A. Ovaries
+B. Oviduct
+C. Cervix
+D. Seminiferous tubules
+ 53.  Which one of the following hormone is responsible for the labor pains in human female at
+the time of birth of baby?
+A. Estrogen
+B. Progesterone
+C. Oxytocin
+D. Corticosteroid
+6
+
+===== PAGE 7 [text] =====
+54.  Fluid secreted by sertoli cells provides liquid medium, protection and nourishment to:
+A. Oocyte
+B. Sperms
+C. Polar body
+D. Spermatogonia
+ 55.  Corpus luteum during female reproductive cycle produces
+A. Testosterone
+B. Follicle stimulating hormone
+C. Luteinizing Hormone
+D. Progesterone
+ 56.  Due to the process of follicle atresia:
+A. Follicles reach maximum size
+B. Follicle degenerates
+C. Graafian follicle ovulates
+D. Follicle starts to mature
+ 57.  Main function of the epididymis is to:
+A. Transport sperms
+B. Connect with urethra
+C. Produce semen
+D. Hold the process of spermatogenesis
+ 58.  Immediate next stage of spermatogonia differentiation is:
+A. Secondary spermatocyte
+B. Spermatids
+C. Primary spermatocytes
+D. Sperms
+ 59.  Which of the following is included in paired cranial bones?
+A. Temporal
+B. Occipital
+C. Frontal
+D. Vomer
+ 60.  Which of the following skeletal disorder is an example of autoimmune disorder?
+A. Sciatica
+B. Spondylosis
+C. Rheumatoid arthritis
+D. Rickets
+ 61.  Which feature is possessed by smooth muscles?
+A. Voluntary
+B. Branched
+C. Uni-nucleate
+D. Striated appearance
+ 62.  The accumulation of ’lactic acid’ in the muscles results in
+A. Extreme fatigue
+B. Muscle contraction
+C. Paralysis
+D. Convulsion
+7
+
+===== PAGE 8 [text] =====
+63.  Thick filaments in skeletal muscles are composed of:
+A. Actin
+B. Myosin
+C. Tropomyosin
+D. Troponin
+ 64.  Sarcomere is part of myofibril between:
+A. Two I bands
+B. Two A bands
+C. Two M lines
+D. Two Z lines
+ 65.  Medulla Oblongata is a part of:
+A. Forebrain
+B. Mid brain
+C. Hind brain
+D. Hippocampus
+ 66.  Which of the following is NOT a bone of upper limb?
+A. Humerus
+B. Ulna
+C. Femur
+D. Radius
+ 67.  Bone forming cells are
+A. Osteoblasts
+B. Osteocytes
+C. Osteoclasts
+D. Osteons
+ 68.  The chromosomes was first observed by;
+A. T. H Morgan
+B. Griffith
+C. Walther
+D. Mendel
+ 69.  When diaphragm moves downward, ribs moves upward and outward, volume _________
+increases while pressure in ________ decreases.
+A. abdominal cavity, lungs
+B. chest cavity, lungs
+C. lungs, abdominal cavity
+D. lungs, chest cavity
+ 70.  In Drosophila, the heterozygote(w/w
++
+) exceeds in quality of fluorescent pigment in eyes
+than wild(w
++
+/w
++
+) or white eye (w/w), this kind of dominance is termed as ____________.
+A. Co-Dominance
+B. Complete Dominance
+C. Incomplete Dominance
+D. Over Dominance
+ 71.  Which one of the following monosaccharides is a hexose-aldehyde form of sugar?
+A. Fructose
+B. Galactose
+8
+
+===== PAGE 9 [text] =====
+C. Glucose
+D. Ribose
+ 72.  Which one of the following organelles is ONLY present in Cyanobacteria?
+A. Heterocyst
+B. Lysosomes
+C. Mitochondria
+D. Ribosomes
+ 73.  During which stage of bacteriophage replication, lysozyme is involved?
+A. Adsorption
+B. Attachment
+C. Multiplication
+D. Penetration
+ 74.  When muscle contract, Z-line is ______, I-band ______ and H-zone disappear.
+A. closer, enlarged
+B. closer, shorten
+C. distant, enlarged
+D. distant, shorten
+ 75.  Which one of the following types of phosphorylation occurs in electron transport chain,
+when NADH transfer electrons to coenzyme Q in inner mitochondrial membrane?
+A. Cyclic-Phosphorylation
+B. Non-cyclic Phosphorylation
+C. Oxidative Phosphorylation
+D. Substrate level Phosphorylation
+ 76.  The science of discovery, identification, and interpretation of fossils by Darwin was ___________
+evidence.
+A. biogeography
+B. chronology
+C. homology
+D. paleontology
+ 77.  Gall stones are mostly made up of ______________.
+A. Calcium
+B. Calcium Phosphate
+C. Cholesterol
+D. Proteins
+ 78.  How much energy is present in the chemical bond of glucose that is converted into ATP
+by anaerobic respiration?
+A. 2%
+B. 4%
+C. 10%
+D. 36%
+ 79.  Who purified filterable agents for the first time?
+A. Charles Chamberland
+B. Ivanowski
+C. Louis Pasteur
+D. Stanley
+9
+
+===== PAGE 10 [text] =====
+80.  Which one of the following is NOT the bacteria?
+A. Acanthurus nigrofuscus
+B. Epulopiscium fishelsoni
+C. Hyphomicrobium
+D. Mycoplasma Spp
+ 81.  Which one of the following malfunctioned organelles is mainly related to Tay-Sachs dis-
+ease?
+A. Endoplasmic reticulum
+B. Glyoxysomes
+C. Golgi bodies
+D. Lysosomes
+ 82.  Which of the following conjugate molecules are present as surfactants in respiratory dis-
+tress syndrome?
+A. Glycolipids
+B. Glycoproteins
+C. Lipopolysaccharides
+D. Lipoproteins
+ 83.  In Cyclic Photophosphorylation, which one of the following processes of light dependent
+reaction of photosynthesis is NOT included?
+A. Absorption of light
+B. ATP synthesis
+C. Photoexcitation
+D. Photolysis of water
+ 84.  At which of the following reactions of glycolysis, ATP is NOT involved directly?
+A. When 1,3-Bisphosphoglycerate is converted into 3-phosphoglycerate
+B. When Fructose 6-phospate is converted into fructose 1,6-bisphosphate
+C. When glucose is converted into glucose 6-phosphate
+D. When glyceraldehyde 3-phosphate is converted into 1,3-Bisphosphoglycerate
+ 85.  The side of sheath attached to head region in bacteriophage is termed as __________.
+A. Capsid
+B. Collar
+C. Core
+D. End plate
+ 86.  Which one of the following is the end product in electron transport chain taking place at
+inner mitochondrial membrane?
+A. Carbon dioxide
+B. NADPH
+C. Oxygen
+D. Water
+ 87.  Which one of the following types of bonds is formed between the hydroxyl group of one
+amino acid and hydrogen of amino group of another amino acid with release of water?
+A. Ester bond
+B. Glycosidic linkage
+C. Peptide bond
+D. Phosphodiester bond
+ 88.  Which one of the following sexually transmitted disease attack on T4 Lymphocytes?
+10
+
+===== PAGE 11 [text] =====
+A. AIDS
+B. Genital Herpes
+C. Gonorrhea
+D. Syphilis
+ 89.  When ovulation occurs during uterine cycle in human female?
+A. After 6 days of start of menstruation
+B. After 10 days of start of menstruation
+C. After 14 days of start of menstruation
+D. After 27 days of start of menstruation
+ 90.  How much delay is required in seconds for conductance from the S.A node to A.V node?
+A. 0.10
+B. 0.15
+C. 0.20
+D. 0.30
+ 91.  In the roots, apoplast pathway becomes discontinuous in the endodermis due to the pres-
+ence of __________.
+A. casparian strips
+B. hydathodes
+C. pericyclic
+D. plasmodesmata
+ 92.  Lock and key model (1890), was modified by ____________.
+A. Emil Fischer
+B. Erwin Chargaff
+C. Koshland
+D. Lorenz Oken
+ 93.  When a person is exposed to HIV, becomes ill but survive, as a result the immunity
+developed against disease is called _________.
+A. Artificial Active Immunity
+B. Artificial Passive Immunity
+C. Natural Active Immunity
+D. Natural Passive Immunity
+ 94.  Which one of the following is the main component of lipid bilayer of plasma membrane?
+A. Acylglycerol
+B. Lecithin
+C. Triglyceride
+D. Waxes
+ 95.  At which of the following stage of Prophase I, crossing over takes place?
+A. Diplotene
+B. Leptotene
+C. Pachytene
+D. Zygotene
+ 96.  In eukaryotic cells, autophagosomes are being originate from __________.
+A. Endoplasmic reticulum
+B. Golgi bodies
+C. Mitochondria
+D. Ribosomes
+11
+
+===== PAGE 12 [text] =====
+97.  Which one of the following conditions produce a sterile female with Turner’s syndrome in
+human but sterile male in Drosophila?
+A. X0
+B. XX0
+C. XXX
+D. XXY
+ 98.  Hemophilia type A and B zigzag from ___________ grandfather through a carrier
+daughter to a _______.
+A. maternal, granddaughter
+B. maternal, grandson
+C. paternal, granddaughter
+D. paternal, grandson
+ 99.  Which one of the following was key point of Darwinism?
+A. Decent with modification
+B. Endosymbiont hypothesis
+C. Inheritance of acquired characters
+D. Use and disuse of organs
+ 100.  When 3 fatty acids combine with ________, they form triglycerides and 3 molecules
+of water.
+A. Alcohol
+B. Ester
+C. Glyceride
+D. Glycerol
+ 101.  Which one of the following cells produce the first polar body during oogenesis in female
+reproductive system?
+A. Oogonia
+B. Ovum
+C. Primary oocytes
+D. Secondary oocytes
+ 102.  Which one of the following chemicals in blood circulation is the cause of inflammation in
+upper respiratory tract?
+A. Acetyl amine
+B. Ampicillin
+C. Histamine
+D. Tetracycline
+ 103.  Which one of the following hormones has greater influence on peripheral vasoconstriction
+with net effect in the rise of blood pressure?
+A. Antidiuretic hormone
+B. Epinephrine
+C. Nor-epinephrine
+D. Thyroid stimulating hormone
+ 104.  Which of the following proteins do NOT exhibit quaternary structure?
+A. Actin
+B. Haemoglobin
+C. Insulin
+D. Myoglobin
+12
+
+===== PAGE 13 [text] =====
+105.  What is the range of carbon dioxide in the air?
+A. 0.003-0.004%
+B. 0.03-0.04%
+C. 0.3-0.4%
+D. 3-4%
+ 106.  A covalently bonded inorganic ion with protein part of an enzyme is termed as __________.
+A. Apoenzyme
+B. Coenzyme
+C. Holoenzyme
+D. Prosthetic group
+ 107.  When neurotransmitter molecules bind to the receptors on post synoptic membrane,
+triggering an action potential in the postsynaptic neuron, by causing changes in its
+____________.
+A. concentrations of certain ion
+B. concentrations of hydrogen ion
+C. permeability of calcium ion
+D. permeability to certain ion
+ 108.  Which of the following glands is mainly related to the secretion of stress hormones?
+A. Adrenal gland
+B. Parathyroid gland
+C. Pituitary gland
+D. Thymus gland
+ 109.  Which one of the following type of plastids helps in pollination and seed dispersal?
+A. Amyloplast
+B. Chloroplast
+C. Chromoplast
+D. Leucoplast
+ 110.  Which one of the following is the acoelomates?
+A. Aurelia
+B. Chaetopterus
+C. Euplectella
+D. Taenia
+ 111.  What will be CO2 fixation efficiency in plants with photorespiration?
+A. 20%
+B. 25%
+C. 50%
+D. 75%
+ 112.  In Calvin Cycle, the conversion of 5 molecules of Glyceraldehyde 3-phosphate into 3
+molecules of Ribulose 1-5, bisphosphate by utilization of ATP is termed as __________.
+A. CO2 Fixation
+B. Phosphorylation
+C. Reduction
+D. Regeneration
+ 113.  Lungs are covered with double layered thin membranous sacs called ________.
+A. Epicardium
+B. Larynx
+13
+
+===== PAGE 14 [text] =====
+C. Parabronchi
+D. Pleura
+ 114.  Which one of the following allows the exchange of RNA and protein between the nucleus
+and cytoplasm?
+A. Nuclear matrix
+B. Nuclear pores
+C. Nucleolus
+D. Nucleoplasm
+ 115.  Which one of the following is anaerobic bacterium?
+A. Campylobacter
+B. E. coli
+C. Pseudomonas
+D. Spirochete
+ 116.  Which one of the following blood vessels has larger bore, thin walls, and without pulse?
+A. Aorta
+B. Arteries
+C. Capillaries
+D. Veins
+ 117.  Which one of the following group of chemicals are used to kill or inhibit the growth of
+microorganisms in living tissues?
+A. Antiseptics
+B. Chemotherapeutics
+C. Disinfectants
+D. Vaccines
+ 118.  In human testes, spermatozoa are present in _________.
+A. epididymis
+B. interstitial cells
+C. seminiferous tubules
+D. sertoli cells
+ 119.  The living cells of cartilage are called __________.
+A. Chondroblast
+B. Chondroclasts
+C. Chondrocytes
+D. Osteocytes
+ 120.  Which one of the following carbohydrates show dark brown color with iodine solution?
+A. Cellulose
+B. Glucose
+C. Glycogen
+D. Sucrose
+ 121.  In which one of the following types of dominance, genotypic and phenotypic ratios are
+same in F1 generation?
+A. Co-dominance
+B. Complete dominance
+C. Incomplete dominance
+D. Over dominance
+14
+
+===== PAGE 15 [text] =====
+122.  At 25
+◦
+C the concentration of each of H
++
+and OH
+−
+ions in pure water is about _____
+mole/liter.
+A.  10
+− 6
+ B.  10
+− 7
+ C.  10
+− 9
+ D.  10
+− 14
+ 123.  By the fusion of ilium, ischium and pubis in pelvic girdle ___________ is formed.
+A. ball and socket joint
+B. cartilaginous joint
+C. fibrous joint
+D. hinge joint
+ 124.  Which of the following types of salivary glands are located behind the jaws?
+A. Maxillary glands
+B. Parotid glands
+C. Sublingual glands
+D. Submaxillary glands
+ 125.  Which type of antibodies are present in the serum of AB blood type?
+A. Anti-A and anti-B antibodies
+B. Anti-A antibodies
+C. Anti-B antibodies
+D. No antibodies at all
+ 126.  Which one of the following bones is NOT the part of eye orbit?
+A. Ethmoid
+B. Lacrimal
+C. Sphenoid
+D. Zygomatic
+ 127.  Cyanides occupy the active site of enzymes by forming covalent bond, thus comes under
+the ________ inhibitors.
+A. competitive
+B. irreversible
+C. non-competitive
+D. reversible
+ 128.  During resting membrane potential, K
++
+are _________ higher in concentration inside
+than outside the membrane surface.
+A. ten-times
+B. fifteen-times
+C. twenty times
+D. twenty-five times
+ 129.  Which one of the following plants has modified bilobed leaves with midrib between them
+having long stiff bristles along the margins of each lobe?
+A. Dionaea muscipula
+B. Drosera excelsa
+C. Drosera intermedia
+D. Nepenthes pupurea
+ 130.  Which one of the following is the first electron accepter from FADH2 during electron
+transport chain?
+15
+
+===== PAGE 16 [text] =====
+A. Coenzyme Q
+B. Cytochrome a
+C. Cytochrome b
+D. Cytochrome c
+ 131.  Which of the following parts of brain is related to sensation of pleasure, feeling of fear,
+rage and punishment or sexual arousal when stimulated?
+A. Amygdala
+B. Hippocampus
+C. Hypothalamus
+D. Thalamus
+ 132.  Which of the following part of phospholipids constitutes hydrophobic zone in plasma
+membrane?
+A. Cholesterol
+B. Fatty acid tail
+C. Glycolipids
+D. Phosphate head
+ 133.  Inner surface of cristae, in the mitochondrial matrix have many small knob-like structures,
+which are actually _______.
+A. ATP synthetase
+B. Coenzyme Q
+C. Cytochromes
+D. Mesosomes
+ 134.  Movement of materials across plasma membrane of Amoeba, to engulf the liquid food is
+termed as __________.
+A. Endocytosis
+B. Exocytosis
+C. Phagocytosis
+D. Pinocytosis
+ 135.  At the end of ileum, there is a/an _________ sphincter that opens and closes time
+to time to allow a small amount of residue to enter the large intestine.
+A. hepatic
+B. cardiac
+C. ileocolic
+D. pyloric
+ 136.  Groups of ribosomes associated with rough endoplasmic reticulum and Golgi apparatus
+present in the cell body of neurons, is termed as __________.
+A. Axoplasm
+B. Nissl’s granules
+C. Node
+D. Polysomes
+ 137.  CD4 receptor site is found in all types of cells except:
+A. Helper T cells
+B. MHCH
+C. Brain cells
+D. Suppressor T cells
+ 138.  A Russian scientist discovered that certain diseases could be transmitted by an agent that
+16
+
+===== PAGE 17 [text] =====
+could pass through a very fine filter, which is called:
+A. Bacteria
+B. Fungi
+C. Algae
+D. Viruses
+ 139.  Examples of reverse transcribing diploid single-stranded RNA viruses are:
+A. Hepatitis B
+B. HIV
+C. Rabies
+D. Chicken Pox
+ 140.  Viruses are called non-cellular infectious entities because:
+A. They are pathogens and cause infections
+B. They can replicate inside as well as outside the living cells
+C. They cause infections and can only replicate inside living cells
+D. They have a capsid to infect the host
+ 141.  Which statement is correct about the glycolysis process?
+A. 2 ATP are produced and 2 ATP are consumed
+B. 1 ATP is produced and 2 ATP are consumed
+C. 2 ATP are produced and 1 ATP is consumed
+D. 4 ATP are produced and 2 ATP are consumed
+ 142.  During the light-dependent phase of photosynthesis, the water molecule is broken down
+into:
+A. 2H, 2e and 1/2 O 2
+ B. 4H, 4e and 2 O 2
+ C. 2H, 2e and 2 O 2
+ D. 4H, 2e and 4 O 2
+ 143.  ATP is best defined as:
+A. The molecule that has no role in muscle contraction
+B. The molecule that releases energy when a phosphate molecule is added
+C. The molecule that is only present inside the nucleus
+D. The molecule that releases energy when the phosphate molecule is removed
+ 144.  Erythrose is a type of monosaccharide that is commonly known as:
+A. Triose
+B. Tetrose
+C. Pentose
+D. Heptose
+ 145.  The hypothalamus regulates the signaling molecule like
+A. Granzyme
+B. Spermine
+C. Pyrogen
+D. Prostaglandin
+ 146.  In the electron transport chain, the ultimate electron acceptor is:
+A. NADH
+B. None of these
+C. Oxygen
+D. Cytochrome complex
+17
+
+===== PAGE 18 [text] =====
+147.  The following are viral diseases except:
+A. Hepatitis
+B. Polio
+C. Syphilis
+D. AIDS
+ 148.  The property of water that is important to biological membrane stability is:
+A. Anomalous
+B. Amphoteric
+C. Hydrophobic exclusion
+D. Hydrophobic inclusion
+ 149.  The glycosidic linkage between glucose and fructose is:
+A. Alpha-1, Beta-2
+B. Alpha-1, Beta-4
+C. Alpha-1, Alpha-4
+D. Beta-1,4
+ 150.  Cyclic phosphorylation is stimulated by:
+A. Low level of NADPH
+B. High level of NADPH
+C. Low light intensity
+D. High light intensity
+ 151.  A process by which one glycerol molecule is linked with three fatty acids by the esterifi-
+cation molecule is known as:
+A. Acylglycerol
+B. Wax
+C. Cholesterol
+D. Phospholipids
+ 152.  The layer of the plant cell wall formed at the time of cytokinesis is
+A. Primary wall
+B. Secondary wall
+C. Middle lamella
+D. Tertiary wall
+ 153.  Cell membrane is selectively permeable due to:
+A. Proteins
+B. Cholesterol
+C. Phospholipids
+D. Enzymes
+ 154.  During photorespiration, an acid glycolate is formed, which is converted into glycine by:
+A. Lysosomes
+B. Golgi complex
+C. Peroxisome
+D. Vacuole
+ 155.  The pulmonary volume is an essential part of pulmonary ventilation.  It depends upon
+the:
+A. Physical activity
+B. Body volume
+18
+
+===== PAGE 19 [text] =====
+C. Body composition
+D. Composition of air
+ 156.  The human brain is different from an animal’s brain due to:
+A. The cerebral cortex of the animal’s brain is more developed
+B. The cerebral cortex is absent in the human brain
+C. Cerebral cortex is absent in all animals’ brains
+D. The cerebral cortex of the human brain is more developed
+ 157.  Who receives stimuli and conducts impulses to the cell body?
+A. Axon
+B. Dendrites
+C. Motor neurons
+D. Sensory neuron
+ 158.  A nerve impulse arriving at the axon terminal causes the opening of:
+A. Calcium channel
+B. Potassium channel
+C. Calcium & sodium channels
+D. Chloride channel
+ 159.  The first stable product of the light-independent reaction having 3-carbons is:
+A. 3-phosphoglyceraldehyde
+B. 3-phosphoglyceric acid
+C. 1,3-biphosphate glycerate
+D. Dihydroxyacetone phosphate
+ 160.  A disulfide bridge is found in which biomolecule?
+A. Enzyme
+B. Carbohydrate
+C. Protein
+D. Lipid
+ 161.  The number of spinal nerves that originate from the spinal cord:
+A. 24 nerves
+B. 40 nerves
+C. 48 nerves
+D. 62 nerves
+ 162.  Which of the following helps in long-term memory in humans?
+A. Cerebrum
+B. Medulla
+C. Cerebellum
+D. Hippocampus
+ 163.  The pathway in which water & minerals are stopped by a Casparian strip is known as
+A. Amygdala
+B. Cerebellum
+C. Motor cortex
+D. Occipital lobe
+E. None of the given options
+ 164.  Nicotine stimulates heart rate, blood pressure, and muscular activity because:
+A. It has excitatory effects on acetylcholine receptors
+19
+
+===== PAGE 20 [text] =====
+B. It has inhibitory effects on acetylcholine receptors
+C. It inhibits the synapse between neurons
+D. Causing drop in the heart rate
+ 165.  ______Completes the life cycle in two boats snail, sheep, or man
+A. Liver Fluke
+B. Snail
+C. Earthworm
+D. Tapeworm
+ 166.  Which statement is correct about cnidarians?
+A. They kill the prey with the help of stinging cells
+B. They kill the prey with the help of tentacles
+C. They kill the prey with the help of spicules
+D. They kill the prey with the help of barbs
+ 167.  What are the true characteristics of class Anthozoa?
+A. Mesoglea fibrous, predominantly medusoid
+B. Mesoglea cellular, both polyp & medusa
+C. Mesoglea fibrous, polypoid forms only
+D. Mesoglea, non-cellular, polypoids form
+ 168.  Common characteristics of Hirudinaria are:
+1. Setae & parapodia absent
+2. Setae are present but parapodia absent
+3. Blood suckers are present
+A. 1, 2 & 3
+B. 1 & 3
+C. 1 & 2
+D. 2 & 3
+ 169.  The flatworm that is the endoparasite of humans:
+A. Dugesia
+B. Fasciola
+C. Taenia
+D. Hydra
+ 170.  Which statement about enzymes is essential to the lock & key hypothesis?
+A. Enzyme molecules each have a distinct shape
+B. Enzyme molecules are catalysts
+C. Enzyme molecules can be damaged by high temperature
+D. Enzyme molecules can be damaged by high pH value
+ 171.  The oxygen transported through blood plasma is about:
+A. 1%
+B. 3%
+C. 5%
+D. 7%
+ 172.  Penicillin is a kind of antibiotic that works as
+A. Resistor
+B. Uncompetitive inhibitor
+C. Non-competitive inhibitor
+D. Competitive inhibitor
+20
+
+===== PAGE 21 [text] =====
+173.  All of the following are examples of polysynaptic transmissions except:
+A. Heartbeat
+B. Breathing
+C. Knee jerk
+D. Playing games
+ 174.  The cells which do not secrete/stimulate antibodies:
+A. T lymphocytes
+B. B lymphocytes
+C. T Helper cells
+D. None of these
+ 175.  Use & disuse of the postulate of organs was given by:
+A. Darwin
+B. Wallace
+C. Weismann
+D. Lamarck
+ 176.  All the living entities are created by God, the theory named as:
+A. Theory of natural selection
+B. Theory of survival of fittest
+C. Theory of inheritance of acquired characters
+D. Theory of special creation
+ 177.  Choose the correct flow of impulse transmission in the human heart:
+A. AV node - SA node - Bundle of His - Purkinje fibers
+B. SA node - AV node - Bundle of His - Purkinje fibers
+C. SA node - AV node - Purkinje fibers - Bundle of His
+D. AV node - SA node - Purkinje fibers - Bundle of His
+ 178.  A bone that lies in between the skull & postcranial skeleton is:
+A. Hyoid bone
+B. Incus bone
+C. Malleus bone
+D. Stapes bone
+ 179.  Which of the following is not a non-specific immune response?
+A. HCl
+B. T Cells
+C. Mucus
+D. Spermine
+ 180.  The system that returns lost blood back from the body to the circulatory system is:
+A. Lymphatic system
+B. Digestive system
+C. Cardiovascular system
+D. Immune system
+ 181.  The most abundant type of WBC that reach rapidly at the site of infection are:
+A. Neutrophils
+B. Macrophages
+C. Basophils
+D. Lymphocytes
+21
+
+===== PAGE 22 [text] =====
+182.  The example of carnivorous plants is:
+A. Funaria
+B. Polypodium glycyrrhiza
+C. Pinus
+D. Dionaea muscipula
+ 183.  The Casparian strip is present in:
+A. Epidermis layer
+B. Endodermis layer
+C. Xylem layer
+D. Phloem layer
+ 184.  The thoracic cavity is separated from the abdominal region by:
+A. Peritoneum membrane
+B. Mucous membrane
+C. Diaphragm
+D. Mediastinum
+ 185.  Stimuli such as pressure, touch, stretch, and motion stimulate which of the following
+receptors?
+A. Thermoreceptors
+B. Mechanoreceptors
+C. Gustatory receptors
+D. Olfactory receptors
+ 186.  The situation when two alternative forms are expressed completely is said to have:
+A. Codominance
+B. Sex-influenced traits
+C. Multiple alleles
+D. Incomplete dominance
+E. Sex-limited traits
+ 187.  The bacterium, with a tuft of flagella present at each of the two poles, is called:
+A. Amphitrichous
+B. Lophotrichous
+C. Peritrichous
+D. Monotrichous
+ 188.  What is the correct order of organelles in ultracentrifugation?
+A. Ribosome  →  Nuclei  →  Mitochondria
+B. Lysosome  →  Ribosome  →  Mitochondria
+C. Nuclei →  Mitochondria
+D. Mitochondria  →  Nuclei  →  Golgi bodies
+E. Ribosome  →  Nuclei  →  Golgi bodies
+ 189.  A peptide hormone released from Sertoli cells that inhibits the secretion of FSH is:
+A. Testosterone
+B. GnRH
+C. FSH
+D. Inhibin
+E. Luteinizing hormone
+ 190.  Name the protein complex that stabilizes the separated strand of DNA during replication:
+A. Double Stranded binding proteins
+22
+
+===== PAGE 23 [text] =====
+B. Double-stranded binding enzymes
+C. Single-stranded binding proteins
+D. Single-stranded binding enzyme
+ 191.  Which of the following is not essential for photosynthesis?
+A. Oxygen
+B. Chlorophyll
+C. ATP
+D. Light
+ 192.  Which size of sponge can filter an entire residential pool in one day?
+A. Tennis ball-sized
+B. Ladle-sized
+C. Basketball-sized
+D. Hockey ball-sized
+E. Teaspoon-sized
+ 193.  Proteins that cause disease in humans and animals are called:
+A. Prions
+B. Viroid
+C. Prophage
+D. Bacteriophage
+E. Antigens
+ 194.  Koshland proposed a model for enzymes with the name of ”induced fit model” in the year:
+A. 1959
+B. 1952
+C. 1954
+D. 1956
+E. 1949
+ 195.  Why do ribosomes require Mg
+2+
+ions?
+A. To synthesize protein
+B. To transport amino acid to ribosome
+C. To stabilize the ribosomal structure
+D. To develop mRNA molecules
+E. To break down RNA molecules
+ 196.  Hemoglobin fails to carry sufficient oxygen, leading to the death of a person then Glutamic
+acid is replaced by valine at which position?
+A. 3rd position
+B. 6h position
+C. 5th position
+D. 4th position
+ 197.  The formation of hard uric acid crystals in the joints is identified as:
+A. Rheumatoid arthritis
+B. Ankylosing spondylitis
+C. Osteoarthritis
+D. Callus
+E. Gout
+ 198.  Which virus kills cancer cells and aids immunity?
+A. Saccharomyces
+23
+
+===== PAGE 24 [text] =====
+B. Lactobacillus
+C. Penicillium
+D. Lymph Bacterium
+E. Oncolytic
+ 199.  The pigment in the muscles responsible for the binding of oxygen is:
+A. Oxyhemoglobin
+B. Plasmin
+C. Myoglobin
+D. Heme
+E. Hemoglobin
+ 200.  In Gram -ve bacteria, the peptidoglycan layer is:
+A. Condensed
+B. Thick
+C. Moderate
+D. Thin
+E. Entangled
+ 201.  The human enzymes are highly active at about:
+A. 8
+◦
+C
+B. 15
+◦
+C
+C. 37
+◦
+C
+D. 45
+◦
+C
+E. 55
+◦
+C
+ 202.  The locomotion in segmented worms is brought about by:
+A. True Pods
+B. Pseudopodia
+C. Setae
+D. Peritrichous flagella
+ 203.  The type of carbohydrates, made up of 6 to 10 monosaccharides, which are comparatively
+less sweet in taste and less soluble in water, are called:
+A. Oligosaccharides
+B. Monosaccharides
+C. Starch
+D. Cellulose
+E. Polysaccharides
+ 204.  The technique is used to determine the growth of bacteria, rate of photosynthesis, and
+minute quantity of DNA:
+A. Electrophoresis
+B. Micrometry
+C. Microscopy
+D. Chromatography
+E. Spectrophotometry
+ 205.  Which of the following is an example of a sub-viral particle that infects plants?
+A. Prion
+B. Viroid
+C. Bacteriophage
+D. Infectious protein
+24
+
+===== PAGE 25 [text] =====
+206.  In heterotrophs, during digestion, macromolecules are broken into monomers by hydrolysis
+with the help of:
+A. Chymosin
+B. Gastrin
+C. Rennin
+D. Hydrolytic enzyme
+E. Endonuclease
+ 207.  Animals that have a ladder-type nervous system, consisting of two nerve cords and con-
+necting nerves that look like a ladder, belong to the phylum:
+A. Protozoa
+B. Coelenterata
+C. Cnidarian
+D. Porifera
+E. Platyhelminthes
+ 208.  The term enzyme was coined by:
+A. Darwin
+B. Lamarck
+C. Friedrich Wilhelm Kuhn
+D. Mendel
+E. Thomas Cech
+ 209.  Which lipophilic hormone is found in every tissue of the body and is involved in dealing
+with inflammation, blood flow, and protection from injury?
+A. Estradiol
+B. Aldosterone
+C. Testosterone
+D. Prostaglandins
+E. Oestrogen
+ 210.  Hardy-Weinberg Equation is:
+A.  p
+2
++ 2 pq  +  q
+2
+= 1
+ B.  p  + 2 pq  +  q  = 1
+ C.  p  + 2 pq  +  q  −  0
+ D.  2 p  +  q
+2
+= 1
+ E.  2 p  + 2 q  = 1
+ 211.  F.C Steward used this plant for his experiment i.e (tissue culture):
+A. Radish
+B. Corn
+C. Maize
+D. Carrot
+E. Mango
+ 212.  Histone proteins are rich in:
+A. Basic amino acid
+B. Acidic fatty acid
+C. Başic citric acid
+D. Acidic amino acid
+ 213.  The site of maturation and storage of sperms is:
+A. Seminal vesicles
+25
+
+===== PAGE 26 [text] =====
+B. Scrotum
+C. Testes
+D. Epididymis
+E. Vasa deferentia
+ 214.  A disease resulting in complete lack of spermatozoa in ejaculate is:
+A. Azoospermia
+B. Obstruction
+C. Oligospermia
+D. Zoospermia
+E. Ejaculation disorder
+ 215.  The type of bacteria which oxidize CO into CO2 is:
+A. Norcardia salmonicolor
+B. Hydrogenomonas
+C. Pseudomonas
+D. Thiobacillus
+E. Azobacter
+ 216.  What structure holds sister chromatids together?
+A. Gene
+B. Nucleosome
+C. Centrosome
+D. Centromere
+ 217.  The most widely accepted explanation for ascent of sap is:
+A. Role of root pressure
+B. Transpiration
+C. Capillarity
+D. Role of atmospheric pressure
+E. Cohesion and transpiration pull
+ 218.  In which of the following environments are plants, with aerenchyma, most likely to be
+found?
+A. Mesophytes
+B. Sciophytes
+C. Xerophytes
+D. Hydrophytes
+E. Halophytes
+ 219.  Each helix of DNA is made up of four types of nucleotides and both helices are comple-
+mentary to each other i.e. if one helix contains Adenine the opposite helix will contain:
+A. Histidine
+B. Uracil
+C. Cytosine
+D. Thymine
+ 220.  Bacteriophages escape from host cells by the activity of:
+A. Non-Ribosome
+B. Lysozyme
+C. Peroxisome
+D. Lysosome
+ 221.  Which soft-bodied animal is usually Ambisexual?
+26
+
+===== PAGE 27 [text] =====
+A. Tapeworm
+B. Earthworm
+C. Jellyfish
+D. Snail
+E. Oyster
+ 222.  The number of teeth in deciduous and permanent teeth is:
+A. 21 and 32 respectively
+B. 18 and 22 respectively
+C. 12 and 32 respectively
+D. 10 and 32 respectively
+E. 20 and 32 respectively
+ 223.  Which hormone is responsible to convert the ruptured follicle into a yellowish glandular
+mass known as corpus luteum?
+A. FSH
+B. ACTH
+C. DHT
+D. LH
+E. TSH
+ 224.  Phage genome incorporated with host DNA is called:
+A. Bacteriophage
+B. Viroids
+C. Prophage
+D. Prions
+ 225.  Plants oxidize sugar in chloroplasts during the day without production of energy.  This
+process is called:
+A. Photorespiration
+B. Oxidative phosphorylation
+C. Non-cyclic photophosphorylation
+D. Cyclic oxidative phosphorylation
+ 226.  Sufficient depolarization in neurolemma results in:
+A. Potassium leakage
+B. Resting membrane potential
+C. Action potential
+D. Repolarization
+E. Sub-threshold potential
+ 227.  Fusion of two genetically dissimilar parents through artificial pollination is:
+A. Selection
+B. Acclimatization
+C. Hybridization
+D. Evolution
+E. Back crossing
+ 228.  In the flowering plant, food is translocated in the form of:
+A. Starch
+B. Sucrose
+C. Glucose
+D. Sugar
+E. Fructose
+27
+
+===== PAGE 28 [text] =====
+229.  Which reaction is also known as Z-scheme?
+A. Oxidative phosphorylation
+B. Cyclic photophosphorylation-
+C. Non-cyclic oxidative phosphorylation
+D. Non-cyclic photephosphorylation
+ 230.  In gel electrophoresis, how do molecules migrate through the gel?
+A. Under the influence of agar
+B. By diffusion
+C. Under the influence of an electric field
+D. Active transport
+E. By osmosis
+ 231.  In carbohydrates, hydrogen and oxygen are present in the simple ratio of:
+A. 2:1
+B. 3:1
+C. 1:1
+D. 3:4
+E. 1:3
+ 232.  Which of the pigments are common in both humans and plants?
+A. Carotenoids
+B. Fucoxanthin
+C. Xanthophyll
+D. Chlorophyll
+ 233.  Two different gene pairs, located at different loci, all work for the same trait and express
+in an additive manner. This phenomenon is called:
+A. Codominance
+B. Polygenic inheritance
+C. Multiple alleles
+D. Incomplete dominance
+E. Epistasis
+ 234.  Isolation of cellular components to determine their structure and chemical composition is:
+A. Cell fractionation
+B. Chromatography
+C. Microscopy
+D. Spectrometry
+E. Electrophoresis
+ 235.  The type of cancer common in young men between the ages of 15 and 34 that has a high
+cure rate with early treatment is:
+A. Skin cancer
+B. Lung cancer
+C. Blood cancer
+D. Lymph cancer
+E. Testicular cancer
+ 236.  This process inhibits the metabolism and growth of anaerobic microbes used for the treat-
+ment of gas gangrene.
+A. Desiccation
+B. Radiation
+28
+
+===== PAGE 29 [text] =====
+C. Hyperbaric oxygen therapy
+D. High-pressure process
+E. Lyophilization
+ 237.  The branching network-like arrangement of cardiac muscles is called:
+A. Epimysium
+B. Syndesmosis
+C. Gomphosis
+D. Sarcolemma
+E. Syncytium
+ 238.  Molecules that bind to an enzyme away from the active site and increase the function of
+that active site are known as:
+A. Activation energy without enzyme
+B. Energy of reactants
+C. Activation energy with enzyme
+D. Energy of product
+E. Allosteric activators
+ 239.  The number of oxygen molecules that are transported by one hemoglobin molecule is:
+A. 1
+B. 4
+C. 3
+D. 2
+E. 5
+ 240.  The top milk-producing animal is:
+A. Nili-Ravi
+B. Bhadawari
+C. Godavari
+D. Blue-Ravi
+E. Jaffrabadi
+ 241.  Which one of the following is the precursor for the synthesis of testosterone, progesterone,
+and estrogens?
+A. Choline
+B. Cholesterol
+C. Oil
+D. Waxes
+E. Albumin
+ 242.  A neural cable extending from the brain down through the backbone and enclosed in the
+vertebral column is called:
+A. Meninges
+B. Spinal cord
+C. Axon
+D. Brainstem
+E. Hindbrain
+ 243.  Which of the following accurately describes Helicobacter pylori?
+A. Flagellated rod-shaped bacterium
+B. Flagellated chain bacterium
+C. Flagellated spiral-shaped bacterium
+29
+
+===== PAGE 30 [text] =====
+D. Non-flagellated spiral-shaped bacterium
+E. Non-flagellated rod-shaped bacterium
+ 244.  Water has a very high heat of vaporization, i.e.:
+A. 274 kcal/kg
+B. 374 kcal/kg
+C. 474 kcal/kg
+D. 574 kcal/kg
+E. 674 kcal/kg
+ 245.  Which cells are responsible for the formation of cartilage?
+A. Neurosecretory cells
+B. Lymphocytes
+C. Osteocytes
+D. Leukocytes
+E. Chondrocytes
+ 246.  Behavioral responses are controlled by:
+A. Pituitary gland
+B. Cerebellum
+C. Thalamus
+D. Amygdala
+E. Hippocampus
+ 247.  In skeletal muscles, which tube runs perpendicularly and is connected with the sarcoplas-
+mic reticulum?
+A. Troponin
+B. T-tubules
+C. Monochondrion
+D. Myosin
+E. Actin
+ 248.  The active site of the enzyme is the region that:
+A. Binds with the product of catalytic reaction
+B. Is involved in catalytic reactions
+C. Is inhibited by coenzymes and cofactors
+D. Binds allosteric regulators of the enzyme
+E. Is inhibited by coenzymes only
+ 249.  Frostbites are due to:
+A. Fluid retention
+B. Vasodilation
+C. Muscular expansion
+D. Vasoconstriction
+E. Vascular contraction
+ 250.  In which part of the brain are a set of neurosecretory cells found that exert control over
+the anterior pituitary gland by secreting, releasing, and inhibiting hormones?
+A. Pons
+B. Hypothalamus
+C. Hippocampus
+D. Amygdala
+E. Midbrain
+30
+
+===== PAGE 31 [text] =====
+251.  It transports oxygen from the lungs to every tissue of the body.
+A. Hemoglobin
+B. Proteins
+C. Hormones
+D. Lipids
+E. Antibodies
+ 252.  It is a condition of blindness where a person cannot distinguish blue color.
+A. Protanopia
+B. Monochromacy
+C. Dichromacy
+D. Deuteranopia
+E. Tritanopia
+ 253.  Which function cannot be attributed to plasma membrane lipids?
+A. Recognition of cells having non-self surface marker
+B. Maintaining cell membrane flexibility
+C. Control of metabolic reaction across cell membrane
+D. Binding ligands for intracellular response
+ 254.  Follow the route of pepsinogen secreted by zymogen cells:
+A. SER  →  Mitochondria  →  Golgi complex  →  Secretory vesicles
+B. RER  →  SER  →  Golgi complex  →  Secretory vesicles
+C. SER  →  RER  →  Golgi complex  →  Secretory vesicle
+D. Golgi complex  →  RER  →  SER  →  Secretory vesicles
+ 255.  Less reactivity of sucrose is due to its:
+A. High solubility in water
+B. Polar nature
+C. Unavailability of functional group
+D. Alpha 1-2 Glycosidic linkage
+ 256.  Sucrose is used as a transport carbohydrate instead of glucose because:
+A. It is a disaccharide
+B. It is a non-reducing sugar
+C. It is soluble in water
+D. It does not change the osmotic potential of water
+ 257.  Corona Virus is an enveloped virus.  Hand sanitizers and surface cleaners were recom-
+mended to avoid the Covid epidemic.  Which property of the coronavirus made these
+products effective?
+A. pH Sensitivity
+B. Heat sensitivity
+C. ss RNA genome
+D. Hypotonicity
+ 258.  Proteins with tertiary structure are helpful in:
+A. Carrying messages from glands to target organs
+B. Maintaining epithelial lining of skin
+C. Making the matrix of connective tissue
+D. Helping muscle contraction
+ 259.  Rebounding is the process of straightening curly hair. Which bond is targeted by oxidizing
+agents used during this process?
+31
+
+===== PAGE 32 [text] =====
+A. Peptide bond
+B. Ionic bond
+C. Disulphide bridge
+D. Hydrogen bond
+ 260.  Ions of heavy metals are harmful to living organisms because of their ability to:
+A. Cleave nucleic acid
+B. Interfere with fat metabolism
+C. Break glycosidic bonds
+D. Destabilize proteins
+ 261.  Which mechanism would be compromised in the absence of cytochrome complex during
+the light reaction of photosynthesis?
+A. Reduction of reaction center chlorophyll
+B. Photolysis of water
+C. Oxidation of primary electron receptor
+D. Establishment of proton gradient across the thylakoid membrane
+ 262.  During glycolysis, isomerization takes place in the formation of:
+A. Dihydroxyacetone phosphate and G3P
+B. G3P and fructose 6 phosphate
+C. PEP and pyruvate
+D. Fructose 6 phosphate and 3 phosphoglycerate
+ 263.  Presence of PEP carboxylase in C 4  plants enables them to avoid photorespiration due to:
+A. Presence of enzyme in high concentration
+B. Absence of Rubisco
+C. PEP carboxylase being strictly carboxylase
+D. High yield of enzyme
+ 264.  An enzyme is capable of acting on a wide range of related substrates.  Which of the
+following is a property of this enzyme?
+A. Inflexible active site
+B. Regulatory enzyme
+C. Non-regulatory enzyme
+D. Highly specific enzyme
+ 265.  All are the characteristics responsible for better survival of encapsulated bacteria except:
+A. High pathogenicity
+B. Withstand dehydration
+C. Strict adhesion to internal surfaces
+D. Easy recognition by host
+ 266.  Probiotics in infant formula milk are the normal bacterial flora to humans. They keep the
+babies healthy by doing all of the following actions except:
+A. Produce important vitamins
+B. Kill pathogenic bacteria
+C. Prevent colonization of pathogens
+D. Enhance immunity
+ 267.  Activation of all of the following enzymes need a regulatory molecule except:
+A. Pepsinogen
+B. Trypsinogen
+32
+
+===== PAGE 33 [text] =====
+C. Erpsin
+D. Chymotrypsinogen
+ 268.  Weakened papillary muscles of the right ventricle would result in a constant backflow of
+blood into:
+A. Right atrium
+B. Left atrium
+C. Left ventricle
+D. Right ventricle
+ 269.  A person with a removed gall bladder experiences difficulty in fat digestion due to:
+A. Absence of Bile
+B. Uncontrolled release of Bile
+C. Reduced alkalinity of bile
+D. Absence of bile pigments
+ 270.  Enzyme catalase protects the plant’s cell from:
+A. Dehydration
+B. Photorespiration
+C. Toxic effect of alcohol metabolism
+D. Protein loss
+ 271.  Which of the following set of characteristics are related to veins?
+A. Valves: Present, Wall thickness: , Diameter: 40-50  μ m
+B. Valves: Absent, Wall thickness: Thick, Diameter: 40-50  μ m
+C. Valves: Present, Wall thickness: Two cell thick, Diameter: 40-50  μ m
+D. Valves: Absent, Wall thickness: one cell, Diameter: 40-50  μ m
+ 272.  Which of the following would not be compromised in the absence of the lymphatic system?
+A. Blood pressure
+B. Oxygen-carrying capacity of blood
+C. Blood composition
+D. Defense mechanism
+ 273.  During the Covid-19 epidemic, the plasma of recovered patients was injected into Covid
+patients.  This proved quite effective.  Which component of plasma do you think was
+responsible for this:
+A. Plasminogen
+B. Interleukin-I
+C. Interferons
+D. Antibodies
+ 274.  Choose the one which is an example of artificial active immunity:
+A. Fetus receiving antibodies of mother through the placenta
+B. Mother receiving antibodies
+C. Baby receiving MMR shots
+D. Prevention of a disease due to previous infection
+ 275.  Which of the following types of T cells are required for the activation of B cells?
+A. Helper T cells
+B. Cytotoxic T cells
+C. Suppressor T cells
+D. Memory T cells
+33
+
+===== PAGE 34 [text] =====
+276.  What is the fate of a neurotransmitter after the transmission of nerve impulse across a
+synapse?
+A. It is taken into the post-synaptic neuron
+B. Remains bound to post-synaptic membrane
+C. Remains stay in the synaptic cleft
+D. Broken down by enzymes
+ 277.  Which immediate change is brought about in the post-synaptic membrane on binding
+with excitatory neurotransmitter?
+A. Calcium gates open
+B. Sodium gates open
+C. Sodium potassium pump ceases to work
+D. Sodium gates close
+ 278.  During the conduction of nerve impulse, hyperpolarization would not occur if:
+A. Sodium gates didn’t close in time
+B. Potassium gates were not so leaky
+C. Sodium potassium pump stopped working
+D. Calcium gates open instantly
+ 279.  Which of the following is a characteristic of electrical synapse?
+A. Presence of neurotransmitters
+B. Transmission of nerve impulse
+C. Sodium potassium gradient
+D. Absence of neurotransmitter
+ 280.  Which option given below characterizes the refractory period?
+A. Reversal of charges across the neural membrane
+B. Change in the type of ions across the membrane
+C. Next impulse cannot be conducted
+D. Membrane potential  ± 50mV
+ 281.  During the complex activity of flight, birds require the coordination of many skeletal
+muscles. Which part of their brain has to be well developed?
+A. Amygdala
+B. Cerebrum
+C. Cerebellum
+D. Thalamus
+ 282.  Which part of the brain is actively used by a mathematician trying to formulate a new
+equation?
+A. Hippocampus
+B. Cerebrum
+C. Amygdala
+D. Pons
+ 283.  A desert mammal faces severe dehydration on a hot sunny day. Which internal condition
+would lead to the secretion of ADH?
+A. High pressure of blood
+B. High osmotic pressure of blood
+C. Low blood pressure
+D. Low osmotic pressure of blood
+ 284.  Which disorder would be diagnosed by a doctor on seeing a patient with thick and dry
+34
+
+===== PAGE 35 [text] =====
+skin, puffy eyes, and low metabolic rate?
+A. Cretinism
+B. Cushing disease
+C. Myxedema
+D. Addison’s disease
+ 285.  Choose the mismatched pair:
+A. Graffian follicle - progesterone
+B. ICSH - interstitial cell
+C. Estrogen - inhibits FSH
+D. LH - ovulation
+ 286.  Which of the following is an example of a negative feedback mechanism?
+A. Aggregation of platelets during wound healing
+B. Labour contraction
+C. Milk secretion during suckling
+D. Control of body temperature
+ 287.  Most of the carbon dioxide in blood is transported as bicarbonate ions. Choose the event
+not taking place during gaseous exchange at the tissue level:
+A. Formation of oxyhemoglobin
+B. Formation of HHb
+C. Formation of sodium bicarbonate
+D. Chloride shift
+ 288.  All are related to inter neuron except:
+A. It passes information to the brain
+B. It passes information to sensory neurons
+C. It synapses with the axon of sensory neurons
+D. It is present in gray matter
+ 289.  Which one is the function of plasma membrane proteins?
+A. Restrict entry of polar molecules
+B. Prevention of freezing during cold weather
+C. Movement of ions in and out of the cell
+D. Maintenance of membrane flexibility
+ 290.  A lizard detaches its tail when attacked by a predator. This is an example of:
+A. Autophagy
+B. Autotomy
+C. Phagocytosis
+D. Intracellular digestion
+ 291.  Choose the option showing the correct set of characteristics for intermediate filaments:
+A. Diameter: 8-10 nm, Composition: Vimentin, Function: Mechanical support
+B. Diameter: 0.2-25  μ m, Composition: Vimentin, Function: Cilia flagella
+C. Diameter: 8-10 nm, Composition: Tubulin, Function: Muscle contraction
+D. Diameter: 7 nm, Composition: Tubulin, Function: Cyclosis
+ 292.  Nucleic proteins are involved in:
+A. Cell to cell recognition
+B. Passing hereditary information to the next generation
+C. Ensuring fast speed of nerve impulse
+D. Acting as a cell surface marker
+35
+
+===== PAGE 36 [text] =====
+293.  If the reproductive cycle of a female starts on 10th of July, the ovulation is most likely to
+occur on:
+A. 1st August
+B. 28th of July
+C. 24th of July
+D. 5th of August
+ 294.  Which of the following would be produced as a result of reduction division during game-
+togenesis?
+A. Primary oocyte
+B. Primary spermatocyte
+C. Secondary oocyte
+D. Oogonium
+ 295.  What will be the probability of purple and terminal flower in Pea plant in F 2  generation
+if we cross true breeding (purple axial flower plant) with (white terminal flower plant)?
+A. 3/16
+B. 9/16
+C. 1/16
+D. 1/2
+ 296.  A carrier female for hemophilia is married to an affected male.  What would be the
+probable percentage for their sons to be affected?
+A. 50%
+B. 100%
+C. 25%
+D. 0%
+ 297.  Which of the following is not related to ABO blood group system?
+A. It is an example of multiple alleles
+B. I
+A
+I
+A
+and I
+B
+I
+B
+are codominant
+C. It doesn’t code for any antigen
+D. It obeys Mendel’s laws of inheritance
+ 298.  Which of the following options is correct for pattern baldness?
+A. It is a sex-linked trait
+B. Occurs due to hormonal differences between sexes
+C. Heterozygous male is normal
+D. Homozygous female is normal
+ 299.  You must have often heard about the hamstring injury of players. Which of the following
+is correct about hamstring muscles?
+A. It is an extensor muscle
+B. Its insertion is on tibia
+C. Originate from pelvic girdle and top of femur
+D. Originate from ilium and femur
+ 300.  Choose the correct, for muscle in relaxed position:
+A. Exposed binding sites on actin
+B. Broad H-zone in sarcomere
+C. Formation of cross bridges
+D. Ca
+2+
+released in cytosol
+ 301.  Children of a mason do not inherit strong muscles developed by the father due to hard
+36
+
+===== PAGE 37 [text] =====
+labor. This is an example of:
+A. Survival of the fittest
+B. Overproduction of offspring
+C. Not inheriting acquired characters
+D. Use and disuse of organs
+ 302.  Fats and proteins can be used as respiratory fuel.  Which of the following serves as a
+common molecule produced through their catabolism:
+A. Acetyl CoA
+B. Pyruvate
+C. G3P
+D. Lactate
+ 303.  Which of the following viruses has a double-stranded DNA genome?
+A. Rubella
+B. Influenza
+C. HIV
+D. Smallpox
+ 304.  ________ is spread through sexual contact.
+A. Gonorrhea
+B. Influenza
+C. Tuberculosis
+D. Cholera
+ 305.  The peptidoglycan cell wall is specific to:
+A. Amoeba
+B. Bacteria
+C. Protozoa
+D. Virus
+ 306.  The cells found in the lacunae of the bone are called:
+A. Chondrocytes
+B. Osteoblasts
+C. Osteoclasts
+D. Osteocytes
+ 307.  Where are spindle fibres attached on a chromosome during cell division?
+A. Centromere
+B. Histone proteins
+C. Nucleolus
+D. Telomere
+ 308.  The ________ surrounds the muscle fiber of the skeletal muscle:
+A. Cytoplasm
+B. Myofibrils
+C. Endomysium
+D. Sarcoplasm
+ 309.  Which organelle contributes towards steroid production?
+A. Endoplasmic Reticulum
+B. Golgi apparatus
+C. Lysosome
+D. Ribosomes
+37
+
+===== PAGE 38 [text] =====
+310.  What happens to calcium when skeletal muscles recover from contraction?
+A. Released from the sarcoplasmic reticulum
+B. Released from the myosin head
+C. Pumped into the sarcoplasmic reticulum
+D. Exchanged for sodium ions
+ 311.  The lysosomes found in eukaryotes contain:
+A. Hydrolytic enzymes
+B. Meiotic enzymes
+C. Oxidative enzymes
+D. Mitotic enzymes
+ 312.  Which of the following blood groups has anti-A and anti-B antibodies in the serum?
+A. A
+B. AB
+C. B
+D. O
+ 313.  Plasma membrane is differentially permeable due to the presence of:
+A. Carbohydrates
+B. Lipids
+C. Proteins
+D. Vitamins
+ 314.  What is the primary outcome of crossing over during prophase of meiosis I?
+A. Chromosomes duplicate without any exchange of parts.
+B. Homologous chromosomes exchange different pairs leading to recombinant chromatids
+and increased genetic variation.
+C. Homologous chromosomes exchange identical parts, resulting in no genetic variation.
+D. Non-homologous chromosomes exchange parts.
+ 315.  The genetic makeup that your parents have transferred to you for your hair color makes
+up your:
+A. Genotype
+B. Karyotype
+C. Phenotype
+D. None of the above
+ 316.  The following function/activity is NOT controlled by the autonomic nervous system:
+A. Cardiac muscle contraction
+B. Salivation
+C. Smooth muscle contraction
+D. Thoughts and emotions
+ 317.  Carnivorous plants have evolved mechanisms for trapping and digesting small animals.
+The product of this digestion is used to supplement the plant’s supply of:
+A. Carbohydrates
+B. Lipids
+C. Nitrates
+D. Water
+ 318.  A motor neuron:
+A. Carries impulse from effectors to CNS
+B. Carries impulse from receptors to CNS
+38
+
+===== PAGE 39 [text] =====
+C. Carries impulse from CNS to muscles
+D. Connects sensory nerves to ganglions
+ 319.  Which is true for an X-linked dominant trait?
+A. All female offspring of the affected father will be affected.
+B. Half of the female offspring of the affected father will be affected.
+C. No male offspring of an affected mother will be affected.
+D. No female offspring of the affected father will be affected.
+ 320.  Diffusion of ________ across the post synaptic membrane causes it to depolarize:
+A. Calcium ions
+B. Chloride ions
+C. Potassium ions
+D. Sodium ions
+ 321.  Malpighian tubules are found in:
+A. Earthworm
+B. Grasshopper
+C. Leech
+D. Slug
+ 322.  A reflex action does not involve the:
+A. Brain
+B. Motor neuron
+C. Sensory neuron
+D. Spinal cord
+ 323.  What directly triggers the activation of natural killer cells?
+A. Free radicals
+B. Hydrogen peroxide
+C. Interferons
+D. Oxygen
+ 324.  What happens to the enzyme after an enzyme-catalyzed reaction?
+A. Reduced to inactive form
+B. Becomes inert
+C. Changes into substrate
+D. Used for another reaction
+ 325.  Catalase can be activated at pH:
+A. 1
+B. 3
+C. 5
+D. 7
+ 326.  Sharks belong to class:
+A. Chondrichthyes
+B. Osteichthyes
+C. Urochordata
+D. Coelenterata
+ 327.  Which of the following is NOT true about plasmids found in Streptococcus?
+A. Carry fewer genes than the chromosome
+B. Replicate autonomously from the chromosome
+39
+
+===== PAGE 40 [text] =====
+C. They are considered as genetic elements
+D. The bacterial chromosome depends on plasmids for replication
+ 328.  Enzymatic activity can be inhibited by?
+A. Heavy metal ions
+B. Light
+C. Acid
+D. Base
+ 329.  Canal system is a characteristic of:
+A. Cnidarians
+B. Protozoans
+C. Porifera
+D. Segmented worms
+ 330.  Which of the following bacteria produces endospores?
+A. Both gram-negative and positive bacteria
+B. Gram-negative
+C. Gram-positive
+D. Mycobacteria
+ 331.  When inhibitor competes with substrate for the active site, it is:
+A. Non-competitive inhibition
+B. Competitive inhibition
+C. Irreversible inhibition
+D. Allosteric inhibition
+ 332.  Mantle is the feature of
+A. Annelids
+B. Arthropods
+C. Echinoderms
+D. Molluscs
+ 333.  Wings of birds and that of flying lizards provide evidence of:
+A. Convergent evolution
+B. Divergent evolution
+C. No evolution
+D. Same origin
+ 334.  The production of energy is:
+A. Faster in anaerobic respiration
+B. Faster in aerobic respiration
+C. The same in both types of respiration
+D. Not associated with respiration
+ 335.  The embryological stages of ______ show similarity in anatomical features.
+A. All living things
+B. All non-vertebrates
+C. All vertebrates
+D. Human, jellyfish, and mouse
+ 336.  The pathway to the breakdown of glucose, carried out by microorganism, is called:
+A. Lactic acid fermentation
+B. Alcoholic fermentation
+40
+
+===== PAGE 41 [text] =====
+C. Cellular respiration
+D. None of the above
+ 337.  _______ is used in the production of Humulin.
+A. Fungi
+B. Bacteria
+C. Protozoa
+D. Virus
+ 338.  Which enzyme is secreted in the active form?
+A. Amylase
+B. Lipase
+C. Peptidase
+D. Protease
+ 339.  Chromosome is typically made up from a combination of:
+A. DNA and protein
+B. DNA and RNA
+C. RNA and lipids
+D. RNA and proteins
+ 340.  Which of the following does NOT relate to smooth muscles?
+A. Controlled by the autonomic nervous system
+B. Have spindle-shaped cells
+C. Line the wall of the heart
+D. Lack striations
+ 341.  Which cytoplasmic organelle makes their own proteins?
+A. Chromosomes
+B. Golgi apparatus
+C. Mitochondria
+D. Smooth endoplasmic reticulum
+ 342.  Which hormone stimulates the secretion of gastric juice?
+A. Cholecystokinin
+B. Gastrin
+C. Insulin
+D. Secretin
+ 343.  Which term best describes an organism’s physical characteristics?
+A. Allele
+B. Genetic code
+C. Genotype
+D. Trait
+ 344.  The active movement of mitochondria in the cytoplasm is due to:
+A. Cyclosis
+B. Endoplasmic streaming movements
+C. Golgi apparatus
+D. Transfer RNA
+ 345.  In an inflammatory response, bradykinin causes?
+A. Activation of natural killer cells
+B. Blockage in blood vessels
+41
+
+===== PAGE 42 [text] =====
+C. Constriction of blood vessels
+D. Dilation of blood vessels
+ 346.  What will happen with the addition of salt to water?
+A. Water potential will increase
+B. Water potential will not remain the same due to addition of solute, hence this option
+is incorrect.
+C. Osmotic potential will increase
+D. Osmotic potential will remain the same
+ 347.  Which part of the brain is controlling your sense of balance?
+A. Amygdala
+B. Cerebellum
+C. Hippocampus
+D. Medulla oblongata
+ 348.  Which of the following is an example of passive immunity?
+A. Antibodies from mother’s milk
+B. Previous chickenpox infection
+C. Inactivated polio vaccine
+D. Live polio vaccine
+ 349.  The neurotransmitter ________ is hydrolyzed by monoamine oxidase:
+A. Acetylcholine
+B. Adrenaline
+C. Serotonin
+D. Glutamate
+ 350.  A bacteria without flagella is called:
+A. Amphitrichous
+B. Atrichous
+C. Lophotrichous
+D. Peritrichous
+ 351.  Most of the neurons in the CNS are:
+A. Bipolar
+B. Multipolar
+C. Pseudo unipolar
+D. Unipolar
+ 352.  Which of the following is not true about viruses?
+A. Contain DNA
+B. Can replicate on their own
+C. Can infect bacteria
+D. They have a sub-cellular structure
+ 353.  Antibiotics can be used against:
+A. Herpes simplex
+B. Influenza
+C. Polio
+D. Salmonella typhi
+ 354.  The genetic code is bound by a lipid membrane in:
+A. Enterovirus
+42
+
+===== PAGE 43 [text] =====
+B. Hepatitis A virus
+C. Flu virus
+D. Polio virus
+ 355.  How do enzymes enable the conversion of substrates into products by?
+A. Changing equilibrium in the direction of the substrate
+B. Increase the activation energy
+C. Increase the substrate concentration
+D. Lowering the activation energy
+ 356.  The _______ in semen facilitate the transport of sperms.
+A. Androgen
+B. Prostaglandins
+C. Oxytocin
+D. Testosterone
+ 357.  The process of ATP synthesis through a combination of chemical and osmotic events is
+known as:
+A. Fermentation
+B. Glycolysis
+C. Oxidative phosphorylation
+D. Oxidation of pyruvate to acetyl CoA
+ 358.  Acidity of urine is neutralized by?
+A. Cowper’s gland
+B. Prostate gland
+C. Seminal vesicle
+D. Vas deferens
+ 359.  According to Lamarckism, the basis of evolution is:
+A. Inheritance of acquired characteristics
+B. Mutation
+C. Natural selection
+D. Survival of the fittest
+ 360.  Where are the enzymes required for the replication of HIV found?
+A. Surrounding the viral core
+B. Inside the capsid
+C. In the protein spikes
+D. Outside the capsid
+ 361.  The corpus luteum is essentially formed from:
+A. Graafian follicle
+B. Ovum
+C. Oogonium
+D. Oocyte
+ 362.  What best describes the hind leg bones seen in the baleen whale?
+A. Analogous to the fin of living fish
+B. Fossil structure from an extinct animal
+C. Homologous structure of the wings of a bat
+D. Vestigial structures that had a function in an ancestor
+ 363.  The outer layer of uterus is called as:
+43
+
+===== PAGE 44 [text] =====
+A. Endometrium
+B. Myometrium
+C. Mesometrium
+D. Perimetrium
+ 364.  Which is true about the cells found in gastric glands lining the stomach wall?
+A. Chief cells secrete intrinsic factor
+B. Parietal cells secrete pepsinogen
+C. Parietal cells secrete intrinsic factor
+D. Hormonal secretions activate the stomach lining
+ 365.  Viruses can not:
+A. Crystallize
+B. Mutate
+C. Excrete
+D. Infect bacteria
+ 366.  Optimum pH for pancreatic lipase is:
+A. 2
+B. 4
+C. 6
+D. 8
+ 367.  Sugarcane contains _______.
+A. Fructose
+B. Glucose
+C. Sucrose
+D. Ribose
+ 368.  Sickle cell anaemia results from:
+A. Reduction in oxygen-carrying capacity of haemoglobin
+B. Linkage between the polypeptide chains in the haemoglobin molecule
+C. Single amino acid substitution in the haemoglobin molecule
+D. Viral infections of RNA viruses
+ 369.  What is the ester of fatty acids and long-chain alcohol called?
+A. Phospholipid
+B. Glycerol
+C. Acylglycerol
+D. Wax
+ 370.  Which is incorrect about the globular proteins?
+A. Are spherical in shape
+B. Soluble in water
+C. Abundantly found in hair
+D. Have polypeptide chains
+ 371.  Lipids, which do not contain fatty acid are:
+A. Phosphatidic acids
+B. Steroids
+C. Waxes
+D. Neutral lipids
+ 372.  During which stage of bacteriophage replication, lysozyme is involved?
+44
+
+===== PAGE 45 [text] =====
+A. Adsorption
+B. Attachment
+C. Multiplication
+D. Penetration
+ 373.  Who purified filterable agents for the first time?
+A. Charles Chamberland
+B. Ivanowski
+C. Louis Pasteur
+D. Stanley
+ 374.  In eukaryotic cells, autophagosomes are being originate from:
+A. Endoplasmic reticulum
+B. Golgi bodies
+C. Mitochondria
+D. Ribosomes
+ 375.  Which one of the following allows the exchange of RNA and protein between the nucleus
+and cytoplasm?
+A. Nuclear matrix
+B. Nuclear pores
+C. Nucleolus
+D. Nucleoplasm
+ 376.  Which one of the following malfunctioned, organelles is mainly related to Tay-Sachs dis-
+ease?
+A. Endoplasmic reticulum
+B. Glyoxysomes
+C. Golgi bodies
+D. Lysosomes
+ 377.  Inner surface of cristae, in the mitochondrial matrix have many small knob-like structures,
+which are actually:
+A. ATP synthetase
+B. Coenzyme Q
+C. Cytochromes
+D. Mesosomes
+ 378.  Movement of materials across plasma membrane of Amoeba, to engulf the liquid food is
+termed as
+A. Endocytosis
+B. Exocytosis
+C. Phagocytosis
+D. Pinocytosis
+ 379.  Which one of the following organelles is ONLY present in Cyanobacteria?
+A. Heterocyst
+B. Lysosomes
+C. Mitochondria
+D. Ribosomes
+ 380.  Which one of the following type of plastids helps in pollination and seed dispersal?
+A. Amyloplast
+B. Chloroplast
+45
+
+===== PAGE 46 [text] =====
+C. Chromoplast
+D. Leucoplast
+ 381.  During resting membrane potential, K
++
+is higher in concentration inside than outside the
+membrane surface.
+A. Ten-times
+B. Fifteen-times
+C. Twenty times
+D. Twenty-five times
+ 382.  Groups of ribosomes associated with the rough endoplasmic reticulum and the Golgi
+apparatus present in the cell body of neurons are termed
+A. Axoplasm
+B. Nissl’s granules
+C. Node of Ranvier
+D. Polysomes
+ 383.  When neurotransmitter molecules bind to the receptors on post postsynaptic membrane,
+triggering an action potential in the postsynaptic neuron, by causing changes in its
+A. Concentrations of certain ion
+B. Concentrations of hydrogen ion
+C. Permeability of calcium ion
+D. Permeability to certain ion
+ 384.  Which of the following glands is mainly related to the secretion of stress hormones?
+A. Adrenal gland
+B. Parathyroid gland
+C. Pituitary gland
+D. Thymus gland
+ 385.  Which one of the following hormones has a greater influence on peripheral vasoconstriction
+with a net effect in the rise of blood pressure?
+A. Antidiuretic hormone
+B. Epinephrine
+C. Nor-epinephrine
+D. Thyroid-stimulating hormone
+ 386.  Sensation of pleasure, punishment, or sexual arousal are stimulated by the parts of the
+brain:
+A. Hippocampus
+B. Hypothalamus
+C. Amygdala
+D. Thalamus
+ 387.  A covalently bonded inorganic ion with protein part of an enzyme is termed as _
+A. Apoenzyme
+B. Coenzyme
+C. Holoenzyme
+D. Prosthetic group
+ 388.  Lock and key model (1890), was modified by
+A. Emil Fischer
+B. Erwin Chargaff
+46
+
+===== PAGE 47 [text] =====
+C. Koshland
+D. Lorenz Oken
+ 389.  Cyanides occupy the enzymes by forming covalent bond, thus comes under the———
+inhibitors.
+A. Competitive
+B. Irreversible
+C. Non-competitive
+D. Reversible
+E. Option B and C.
+ 390.  Which one of the following was key point of Darwinism?
+A. Decent with modification
+B. Endosymbiont hypothesis
+C. Inheritance of acquired characters
+D. Use and disuse of organs
+ 391.  The science of discovery, identification, and interpretation of fossils by Darwin was——
+evidence.
+A. biogeography
+B. chronology
+C. homology
+D. paleontology
+ 392.  How much energy is present in the chemical bond of glucose that is converted into ATP
+by anaerobic respiration?
+A. 2%
+B. 4%
+C. 10%
+D. 36%
+ 393.  Which one of the following is the end product in electron transport chain taking place at
+inner mitochondrial membrane?
+A. Carbon dioxide
+B. NADPH
+C. Oxygen
+D. Water
+ 394.  At which of the following reactions of glycolysis, ATP is NOT involved directly?
+A. When 1,3-bisphosphoglycerate is converted into 3-phosphoglycerate
+B. When fructose 6-phospate is converted into fructose 1,6-bisphosphate
+C. When glucose is converted into glucose 6- phosphate
+D. When glyceraldehyde 3-phosphate is converted into 1,3-bisphosphoglycerate
+ 395.  In Cyclic Photophosphorylation, which one of the following processes of light dependent
+reaction, of photosynthesis is NOT included?
+A. Absorption of light
+B. ATP synthesis
+C. Photoexcitation
+D. Photolysis of water
+ 396.  Which one of the following types of phosphorylation occurs in electron transport chain,
+when NADH transfer electrons to coenzyme Q in inner mitochondrial membrane?
+A. Cyclic Phosphorylation
+47
+
+===== PAGE 48 [text] =====
+B. Non-cyclic Phosphorylation
+C. Oxidative Phosphorylation
+D. Substrate level Phosphorylation
+ 397.  Which one of the following is the first electron accepter from FADH2 during electron
+transport chain?
+A. Coenzyme Q
+B. Cytochrome a
+C. Cytochrome b
+D. Cytochrome c
+ 398.  What is the range of carbon dioxide in the air?
+A. 0.003-0.004%
+B. 0.03-0.04%
+C. 0.3-0.4%
+D. 3-4%
+ 399.  In Calvin Cycle, the conversion of 5 molecules of Glyceraldehyde 3-phosphate into 3
+molecules of Ribulose 1-5, bisphosphate by utilization of ATP is termed as
+A. CO2 Fixation
+B. Phosphorylation
+C. Reduction
+D. Regeneration
+ 400.  At 25
+◦
+C the concentration of each of H
++
+and OH
+−
+ions in pure water is about mole/liter.
+A.  10
+− 6
+ B.  10
+− 7
+ C.  10
+− 9
+ D.  10
+− 14
+ 401.  Which of the following carbohydrates show red color with iodine solutions
+A. Cellulose
+B. Glucose
+C. Glycogen
+D. Sucrose
+ 402.  Which one of the following monosaccharides is a hexose-aldehyde form of sugar?
+A. Fructose
+B. Galactose
+C. Glucose
+D. Ribose
+ 403.  When 3 fatty acids combine with———- they form triglycerides and 3 molecules of water.
+A. Alcohol
+B. Ester
+C. Glyceride
+D. Glycerol
+ 404.  Which one of the following is the main component of lipid bilayer of plasma membrane?
+A. Acylglycerol
+B. Lecithin
+C. Triglyceride
+D. Waxes
+48
+
+===== PAGE 49 [text] =====
+405.  Which one of the following types of bonds is formed between the hydroxyl group of one
+amino acid and the hydrogen of the amino group of another amino acid, with the release
+of water?
+A. Ester bond
+B. Glycosidic linkage
+C. Peptide bond
+D. Phosphodiester bond
+ 406.  Which of the following proteins do not exhibit quaternary structure?
+A. Actin
+B. Haemoglobin
+C. Insulin
+D. Myoglobin
+ 407.  Which of the following conjugate molecules are present as surfactants in respiratory dis-
+tress syndrome?
+A. Glycolipids
+B. Glycoproteins
+C. Lipopolysaccharides
+D. Lipoproteins
+ 408.  Which of the following part of phospholipids constitutes hydrophobic zone in plasma
+membrane?
+A. Cholesterol
+B. Fatty acid tail
+C. Glycolipids
+D. Phosphate head
+ 409.  Which one of the following is not an acoelomate?
+A. Aurelia
+B. Chaetopterus
+C. Euplectella
+D. Taenia
+ 410.  Which one of the following plants has modified bilobed leaves with a midrib between them,
+having long, stiff bristles along the margins of each lobe?
+A. Dionaea muscipula
+B. Drosera excelsa
+C. Drosera intermedia
+D. Nepenthes purpurea
+ 411.  The side of sheath attached to head region in bacteriophage is termed as
+A. Capsid
+B. Collar
+C. Core
+D. End plate
+ 412.  Which of the following types of salivary glands are located behind the jaws?
+A. Maxillary glands
+B. Parotid glands
+C. Sublingual glands
+D. Submandibular glands
+ 413.  At the end of ileum, there is a/an sphincter that opens and closes time to time to allow
+49
+
+===== PAGE 50 [text] =====
+a small amount of residue to enter the large intestine.
+A. Hepatic
+B. Cardiac
+C. Ileocolic
+D. Pyloric
+ 414.  Gall stones are mostly made up of.
+A. Calcium
+B. Calcium Phosphate
+C. Cholesterol
+D. Proteins
+ 415.  What will be CO2 fixation efficiency in plants with photorespiration?
+A. 20%
+B. 25%
+C. 50%
+D. 75%
+ 416.  Lungs are covered with double layered thin membranous tissue called _
+A. Epicardium
+B. Larynx
+C. Parabronchi
+D. Pleura
+ 417.  When diaphragm moves downward, ribs moves upward and outward, volume _____ in
+increases while pressure in _____ decreases.
+A. Abdominal cavity, lungs
+B. Chest cavity, lungs
+C. Lungs, abdominal cavity
+D. Lungs, chest cavity
+ 418.  Which one of the following chemicals in blood circulation is the cause of inflammation in
+upper respiratory tract?
+A. Acetyl amine
+B. Ampicillin
+C. Histamine
+D. Tetracycline
+ 419.  How much delay is required in seconds for conductance from the S.A node to A.V node?
+A. 0.10
+B. 0.15
+C. 0.20
+D. 0.30
+ 420.  Which one of the following blood vessels has larger bore, thin walls, and without pulse?
+A. Aorta
+B. Arteries
+C. Capillaries
+D. Veins
+ 421.  When a person is exposed to HIV, becomes ill but survive, as a result the immunity
+developed against disease is called
+A. Artificial Active Immunity
+B. Artificial Passive Immunity
+50
+
+===== PAGE 51 [text] =====
+C. Natural Active Immunity
+D. Natural Passive Immunity
+ 422.  In the roots, apoplast pathway becomes discontinuous in the endodermis due to the pres-
+ence of
+A. casparian strips
+B. hydathodes
+C. pericyclic
+D. plasmodesmata
+ 423.  Which one of the following is anaerobic bacterium?
+A. Campylobacter
+B. E. coli
+C. Pseudomonas
+D. Spirochete
+ 424.  Which one of the following is NOT the bacteria?
+A. Acanthurus nigrofuscus
+B. Epulopiscium fishelsoni
+C. Hyphomicrobium
+D. Mycoplasma Spp
+ 425.  Which one of the following group of chemicals are used to kill or inhibit the growth of
+microorganisms in living tissues?
+A. Antiseptics
+B. Chemotherapeutics
+C. Disinfectants
+D. Vaccines
+ 426.  In human testes, spermatozoa are present in
+A. Epididymis
+B. Interstitial cells
+C. Seminiferous tubules
+D. Sertoli cells
+ 427.  Which one of the following cells produce the first polar body during oogenesis in female
+reproductive system?
+A. Oogonia
+B. Ovum
+C. Primary oocytes
+D. Secondary oocytes
+ 428.  When ovulation occurs during uterine cycle in human female?
+A. After 6 days of start of menstruation
+B. After 10 days of start of menstruation
+C. After 14 days of start of menstruation
+D. After 27 days of start of menstruation
+ 429.  Which one of the following sexually transmitted disease attack on T4 Lymphocytes?
+A. AIDS
+B. Genital Herpes
+C. Gonorrhea
+D. Syphilis
+51
+
+===== PAGE 52 [text] =====
+430.  The living cells of cartilage are called.
+A. Chondroblast
+B. Chondroclasts
+C. Chondrocytes
+D. Osteocytes
+ 431.  Which one of the following bones is NOT a part of the eye
+A. Ethmoid
+B. Lacrimal
+C. Sphenoid
+D. Zygomatic
+ 432.  When muscle contract, Z-line is ——, I-band——- and H-zone disappear.
+A. closer, enlarged
+B. closer, shorten
+C. distant, enlarged
+D. distant, shorten
+ 433.  By the fusion of ilium, ischium, and pubis in the pelvic girdle, —–is formed.
+A. Ball and socket joint
+B. Cartilaginous joint
+C. Fibrous joint
+D. Hinge joint
+ 434.  In Drosophila, the heterozygote(w/w*) exceeds in quality of fluorescent pigment in eyes
+than wild (w+/w*) or white eye (w/w), this kind of dominance is termed as -
+A. Co-Dominance
+B. Complete Dominance
+C. Incomplete Dominance
+D. Over Dominance
+ 435.  In which one of the following types of dominance, genotypic and phenotypic ratios are
+same in F1 generation?
+A. Co-dominance
+B. Complete dominance
+C. Incomplete dominance
+D. Over dominance
+ 436.  Which type of antibodies are present in the serum of AB blood type?
+A. Anti-A and anti-B antibodies
+B. Anti-A antibodies
+C. Anti-B antibodies
+D. No antibodies at all
+ 437.  At which of the following stage of Prophase I, crossing over takes place?
+A. Diplotene
+B. Leptotene
+C. Pachytene
+D. Zygotene
+ 438.  Which one of the following conditions produce a sterile female with Turner’s syndrome in
+human but sterile male in Drosophila?
+A. XO
+B. XXO
+52
+
+===== PAGE 53 [text] =====
+C. XXX
+D. XXY
+ 439.  Hemophilia type A and B zigzag from grandfather through a carrier daughter to a
+A. maternal, granddaughter
+B. maternal, grandson
+C. paternal, granddaughter
+D. paternal, grandson
+ 440.  A virus recognizes its specific host organism by which characteristic?
+A. Viral Envelope
+B. Viral Genome
+C. Host Cytoplasm
+D. Host Genome
+ 441.  Percentage of glucose normally in the human body is:
+A. 8%
+B. 0.8%
+C. 1.8%
+D. 0.08%
+ 442.  The polysaccharide found most commonly in grains and seeds is:
+A. Starch
+B. Glycogen
+C. Pectin
+D. Dextrin
+ 443.  Glycogen is most abundant in:
+A. Brain Cells
+B. Liver Cell
+C. Adipose Cell
+D. Smooth Muscle Cells
+ 444.  Which fatty acid would have the highest melting point?
+A. Oleic acid
+B. Lauric acid
+C. Palmitic acid
+D. Stearic acid
+ 445.  Two amino acids form a dipeptide through:
+A. Condensation Reaction
+B. Hydrolysis
+C. Ionic Bond Formation
+D. Hydrogen bonding
+ 446.  Number of amino acids in each alpha chain of hemoglobin is:
+A. 141
+B. 146
+C. 414
+D. 416
+ 447.  Lipids that protect plants from water loss are:
+A. Phospholipids
+B. Waxes
+53
+
+===== PAGE 54 [text] =====
+C. Terpenoids
+D. Triglycerides
+ 448.  The protein present in blood plasma and involved in blood clotting is:
+A. Hormones
+B. Fibrinogen
+C. Antibodies
+D. Enzymes
+ 449.  Middle lamella is composed of:
+A. Magnesium + sodium salts + pectin
+B. Magnesium + calcium salts + pectin
+C. Magnesium + calcium phosphate + pectin
+D. Calcium carbonate + pectin
+ 450.  Stereoisomers are molecules containing atoms that are:
+A. Same and bonded identically
+B. Same and bonded dependently
+C. Dependent and bonded identically
+D. Dependent and bonded the same
+ 451.  Which property of water helps to maintain the integrity of lipid membranes?
+A. Specific heat capacity
+B. Cohesion and adhesion
+C. Hydrogen bonding
+D. Hydrophobic exclusion
+ 452.  The reduction of population size due to some specific allele and genotype after a natural
+disaster is called:
+A. Mutation
+B. Bottle Neck Effect
+C. Founder Effect
+D. Speciation
+ 453.  When humans purposefully apply selection pressure to populations, the process is known
+as:
+A. Natural Selection
+B. Artificial Selection
+C. Evolution
+D. Genetic Drift
+ 454.  The pH of pancreatic juice is:
+A. 0.8
+B. 8
+C. 0.7
+D. 0.07
+ 455.  Function of pilus in bacteria is to:
+A. Increase pathogenicity of bacteria
+B. Degrade host plasma membrane
+C. Degrade host enzymes
+D. Exchange of genetic material
+ 456.  The blue color blindness is also called as:
+54
+
+===== PAGE 55 [text] =====
+A. Protonopia
+B. Deuteranopia
+C. Tritanopia
+D. Teteranopia
+ 457.  All of the following are the characteristics of veins, EXCEPT
+A. They have broad lumen
+B. Direction of blood flow towards the heart
+C. Thin layer elastic fibers are present
+D. Valves are present in the upper part of the body
+ 458.  Identify the labeled parts A & B (Assuming Diagram shows Aorta and Inferior Vena
+Cava):
+A. Aorta and Inferior vena ceva
+B. Carotid artery and inferior vena cava
+C. Superior vena cava and inferior vena cava
+D. Left pulmonary artery and papillary muscles
+ 459.  Which of the following proteins are involved in the expansion and recoiling of alveoli
+during breathing?
+A. Collagen and Keratin
+B. Elastin and heratin
+C. Collagen and elastin
+D. Collagens and squamous cells
+ 460.  Select the mismatched pair:
+A. Chief cell - Pepsinogen
+B. Endocrine cell - Hormone
+C. Parietal cell - Pepsin
+D. Mucus cell - Mucus
+ 461.  Immunity provided to a baby through colostrum is an example of:
+A. Natural Active Immunity
+B. Artificial active immunity
+C. Natural passive immunity
+D. Artificial passive immunity
+ 462.  The area between the two lungs is called
+A. Ischium
+B. Mediastanum
+C. Acetebulum
+D. Hilum
+ 463.  Antibodies are manufactured in:
+A. T lymphocytes
+B. RBC
+C. Platelets
+D. B lymphocytes
+ 464.  The directional movement towards or away from the stimulus is called:
+A. Tropism
+B. Orientation
+C. Taxis
+D. Non orientation
+55
+
+===== PAGE 56 [text] =====
+465.  Select an anamniote from the following:-
+A. Snake
+B. Parrot
+C. Frog
+D. Crocodile
+ 466.  In which phase of bacterial growth,do they divide at an exponential rate?
+A. Lag phase
+B. Log phase
+C. Stationary Phase
+D. Decline phase
+ 467.  Select the mismatched pair:
+A. Seminal vesicle - Junction of sperm duct & ejaculatory duct
+B. Prostate gland - Encircles urethra
+C. Ejaculatory duct - Enters the testis
+D. Bulbourethral gland - Junction of ejaculatory duct & urethra
+ 468.  Bone resorption is performed by:
+A. Osteoblast
+B. Osteocyte
+C. Osteoclast
+D. Osteopore
+ 469.  Pick the correct event of the luteal phase/secretory phase:
+A. Increased secretion of progesterone
+B. Increased secretion of FSH
+C. Increased secretion of LH
+D. Increased secretion of estrogen
+ 470.  Which of the following diseases is sexually transmitted?
+A. Tuberculosis
+B. AIDS
+C. Dengue fever
+D. Cholera
+ 471.  In human males, inhibin hormone is produced by:
+A. Leyding Cells
+B. Sertoli Cells
+C. Germinal Epithelium
+D. Interstitial Cell
+ 472.  Cartilage cells contain small cavities distributed in the matrix and are called:
+A. Shaft
+B. Periostium
+C. Perichondrium
+D. Lacunae
+ 473.  Contractile unit between two Z lines is absent in:
+A. Skeletal Muscles
+B. Skeletal and Cardiac Muscles
+C. Smooth Muscles
+D. Skeletal Muscles
+56
+
+===== PAGE 57 [text] =====
+474.  Ubiquinone contains:
+A. Iron chloride
+B. Iron Sulphide
+C. Iron
+D. Iron Phosphate
+ 475.  Chlorophyll and accessory pigments absorb light and transfer the energy, which initiates
+the light reactions. What is the order of energy transfer?
+A. Chlorophyll b  →  Carotenoids  →  Chlorophyll a
+B. Chlorophyll a  →  Carotenoids  →  Chlorophyll b
+C. Carotenoids  →  Chlorophyll b  →  Chlorophyll a
+D. Chlorophyll b  →  Chlorophyll a  →  Carotenoids
+ 476.  Calcium bends or shortens when:
+A. 5 out of 9 double joints contract
+B. 5 out of 9 joints relax
+C. 4 out of 9 double joints contract
+D. 4 out of 9 double joints relax
+ 477.  Which enzyme is missing in the patient of Tay-Sach’s disease?
+A. Protein digesting enzyme
+B. Carbohydrate digesting enzyme
+C. Fatty acid digesting enzyme
+D. Lipid Digesting enzyme
+ 478.  In mitochondria, cristae serve as sites for:
+A. Protein synthesis
+B. Phosphorylation of flavoproteins
+C. Breakdown of macromolecules
+D. Oxidation-reduction reactions
+ 479.  Which one of the following describes best the autophagy?
+A. Decomposition of hydrogen peroxide
+B. Intracellular food digestion
+C. Self-eating process
+D. Disintegration of cell
+ 480.  Choose the correct sequence for permeability of molecules across the plasma membrane:
+A. Sodium  >  Lipids  >  Water/glucose
+B. Water/glucose  >  Lipids  >  Sodium
+C. Sodium  >  Water/glucose  >  Lipids
+D. Lipids  >  Water/glucose  >  Sodium
+ 481.  In which type of cells, cell wall is not present:
+A. Plant cells
+B. Bacterial cells
+C. Fungal cells
+D. Liver cells
+ 482.  A group of ribosomes attached to mRNA is known as a polysome and the attachment is
+controlled by:
+A. Na
++
+ions
+B. Mg
+++
+ions
+57
+
+===== PAGE 58 [text] =====
+C. Ca
+++
+ion
+D. K
++
+ions
+ 483.  Nociceptors are concerned with sensation of:
+A. Pressure
+B. Pain
+C. Temperature
+D. Vibration
+ 484.  Which property of enzyme is helpful to carry out metabolic activities at room tempera-
+ture?
+A. Enzymes significantly increase the rate of chemical reactions.
+B. Does not change the speed of reaction
+C. Highly specific
+D. Required in large quantities
+ 485.  All of the following are the postulates of the lock and key model, EXCEPT
+A. Active site has a rigid structure
+B. Enzymes are non-regulatory
+C. One specific key can only open specific lock
+D. Substrate combines with an enzyme to induce change in enzyme structure
+ 486.  Which sequence will be followed when impulse travels from receptor to effector?
+A. Motor neuron  →  Inter neuron  →  Sensory neuron
+B. Inter neuron  →  Sensory neuron  →  Motor neuron
+C. Sensory neuron  →  Inter neuron  →  Motor neuron
+D. Sensory neuron  →  Motor neuron  →  Inter neuron
+ 487.  Which pathway will be followed by water-soluble hormones for crossing the plasma mem-
+brane?
+A. Receptor  →  2nd messenger  →  Activation of energy
+B. 2nd messenger  →  Receptor  →  Activation of energy
+C. Receptor  →  Activation of energy  →  2nd messenger
+D. Activation of energy  →  2nd messenger  →  Receptor
+ 488.  The neurosecretory cells are found in the:
+A. Hypothalamus
+B. Hind Gland
+C. Pituitary Gland
+D. Thyroid gland
+ 489.  Nerve impulse conducted from one node of Ranvier to another, skipping the myelinated
+regions, moves up to ______ times faster than unmyelinated axons:
+A. 50
+B. 120
+C. 100
+D. 70
+ 490.  Which one of the following muscles is considered as “Voluntary muscle”?
+A. Smooth muscles
+B. Cardiac muscles
+C. Skeletal muscles
+D. Glandular muscles
+58
+
+===== PAGE 59 [text] =====
+491.  Which of the following is most abundant in human body:
+A. Fibrous
+B. Hyaline
+C. Elastic
+D. Flexible
+ 492.  There is a situation in which hemophilia affects both genders equally. What is the reason
+behind it?
+A. X linked
+B. Y linked
+C. Autosomal
+D. Epistasis
+ 493.  What is the principle of blood transfusion in donor and recipient, respectively?
+A. Antibodies of both
+B. Antibodies of recipient
+C. Antigen of both
+D. Antigen of donor : Antibodies of recipient
+ 494.  Two allelic genes, at the same locus, when expressed fully in an individual, it is considered
+as:
+A. Co Dominice
+B. Incomplete dominance
+C. Complete Dominance
+D. Epistasis
+ 495.  Which traits are more likely to affect men than women?
+A. X-linked recessive
+B. X-linked dominant
+C. Autosomal dominant
+D. Autosomal recessive
+ 496.  When both alleles of a gene pair are the same, the organism is said to be:
+A. Heterozygous
+B. Genotype
+C. Homozygous
+D. Phenotype
+ 497.  Phenotype is:
+A. The genetic component i.e. the genes in an individual for a particular trait
+B. Partner of gene pair
+C. The form of appearance of a trait
+D. The position of a gene on the chromosome
+ 498.  Sleep-wake cycle is controlled by which part of the brain?
+A. Hypothalamus
+B. Hippocampus
+C. Thalamus
+D. Amygdala
+ 499.  When a person intakes excess sugar in their diet, his/her insulin level rises to:
+A. Increase permeability of surface membrane
+B. Increase blood glucose level
+59
+
+===== PAGE 60 [text] =====
+C. Deactivates enzymes in cells
+D. Converts glycogen to glucose
+ 500.  Which body function is controlled through a positive feedback mechanism?
+A. Labor contractions
+B. Body temperature
+C. Insulin production
+D. Thyroxine release
+ 501.  Which one of the following is found in both messenger RNA and DNA of a mammalian
+cell?
+A. Double helical structure
+B. Ribose sugar
+C. Thymine
+D. Sugar - phosphate backbone
+ 502.  The cells in our body are all genetically identical, apart from the:
+A. Somatic cells
+B. Reproductive cells
+C. Muscle fibers
+D. White blood cells
+ 503.  Transcription is the process in which an RNA copy of the DNA sequence and coding the
+gene is produced with the help of an enzyme called:
+A. DNA polymerase
+B. RNA polymerase
+C. DNA transcriptase
+D. RNA transcriptase
+ 504.  Based on function, thyroxine can be classified as:
+A. Hormonal protein
+B. Structural protein
+C. Transport protein
+D. Genetic protein
+ 505.  Sequence of nerve impulse initiation leading to muscle contraction:
+1. Nerve impulse travels through sarcolemma to the T-tubules
+2. Nerve impulse travels to sarcoplasmic reticulum
+3. Arrival of nerve impulse at neural muscular junction
+4. Opening of sarcoplasmic reticulum Ca gates
+A. 3, 1, 2, 4
+B. 1, 2, 3, 4
+C. 4, 2, 1, 3
+D. 2, 3, 4, 1
+ 506.  Which is a steroid hormone?
+A. Cortisol
+B. Adrenaline
+C. Thyroxine
+D. insulin
+ 507.  What do we call the cell surface membrane of a muscle fibre?
+A. Sarcolemma
+B. Plasma membrane
+60
+
+===== PAGE 61 [text] =====
+C. Sarcoplasm
+D. Myofibrils
+ 508.  Golgi complex is responsible for
+A. Processing of cell secretions
+B. Synthesis of proteins
+C. Detoxification of alcohol
+D. Oxidation of glucose
+61
+
+===== PAGE 62 [text] =====
+Answer Key
+ 1. A
+2.
+Deleted
+3. D
+4. B
+5. A
+6. C
+7. A
+8. B
+9. A
+10. A
+11. B
+12. B
+13. A
+14. C
+15. B
+16. D
+17. B
+18.
+Deleted
+19. D
+20. A
+21. B
+22. A
+23. A
+24. C
+25. A
+26. A
+27. A
+28. B
+29. D
+30. C
+31. B
+32. C
+33. C
+34. B
+35. A
+36. C
+37. B
+38. A
+39. A
+40. C
+41. C
+42. B
+43. A
+44. A
+45. C
+46. D
+47. C
+48. C
+49. D
+50. B
+51. B
+52. D
+53. C
+54. B
+55. D
+56. B
+57. A
+58. C
+59. A
+60. C
+61. C
+62. A
+63. B
+64. D
+65. C
+66. C
+67. A
+68. C
+69. B
+70. D
+71. C
+72. D
+73. D
+74. B
+75. C
+76. D
+77. C
+78. A
+79. D
+80. A
+81. D
+82. D
+83. D
+84. D
+85. B
+86. D
+87. C
+88. A
+89. C
+90. B
+91. A
+92. C
+93. C
+94. B
+95. C
+96. A
+97. A
+98. B
+99. A
+100. D
+101. C
+102. C
+103. C
+104. D
+105. B
+106. D
+107. D
+108. A
+109. C
+110. D
+111. B
+112. D
+113. D
+114. B
+115. D
+116. D
+117. A
+118. C
+119. C
+120. C
+121. C
+122. B
+123. A
+124. D
+125. D
+126. A
+127. B
+128. C
+129. A
+130. A
+131. A
+132. B
+133. A
+134. D
+135. C
+136. B
+137. C
+138. D
+139. B
+140. C
+141. D
+142. A
+143. D
+144. B
+145. C
+146. C
+147. C
+148. C
+149. A
+150. B
+151. A
+152. C
+153. A
+154. C
+155. A
+156. D
+157. B
+158. A
+159. B
+160. C
+161. D
+162. D
+163. E
+164. A
+165. A
+166. A
+167. C
+168. B
+169. C
+170. A
+171. B
+172. D
+173. C
+174. A
+175. D
+176. D
+177. B
+178. A
+179. B
+180. A
+181. A
+182. D
+183. B
+184. C
+185. B
+186. A
+187. A
+188. C
+189. D
+190. C
+191. A
+192. C
+193. A
+194. A
+195. C
+196. B
+197. E
+198. E
+199. C
+200. D
+201. C
+202. C
+203. A
+204. E
+205. B
+206. D
+207. E
+208. C
+209. D
+210. A
+211. D
+212. A
+213. D
+214. A
+215. C
+216. D
+217. E
+218. D
+219. D
+220. B
+221. E
+222. E
+223. D
+224. C
+225. A
+226. C
+227. C
+228. B
+229. D
+230. C
+231. A
+232. A
+233. B
+234. A
+235. E
+236. C
+237. E
+238. E
+239. B
+240. A
+241. B
+242. B
+243. C
+244. D
+245. E
+246. D
+247. B
+248. B
+249. D
+250. B
+251. A
+252. E
+253. D
+254. B
+255. C
+256. B
+257. A
+258. A
+259. C
+260. D
+261. D
+262. A
+263. C
+264. B
+265. D
+266. B
+267. C
+268. A
+269. B
+270. C
+271. B
+272. B
+273. D
+274. C
+275. A
+276. D
+277. B
+278. B
+279. D
+280. C
+281. C
+282. B
+283. B
+284. C
+285. A
+286. D
+287. A
+288. B
+289. C
+290. B
+291. A
+292. B
+293. C
+294. C
+295. A
+296. A
+297. C
+298. B
+299. C
+300. B
+301. C
+302. A
+303. D
+304. A
+305. B
+306. D
+307. A
+308. C
+309. A
+310. C
+311. A
+312. D
+313. B
+314. B
+315. A
+316. D
+317. C
+318. C
+319. A
+320. D
+321. B
+322. A
+323. C
+324. D
+325. D
+326. A
+327. D
+328. A
+329. C
+330. C
+331. B
+332. D
+333. A
+334. A
+335. C
+336. B
+337. B
+338. A
+339. A
+340. C
+341. C
+342. B
+343. D
+344. A
+345. D
+346. C
+347. B
+348. A
+349. B
+350. B
+351. B
+352. B
+353. D
+354. C
+355. D
+356. B
+357. C
+358. A
+359. A
+360. B
+361. A
+362. D
+363. D
+364. C
+365. C
+366. D
+367. C
+368. C
+369. D
+370. C
+371. D
+372. D
+373. D
+374. B
+375. B
+376. D
+377. A
+378. D
+379. A
+380. C
+381. C
+382. B
+383. D
+384. A
+385. C
+386. C
+387. D
+388. C
+389. B
+390. A
+391. D
+392. A
+393. D
+394. D
+395. D
+396. C
+397. A
+398. B
+399. D
+400. B
+401. C
+402. C
+403. D
+404. B
+405. C
+406. D
+407. D
+408. B
+409. B
+410. A
+411. B
+412. B
+413. C
+414. C
+415. D
+416. D
+417. B
+418. C
+419. B
+420. D
+421. C
+422. A
+423. D
+424. A
+425. A
+426. C
+427. C
+428. C
+429. A
+430. C
+431. D
+432. B
+433. B
+434. D
+435. C
+436. D
+437. C
+438. A
+439. B
+440. A
+441. D
+442. A
+443. B
+444. D
+445. A
+446. A
+447. B
+448. B
+449. B
+450. A
+451. D
+452. B
+453. B
+454. B
+455. D
+456. C
+457. D
+458. A
+459. C
+460. C
+461. C
+462. B
+463. D
+464. C
+465. C
+466. B
+467. C
+468. C
+469. A
+470. B
+471. B
+472. D
+473. C
+474. C
+475. C
+476. C
+477. D
+478. D
+479. C
+480. D
+481. D
+482. B
+483. B
+484. A
+485. D
+486. C
+487. A
+488. A
+62
+
+===== PAGE 63 [text] =====
+489. A
+490. C
+491. B
+492. C
+493. D
+494. A
+495. A
+496. C
+497. C
+498. A
+499. A
+500. A
+501. D
+502. B
+503. B
+504. A
+505. A
+506. A
+507. A
+508. A
+63

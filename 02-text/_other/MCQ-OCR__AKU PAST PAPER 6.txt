@@ -1,0 +1,202 @@
+STUDY MATERIAL — EXTRACTED TEXT
+AKU PAST PAPER 6
+Source: C:/Users/admin/OneDrive/Desktop/EXISTING AKU/AKU Material/AKU PAST PAPER 6.pdf
+PDF pages: 4
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+===== PAGE 1 [ocr:MCQ-OCR] =====
+
+BIOLOGY
+
+1. Given below is a pedigree chart of a family with five children, it shows the inheritance of
+   attached ear lobes as opposed to the free ones.
+   Which one of the following drawn conclusion is correct?
+
+a. The parents are homozygous                    b. The trait is y linked
+
+recessive
+
+c. The parents are homozygous                    d. The parents are heterozygous
+
+dominant
+
+2. What is the probability of a child to have blood group O If the blood groups of the parents are
+
+A and B respectively and both are heterozygous?
+
+a. 0%                                            b. 25%
+
+c. 50%                                           d. 75%
+
+3. Given below is a diagram of nephrons, what is the point of absorption of glucose?
+
+a. Proximial Convuluted Tube                     b. Bowmaans capsule
+
+c. Distal Covuluted Tube                         d. Loop of Henle
+
+===== PAGE 2 [ocr:MCQ-OCR] =====
+
+4. Which of the following systems that is represented by (?) in the given diagram?
+
+a. Lymphatic System                                        b. Nervous System
+
+c. Venous system                                           d. Arterial System
+
+5. All of the following belong to Darwin’s theory of natural selection; except:
+
+a. Over Production                                         b. Survival of the fittest
+
+c. Use and disuse of organs                                d. Continuous variation
+
+6. An organisms having no cell wall and no membrane bounded organelles, helps in the storage
+
+of glycogen belongs to which of the following?
+
+a. Protozoans                                              b. Fungi
+
+c. Prokaryotes                                             d. Plants
+
+7. Which of the following occurs in mitosis but not in meiosis-I?
+
+a. Condensation of chromatids
+
+b. Separation of sister chromatids
+
+c. Nuclear envelope disappears
+
+d. Nucleoli disappear
+
+8. Venation in monocots is ____________ and in dicots it is _____________.
+
+a. Reticulate; Parallel                                    b. Reticulate; Reticulate
+
+c. Parallel; Reticulate                                    d. Parallel; Parallel
+
+9. Following structure does not undergo changes during metamorphosis of frogs?
+
+a. limbs                                                   b. Tail
+
+c. Gill                                                    d. Nervous System
+
+10. Antibiotics are inactive against viruses because:
+
+a. They cannot reproduce at all
+
+b. They Cannot attack host cells
+
+c. They are non-cellular structures
+
+d. All of these
+
+11. In a certain species of plants, the allele of tall plants, T is dominant over that of dwarf ones t,
+
+The allele for violet flowers V is dominant over that of white flowers v. Plants with tall
+
+height and violet flowers were crossed with dwarf and white flowers. The table below
+
+shows the phenotype of their offspring.
+
+Tall and violet                                        10
+
+Tall and White                                         5
+
+Dwarf and Violet                                       5
+
+Dwarf and White                                        10
+
+What were the genotypes of parents?
+
+a. Ttvv x ttvv
+
+b. TTVv x Ttvv
+
+c. TtVv x TtVv
+
+d. TtVv x ttvv
+
+===== PAGE 3 [ocr:MCQ-OCR] =====
+
+12. What type of circulatory system is shown in the following figure?
+
+a. Open double circuit                   b. Closed double circuit
+c. Open single circuit                   d. Closed single circuit
+
+13. Organisms which lack cell wall has no organelles, and possess non linear DNA belongs to:
+
+a. Prokrayotes                           b. Protozoa
+
+c. Plants                                d. Fungi
+
+14. How many distinguished genotypes can be found in the offspring of the
+
+cross product BbCc x BbCc
+
+a. 2                                     b. 4
+
+c. 9                                     d. 16
+
+15. The brain regulates the rate at which you breathe by monitoring the amount of _____ in the blood
+    a) Hydrogen
+    b) Helium
+    c) CO2 and H+
+    d) All of the above
+
+16. Which one engulfs foreign materials
+    a) Macrophages
+    b) Plasma cells
+    c) Mast cells
+    d) Lymphocytes
+
+===== PAGE 4 [ocr:MCQ-OCR] =====
+
+17. One type of congenital heart defect is called atrial septum defect (ASD) where the left and right atria
+    are not completely separated. ASD usually results in blood moving from the left atrium into the right
+    atrium. This will cause increased blood pressure in the right atrium and decreased blood pressure in
+    the left atrium. Which of the following rows describes the other effects of ASD on blood pressure and
+    oxygenation?
+
+          Blood pressure in           Blood pressure in  % oxygenation of blood in
+          pulmonary artery              systemic aorta        pulmonary artery
+
+A               decreased               Increased             decreased
+
+B               decreased               Increased             Increased
+                                        decreased             decreased
+C               Increased
+
+D               Increased               decreased             Increased
+
+18. In eukaryotic cells, nucleic acids are found in organelles other than nucleus, which of the following is
+
+correct?
+
+Chloroplast                Endoplasmic             Ribosomes                           Mitochondria
+
+                           reticulum
+
+a. DNA and RNA             ----                    RNA                                 RNA
+
+b. DNA and RNA             ----                    RNA                                 DNA and RNA
+
+c. DNA                     RNA                     DNA                                 -----
+
+d. -----                   RNA                     RNA                                 DNA
+
+19. Blood sugar concentration is likely to vary MOST in which of these blood vessels?
+  a) The abdominal artery
+  b) The coronary arteries
+  c) The pulmonary veins
+  d) The hepatic portal vein
+
+20. Mycorrhiza is association between
+
+    a. Algae and Fungus
+
+    b. Higher plants and Algae
+
+    c. Lower plants and Algae
+
+    d. Fungi and Higher plants

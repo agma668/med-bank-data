@@ -1,0 +1,114 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/chemistry/CHEM-past-paper-2021.pdf",
+  "base": "CHEM-past-paper-2021",
+  "total_pages": 17,
+  "extracted_pages": 17,
+  "ocr_pages": 0,
+  "total_chars": 18551,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 1180
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 1033
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 1369
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1012
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 1139
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 1276
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 877
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 1179
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 1363
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 846
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 1311
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1132
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 1013
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 1046
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 1033
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1138
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 604
+    }
+  ],
+  "generated_at": "2026-12-04T23:46:32.226Z"
+}

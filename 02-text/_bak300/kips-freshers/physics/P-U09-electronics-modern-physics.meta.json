@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/physics/P-U09-electronics-modern-physics.pdf",
+  "base": "P-U09-electronics-modern-physics",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 19195,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 4099
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 4643
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 4493
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 3547
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=48",
+      "chars": 1191
+    }
+  ],
+  "generated_at": "2026-12-04T23:25:50.985Z"
+}

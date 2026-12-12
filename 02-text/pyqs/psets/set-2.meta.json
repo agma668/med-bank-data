@@ -1,0 +1,228 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/psets/set-2.pdf",
+  "base": "set-2",
+  "total_pages": 36,
+  "extracted_pages": 36,
+  "ocr_pages": 0,
+  "total_chars": 70624,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 2126
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 2340
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 2557
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 2132
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 2091
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 2377
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 2043
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 1762
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 2404
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 1555
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 2463
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1530
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 2320
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 2587
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 2397
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1717
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 1633
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 1331
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 1976
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 1516
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 1506
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 2011
+    },
+    {
+      "page": 23,
+      "method": "text",
+      "note": "",
+      "chars": 1487
+    },
+    {
+      "page": 24,
+      "method": "text",
+      "note": "",
+      "chars": 2216
+    },
+    {
+      "page": 25,
+      "method": "text",
+      "note": "",
+      "chars": 1344
+    },
+    {
+      "page": 26,
+      "method": "text",
+      "note": "",
+      "chars": 2309
+    },
+    {
+      "page": 27,
+      "method": "text",
+      "note": "",
+      "chars": 1701
+    },
+    {
+      "page": 28,
+      "method": "text",
+      "note": "",
+      "chars": 1955
+    },
+    {
+      "page": 29,
+      "method": "text",
+      "note": "",
+      "chars": 2071
+    },
+    {
+      "page": 30,
+      "method": "text",
+      "note": "",
+      "chars": 2191
+    },
+    {
+      "page": 31,
+      "method": "text",
+      "note": "",
+      "chars": 1851
+    },
+    {
+      "page": 32,
+      "method": "text",
+      "note": "",
+      "chars": 2000
+    },
+    {
+      "page": 33,
+      "method": "text",
+      "note": "",
+      "chars": 1458
+    },
+    {
+      "page": 34,
+      "method": "text",
+      "note": "",
+      "chars": 1910
+    },
+    {
+      "page": 35,
+      "method": "text",
+      "note": "",
+      "chars": 1732
+    },
+    {
+      "page": 36,
+      "method": "text",
+      "note": "",
+      "chars": 2025
+    }
+  ],
+  "generated_at": "2026-12-04T23:47:35.136Z"
+}

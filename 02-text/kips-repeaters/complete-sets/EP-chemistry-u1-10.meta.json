@@ -1,0 +1,312 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-repeaters/complete-sets/EP-chemistry-u1-10.pdf",
+  "base": "EP-chemistry-u1-10",
+  "total_pages": 50,
+  "extracted_pages": 50,
+  "ocr_pages": 49,
+  "total_chars": 151993,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1087
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3496
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3348
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3173
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3271
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=48",
+      "chars": 1387
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 3004
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3509
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 3504
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3442
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 3097
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 3919
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 3876
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 4299
+    },
+    {
+      "page": 16,
+      "method": "ocr",
+      "note": "ocr_conf=48",
+      "chars": 1223
+    },
+    {
+      "page": 17,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 3524
+    },
+    {
+      "page": 18,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 4055
+    },
+    {
+      "page": 19,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 3621
+    },
+    {
+      "page": 20,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 3850
+    },
+    {
+      "page": 21,
+      "method": "ocr",
+      "note": "ocr_conf=38",
+      "chars": 862
+    },
+    {
+      "page": 22,
+      "method": "ocr",
+      "note": "ocr_conf=42",
+      "chars": 4077
+    },
+    {
+      "page": 23,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 4031
+    },
+    {
+      "page": 24,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 3756
+    },
+    {
+      "page": 25,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 3495
+    },
+    {
+      "page": 26,
+      "method": "ocr",
+      "note": "ocr_conf=43",
+      "chars": 826
+    },
+    {
+      "page": 27,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 3195
+    },
+    {
+      "page": 28,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 4049
+    },
+    {
+      "page": 29,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3679
+    },
+    {
+      "page": 30,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 3901
+    },
+    {
+      "page": 31,
+      "method": "ocr",
+      "note": "ocr_conf=47",
+      "chars": 1056
+    },
+    {
+      "page": 32,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 3487
+    },
+    {
+      "page": 33,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 3497
+    },
+    {
+      "page": 34,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 3197
+    },
+    {
+      "page": 35,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3097
+    },
+    {
+      "page": 36,
+      "method": "ocr",
+      "note": "ocr_conf=29",
+      "chars": 746
+    },
+    {
+      "page": 37,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 3194
+    },
+    {
+      "page": 38,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3481
+    },
+    {
+      "page": 39,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 3062
+    },
+    {
+      "page": 40,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 3447
+    },
+    {
+      "page": 41,
+      "method": "ocr",
+      "note": "ocr_conf=45",
+      "chars": 1108
+    },
+    {
+      "page": 42,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 3647
+    },
+    {
+      "page": 43,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 3403
+    },
+    {
+      "page": 44,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 3199
+    },
+    {
+      "page": 45,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 3318
+    },
+    {
+      "page": 46,
+      "method": "ocr",
+      "note": "ocr_conf=38",
+      "chars": 808
+    },
+    {
+      "page": 47,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3431
+    },
+    {
+      "page": 48,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3850
+    },
+    {
+      "page": 49,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 4187
+    },
+    {
+      "page": 50,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 3272
+    }
+  ],
+  "generated_at": "2026-12-04T23:56:17.028Z"
+}

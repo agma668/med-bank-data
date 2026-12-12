@@ -1,0 +1,108 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-nums-flps/KIPS-NUMS-FLP4-teachers.pdf",
+  "base": "KIPS-NUMS-FLP4-teachers",
+  "total_pages": 16,
+  "extracted_pages": 16,
+  "ocr_pages": 1,
+  "total_chars": 40693,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1087
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 2486
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 3031
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 3099
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 3292
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 3046
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 2899
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 3301
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 3213
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 2946
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 2351
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 2300
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 2281
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 2324
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 2087
+    }
+  ],
+  "generated_at": "2026-12-05T00:47:25.830Z"
+}

@@ -1,0 +1,266 @@
+# source: D:/MED-BANK/01-pdfs/kips-freshers/lr/LR-U02-logical-problems.pdf
+# pages: 1-7 of 7
+
+
+===== PAGE 1 [text] =====
+@ preptitans
+ Follow
+ ELEVATE YOUR MDCAT PREP WITH  PREPTITANS
+ DIVE INTO A COMMUNITY OF ASPIRING MEDICAL MINDS
+ ON INSTAGRAM AND WHATSAPP.
+ Comment  Share
+ contact us:
+ prep like  pros!
+ STAY AHEAD WITH THE LATEST UPDATES, STUDY STRATERGIES AND
+ NAVIGATE THE MEDICAL JOURNEY TO SUCCESS WITH US!
+ LETS TURN DREAMS INTO  STETHOSCOPE!
+ @preptitans
+ +92-3417964379
+ preptitans@gmail.com  SCAN THE QR CODE TO JOIN US
+
+===== PAGE 2 [text] =====
+Follow
+ Comment
+Share
+ Follow our official Instagram account:
+ INSTAGRAM
+ Follow our Official WhatsApp Channel:
+ WHATSAPP CHANNEL
+ @ preptitans
+ prep like  pros!
+ LETS TURN DREAMS INTO  STETHOSCOPES!
+ FOUNDERS: Muhammad Tayyab Ali & Mellow
+ Join our WhatsApp community groups:
+ PREPTITANS  1
+ PREPTITANS 2
+ PREPTITANS  3
+ NOTE : If you have already joined one of our communities, please avoid joining
+ others, as the same material is shared across all of them
+ If all community groups are full or the links are not working, please contact us and
+ we will add you manually.
+ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ  ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ  ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ  ᵉᵛᵉʳ ᵉᵛᵉʳ ᵉᵛᵉʳ
+ Click Here Click Here Click Here
+ tͤ eͣ sͨ tͪ  Sͣ eͨ sͣ sͩ ıͤ oͫ nⷱ s drive
+ Click Here
+ Our Youtube Channel:
+ Click Here
+ Our Facebook platform:
+ ClicK Here
+
+===== PAGE 3 [ocr] =====
+|                                             TS   "gS Lo    Vi     ;            ha,                |
+17  KIPS|E ex                 LD iY ~&  La @    Q    bi
+                                                           ve                          Wo wt? NP
+|            AL REASONING MDCAT
+LOGIC       TOPIC WISE TEST (UNIT-2)
+TOPIC:
+v      LOGICAL PROBLEM
+Q.1 Statements:
+Some dreams are nights
+Some nights are days
+Conclusions:
+, L       All days are nights or dreams
+IL.      Some days are nights
+A. Only I follows                  C. Both I and If follows
+B. Only II follows                            D. None follows
+Q.2 Statements:
+All educated people read newspapers
+Ali does not read newspaper
+Conclusions:
+|B        Ali is not educated
+11.       Reading newspaper is not essential to be educated.
+A. Only I follows                             C. Both 1 and 11 follows
+B. Only 1I follows                           D. None follows
+Q.3 Statements:
+All mangoes are golden in colours. No golden coloured thing is cheap.
+Conclusions:
+L       All mangoes are cheap
+IL      Golden-coloured mangoes are not cheap
+A. If only conclusion I follows               C. If neither I nor 11 follows
+B. If only conclusion II follows              D. If both fotlows
+Q.4 Statements:
+All pencils are pens.
+No pens are markers.
+All markers are drawings.
+Conclusions:
+I.       No pencil is a marker
+IL      No pencil is a drawing.                                       .
+HI. Some drawings are pens.
+IV. Some markers are pencils.         :
+A. Only 1 follows                             C. Only Il and HI follows
+B. Only I and 11 follows                       D. Only Ill and IV follows
+LOGICAL REASONING MDCAT UNIT-2 (A+SERIES)                t                 Four)                 |
+ CamScanner
+
+===== PAGE 4 [ocr] =====
+oy                 TT
+’                                   HC) og t2     -          a     5       '            J
+Wf KIPSIETES “as dg
+                         .                  Rm x AB
+().5 Statements:
+All grapes are apples.
+All papayas arc apple:
+Some apples are mangoes
+Conclusions:
+I.       No grape is mango.
+Il.      Some papayas arc not mangoes.
+II. Some grapes are papayas.
+IV. All mangoes are grapes.
+A. Only [I follows                         C. Only I. IT and HH} follows
+B. Only Il and II follows                   1. None of these
+Q.6 Statements:
+No one is two.
+Some two are threes.
+All four are two.
+Conclusions:
+I.        Some four are threes.
+11.      No one is a four.
+III. Some four are not one.
+A. Only Land 11 follows                 "© (. Only Il and 1 follows
+B. Only I and [I follows                     D. Only I follows
+Q.7 Statements:
+Some chairs are rooms. No room is sofa. All sofas are tables. Some tables are desks.
+Conclusions:
+I.        Some sofas are desks.
+IL       No room is table.
+II. Some chairs are tables.
+IV.  Nodesk is room.
+             A. Only 11, 1 and IV follows                C. All follows
+B. Only I, Ill and IV follows                 D. None follows
+Q.8 Statements:
+No house is school.
+All colleges are schools
+All schools are teachers                                                             )
+Conclusions:
+I.       No house is teacher
+II.       All colleges are teachers
+III. Some teachers are not houses                         ;                       :                  :
+IV. No college is house                                             Fi              ;
+A. Only I and IV follows                     C. Only IL, Ill and IV follows           ;
+“B. Only I, I and 111 follows                 D. I, IL, ll and IV follows       :                 ge’
+LOGICAL REASONING MDCAT UNIT-2 (A+SERIES) ~~ PAGE20F4 a
+Bi                                 bl A NR aes            PER          :              aa      :   £0 3
+ CamScanner
+
+===== PAGE 5 [ocr] =====
+|
+WW KIPS| ENTRYTESTS © v8   Vy               ny
+:                                      P           Tees mic    &    <    &
+Q.9 Statements:                             i                              SI cE
+All Dogs are fruits.
+No Chair is fruit
+Some chairs are clowns.
+Conclusions:
+1.        Some clowns are dogs.
+IL.      Some chairs are dogs.
+HL No chair is clown.
+IV. No dog is clown
+A. Either Lor 1V follows                    C. Only I and 11 follows
+B. Only Il follows                           D. Either If or 111 follows.
+Q.10 Statements:
+Some books are intelligent.
+No intelligent is wise.
+Some wise are wind.
+Conclusions:
+I.        Some books are not wise.
+IL.      Some wind is not intelligent.                                   :
+HL Some wise are not books.
+A. Only I follows                           C. Only I and HI follows
+B. Only II follows                          D. Only I and 11 follows
+Q.11 Statements;                                        :              :                                         ;
+Every pencil is bird
+Every birds is skies                 :
+Every skies is hills                       :
+Conclusions:
+I       Any pencil is hill
+11.      Every hill is bird
+III. Every sky is pencil                                :
+IV. Any bird is hill
+A. Only I and II follows                     C. Only HIT and IV follows
+B. Only I and [11 follows                     D. None of these
+Q.12 Statements:
+All stairs are lifts.
+No lift is an escalator.
+Some escalators are helicopters.        .
+Conclusions:
+I       No stairs is an escalator.
+IL      Some helicopters are not escalators,                                                                2
+IL. Some lifts are stairs.                                                                 ORO           1
+A. Only I and II follows                    & oe Le) his follows
+B. Only 11 and HI follows                       : EHLTNTINS                    3
+LOGICAL REASONING MDCAT UNIT-2 (A+SERIES) '         inks        PARE IDFA
+ CamScanner
+
+===== PAGE 6 [ocr] =====
+WW KIPSISTIS: “aS. € Dg
+THY Nes LL of 4
+“                         Fame? & ©
+0.13 Statements:                                              so at
+All children are silly people. Some silly people are rich people. All Tih PEOFe 47 T8
+shots, Which of the following conclusions are NECESSARILY TRU i?
+Conclusions:
+             5      Some silly people are children
+IL      Some rich people are children
+HL Some silly people are big shots.
+A. Land 111 follows                          C. 1 and 11 follows
+B. 1 follows                              D. 1and H follows
+0.14 Statements:                                                                                          :
+A ball is a sphere. All spheres are round. Some round things are MESmENZing.
+Which of the following conclusions is NECESSARILY TRUE?
+Conclusions:
+I      All balls are mesmerizing.                      ’
+IL      All round things are spheres.
+HL Some mesmerizing things are sphere.
+A. follows                              C. Il and IH follows
+B. I and 11 follows                               D. None of these
+0.15 ELFA, GLHA, ILJA,
+A. OLPA                         |                    C. LLMA
+B. KLMA                                    D.KLLA
+Q.16 3,15,35,7,99,143
+A. 48                                         C.80                                                    |
+B. 63                                0D 95
+. Q.17 Needle: Clock:: Wheel : ?
+A. Walk                  C. Vehicle
+B. Road                       We                D. Driving                                                 |
+Q.18 Find out the wrong term 8, 13, 21, 32, 47, 63,83
+A. 21                                         C.83
+B.13                                            D._47
+Q.19 If the mirror is placed on the line AB, then which of the answer figures is the right
+image of ihe given figure? |...    L                                                                           |
+                                     5                                                           |
+A. ZOHT (4                                C.NOHLYd                                          .
+B. b/110O/                               D.971no/s                                         ;
+Q.20 Ifin a certain language SECURE is coded as ERUCES, how is SALINE coded in that
+code?
+A. SALIQE                                    C. ENILAS                                                |
+B. EALINS                                   D. ERUCES
+LOGICAL REASONING MDCAT UNIT-2 (A+SERIES)                                 ANE Ada    A
+ CamScanner
+
+===== PAGE 7 [ocr] =====
+D                                                                                                     ®
+|            Ws KIPS
+NY PREPARATIONS                                            Class [est
+1 QE 1 @OOCE® nn OOCE ® OOO   Rall No.
+2 QROE 1 EPO 2 PEEE ¥ EEO (LLL
+3 O00 1B OPOO® 3 OROE #8 OPO QVLEEOOCE    |
+a POE 1» ROE 3: PEO ® EEPEE PLLOLOOO    |
+5 OCOe 20 PCO 33 -VQOE ss POE OLOCLO®    |
+    § PEO 22 POOE 3 E@EOE 51 PEEE COOOOOO
+|    7 O00 2 PEPOE I PEOE sn OOO OOEOECOOG
+|    8 QOO® 23 EEPOE 13m EEOE sn OEOE EROLEOOE
+ @OOO® 2 AROHE 33 OEOE 52 OEQE PELEEPOOE
+|    10 EEEOE® 235 OOOE w2 POEROE 55 OWLOLE OOLOOOO
+|    nn QPOe® 2 EOE a1 OEOE ss OOO EEAOEO®
+|    2 OOO 272 EEO 2 EEE 7 OOOE OELRREE®
+13 @OOE 28 EEE #8 POOE ss EOE
+4 OOO0 » OOOO 4 EEE NH OOO ' "rum Nm oy
+5 OOOO M QOO0 $5 QOOO © EOE eI com
+RS Po Carat A TR
+SUBJECT:       LK                    crpunime__ 92 (£7 ied y    In The Exam Buow Gihenee
+NAME: eee RIV ART AN ma i A LORY NR Correct Example  O [45] (®] Qv
+R. NO. (IN WORDS):                                                                                                                  x
+CLASS:                                                SESSION:    )        5/38                        incarmect bxamples  3 33 3
+@ sien:                                  pate: {4-0R8-3°;8       TET                       *@®
+O
+(8 camscanner

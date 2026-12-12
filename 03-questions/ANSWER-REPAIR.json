@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-05T23:35:23.910Z",
+  "dry_run": false,
+  "before": {
+    "rows": 14428,
+    "answered": 4626,
+    "sectioned": 6106
+  },
+  "after": {
+    "rows": 14428,
+    "answered": 3919,
+    "sectioned": 4293
+  },
+  "withheld_answers": 707,
+  "withheld_self_key": 404,
+  "withheld_numbering": 409,
+  "sources_with_duplicate_q_no": 47,
+  "section_values_changed": 1423,
+  "section_values_cleared": 1813,
+  "section_vocabulary_after": [
+    "ANALOGY",
+    "ANTONYMS",
+    "BIOLOGY",
+    "CHEMISTRY",
+    "ENGLISH",
+    "ENGLISH GRAMMAR",
+    "LOGICAL REASONING",
+    "MATHEMATICAL REASONING",
+    "NOUNS & DETERMINERS",
+    "PHYSICS",
+    "PREPOSITIONS",
+    "PSYCHOLOGY",
+    "QUANTITATIVE REASONING",
+    "SCIENCE REASONING",
+    "SYNONYMS",
+    "VERBAL REASONING"
+  ]
+}

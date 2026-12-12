@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/chemistry/C-U06-s-p-block-transition.pdf",
+  "base": "C-U06-s-p-block-transition",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 16164,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=60",
+      "chars": 3247
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=69",
+      "chars": 3913
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 2751
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 3754
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=44",
+      "chars": 1277
+    }
+  ],
+  "generated_at": "2026-12-04T23:22:37.973Z"
+}

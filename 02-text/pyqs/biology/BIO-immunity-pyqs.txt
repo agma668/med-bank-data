@@ -1,0 +1,407 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/biology/BIO-immunity-pyqs.pdf
+# pages: 1-8 of 8
+
+
+===== PAGE 1 [text] =====
+1.  Which of the following is NOT TRUE about interferons?
+A. Belong to cytokines
+B. Activate natural killer cells
+C. Activate immune cells
+D. Secrete interleukin
+ 2.  Lymphatic system contains all of the organs/structures except:
+A. Lymphoid masses
+B. Lymph vessels
+C. Spleen
+D. Lungs
+ 3.  The natural bacterial flora is beneficial to humans because they:
+A. Interfere with pathogenic colonization
+B. Develop resistance against antigens
+C. Develop resistance against physical agents
+D. Produce antibiotic against pathogens
+ 4.  NOT a mode of action of an antibody:
+A. Neutralizing antigen
+B. Precipitating antigen
+C. Secretion of cytokines
+D. Enhancing phagocytosis
+ 5.  Cells most important for immunity:
+A. Monocytes
+B. Neutrophils
+C. Lymphocytes
+D. Thrombocytes
+ 6.  Vaccination is example of:
+A. Natural passive immunity
+B. Natural active immunity
+C. Acquired/Artificial active immunity
+D. Acquired/Artificial passive immunity
+ 7.  In which blood group both the antigens are present?
+A. Blood group A
+B. Blood group B
+C. Blood group AB
+D. Blood group O
+ 8.  Histamine causes blood vessels to?
+A. Dilate
+B. Constrict
+C. Block
+D. Rupture
+ 9.  Which of the following acts as lymphatic organ?
+A. Stomach
+B. Kidney
+C. Spleen
+D. Liver
+1
+
+===== PAGE 2 [text] =====
+10.  BCG vaccine can be used to treat
+A. Pulmonary tuberculosis
+B. Typhoid
+C. Cholera
+D. Pneumonia
+ 11.  Blood group A negative can be donated to:
+A. O negative
+B. O positive
+C. A positive
+D. B positive
+ 12.  In AIDS “D” stands for:
+A. Different
+B. Difficult
+C. Deficiency
+D. Degenerate
+ 13.  Rh antigen was first studied in:
+A. Monkey
+B. Man
+C. Dog
+D. Mouse
+ 14.  Blood group which is known as a universal donor is:
+A. A+ve
+B. O-Ve
+C. AB +ve
+D. O+ve
+ 15.  When do anti-A and anti-B antibodies appear in plasma?
+A. During early development
+B. During the first few months of life
+C. At the age of puberty
+D. When exposed to the wrong blood group
+ 16.  The flow of lymph is always towards?
+A. Carotid arteries
+B. Iliac arteries
+C. Thoracic lymph duct
+D. Thymus gland
+ 17.  Who discovered the ABO blood group system?
+A. Bernstein
+B. Mendel
+C. Landsteiner
+D. Levine
+ 18.  HIV targets which cells:
+A. Plasma cells
+B. T-lymphocytes
+C. CD4 cells
+D. Both B and C
+2
+
+===== PAGE 3 [text] =====
+19.  Which of the following is true about the occurrence of erythroblastosis foetalis?
+A. Occurs when both father and mother are Rh +ive
+B. Occurs when both father and mother are Rh -ive
+C. Occurs when mother is Rh+ive and father is Rh -ive
+D. Occurs when mother is Rh-ive and father is Rh +ive
+ 20.  Thymus gland is involved in maturation of which of the following?
+A. Platelets
+B. Eosinophils
+C. B-Lymphocytes
+D. T-Lymphocytes
+ 21.  Cytotoxic T-Cells:
+A. Directly kill invaders
+B. Aid B cells in their job
+C. Both a and b
+D. Suppress T cell activity
+ 22.  An additional covering surrounds the cell wall of some bacteria that either prevents the
+bacteria from being phagocytosed by host cells or helps them to make biofilm.
+A. Capsule
+B. Slime
+C. Glycocalyx
+D. Spore
+ 23.  All of the following are true about neutrophils, EXCEPT:
+A. Most abundant form of WBC’s
+B. Have a short life span.
+C. Made by the thymus gland.
+D. Released by the bone marrow.
+ 24.  Which of the following is true about bradykinin?
+A. It is produced at the site of tissue injury.
+B. It has no role in the leakage of fluids into the tissues in inflammation.
+C. It destroys phagocytes.
+D. It produces interferon gamma.
+ 25.  When are Rh antibodies produced in Rh-ve persons?
+A. Naturally before birth
+B. Naturally after birth
+C. After exposure to Rh antigen
+D. After exposure to Rh antibodies
+ 26.  Which of the following can be effective in preventing viral infection in humans?
+A. Taking antihistamines
+B. Getting vaccinated
+C. Applying antiseptics
+D. Taking antibiotics
+ 27.  The cells which play very important role in developing immunity are except:
+A. Monocytes
+B. Lymphocytes
+C. Neutrophils
+D. Thrombocytes
+3
+
+===== PAGE 4 [text] =====
+28.  Leukemia is associated with increased number of in blood.
+A. Red blood cells
+B. Platelets
+C. White blood cells
+D. Neutrophils
+ 29.  All of the following protect the body against the entrance of germs except:
+A. Tears
+B. Mucous membranes
+C. Ciliated cells
+D. Red blood cells
+ 30.  The system responsible for fighting the pathogens is:
+A. Muscular System
+B. Endocrine System
+C. Nervous System
+D. Immune System
+ 31.  The final destination of lymph is:
+A. Lymph Nodes
+B. Lymphoid organs
+C. Lymph capillaries
+D. Subclavian vein
+ 32.  The molecules used to control viruses during infection of animal cells are:
+A. Interferons
+B. Histone
+C. Antigen
+D. Serum
+ 33.  The digestive secretions from different parts of GIT have the ability to kill microbe present
+in the food. Which of the following best describe this role?
+A. Antiseptics
+B. Disinfectants
+C. Chemotherapeutics
+D. Immunosuppressant
+ 34.  Which cell type is essential for stimulating cell division of both B-cells and T-cells?
+A. Plasma cells
+B. Memory cells
+C. Helper T-cells
+D. Neutrophils
+ 35.  Which lymphatic structure absorbs dietary fats in the intestine?
+A. Peyer’s patches
+B. Lacteals in villi
+C. Pancreatic duct
+D. Lymph nodes
+ 36.  After Liver transplant, doctors suppress the T-lymphocyte activity in patient. Why?
+A. To increase the rate of antibody production
+B. To prevent infections
+C. To avoid graft rejection immune system
+D. To produce memory cells faster
+4
+
+===== PAGE 5 [text] =====
+37.  Key benefit of using biotechnology in development of vaccine for malaria is:
+A. its ability to develop endosymbiotic relationship with host
+B. its ability to work as antimalarial drugs
+C. its ability to directly kills the malaria parasite in mosquitoes
+D. to create a targeted immune response against the parasite
+ 38.  Which cells are involved in humoral immunity?
+A. T cells
+B. B cells
+C. T or B cells
+D. T and B cells
+ 39.  The less common cause of HIV mode of transmission is:
+A. Blood Transfusion
+B. Placenta of mother to baby
+C. Mosquito bite
+D. Lactation from HIV positive mother to baby
+ 40.  Spleen contributes towards:
+A. Producing insulin and glucagon
+B. Producing antibodies against fats
+C. Increasing oxygen binding to hemoglobin
+D. Filtering blood and removing old red blood cells
+ 41.  In disease diagnosis, the main function of monoclonal antibodies is:
+A. To stimulate white blood cell production
+B. To detect specific antigens in clinical samples
+C. To bind to toxins produced by pathogens
+D. To label abnormal cells for immune destruction
+ 42.  Which of the following method is used to prevent HIV transmission during blood trans-
+fusion?
+A. By freezing blood before transfusion
+B. By using blood from young donors only
+C. By boiling blood before transfusion
+D. By screening blood for HIV before its transfusion
+ 43.  Role of mRNA in COVID-19 vaccines like Pfizer and Moderna is to:
+A. Helps the immune system recognize the virus
+B. Instructs cells to produce the viral spike protein
+C. Triggers immediate antibody release from memory cells
+D. Delivers enzymes that destroy the virus
+ 44.  When antibodies produced by B-cells, kill the antigens then it is called:
+A. Cell mediated response
+B. Passive response
+C. Humoral response
+D. Cells collaborated response
+ 45.  B-Lymphocytes are formed and matured in:
+A. Liver
+B. Spleen
+C. Bone marrow
+D. Thymus
+5
+
+===== PAGE 6 [text] =====
+46.  Which of the following is a route of HIV transmission?
+A. Unhygienic living conditions
+B. Blood transfusion with contaminated blood
+C. Hand shaking
+D. Living together in the same room
+ 47.  The best way to avoid AIDS is:
+A. Preventive measures
+B. Vaccination
+C. Medication
+D. Shots
+ 48.  Monoclonal antibodies are useful in cancer diagnosis by:
+A. Replacing damaged tissue
+B. Changing the genetic code of cancer cells
+C. Killing healthy cells to reduce tumor spread
+D. Detecting specific tumor markers in samples
+ 49.  A person has swollen lymph nodes after throat infection. What does this indicate?
+A. Failure of circulatory system
+B. Extra glucose storage
+C. Active immune response
+D. Blockage of digestive track
+ 50.  In biotechnology vaccines can be developed by cloning of:
+A. Gene for antigen of pathogen
+B. Gene for receptor of the patient
+C. Gene for antigen of patient
+D. Gene for antibody of patient
+ 51.  Which of the following fluid flows through the lymphatic vessels?
+A. Plasma
+B. Lymph
+C. Bile
+D. Serum
+ 52.  Which specialized cells of liver perform phagocytic function?
+A. Kupffer cells
+B. Schwann cells
+C. Parietal cells
+D. Chief cells
+ 53.  The first consequence of lymphatic blockage in tissues is:
+A. Deficiency of oxygen
+B. Loss of nerve signals
+C. Drop in blood pressure
+D. Excess fluid accumulation in tissue
+ 54.  Which of the following best highlights the importance of proteins in immunity?
+A. They act as receptors of pathogens
+B. They are long term energy reserves
+C. They act as antibodies
+D. They act as mechanical barrier for pathogens
+6
+
+===== PAGE 7 [text] =====
+55.  Which statement best explains the difference between humoral and cell mediated immune
+response?
+A. Humoral immunity involves B-Lymphocytes and cell mediated immunity involves T-
+Lymphocytes
+B. Humoral immunity destroys viruses and cell mediated immunity destroys bacteria
+C. Humoral immunity is specific and cell mediated immunity is nonspecific
+D. Humoral immunity uses antibodies and cell mediated immunity does not involve im-
+mune cells
+ 56.  Tissue fluid in a lymphatic system is called as:
+A. Plasma
+B. Matrix
+C. Lymph
+D. Blood
+ 57.  In somatic cell hybridization, which two cells are fused to produce monoclonal antibodies?
+A. T-cells and nerve cells
+B. B-lymphocytes and spleen cells
+C. T-cells and liver cells
+D. B-lymphocytes and macrophages
+ 58.  A set of uniform proteins generated by genetically identical immune cells, directed against
+a single epitope, are:
+A. Therapeutic proteins
+B. Immunoglobulins
+C. Monoclonal antibodies
+D. Recombinant proteins
+ 59.  All of the following are the modes of transmission of AIDS, EXCEPT:
+A. Transfusion of infected blood
+B. Sharing infected needles
+C. Shaking hands with infected person
+D. Sexual contact with infected person
+ 60.  What is the primary function of lymphatic vessels?
+A. Transport oxygenated blood
+B. Drain excess interstitial fluid
+C. Produce antibodies
+D. Store metabolic waste
+ 61.  The primary role of helper T-cells in immune response is:
+A. Secreting perforins to destroy target cells
+B. Assisting B-cells and other T-cells in their function
+C. Inhibiting over activity of the immune system
+D. Engulfing and digesting pathogens
+ 62.  Identify the primary component of 3rd line of defense.
+A. Complement system and interferons
+B. Physical component of skin defense
+C. Specific recognition and memory of pathogens
+D. General inflammation at the site of infection
+ Answer Key
+ 7
+
+===== PAGE 8 [text] =====
+1. D
+2. D
+3. A
+4. C
+5. C
+6. C
+7. C
+8. A
+9. C
+10. A
+11. C
+12. C
+13. B
+14. B
+15. B
+16. C
+17. C
+18. D
+19. D
+20. D
+21. A
+22. A
+23. C
+24. A
+25. C
+26. B
+27. D
+28. C
+29. D
+30. D
+31. D
+32. A
+33. A
+34. C
+35. B
+36. C
+37. D
+38. B
+39. C
+40. D
+41. B
+42. D
+43. B
+44. C
+45. C
+46. B
+47. A
+48. D
+49. C
+50. A
+51. B
+52. A
+53. D
+54. C
+55. A
+56. C
+57. B
+58. C
+59. C
+60. B
+61. B
+62. C
+8

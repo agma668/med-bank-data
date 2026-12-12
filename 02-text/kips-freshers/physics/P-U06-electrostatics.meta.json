@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/physics/P-U06-electrostatics.pdf",
+  "base": "P-U06-electrostatics",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 17792,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 3208
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3913
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 3901
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=69",
+      "chars": 4838
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=43",
+      "chars": 710
+    }
+  ],
+  "generated_at": "2026-12-05T01:50:35.713Z"
+}

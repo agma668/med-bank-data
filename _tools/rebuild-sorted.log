@@ -1,0 +1,118 @@
+by-source regenerated: 165 files, 14428 rows
+DONE. bank: { files: 175, rows: 14428 } med-website: { files: 85, rows: 17326 } total: 31754
+curated: 9044 source-split: 1907 unsorted: 3477
+BUILD_OK
+{
+ "date": "2026-12-12",
+ "notes_moved": [
+  {
+   "file": "OTHER-MCQ-OCR__HEC English Notes.jsonl",
+   "rows": 407
+  },
+  {
+   "file": "OTHER-Study-OCR__MedAngle Premed -AKU Reasoning Guide.jsonl",
+   "rows": 4
+  },
+  {
+   "file": "OTHER-Study-OCR__curriculum-biology.jsonl",
+   "rows": 20
+  },
+  {
+   "file": "OTHER-Study-OCR__curriculum-chemistry.jsonl",
+   "rows": 15
+  }
+ ],
+ "files_moved": [
+  {
+   "from": "bank\\Other\\Physics-set1-part2.jsonl",
+   "to": "bank\\Physics\\Physics-set1-part2.jsonl"
+  },
+  {
+   "from": "bank\\Other\\Physics-set1-test.jsonl",
+   "to": "bank\\Physics\\Physics-set1-test.jsonl"
+  },
+  {
+   "from": "bank\\Other\\Physics-set2-test.jsonl",
+   "to": "bank\\Physics\\Physics-set2-test.jsonl"
+  },
+  {
+   "from": "bank\\Other\\OTHER-MCQ-OCR__HEC Sentence Completion.jsonl",
+   "to": "bank\\English\\OTHER-MCQ-OCR__HEC Sentence Completion.jsonl"
+  },
+  {
+   "from": "bank\\Other\\OTHER-MCQ-OCR__HEC Synonyms.jsonl",
+   "to": "bank\\English\\OTHER-MCQ-OCR__HEC Synonyms.jsonl"
+  }
+ ],
+ "mixed_paper_split": [
+  {
+   "file": "bank\\Biology\\SET1-bio-chem-biology.jsonl",
+   "rows": 111
+  },
+  {
+   "file": "bank\\_unsorted\\SET1-bio-chem-untagged.jsonl",
+   "rows": 234
+  }
+ ],
+ "option_labels_stripped": 36,
+ "duplicate_option_text_nulled": 1056,
+ "markdown_fixes": 14,
+ "answers_withheld_empty_slot": 10,
+ "quarantined": 531,
+ "quarantine_by_reason": {
+  "one_option_only": 347,
+  "stem_not_text": 167,
+  "options_not_text": 7,
+  "no_options": 10
+ },
+ "bank": {
+  "files": 169,
+  "rows": 13495
+ },
+ "med_website": {
+  "files": 84,
+  "rows": 17282
+ },
+ "notes": {
+  "files": 4,
+  "rows": 446
+ },
+ "quarantine": {
+  "files": 127,
+  "rows": 531
+ }
+}
+FIX_OK
+{
+ "date": "2026-12-12",
+ "duplicate_rows_moved": 4513,
+ "duplicate_groups": 4398,
+ "answers_carried_over": 0,
+ "duplicates_folder": "_duplicates"
+}
+DEDUPE_OK
+INDEX.md written, questions: 26264
+INDEX_OK
+
+Question files: 253 · question rows: 26264
+
+Set aside: 127 quarantine files, 4 note files (not counted below).
+
+| Problem | Rows |
+|---|---|
+| Empty stem | 0 |
+| Stem shorter than 10 chars | 2 |
+| Stem is mostly symbols (OCR junk) | 0 |
+| No options at all | 0 |
+| Only one option | 0 |
+| Options are OCR symbols only | 0 |
+| Two or more identical options | 0 |
+| Missing one or more of the four options | 2523 |
+| Answer points at an empty option | 0 |
+| Answer letter outside A-D | 0 |
+| Same stem appears more than once | 0 |
+| Stem is only a question number | 0 |
+| Bank past-paper row in wrong subject folder (section tag disagrees) | 0 |
+| Row in _unsorted but it has a subject tag | 0 |
+AUDIT_OK
+ALLDONE

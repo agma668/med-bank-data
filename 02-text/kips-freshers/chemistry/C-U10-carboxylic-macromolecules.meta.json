@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/chemistry/C-U10-carboxylic-macromolecules.pdf",
+  "base": "C-U10-carboxylic-macromolecules",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 14775,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 2634
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 3562
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 3050
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3682
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=44",
+      "chars": 625
+    }
+  ],
+  "generated_at": "2026-12-04T23:27:32.341Z"
+}

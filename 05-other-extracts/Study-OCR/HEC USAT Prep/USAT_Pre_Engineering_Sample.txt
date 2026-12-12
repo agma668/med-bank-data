@@ -1,0 +1,316 @@
+STUDY MATERIAL — EXTRACTED TEXT
+USAT_Pre_Engineering_Sample
+Source: C:/Users/admin/Downloads/EDWEB KNOWLEDGE BASE/USAT-M-Prep/Official_HEC_Samples/USAT_Pre_Engineering_Sample.pdf
+PDF pages: 8
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+--- PDF page 1 ---
+
+VERBAL REASONING
+
+Complete the sentences by choosing the best option,
+from the given lettered choices (A to D) below each.
+
+1. I imagine Sally was about _______ when I asked her to type a
+      letter for me.
+
+             A. having left
+             B. to be leaving
+             C. to have left
+             D. to leave
+
+2. It is widely believed ____ watching television too much isn’t
+      healthy for children.
+
+             A. that
+             B. when
+             C. where
+             D. which
+
+Four lettered pairs (A to D) follow a related pair of
+words given in the question. Select the lettered pair that
+best expresses a relationship similar to that expressed
+in the original pair in capital letters.
+
+3. UNIQUE: UNCOMMON::
+
+             A. bitter: delicious
+             B. disgusting: unpleasant
+             C. pleasant: unkind
+             D. spicy: powerful
+
+4. SUGGEST: DEMAND::
+             A. deny: request
+             B. give: receive
+             C. question: answer
+             D. take: grab
+
+Choose the lettered word or phrase that is MOST
+NEARLY OPPOSITE in meaning to the word in capital
+letters.
+
+5. The jury was BIASED and not ______.
+
+             A. educated
+             B. expert
+             C. neutral
+             D. qualified
+SAMPLE PAPER-USAT-PRE-ENGINEERING
+
+--- PDF page 2 ---
+
+Choose the lettered word or phrase that is MOST
+NEARLY SIMILAR in meaning to the word in capital
+letters.
+
+6. In school since he is known to be a CRUEL and often behaves
+      ________.
+
+          A. badly
+          B. consistently
+          C. greedily
+          D. violently
+
+Questions 7-8 are based on the following paragraph.
+
+A cruel lion lived in the forest. Every day, he killed and ate a lot of
+animals. The other animals were afraid the lion would kill them
+all. The animals told the lion, “Let’s make a deal. If you promise
+to eat only one animal each day, then one of us will come to you
+every day. Then you don’t have to hunt and kill us.” The plan
+sounded well-thought-out to the lion, so he agreed, but he also
+said, “If you don’t come every day, I promise to kill all of you the
+next day!” Each day after that, one animal went to the lion so that
+the lion could eat it. Then, all the other animals were safe. Finally,
+it was the rabbit’s turn to go to the lion. The rabbit went very
+slowly that day, so the lion was angry when the rabbit finally
+arrived. The lion angrily asked the rabbit, “Why are you late?” “I
+was hiding from another lion in the forest. That lion said he was
+the king, so I was afraid.” The lion told the rabbit, “I am the only
+king here! Take me to that other lion, and I will kill him." The
+rabbit replied, “I will be happy to show you where he lives.” The
+rabbit led the lion to an old well in the middle of the forest. The
+well was very deep with water at the bottom. The rabbit told the
+lion, “Look in there. The lion lives at the bottom.” When the lion
+looked into the well, he could see his own face in the water. He
+thought that was the other lion. Without waiting another
+moment, the lion jumped into the well to attack the other lion. He
+never came out. All of the other animals in the forest were very
+pleased with the rabbit’s clever trick.
+
+7. What is this story about?
+
+          A. How a clever rabbit tricked a cruel lion
+          B. How a rabbit pleased an angry lion
+          C. How rabbits learned to hide from lions
+          D. How to be safe when you hunt in the forest
+
+SAMPLE PAPER-USAT-PRE-ENGINEERING
+
+--- PDF page 3 ---
+
+8. Why did the rabbit take the lion to the well in the middle of
+      the forest?
+          A. So a lot of animals could see the rabbit walking with
+                 the lion
+          B. So the lion could attack the “other” lion
+          C. So the lion could drink water
+          D. So the other animals would be afraid of the rabbit
+
+SAMPLE PAPER-USAT-PRE-ENGINEERING
+
+--- PDF page 4 ---
+
+QUANTITATIVE REASONING
+
+9. Evaluate [31 + (-48)] + 2[ -16 - (-120)] = ________.
+
+             A. -289
+             B. -191
+             C. 191
+             D. 289
+
+10. A train is moving with a speed of 60Km/h crosses a pole in 9
+      seconds. The length of train is ______.
+
+             A. 25m
+             B. 140m
+             C. 150m
+             D. 175m
+
+11. The sum of roots of equation x2 + 8x + 9 = 0 is ______.
+
+             A. -9
+             B. -8
+             C. 8
+             D. 9
+
+12. The interior angles of a hexagon are in ratio 1:3:5: 7:2:6. The
+      measure of smallest angle is ______.
+
+             A. 15o
+             B. 30o
+             C. 60o
+             D. 90o
+
+13. If B:A = 3:7 and A:C = 4:3 then A:B:C = _______.
+
+             A. 28 : 12 : 21
+             B. 12 : 21 : 28
+             C. 12 : 28 : 21
+             D. 21 : 28 : 12
+
+14. If 4200 men have sufficient food for 32 days at a rate of 12
+      hectogram per person. For how many men the same food be
+      sufficient for 42 days at a rate of 12 hectogram per person?
+
+             A. 2400
+             B. 2800
+             C. 3200
+             D. 5512
+
+SAMPLE PAPER-USAT-PRE-ENGINEERING
+
+--- PDF page 5 ---
+
+PHYSICS
+
+15. Which one of the following is also known as Law of inertia?
+             A. Newton’s First Law
+             B. Newton’s Law of Interference
+             C. Newton’s Second Law
+             D. Newton’s Third Law
+
+16. The energy possessed by a spinning body about its axis with
+      constant angular velocity is called as ________ energy.
+             A. kinetic
+             B. potential
+             C. rotation kinetic
+             D. rotation potential
+
+17. Which one of the following phenomena’s is found prominent
+      when the wavelength of light is large as compared with the
+      size of the obstacle?
+             A. Diffraction of light
+             B. Interference of light
+             C. Reflection of light
+             D. Refraction of light
+
+SAMPLE PAPER-USAT-PRE-ENGINEERING
+
+--- PDF page 6 ---
+
+CHEMISTRY
+
+18. The conversion of a gas into a liquid requires ____ pressure
+      and _______ temperature.
+             A. high … high
+             B. high … low
+             C. low … high
+             D. low … low
+
+19. Which one of the following is an ionic solid?
+             A. Mg
+             B. MgO
+             C. SiC
+             D. SiO2
+
+20. The electronic configuration 1s2,2s2, 2p6 belong to _______.
+             A. fluorine
+             B. neon
+             C. nitrogen
+             D. oxygen
+
+SAMPLE PAPER-USAT-PRE-ENGINEERING
+
+--- PDF page 7 ---
+
+MATHEMATICS
+
+                                         1
+
+21. cos   i sin 6  _____________ .
+
+             A. (√3 + i)/2
+             B. (1 - i√3)/2
+             C. (1 + i√3)/2
+             D. (-1 + i√3)/2
+
+22. “All numbers are even” is a false statement then true
+      statement is _______.
+
+             A. all numbers are not even
+             B. all numbers are odd
+             C. some numbers are not even
+             D. some numbers are odd
+
+23. If an-3 = 2n - 7 then an = _______.
+
+             A. 2n - 11
+             B. 2n - 1
+             C. 2n + 1
+             D. 2n + 11
+
+ANSWER KEY
+
+1  D  7  A  13 A                         19 B
+
+2  A  8  B  14 C                         20 B
+
+3  B  9  C  15 A                         21 A
+
+4 D 10 C 16 C 22 C
+
+5 C 11 B 17 A 23 B
+
+6 D 12 B 18 B
+
+SAMPLE PAPER-USAT-PRE-ENGINEERING
+
+--- PDF page 8 ---
+
+Note: Write two essays (one argumentative and
+one narrative) on the following topics either in
+English or in Urdu language on the given sheet.
+
+‫نوٹ: نیچے دی ٴےگ ٴے دونوں سوالات فراہم کردہ شیٹ پر اردو یا انگریزی‬
+                                                          ‫زبان میں حل کریں۔‬
+
+24. Write an argumentative essay on any one of the following
+
+topics.                                  15 Marks
+
+   I. Does technology limit creativity?
+ II. Are standardize tests effective?
+III. Can we reduce poverty in Pakistan?
+
+‫ نمبر‬۱۵  ‫مندرجہ ذیل میں سے کسی ایک عنوان پر مضمون لکھیں۔‬
+
+         ‫. کیا ٹیکنالوجی تخلیقی صلاحیتوں کو محدود کرتی ہے؟‬I
+
+         ‫. کیا معیاری ٹیسٹ موئثر ہیں؟‬II
+
+         ‫. کیا ہم پاکستان میں غربت کم کر سکتے ہیں ؟‬III
+
+25. The beginnings of three narrative essays are given below.
+    Select anyone beginning and write the complete essay
+    10 Marks
+
+        I. A day at the Amusement Park.
+       II. The novel that touched me the most.
+     III. A time when you experienced something truly
+
+             frightening.
+
+‫مندرجہ زیل مضامین کے عنوانات میں سے ایک شروعات چُن کر مکمل‬
+
+‫ نمبر‬۱۰                                  ‫مضمون تحریر کریں۔‬
+
+                                         ‫. ایک دن تفریح پارک میں۔‬I
+                   ‫. وہ ناول جس نے مجھے سب سے زیادہ متاثر کیا۔‬II
+         ‫. ایک ایسا وقت جب آپ نے واقعی خوفناک چیز کا تجربہ کیا۔‬III
+
+SAMPLE PAPER-USAT-PRE-ENGINEERING

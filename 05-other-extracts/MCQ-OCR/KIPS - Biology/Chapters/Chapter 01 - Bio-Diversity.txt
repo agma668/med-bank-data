@@ -1,0 +1,975 @@
+KIPS BIOLOGY PRACTICE BOOK 2025
+CHAPTER 1 — BIO-DIVERSITY (ACELLULAR LIFE / VARIETY OF LIFE)
+
+Practice Exercise and Past Paper MCQs
+Source: PDF pages 22–30 (book pages 1–9)
+Answer key at the end.
+
+This file contains all 127 questions from Chapter 1, transcribed into text for personal reading and practice. The book's explanatory notes on pages 32–39 are not reproduced here.
+
+
+============================================================
+PRACTICE EXERCISE
+============================================================
+
+Q1. The filterable agents were first purified in 1935, when Stanley was successful in crystallizing the ______.
+    A. Polio virus
+    B. Tobacco mosaic virus
+    C. Hepatitis virus
+    D. Influenza virus
+
+Q2. Tobacco mosaic virus was discovered by:
+    A. Stanley
+    B. Pasteur
+    C. Ivanowsky
+    D. D'Herelle
+
+Q3. Viruses cannot replicate in:
+    A. Blood plasma
+    B. Skin cells
+    C. A plant cell
+    D. Hepatocytes
+
+Q4. Members of which of the following groups are all parasites?
+    A. Viruses
+    B. Fungi
+    C. Bacteria
+    D. Protozoa
+
+Q5. Volume of bacteriophage is about ______ of host.
+    A. 1/10
+    B. 1/100 times
+    C. 1/100
+    D. 1/1000
+
+Q6. It is not true for viruses:
+    A. Viruses contain either DNA or RNA
+    B. Viruses are acellular
+    C. Independent metabolic activities
+    D. Tiny and infectious agents
+
+Q7. Viruses cannot be grown on artificial culture media because they are:
+    A. Facultative parasites
+    B. Endoparasites
+    C. Obligate intracellular parasites
+    D. Ectoparasites
+
+Q8. The genome of which of the following consists of double-stranded DNA?
+    A. Poxvirus
+    B. Parvovirus
+    C. Reovirus
+    D. Togavirus
+
+Q9. TMV are:
+    A. Tadpole shaped
+    B. Rod-shaped viruses
+    C. Polyhedral shaped
+    D. Spherical viruses
+
+Q10. Which of the following is composed of nucleic acids only?
+    A. Viruses
+    B. Virion
+    C. Viroids
+    D. Prions
+
+Q11. In prions, information is carried further through:
+    A. DNA
+    B. RNA
+    C. Proteins
+    D. Glycoproteins
+
+Q12. It is present in all the viruses:
+    A. DNA
+    B. RNA
+    C. Capsid
+    D. Envelope
+
+Q13. Which component is responsible for determination of shape of viruses?
+    A. Type of nucleic acids
+    B. Capsid
+    C. Type of hosts
+    D. Viral envelope
+
+
+------------------------------------------------------------
+Book page 2
+------------------------------------------------------------
+
+Q14. Which of the following is not an essential part of a virus?
+    A. Nucleic acid
+    B. Capsid
+    C. Envelope
+    D. Genome
+
+Q15. A virion is a:
+    A. Virus
+    B. Capsid
+    C. Viral lysozyme
+    D. Viral gene
+
+Q16. ______ capsomeres are present in the capsid of herpes virus.
+    A. 152
+    B. 162
+    C. 252
+    D. 262
+
+Q17. The genome of most animal viruses contains:
+    A. DNA
+    B. Protein
+    C. RNA
+    D. Both DNA and RNA
+
+Q18. Among the following, ______ enzyme is naturally found in human immunodeficiency virus.
+    A. DNA polymerase
+    B. Reverse transcriptase
+    C. RNA polymerase
+    D. Ligase
+
+Q19. In the lytic cycle of a bacteriophage, the phage is regarded as:
+    A. Master
+    B. Inducer
+    C. Guest
+    D. Slave
+
+Q20. The part of a bacteriophage that enters the host cell is:
+    A. Protein sheath
+    B. Genome
+    C. Protein coat
+    D. Tail
+
+Q21. The bacteriophage attaches itself by its tail to the cell wall of a bacterium at:
+    A. Anywhere on the cell
+    B. Adhering surface
+    C. Receptor site
+    D. Binding site
+
+Q22. When a virus is in the lysogenic cycle, which of these will occur?
+    A. Viral DNA becomes incorporated into the host DNA
+    B. Host cell produces many new viruses before it breaks apart
+    C. The viral DNA replicates and is separated by the cell's spindle apparatus
+    D. Antiviral defenses of the cell expel the viral DNA
+
+Q23. Enzyme that is present in a virus also:
+    A. Dehydrogenase
+    B. Urease
+    C. Lysozyme
+    D. Arginase
+
+Q24. Most commonly, lesions can be seen around the mouth, lips and at other skin sites in:
+    A. Influenza
+    B. Polio
+    C. Mumps
+    D. Herpes
+
+Q25. Viral inflammation of the parotid gland is commonly associated with:
+    A. Mumps
+    B. Small pox
+    C. Herpes simplex
+    D. Influenza
+
+Q26. All of the following are viral diseases except:
+    A. Influenza
+    B. Polio
+    C. Mumps
+    D. Tetanus
+
+Q27. Hepatitis A virus is:
+    A. ss-RNA
+    B. ds-RNA
+    C. ds-DNA
+    D. ss-DNA
+
+
+------------------------------------------------------------
+Book page 3
+------------------------------------------------------------
+
+Q28. HAV is transmitted through:
+    A. Blood
+    B. Serum
+    C. Faecal–oral route
+    D. Syringes
+
+Q29. Virus that attacks the spinal cord is:
+    A. Rabies
+    B. HIV
+    C. HCV
+    D. Poliovirus
+
+Q30. Small pox is caused by pox virus which is:
+    A. DNA Naked Virus
+    B. RNA Enveloped Virus
+    C. RNA Naked Virus
+    D. DNA Enveloped Virus
+
+Q31. Mad cow disease is caused by:
+    A. Viruses
+    B. Virion
+    C. Viroid
+    D. Prion
+
+Q32. Hepatitis C is also known as:
+    A. Infectious Hepatitis
+    B. Serum Hepatitis
+    C. Infusion Hepatitis
+    D. Delta Hepatitis
+
+Q33. Pigs are a reservoir for:
+    A. Hepatitis A
+    B. Hepatitis B
+    C. Hepatitis C
+    D. Hepatitis E
+
+Q34. The enzymes involved in viral replication are synthesized only by the:
+    A. Host cell
+    B. Interior surface of viral membrane
+    C. Viral ribosomes
+    D. Interior surface of viral coat
+
+Q35. Virus that affects the genital organs:
+    A. HCV
+    B. HSV
+    C. HIV
+    D. Pox virus
+
+Q36. Which of the following disease infections is caused by a viroid?
+    A. AIDS
+    B. Hepatitis B
+    C. Hepatitis C
+    D. Hepatitis D
+
+Q37. ______ is known to cause cancers in animals.
+    A. Polio virus
+    B. HBV
+    C. Retroviruses
+    D. TMV
+
+Q38. Retroviruses contain:
+    A. Single-stranded RNA
+    B. Double-stranded RNA
+    C. Single-stranded DNA
+    D. Double-stranded DNA
+
+Q39. Major cells that are infected by HIV are:
+    A. Cytotoxic T-lymphocytes
+    B. Helper T-lymphocytes
+    C. Plasma clone cells
+    D. Suppressor T-lymphocytes
+
+Q40. It acts as a template strand for reverse transcriptase:
+    A. Viral DNA molecule
+    B. Host DNA molecule
+    C. Viral RNA molecule
+    D. Host RNA molecule
+
+Q41. The phenomenon of transcription in the HIV life cycle occurs in:
+    A. Nucleus
+    B. Inside viral capsid
+    C. Cytoplasm
+    D. None of these
+
+Q42. Attachment of HIV DNA with host cell DNA is done via the action of which enzyme?
+    A. Integrase
+    B. Reverse transcriptase
+    C. Protease
+    D. Nuclease
+
+
+------------------------------------------------------------
+Book page 4
+------------------------------------------------------------
+
+Q43. HIV can be transmitted by all of the following sources except:
+    A. Intimate sexual contact
+    B. Contact with blood
+    C. Breast feeding
+    D. Saliva
+
+Q44. Uncoating of HIV virion occurs:
+    A. Outside the cell
+    B. In cytoplasm
+    C. In nucleus
+    D. At any place
+
+Q45. Protein of HIV that helps in its fusion with T cell:
+    A. gp31
+    B. gp120
+    C. gp141
+    D. gp41
+
+Q46. Common among all viruses during their infectious cycles:
+    A. DNA replication in cytoplasm
+    B. Translation in cytoplasm
+    C. Transcription in nucleus
+    D. Reverse transcription in cytoplasm
+
+Q47. Receptor proteins present on helper T-lymphocytes where an HIV particle binds:
+    A. CD4
+    B. CD8
+    C. CD2
+    D. CD1
+
+Q48. Viruses reproduce by:
+    A. Binary fission
+    B. Replication
+    C. Conjugation
+    D. Transduction
+
+Q49. Viruses are extremely small infectious agents, which can only be seen by:
+    A. Naked eye
+    B. Light microscope
+    C. Compound microscope
+    D. Electron microscope
+
+Q50. All are acellular infectious entities except:
+    A. Prions
+    B. Virions
+    C. Yeast
+    D. Virus
+
+Q51. Ultraviolet rays specifically destroy ______ of viruses.
+    A. Coat
+    B. Genome
+    C. Envelope
+    D. Capsomeres
+
+Q52. All of the following are symptoms of herpes except:
+    A. Itching in genital areas
+    B. Blisters on penis
+    C. Burning sensation during urination
+    D. Swollen lymph nodes
+
+Q53. A provirus may be referred to as:
+    A. Replicated viral genome
+    B. Integrated viral genome
+    C. Double-stranded viral RNA
+    D. Single-stranded viral RNA
+
+Q54. The rabies viruses were filtered for the first time by:
+    A. Pasteur
+    B. Twort
+    C. Stanley
+    D. Chamberland
+
+Q55. Which of the following is not used for classification of viruses?
+    A. Size
+    B. Nucleic acid
+    C. Method of replication
+    D. Mode of transmission
+
+Q56. Bacteriophages for their reproduction use the biosynthetic machinery of:
+    A. Their own
+    B. Plants
+    C. Bacteria
+    D. Animals
+
+Q57. It mediates fusion between the HIV envelope and host cell membrane:
+    A. gp17
+    B. gp41
+    C. gp120
+    D. gp24
+
+
+============================================================
+PAST PAPER MCQs
+============================================================
+
+------------------------------------------------------------
+Book page 5
+------------------------------------------------------------
+
+Q58. In 1935, W. M. Stanley prepared an extract of:
+    A. Tobacco mosaic virus (TMV)
+    B. Human immunodeficiency virus (HIV)
+    C. Flu virus
+    D. Polio virus
+
+Q59. Virus is a Latin word meaning:
+    A. Sweet
+    B. Sour
+    C. Poison
+    D. Acidic
+
+Q60. Cilia and flagella are absent in:
+    A. Viruses
+    B. Lower plants
+    C. Bacteria
+    D. Lower animals
+
+Q61. Virus can only survive and reproduce inside a:
+    A. Animal cell
+    B. Bacterial cell
+    C. Living cell
+    D. Non-living cell
+
+Q62. Which one can be considered a living characteristic of viruses?
+    A. Can be crystallized
+    B. No cellular respiration
+    C. Mutate their genetic material
+    D. Lack biosynthetic machinery
+
+Q63. Which one of the following is the characteristic of viruses?
+    A. They are facultative parasites
+    B. Intracellular obligate parasites
+    C. Non-facultative parasites
+    D. All of these
+
+Q64. HIV is classified as:
+    A. Bacteriophage
+    B. Retrovirus
+    C. Oncovirus
+    D. Icosahedral virus
+
+Q65. The genome of influenza virus is made up of:
+    A. Single-stranded RNA
+    B. Double-stranded DNA
+    C. Single-stranded DNA
+    D. Double-stranded RNA
+
+Q66. Which of the following viruses contains single-stranded DNA?
+    A. Adenovirus
+    B. Herpes virus
+    C. Parvovirus
+    D. Pox virus
+
+Q67. In viruses, a combined structure formed by the core (nucleic acid) and capsid is:
+    A. Nucleocapsid
+    B. Capsomeres
+    C. Envelope
+    D. Prions
+
+Q68. Capsid, the protective coat of a virus, is made up of subunits known as capsomeres that are ______ in nature.
+    A. Lipid
+    B. RNA
+    C. Protein
+    D. DNA
+
+Q69. Genome of a virus is composed of:
+    A. DNA
+    B. RNA
+    C. Both A and B
+    D. Protein
+
+Q70. Which of the following is not related to enveloped viruses?
+    A. They survive for a short time
+    B. They are tolerant to antibodies
+    C. Their envelope is sensitive to sunlight
+    D. Envelope is derived from the host
+
+Q71. The complete, mature and infectious virus particle is known as a:
+    A. Venom
+    B. Virion
+    C. Genome
+    D. Capsid
+
+
+------------------------------------------------------------
+Book page 6
+------------------------------------------------------------
+
+Q72. A virion is designated as:
+    A. Viral enzyme
+    B. Viral genome
+    C. Complete virus
+    D. Viral lysosome
+
+Q73. Poliovirus is an example of:
+    A. Spherical viruses
+    B. Tadpole-shaped viruses
+    C. Rod-shaped viruses
+    D. Helical-shaped viruses
+
+Q74. Which of the following is a DNA virus?
+    A. Polio virus
+    B. Influenza virus
+    C. Herpes virus
+    D. Mumps virus
+
+Q75. Which are called naked viruses?
+    A. Non-enveloped viruses
+    B. Enveloped viruses
+    C. Prions
+    D. Viroids
+
+Q76. The bacteriophage replicates only inside the:
+    A. Animal cell
+    B. Bacterial cell
+    C. Fungal cell
+    D. Both A and B
+
+Q77. What does the term bacteriophage refer to?
+    A. A virus that infects bacteria
+    B. A bacterium that infects virus
+    C. A virus which behaves as bacteria
+    D. Combination of bacterium and virion
+
+Q78. Polio vaccine is given by:
+    A. Spray
+    B. Tablets
+    C. Oral drops
+    D. Local application
+
+Q79. Which of the following is the simplest form of pathogen causing disease?
+    A. Viruses
+    B. Prions
+    C. Fungus
+    D. Amoeba
+
+Q80. Which is not a viral disease?
+    A. AIDS
+    B. Malaria
+    C. Chicken pox
+    D. Influenza
+
+Q81. The word hepatitis means inflammation of the:
+    A. Pancreas
+    B. Liver
+    C. Spleen
+    D. Gall bladder
+
+Q82. Which one of the following pairs of diseases is caused by a virus?
+    A. Syphilis and TB
+    B. AIDS and Typhoid
+    C. Measles and Mumps
+    D. Tetanus and Cholera
+
+Q83. Hepatitis is caused by:
+    A. Protozoans
+    B. Algae
+    C. Bacteria
+    D. Virus
+
+Q84. Rabies is caused by:
+    A. Paramyxovirus
+    B. Rhinovirus
+    C. Arbovirus
+    D. Rhabdovirus
+
+Q85. Which of the following cells does HIV mainly infect?
+    A. T-killer lymphocytes
+    B. B-plasma cells
+    C. T-helper lymphocytes
+    D. B-memory cells
+
+Q86. AIDS is caused by:
+    A. Bacteria
+    B. Fungi
+    C. Virus
+    D. Alga
+
+Q87. Which one is not an opportunistic disease related to HIV infection?
+    A. Destruction of body immune system
+    B. Recurrent pneumonia
+    C. Pulmonary tuberculosis
+    D. Toxoplasmosis
+
+
+------------------------------------------------------------
+Book page 7
+------------------------------------------------------------
+
+Q88. The main target of HIV in AIDS is:
+    A. Liver cells
+    B. B-lymphocytes
+    C. Red blood cells
+    D. Helper T-lymphocytes
+
+Q89. Numerous opportunistic diseases might attack a person suffering from which of the following diseases?
+    A. Measles
+    B. Hepatitis A
+    C. Influenza
+    D. AIDS
+
+Q90. Which of the following is not true about human immunodeficiency virus?
+    A. It is a retrovirus
+    B. It is surrounded by an envelope
+    C. It does not cause AIDS
+    D. It causes deficiency of the human immune system
+
+Q91. The enzymes integrase, protease and reverse transcriptase are found in which virus?
+    A. Hepatitis A virus
+    B. Herpes virus
+    C. Influenza virus
+    D. Human immunodeficiency virus
+
+Q92. Human immunodeficiency virus (HIV) particles are surrounded with a coat known as the virus envelope or membrane, made up of:
+    A. Glycoprotein
+    B. Glycolipid
+    C. Lipoprotein
+    D. Sulpholipid
+
+Q93. Which of the following is transmitted through infected blood and infected syringes?
+    A. HIV
+    B. Influenza virus
+    C. Morbilli virus (Measles)
+    D. Vibrio cholerae
+
+Q94. In AIDS, 'D' stands for:
+    A. Decompose
+    B. Difficult
+    C. Deficiency
+    D. Degenerate
+
+Q95. Which of the following viruses contains single-stranded DNA?
+    A. Adeno virus
+    B. Herpes virus
+    C. Parvo virus
+    D. Pox virus
+
+Q96. Which of the following is not related to enveloped viruses?
+    A. They survive for a short time
+    B. Their envelope is sensitive to sunlight
+    C. They are tolerant to antibodies
+    D. Envelope is derived from the host
+
+Q97. The complete, mature and infectious virus particle is known as:
+    A. Venome
+    B. Genome
+    C. Virion
+    D. Capsid
+
+Q98. All viruses are:
+    A. Autotrophs
+    B. Heterotrophs
+    C. Parasites
+    D. Predators
+
+Q99. How many pieces of ribonucleic acid (RNA) make up the genome of influenza virus?
+    A. 4
+    B. 6
+    C. 8
+    D. 10
+
+Q100. Which of the following agents can easily pass through filter paper?
+    A. Bacteria
+    B. Yeast
+    C. Fungi
+    D. Virus
+
+Q101. Viruses are not classified based on:
+    A. Morphology
+    B. Host specificity
+    C. Cell membrane
+    D. Envelope
+
+Q102. Virus is what type of agent?
+    A. Cellular agent
+    B. Infectious agent
+    C. Non-infectious agent
+    D. Non-protein agent
+
+
+------------------------------------------------------------
+Book page 8
+------------------------------------------------------------
+
+Q103. Choose the entity which requires a single cellular gene to encode the protein making up the organism:
+    A. Viroid
+    B. Prions
+    C. Virus
+    D. Virion
+
+Q104. ______ infection is caused by a viroid:
+    A. Hepatitis A
+    B. Hepatitis D
+    C. Mad Cow disease
+    D. Mysterious brain infection
+
+Q105. The heads of some phages are icosahedral, which means that the head possesses:
+    A. 6 sides
+    B. 10 sides
+    C. 15 sides
+    D. 20 sides
+
+Q106. The protein coat surrounding the genome of a virus is called:
+    A. Capsid
+    B. DNA sheath
+    C. Phage
+    D. Viroid
+
+Q107. ______ is transmitted through infected blood and hypodermic syringes:
+    A. HIV
+    B. Influenza Virus
+    C. Morbilli Virus (Measles)
+    D. Vibrio cholerae (Cholera)
+
+Q108. HIV belongs to a special class of virus known as:
+    A. Retrovirus
+    B. Flavivirus
+    C. Novavirus
+    D. Tetravirus
+
+Q109. The genome of the human immunodeficiency virus is made up of:
+    A. cDNA
+    B. DNA
+    C. RNA
+    D. rRNA
+
+Q110. The molecules used to control virus during infection of animal cells are:
+    A. Interferon
+    B. Histone
+    C. Antigen
+    D. Serum
+
+Q111. The provirus of HIV is structurally and chemically made up of:
+    A. ssRNA
+    B. ssDNA
+    C. dsRNA
+    D. dsDNA
+
+Q112. Which of the following viruses has a double-stranded DNA genome?
+    A. Rubella
+    B. Influenza
+    C. HIV
+    D. Small pox
+
+Q113. Example of a virus having a polyhedral capsid with 252 capsomeres is:
+    A. Adenovirus
+    B. Tobacco Mosaic Virus
+    C. Influenza virus
+    D. Bacteriophage
+
+Q114. The complete, mature and infectious particle of a virus is known as:
+    A. Genome
+    B. Capsomere
+    C. Prion
+    D. Virion
+
+Q115. Antibiotics can be used against:
+    A. Herpes simplex
+    B. Influenza
+    C. Polio
+    D. Salmonella typhi
+
+Q116. Which of the following is not true about viruses?
+    A. Contain DNA
+    B. Can replicate on their own
+    C. Can infect bacteria
+    D. They have a sub-cellular structure
+
+Q117. The genetic code of ______ is bound by a lipid membrane:
+    A. Enterovirus
+    B. Flu virus
+    C. Hepatitis A virus
+    D. Polio virus
+
+
+------------------------------------------------------------
+Book page 9
+------------------------------------------------------------
+
+Q118. Viruses cannot:
+    A. Crystallize
+    B. Excrete
+    C. Infect bacteria
+    D. Mutate
+
+Q119. Who purified the filterable agents for the first time?
+    A. Charles Chamberland
+    B. Ivanovsky
+    C. Louis Pasteur
+    D. W. M. Stanley
+
+Q120. A virus recognizes its specific host organism by which characteristics?
+    A. Viral envelope
+    B. Viral genome
+    C. Host cytoplasm
+    D. Host genome
+
+Q121. In the life cycle of a bacteriophage, lysozymes are required in which of the following steps of the infection process?
+    A. Genome injection
+    B. Penetration
+    C. Replication
+    D. Adsorption
+
+Q122. The side of the sheath which is attached to the head of a bacteriophage is called:
+    A. Capsid
+    B. Collar
+    C. Core
+    D. End plate
+
+Q123. Lysozyme is involved in which step of the life cycle of a bacteriophage?
+    A. Adsorption
+    B. Penetration
+    C. Attachment
+    D. Assembly
+
+Q124. ______ is transmitted through infected blood and hypodermic syringes:
+    A. HIV
+    B. Influenza Virus
+    C. Morbilli Virus (Measles)
+    D. Vibrio cholerae (Cholera)
+
+Q125. Where are the enzymes required for the replication of HIV virus located?
+    A. In the protein spikes
+    B. Surrounding the viral core
+    C. Inside the capsid
+    D. Outside the capsid
+
+Q126. The causative organism of measles is:
+    A. Poxivirus
+    B. Paporivirus
+    C. Picornovirus
+    D. Paramyxovirus
+
+Q127. Corona virus is an enveloped virus. Hand sanitizers and hand cleaners were recommended to avoid the COVID epidemic. Which property of corona virus made these products effective?
+    A. pH sensitivity
+    B. Heat sensitivity
+    C. ss-RNA genome
+    D. Hypo-tonicity
+
+
+============================================================
+ANSWER KEY
+============================================================
+
+1. B
+2. C
+3. A
+4. A
+5. D
+6. C
+7. C
+8. A
+9. B
+10. C
+11. C
+12. C
+13. B
+14. C
+15. A
+16. B
+17. C
+18. B
+19. A
+20. B
+21. C
+22. A
+23. C
+24. D
+25. A
+26. D
+27. A
+28. C
+29. D
+30. D
+31. D
+32. B
+33. D
+34. A
+35. B
+36. D
+37. C
+38. A
+39. B
+40. C
+41. A
+42. A
+43. D
+44. B
+45. D
+46. B
+47. A
+48. B
+49. D
+50. C
+51. B
+52. D
+53. B
+54. D
+55. D
+56. C
+57. B
+58. A
+59. C
+60. A
+61. C
+62. C
+63. B
+64. B
+65. A
+66. C
+67. A
+68. C
+69. C
+70. B
+71. B
+72. C
+73. A
+74. C
+75. A
+76. B
+77. A
+78. C
+79. B
+80. B
+81. B
+82. C
+83. D
+84. D
+85. C
+86. C
+87. A
+88. D
+89. D
+90. C
+91. D
+92. C
+93. A
+94. C
+95. C
+96. C
+97. C
+98. C
+99. C
+100. D
+101. C
+102. B
+103. B
+104. B
+105. D
+106. A
+107. A
+108. A
+109. C
+110. A
+111. D
+112. D
+113. A
+114. D
+115. D
+116. B
+117. B
+118. B
+119. D
+120. A
+121. B
+122. B
+123. B
+124. A
+125. C
+126. D
+127. A
+
+
+============================================================
+NOTES ON THE PRINTED ANSWER KEY
+============================================================
+
+Most answers follow the book's printed key. These four entries are corrected
+because the printed key conflicts with the biology in the question:
+
+Q10. Correct answer: C (Viroids). Viroids are naked RNA; viruses also have a
+     protein capsid. The printed key says A.
+
+Q71. Correct answer: B (Virion). A virion is the complete infectious virus
+     particle. The printed key says C.
+
+Q87. Correct answer: A (Destruction of body immune system). This is the result
+     of HIV infection, not an opportunistic disease. The printed key says D.
+
+Q104. Correct answer: B (Hepatitis D). Hepatitis D is the human disease
+      associated with a viroid-like agent. The printed key says D.
+
+Q45 and Q57 both use gp41 in the book's key. gp120 is the attachment protein;
+gp41 mediates fusion.

@@ -1,0 +1,40 @@
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  p1/17 ocr-2col 1198ch
+Estimating resolution as 956
+  p2/17 text+ocr 10ch
+Estimating resolution as 952
+  p3/17 text+ocr 10ch
+  p4/17 ocr-2col 366ch
+Estimating resolution as 955
+  p5/17 text+ocr 10ch
+Estimating resolution as 956
+  p6/17 text+ocr 10ch
+Estimating resolution as 1018
+  p7/17 ocr 846ch
+Estimating resolution as 956
+  p8/17 text+ocr 10ch
+Estimating resolution as 1152
+  p9/17 ocr 762ch
+Estimating resolution as 956
+  p10/17 text+ocr 10ch
+Estimating resolution as 955
+  p11/17 text+ocr 10ch
+Estimating resolution as 956
+  p12/17 text+ocr 10ch
+Estimating resolution as 956
+  p13/17 text+ocr 10ch
+Estimating resolution as 956
+  p14/17 text+ocr 10ch
+Estimating resolution as 953
+  p15/17 text+ocr 10ch
+Estimating resolution as 955
+  p16/17 text+ocr 10ch
+Estimating resolution as 1438
+  p17/17 text+ocr 10ch
+{"base":"HEC-past-papers-2019","pages":17,"ocr_pages":17,"chars":3302}
+Detected 3 diacritics

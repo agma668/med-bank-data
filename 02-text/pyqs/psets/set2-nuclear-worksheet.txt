@@ -1,0 +1,990 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/psets/set2-nuclear-worksheet.pdf
+# pages: 1-28 of 28
+
+
+===== PAGE 1 [text] =====
+MedQuack MDCAT Physics Worksheet
+ Set 2 — Nuclear Physics
+ Answer key to be matched separately using the reference numbers in the mapping table at
+the end of this document.
+ Atomic Nucleus: Structure and Isotopes
+ 1. The amount of energy required to break the nucleus into its constituent nucleons is
+called:
+ A) Ionization energy
+ B) Exaltation energy
+ C) Binding energy
+ D) Work function
+ 2. An atom has a net charge of -1. It has 18 electrons and 20 neutrons. Its mass
+number is:
+ A) 38
+ B) 37
+ C) 39
+ D) 20
+ 3. The binding energy per nucleon is greater for:
+ A) Lighter nuclei
+ B) Heavy nuclei
+ C) Intermediate nuclei
+ D) None
+ 4. How many nucleons are there in an atom of U-235?
+ A) 92
+ B) 235
+ C) 123
+ D) 327
+
+===== PAGE 2 [text] =====
+5. If a proton is completely converted into energy, then the energy released will be
+about:
+ A) 938 MeV
+ B) 931 MeV
+ C) 940 MeV
+ D) 0.51 MeV
+ 6. The charge on a neutron is:
+ A) 1.6 x 10^-27 C
+ B) 0 C
+ C) 1.6 x 10^-21 C
+ D) 9.1 x 10^-19 C
+ 7. Which of the following is/are the same for all isotopes of an element?
+ A) Proton
+ B) Electron
+ C) Neutron
+ D) Both A & B
+ 8. The sum of the number of protons and the number of neutrons present in the
+nucleus of an atom is known as:
+ A) Charge number
+ B) Mass number
+ C) Atomic number
+ D) Magic number
+ 9. The atoms of an element having the same atomic number but different mass
+number are called:
+ A) Isotones
+ B) Isotopes
+ C) Isobars
+ D) Isomers
+ 10. Which two nuclei contain the same number of neutrons?
+ A) C-12 and C-14
+ B) N-16 and O-15
+ C) N-23 and Mg-24
+ D) Si-32 and P-32
+ 11. Which statement correctly describes a nucleon?
+ A) Any atomic nucleus
+ B) A radioactive atomic nucleus
+
+===== PAGE 3 [text] =====
+C) A neutron or a proton
+ D) A neutron, proton, or an electron
+ 12. The rest mass energy of an electron is:
+ A) 0.51 joule
+ B) 1.02 joule
+ C) 9.11 x 10^-32 joule
+ D) 8.2 x 10^-14 joule
+ 13. Particles which can be added to the nucleus of an atom without changing its
+chemical properties are:
+ A) Electrons
+ B) Protons
+ C) Neutrons
+ D) Alpha particles
+ 14. The expression for binding energy is:
+ A) E_B = fh
+ B) E_B = ZM_p c^2 + NM_n c^2
+ C) E_B = [(ZM_p + NM_n) - M]c^2
+ D) E_B = ZM_p + NM_n - Mc^2
+ 15. Atomic mass unit 'amu' in terms of energy is nearly equal to:
+ A) 931 keV
+ B) 931 MeV
+ C) 39 MeV
+ D) 139 keV
+ 16. In what way do the atoms of the isotopes C-12, C-13 and C-14 differ?
+ A) Different charges
+ B) Different number of electrons
+ C) Different number of neutrons
+ D) Different number of protons
+ 17. How is it possible to distinguish between the isotopes of uranium?
+ A) Their nuclei have different charge and different mass, and they emit different particles
+when they decay
+ B) Their nuclei have the same charge but different mass
+ C) Their nuclei have the same charge and mass, but they emit different particles when they
+
+===== PAGE 4 [text] =====
+decay
+ D) Their nuclei have different charge but the same mass
+ Radioactivity and Nuclear Decay (Alpha, Beta, Gamma)
+ 18. In the nuclear reaction N-14 + He-4 -> O-17 + ___, the missing particle is:
+ A) Proton
+ B) Alpha particle
+ C) Electron
+ D) Positron
+ 19. The best shield against X-rays to absorb it is:
+ A) Lead
+ B) Steel
+ C) Iron
+ D) Copper
+ 20. Which equation represents beta-minus decay?
+ A) neutron -> proton + positron + antineutrino
+ B) neutron -> proton + positron + neutrino
+ C) proton -> neutron + positron + antineutrino
+ D) proton -> neutron + positron + neutrino
+ 21. The emission of gamma radiation from the nucleus is generally represented by the
+equation:
+ A) X -> X* + gamma radiation
+ B) X -> X* + beta particles
+ C) X* -> (different isotope) X + gamma radiation
+ D) X* -> X + gamma radiation
+ 22. A particle was ejected from the nucleus of an atom in a radioactive decay, and the
+atomic number of the atom increased. The particle was probably:
+ A) A proton
+ B) A neutron
+ C) An alpha particle
+ D) A beta particle
+ 23. Alpha rays are nuclear radiations. They are in fact similar as _______.
+
+===== PAGE 5 [text] =====
+A) Hydrogen
+ B) Deuterium
+ C) Tritium
+ D) Helium
+ 24. When a helium atom loses an electron, it becomes:
+ A) An alpha particle
+ B) A proton
+ C) A positive helium ion
+ D) A negative helium ion
+ 25. Emission of alpha decay from a radioactive substance causes:
+ A) Decrease in 'Z' by 4; 'A' remains the same
+ B) Decrease in 'A' by 1; 'Z' remains the same
+ C) Decrease in 'Z' by 1; decrease in 'A' by 4
+ D) Decrease in 'A' by 4; decrease in 'Z' by 2
+ 26. Radio isotopes can be formed by bombardment with particles:
+ A) Neutrons
+ B) Photons
+ C) Electrons
+ D) Positrons
+ 27. Which of the following effects is observed due to emission of beta-minus during
+the phenomenon of radioactivity?
+ A) A increases by 1 and Z remains the same
+ B) Z increases by 1 and A remains the same
+ C) Z decreases by 1 and A remains the same
+ D) A decreases by 1 and Z remains the same
+ 28. Complete the radioactive equation for gamma emission from an excited nucleus Z
+(mass number a, atomic number b) to daughter Y:
+ A) Mass number and atomic number both unchanged, plus gamma ray
+ B) Mass number +1, atomic number +1, plus gamma ray
+ C) Mass number unchanged, atomic number +1, plus gamma ray
+ D) Mass number unchanged, atomic number -1, plus gamma ray
+ 29. Which of the following has the least wavelength?
+ A) Alpha rays
+ B) X-rays
+ C) Cosmic rays
+ D) Beta rays
+
+===== PAGE 6 [text] =====
+30. Isotopes are those nuclei of an element that have:
+ A) Same mass number but different atomic number
+ B) Same mass number as well as atomic number
+ C) Different mass number as well as atomic number
+ D) Same atomic number but different mass number
+ 31. Radioactive activity is affected by:
+ A) Temperature
+ B) Pressure
+ C) Humidity level
+ D) None
+ 32. A naturally occurring radioactive element decays via two alpha particles. Which
+represents the status of the daughter element with respect to mass number 'A' and
+charge number 'Z'?
+ A) Z decreases by 4 and A decreases by 2
+ B) Z decreases by 2 and A decreases by 4
+ C) Z decreases by 4 and A decreases by 8
+ D) Z decreases by 8 and A decreases by 4
+ 33. Which one is a stable element among the following?
+ A) Lead
+ B) Plutonium
+ C) Radium
+ D) Protactinium
+ 34. During the decay of radioactive isotope X (mass number 232, Z=90) to a stable
+isotope, six alpha particles and four beta particles are emitted. What is the atomic
+number 'Z' and mass number 'A' of the stable isotope?
+ A) Z=70, A=220
+ B) Z=78, A=212
+ C) Z=82, A=212
+ D) Z=82, A=208
+ 35. A Uranium isotope U-232 (Z=92) undergoes one alpha decay and one beta decay.
+What is the atomic number of the final product?
+ A) 91
+ B) 90
+ C) 88
+ D) 86
+ 36. In the reaction Th-234 -> Pa-234 + e (beta emission), the electron emits from the:
+
+===== PAGE 7 [text] =====
+A) 1st orbit
+ B) 2nd orbit
+ C) Nucleus
+ D) Valence shell
+ 37. Cobalt-60 is used in medicine and is an intense source of:
+ A) Alpha particles
+ B) Beta particles
+ C) Gamma rays
+ D) Neutrons
+ 38. Alpha, beta and gamma radiations are emitted from a radioactive substance:
+ A) When it is heated
+ B) When it is subjected to high pressure
+ C) When it interacts with another particle
+ D) Spontaneously
+ 39. Which of the following will be a better shield against gamma rays?
+ A) Ordinary water
+ B) Heavy water
+ C) Lead
+ D) Aluminium
+ 40. Radium Ra-226, when it disintegrates into Rn-222, causes the emission of:
+ A) Alpha radiation
+ B) Beta radiation
+ C) Gamma radiation
+ D) Cosmic rays
+ 41. A zirconium (Z=40) nucleus is a beta-emitter. The product nucleus is also a
+beta-emitter. What is the final resulting nucleus of these two decays?
+ A) Sr-100 (Z=38)
+ B) Mo-100 (Z=42)
+ C) Zr-98 (Z=40)
+ D) Zr-102 (Z=41)
+ 42. Radioactivity is affected by:
+ A) Temperature
+ B) Pressure
+
+===== PAGE 8 [text] =====
+C) Humidity level
+ D) None of these
+ 43. Choose the correct statement for the nuclear reaction of Li-7 (or Be-9) with an
+alpha particle:
+ A) Li-7 + He-4 -> B-10 + n, forming C-12
+ B) Li-7 + He-4 -> B-8 + proton
+ C) Be-9 + He-4 -> C-12 + neutron
+ D) Be-9 + He-4 -> C-12 + proton
+ 44. The main difference between X-rays and gamma rays is:
+ A) Frequency
+ B) Wavelength
+ C) Energy
+ D) Origin
+ 45. Which of the following has the same number of electrons as an alpha particle?
+ A) He
+ B) H
+ C) H+
+ D) Li+
+ 46. A nucleus with mass number A and atomic number Z undergoes beta decay. The
+mass number and atomic number, respectively, of the daughter nucleus are:
+ A) A, Z-1
+ B) A-1, Z
+ C) A+1, Z
+ D) A, Z+1
+ 47. The isotope Cd-111 (Z=48) decays by beta emission to produce:
+ A) Ag-111
+ B) Ag-110
+ C) Ag-112
+ D) In-111
+ 48. A beta ray emitted by a radioactive substance is:
+ A) An electron which was existing outside the nucleus
+ B) An electron which was existing inside the nucleus
+ C) An electron emitted by the nucleus as a result of the decay of a neutron inside the
+nucleus
+ D) A pulse of electromagnetic wave
+ 49. What is the charge on alpha particles emitted during the phenomenon of
+radioactivity?
+
+===== PAGE 9 [text] =====
+A) +e
+ B) -e
+ C) -2e
+ D) +2e
+ 50. Among the three types of radioactive radiation, which have the strongest
+penetration power?
+ A) Alpha
+ B) Beta
+ C) Gamma
+ D) All have the same penetration power
+ 51. The first artificial radioactive substance was made by bombarding Aluminium
+Al-27 (Z=13) with alpha particles. This produced an unstable isotope of phosphorus
+P-30 (Z=15). What was the by-product of this reaction?
+ A) Alpha particle
+ B) Beta particle
+ C) Gamma particle
+ D) Neutron
+ 52. When a nucleus de-excites, it emits:
+ A) Alpha rays
+ B) Beta rays
+ C) Gamma rays
+ D) All of these
+ 53. Wavelength of gamma rays is:
+ A) Equal to the X-rays
+ B) Longer than the X-rays
+ C) Shorter than the X-rays
+ D) Broader than the X-rays
+ 54. Which radiation cannot be generated under electronic transitions in different
+orbits?
+ A) Infrared
+ B) Ultraviolet
+ C) X-rays
+ D) Gamma rays
+ 55. The radiation from a naturally occurring radioactive substance, as seen after
+deflection by a magnetic field in one direction, are:
+
+===== PAGE 10 [text] =====
+A) Definitely alpha rays
+ B) Definitely beta rays
+ C) Both alpha and beta
+ D) Either alpha or beta rays
+ 56. Which of the following has maximum ionizing power?
+ A) Alpha
+ B) Beta
+ C) Gamma
+ D) Neutron
+ 57. A radioactive isotope 'W' decays to 'X' by beta emission, 'X' decays to 'Y' by alpha
+emission, and 'Y' decays to 'Z' by alpha emission. What is the change in atomic
+number from 'W' to 'Z'?
+ A) Increases by 3
+ B) Decreases by 3
+ C) Increases by 5
+ D) Decreases by 5
+ 58. In the nuclear reaction U-235 + n -> Ba-141 + Kr-92 + y(n) + 200 MeV, what is the
+value of the coefficient 'y'?
+ A) 0
+ B) 1
+ C) 2
+ D) 3
+ 59. The nuclear equation C-14 -> N-14 + beta + ___ has a term missing. What is
+represented by the missing term?
+ A) An anti-neutrino
+ B) An electron
+ C) A neutrino
+ D) A positron
+ 60. Emission of radiation from a radioactive substance is:
+ A) Dependent on both temperature and pressure
+ B) Independent of temperature but dependent on pressure
+ C) Independent of both temperature and pressure
+ D) Independent of pressure but dependent on temperature
+ 61. A certain radionuclide decays by emitting an alpha particle. What is the difference
+between the atomic numbers of the parent and the daughter nuclides?
+
+===== PAGE 11 [text] =====
+A) 1
+ B) 2
+ C) 4
+ D) 6
+ 62. A radioactive nuclide decays by emitting an alpha particle, a beta particle, and a
+gamma ray photon. The change in the nucleon (mass) number will be:
+ A) -4
+ B) -1
+ C) -2
+ D) -3
+ 63. Thorium is transformed after the emission of a beta particle into:
+ A) Bismuth
+ B) Protactinium
+ C) Polonium
+ D) Palladium
+ 64. Emission of gamma rays from a radioactive element results into:
+ A) Nuclear isomers
+ B) Protactinium
+ C) Polonium
+ D) Palladium
+ 65. When lead Pb-214 (Z=82) emits a beta particle, the resultant nucleus will be:
+ A) Bi-214 (Z=83)
+ B) Po-214 (Z=84)
+ C) Pb-213 (Z=82)
+ D) Tl-214 (Z=81)
+ 66. A beta particle is a fast-moving electron. During beta decay, how do the atomic
+number and mass number of a nucleus change?
+ A) Atomic number remains the same; mass number increases by one
+ B) Atomic number increases by one; mass number decreases by two
+ C) Atomic number increases by one; mass number remains the same
+ D) Atomic number decreases by two; mass number decreases by two
+ 67. According to the equation X -> Y + 3(alpha), what are the atomic and mass
+numbers of 'Y' relative to X's Z and A?
+ A) Z-6, A-12
+ B) Z-2, A-4
+
+===== PAGE 12 [text] =====
+C) Z+1, A
+ D) Z+3, A
+ 68. In beta-positive decay, the nuclear number is:
+ A) Conserved
+ B) Not conserved
+ C) Unstable
+ D) Stable
+ 69. Which of the following emissions takes place in the nuclear reaction Th-234 ->
+Pa-234 + ___?
+ A) Alpha
+ B) Gamma
+ C) Beta
+ D) Photons
+ 70. Ionizing capability of gamma rays is:
+ A) Equal to alpha and beta particles
+ B) Less than alpha but greater than beta particles
+ C) Less than both alpha and beta particles
+ D) Less than beta but greater than alpha particles
+ 71. In a nuclear reaction U-238 -> Th-A + He-4, the values of A and the atomic number
+Z of Th are:
+ A) A=234, Z=94
+ B) A=238, Z=94
+ C) A=234, Z=90
+ D) A=238, Z=90
+ 72. A certain radioactive nuclide of mass number 'x' decays by beta emission and
+alpha emission to a second nuclide of mass number 't'. Which of the following
+correctly relates 'x' and 't'?
+ A) x = t + 4
+ B) x = t - 4
+ C) x = t
+ D) x - 1 = t
+ 73. A radium atom Ra-226 (Z=88) emits an alpha particle. The number of protons in the
+resulting atom are:
+
+===== PAGE 13 [text] =====
+A) 84
+ B) 85
+ C) 86
+ D) 88
+ 74. When an alpha particle is emitted by radium Ra-226, the daughter nucleus is
+radon. The mass number and charge number of this daughter will be:
+ A) Rn-220 (Z=90)
+ B) Rn-222 (Z=86)
+ C) Rn-226 (Z=89)
+ D) Rn-222 (Z=90)
+ 75. It has been observed that Thorium Th-234 transformed into Protactinium Pa-234
+after the emission of _______ particle.
+ A) Alpha
+ B) Beta
+ C) Gamma
+ D) Alpha, Beta, Gamma
+ 76. When a beta particle is emitted from lead Pb-214 (Z=82), the mass number and
+charge number of Bismuth formed is:
+ A) Bi-214 (Z=83)
+ B) Bi-214 (Z=81)
+ C) Bi-214 (Z=85)
+ D) None of these
+ 77. In the nuclear reaction Na-24 (Z=11) -> Mg-24 (Z=12) + X, the particle X is:
+ A) Electron
+ B) Positron
+ C) Proton
+ D) Neutron
+ 78. Three paths of radioactive radiation are observed in the presence of an electric
+field, as shown in a figure. Which type of radiation is shown in path 1?
+ A) Alpha
+ B) Beta
+ C) Gamma
+ D) Cathode rays
+ 79. When lead Pb-214 (Z=82) emits a beta particle, the resultant nucleus will be:
+
+===== PAGE 14 [text] =====
+A) Bi-214
+ B) Po-214
+ C) Pb-214 (unchanged)
+ D) Tl-214
+ 80. When a radioactive nucleus emits a gamma radiation, then the mass number of
+the atom is:
+ A) Remained same
+ B) Increased by a factor 2
+ C) Decreased by a factor 1
+ D) Increased by a factor 1
+ 81. The transformation of a neutron into a proton in the nucleus gives rise to the
+emission of:
+ A) Beta particles
+ B) Alpha particles
+ C) Gamma rays
+ D) X-rays
+ 82. Gamma rays have a higher penetrating power than alpha and beta rays due to:
+ A) No charge
+ B) Non-material nature
+ C) Small size and lighter particles
+ D) All of these
+ 83. In an observation, alpha deviates less than beta in some electric or magnetic field
+(not shown). What is the reason for the smaller deviation of alpha?
+ A) Alpha is a charged particle
+ B) Alpha is a neutral particle
+ C) Alpha is a heavier particle
+ D) Alpha is a lighter particle
+ 84. A radioactive nucleus X undergoes a series of decays: X --alpha--> X1 --beta--> X2
+--alpha--> X3 --gamma--> X4. If the mass number and atomic number of X are 180 and
+72 respectively, the corresponding numbers of X4 are:
+ A) 176, 69
+ B) 176, 7
+ C) 172, 69
+ D) 172, 71
+ 85. When a beta particle is emitted out of any nucleus, its atomic number:
+
+===== PAGE 15 [text] =====
+A) Increases by 1
+ B) Decreases by 1
+ C) Remains same
+ D) Decreases by 2
+ 86. Which one of the following particles is emitted as a result of the nuclear reaction
+Ra-226 -> Rn-222?
+ A) Beta
+ B) Alpha
+ C) Gamma rays
+ D) One alpha and one beta
+ Half-Life, Decay Rate and Decay Constant
+ 87. Which one is NOT the unit of radioactivity?
+ A) Bq
+ B) Ci
+ C) decay/second
+ D) tesla/m^2
+ 88. Radioactive Sr-90 has a half-life of 30 years. What percent of a sample of Sr-90 will
+remain after 90 years?
+ A) 0%
+ B) 12.5%
+ C) 50%
+ D) 75%
+ 89. The quantity of uranium is 400 g. After the 3rd half-life, how much uranium will be
+left?
+ A) 25 g
+ B) 50 g
+ C) 100 g
+ D) 200 g
+ 90. Half-life of iodine-131 is 8 days. If 20 mg is present initially, how much iodine is left
+behind after 2 half-lives?
+ A) 10 mg
+ B) 5 mg
+ C) 2.5 mg
+ D) 1.25 mg
+
+===== PAGE 16 [text] =====
+91. In an experiment, the count rate of a sample of a radioactive element drops from
+400 counts per second to 50 counts per second in 150 minutes. What is the half-life of
+the radioactive element?
+ A) 30 minutes
+ B) 40 minutes
+ C) 50 minutes
+ D) 60 minutes
+ 92. At the end of 15 minutes, 1/32 of a sample of radioactive polonium remains. The
+corresponding half-life is:
+ A) 0.469 min
+ B) 32 min
+ C) 15 min
+ D) 3 min
+ 93. In the relation (lambda)(T1/2) = 0.693, which quantity is represented by lambda?
+ A) Decay constant
+ B) Half-life
+ C) Activity
+ D) Wavelength
+ 94. The half-life of a radioactive source is 2.3 days. Its decay constant per day will be:
+ A) 0.1
+ B) 0.2
+ C) 0.3
+ D) 2.3
+ 95. The relation between the disintegration constant lambda and the half-life T of a
+radioactive substance is:
+ A) lambda = 1/T
+ B) lambda = 2/T
+ C) lambda T = ln2
+ D) lambda T = ln(1/2)
+ 96. U-238 decays through a series of transformations to a stable nuclide. The particles
+emitted in the successive transformation are: alpha, beta, beta, alpha, alpha. Which
+nuclide is NOT produced during the series of transformation?
+ A) Ra-228
+ B) Th-230
+ C) Pa-234
+ D) U-234
+
+===== PAGE 17 [text] =====
+97. Two radioactive samples S1 and S2 have half-lives of 3 hours and 7 hours
+respectively. If they have the same activity at a certain instant t, what is the ratio of the
+number of atoms of S1 to S2 at instant t?
+ A) 9:49
+ B) 49:9
+ C) 3:7
+ D) 7:3
+ 98. The half-life of a radioactive sample predicts about:
+ A) Whole life of sample
+ B) Disintegration time of half number of atoms
+ C) Decay only
+ D) Total time for stable atoms
+ 99. The half-life of carbon is 5730 years. How much carbon will be left after 22920
+years?
+ A) 1/32th
+ B) 1/16th
+ C) 1/64th
+ D) 1/4th
+ 100. The activity of a radioactive material can be expressed in the units of:
+ A) Curie
+ B) Becquerel
+ C) Tesla
+ D) Both A & B
+ 101. 'Becquerel' is the unit of:
+ A) Activity
+ B) Decay constant
+ C) Half-life
+ D) Mean-life
+ 102. A radioactive substance has a half-life of four months. Three-fourths of the
+substance will decay in:
+ A) 6 months
+ B) 8 months
+ C) 12 months
+ D) 16 months
+ 103. Half-life of a radioactive element is:
+
+===== PAGE 18 [text] =====
+A) Inversely proportional to the square of the decay constant
+ B) Directly proportional to the decay constant
+ C) Directly proportional to the square of the decay constant
+ D) Inversely proportional to the decay constant
+ 104. The unit of radioactivity is curie, which is equal to:
+ A) 7.3 x 10^10 disintegration/s
+ B) 3.7 x 10^10 disintegration/s
+ C) 3.7 disintegration/s
+ D) 7.3 disintegration/s
+ 105.  Two radioactive substances A and B have decay constants 5λ and λ respectively. At t =
+0, they have the same number of nuclei. The ratio of the number of nuclei of A to those of B
+will be (1/e)² after a time interval of:
+ A) 1/λ
+ B) 1/2λ
+ C) 1/3λ
+ D) 1/4λ
+ 106. There are initially 400 atoms in a radioactive sample. What should be the number
+of atoms after 3 half-lives?
+ A) 400
+ B) 200
+ C) 50
+ D) 25
+ 107. The half-life of iodine-131 is:
+ A) 10 days
+ B) 8 days
+ C) 45 days
+ D) 60 days
+ 108. A medical lab has 16 g of a sample of radioactive isotope. After 6 hours it was
+found that 12 g of the sample had decayed. The half-life of the isotope is:
+ A) 12 hours
+ B) 6 hours
+ C) 2 hours
+ D) 3 hours
+ 109. Which of the following is the percentage of the original quantity of a radioactive
+material left after five half-lives approximately?
+
+===== PAGE 19 [text] =====
+A) 3%
+ B) 10%
+ C) 15%
+ D) 20%
+ 110. Which of the following rays are more energetic?
+ A) Alpha rays
+ B) Beta rays
+ C) Gamma rays
+ D) Equally energetic
+ 111. What happens to the half-life of a radioactive substance as it decays?
+ A) It remains constant
+ B) It increases
+ C) It decreases
+ D) It could do any of these
+ 112. A 32 g radioactive element decays and remains as 2 g after 60 days. What is the
+half-life of the radioactive element?
+ A) 2 days
+ B) 6 days
+ C) 10 days
+ D) 15 days
+ 113. Carbon-14 is used in carbon dating. Which of the following species has both the
+same number of neutrons and the same number of electrons as an atom of C-14?
+ A) N-14 (positive ion)
+ B) O-16 (2+ ion)
+ C) P-17 (positive ion)
+ D) Si-18
+ 114. The half-life of a radioactive isotope is 6.5 hours. If there are initially 48x10^32
+atoms of this isotope, the number of atoms of this isotope remaining after 26 hours is:
+ A) 12 x 10^32
+ B) 6 x 10^32
+ C) 3 x 10^32
+ D) 6 x 10^4
+ 115. Half-life of a radioactive sample is given by:
+
+===== PAGE 20 [text] =====
+A) T1/2 = 0.693/sqrt(lambda)
+ B) T1/2 = sqrt(0.693/lambda)
+ C) T1/2 = 0.693 lambda
+ D) T1/2 = 0.693/lambda
+ 116. Calculate the activity (decaying atoms per unit time) of radioactive strontium-90
+having 6.7x10^21 atoms at t=0. Decay constant of strontium-90 is 8.3x10^-10 /s.
+ A) 12 x 10^11 Bq
+ B) 5.6 x 10^11 /s
+ C) 8.01 x 10^10 Bq
+ D) 5.6 x 10^12 Bq
+ 117. The relation between decay constant 'lambda' and half-life 'T1/2' of a radioactive
+substance is:
+ A) lambda = 1/T1/2
+ B) lambda = 0.693 T1/2
+ C) lambda = T1/2
+ D) lambda = 0.693/T1/2
+ 118. One disintegration per second is equal to:
+ A) One curie
+ B) One becquerel
+ C) One half-life
+ D) All of these
+ 119. A radioactive isotope has a half-life of 3 days. The time after which its activity is
+reduced to 6.25% of its original activity is:
+ A) 6 days
+ B) 8 days
+ C) 12 days
+ D) 16 days
+ 120. Half-life of a given sample is 44 years. The sample will reduce to 50% of its
+original value after:
+ A) 11 years
+ B) 22 years
+ C) 44 years
+ D) 88 years
+ 121. The half-life of radium is about 1600 years. If a rock initially contains 1 g of
+radium, the amount left after 6400 years will be about:
+
+===== PAGE 21 [text] =====
+A) 62 mg
+ B) 31 mg
+ C) 16 mg
+ D) Less than 16 mg
+ 122. Decay constant 'lambda' is given by:
+ A) (Delta N/N) / Delta t
+ B) -Delta N/Delta t
+ C) N/Delta t
+ D) Delta N/Delta t
+ 123.  Calculate the half-life of bismuth-214 which has a decay constant of 4.3 × 10 ⁻ ³ /s.
+ A) 3.9 × 10³ s
+ B) 2.9 × 10 ⁻ ³ s
+ C) 2.9 × 10² s
+ D) 1.6 × 10 ⁻⁴  s
+ 124. A certain radioactive mass decays from 64 g to 2 g in 20 days. What is its
+half-life?
+ A) 5 days
+ B) 4 days
+ C) 10 days
+ D) 6 days
+ 125. The half-life of radium is about 1600 years. If 100 g radium exists now, 25 g will
+remain un-decayed after:
+ A) 4800 years
+ B) 6400 years
+ C) 2400 years
+ D) 3200 years
+ 126.  A source contains initially N ₀  nuclei of a radioactive nuclide. How many of these nuclei
+have decayed after a time interval of three half-lives?
+ A) N ₀ /8
+ B) 2N ₀ /3
+ C) N ₀ /3
+ D) 7N ₀ /8
+ 127. A factory buys 100 kg of a radioactive chemical with a half-life of 5 years which
+decays to a stable compound. How much of the chemical will still be radioactive in 10
+years' time?
+
+===== PAGE 22 [text] =====
+A) 25 kg
+ B) 50 kg
+ C) 75 kg
+ D) 100 kg
+ 128. A radioactive substance has a half-life of 60 minutes. During 3 hours, the
+percentage of the material that decayed would be:
+ A) 12.5%
+ B) 87.5%
+ C) 8.5%
+ D) 25.1%
+ 129. Radioactive materials can be identified by measuring their:
+ A) Density
+ B) Hardness
+ C) Ductility
+ D) Half-life
+ 130. Half-life of radon gas is:
+ A) 3.8 minutes
+ B) 3.8 days
+ C) 3.8 months
+ D) 38 years
+ 131. A 32 g radioactive element decays and remains as 2 g after 60 days. What is the
+half-life of this radioactive element?
+ A) 2 days
+ B) 6 days
+ C) 10 days
+ D) 15 days
+ 132. The half-life of Na is 2.6 years. If X grams of this sodium isotope are initially
+present, how much is left after 13 years?
+ A) X/32
+ B) X/2
+ C) X/25
+ D) X/16
+ 133. The ratio of the rate of decay of a parent atom to the number of radioactive nuclei
+present at that time is equal to:
+ A) Half-life of the radioactive element
+ B) Mean life
+
+===== PAGE 23 [text] =====
+C) Decay constant of the radioactive element
+ D) Activity of the radioactive element
+ 134. The half-life of strontium Sr is 8.70 hours. Its decay constant is:
+ A) 0.000022 s
+ B) 45000 /s
+ C) 0.000022 /s
+ D) 0.000032 /s
+ 135. The half-life of a radioactive element is 100 days. How much of the 88 g of such
+an element will remain after three half-lives?
+ A) 8 g
+ B) 10 g
+ C) 11 g
+ D) 44 g
+ 136. The activity of a certain nuclide is governed by the relation Delta N/Delta t =
+-lambda N, where the disintegration constant is equal to 2.4x10^-8 /s. What is the
+half-life of the nuclide?
+ A) 2.9 x 10^7 s
+ B) 1.3 x 10^7 s
+ C) 1.2 x 10^-8 s
+ D) 3.4 x 10^-8 s
+ 137. A certain radioactive isotope has a half-life of 50 days. Fraction of the material
+left behind after 100 days will be:
+ A) 25%
+ B) 50%
+ C) 100%
+ D) 125%
+ 138. _______ can be easily made by bombardment with neutrons and other particles.
+ A) Gamma isotopes
+ B) Isotones
+ C) Radioisotopes
+ D) Isobars
+ 139. In the half-life of an element, the equation for the number of decaying atoms is
+given by:
+
+===== PAGE 24 [text] =====
+A) Delta N is proportional to -N Delta t
+ B) Delta N = kN Delta t
+ C) Delta N is proportional to N Delta t
+ D) Delta N = -Delta N Delta t
+ 140. The decay rate of a radioactive substance is:
+ A) Constant with time
+ B) Varies directly with time
+ C) Decreases exponentially with time
+ D) Decreases linearly with time
+ 141. Half-life of a radioactive element depends upon:
+ A) Amount of element present
+ B) Pressure
+ C) Temperature
+ D) None of these
+ 142. The time taken for half the number of atoms of a radioactive isotope to decay is
+called:
+ A) Average life
+ B) Mean life
+ C) Total life
+ D) Half-life
+ 143. 4.5 x 10^9 years is the half-life of:
+ A) U-234
+ B) U-238
+ C) U-236
+ D) C-14
+ 144. Radioactivity does not depend upon:
+ A) Initial number of atoms
+ B) Temperature
+ C) Nature of material
+ D) Time
+ 145. The rate of radioactive decay is directly proportional to the _______ of the:
+ A) Medium
+ B) Atmosphere
+
+===== PAGE 25 [text] =====
+C) Isotopes
+ D) Half-life
+ Radiation Exposure, Biological Effects and Medical
+Uses
+ 146. Skin burns, loss of hair, drop in white blood cell count, and induction of cancer
+are examples of _______ of radiations.
+ A) Zener effect
+ B) Genetic effect
+ C) Somatic effect
+ D) Biological effect
+ 147. While using radiation therapy, cancerous thyroid is treated with _______
+radioisotope.
+ A) Carbon
+ B) Uranium-235
+ C) Thorium
+ D) Iodine-131
+ 148. For the treatment of cancer, the source of gamma rays used is:
+ A) Co-60
+ B) Iodine-126
+ C) Na-15
+ D) Pb-207
+ 149. The relation between gray and rad is given as: 1 Gy = _____ rad.
+ A) 0.01
+ B) 10
+ C) 0.001
+ D) 100
+ 150. Which of the following is an instrument for monitoring radiations?
+ A) GM tube
+ B) Geiger counter
+ C) Wilson cloud chamber
+ D) All of these
+ 151. In medical diagnosis for precise internal imaging of the brain, which is useful?
+ A) X-rays
+ B) Beta rays
+
+===== PAGE 26 [text] =====
+C) Gamma rays
+ D) Alpha rays
+ 152. 1 Gy is equal to:
+ A) 1 J kg
+ B) 1 J kg^-1
+ C) 1 J^-1 kg^-1
+ D) 1 J^-1 kg
+ 153. A body of mass 2 kg absorbed 10 J of radioactive radiation. The absorbed dose
+of radiation in rad is:
+ A) 5
+ B) 5 x 10^-2
+ C) 500
+ D) 20
+ 154. Radiations are dangerous to living organisms because they damage the cell by:
+ A) Producing ions in the cells
+ B) Increasing the temperature of cells
+ C) Decreasing the number of cells
+ D) Destroying the cells
+ 155. The half-life of sodium-24 is _______ which is used to estimate the volume of
+blood in a patient.
+ A) 6 hours
+ B) 15 hours
+ C) 8 hours
+ D) 15 days
+ 156. The SI unit of equivalent dose is:
+ A) Gray
+ B) Mass
+ C) Rad
+ D) Sievert
+ 157. Sun burns, loss of hair, drop in white blood cells, etc. are examples of:
+ A) Somatic effect
+ B) Genetic effect
+ C) Metabolism effect
+ D) Mutation effect
+ 158. A low energy neutron has an RBE factor of 10. How much energy is absorbed by
+a man of mass 80 kg if the value of equivalent dose is 400 rem?
+
+===== PAGE 27 [text] =====
+A) 16 J
+ B) 32 J
+ C) 48 J
+ D) 64 J
+ Subatomic Particles and Building Blocks of Matter
+ 159. Of the following, one particle belongs to the lepton group:
+ A) Neutrinos
+ B) Protons
+ C) Neutrons
+ D) Mesons
+ 160. Which one of the following particles belongs to the Hadron group?
+ A) Neutrino
+ B) Proton
+ C) Electron
+ D) Anti-neutrino
+ 161. Any baryon is a combination of:
+ A) Three quarks
+ B) Two quarks
+ C) Two quarks & an anti-quark
+ D) One quark & one anti-quark
+ 162. _______ are the particles that experience strong nuclear force.
+ A) Electrons
+ B) Muons
+ C) Neutrinos
+ D) Neutrons
+ 163. Which species has no net charge?
+
+===== PAGE 28 [text] =====
+A) An alpha particle
+ B) An electron
+ C) A proton
+ D) A neutrino
+ 164. An example of a boson is a:
+ A) Photon
+ B) Electron
+ C) Neutron
+ D) Neutrino
+ 165. The hadrons are:
+ A) Protons
+ B) Neutrons
+ C) Mesons
+ D) All of these

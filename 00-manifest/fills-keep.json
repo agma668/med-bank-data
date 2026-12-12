@@ -1,0 +1,19 @@
+{
+  "note": "Re-OCR option fills confirmed to sit inside their own question block on the source page. Every other re-OCR fill is reverted.",
+  "verified_at": "2026-12-08",
+  "keep": [
+    { "id": "UHS-2022-pastpaper-with-key#120", "letter": "C", "text": "Both acids have similar melting points" },
+    { "id": "UHS-2022-pastpaper-with-key#139", "letter": "D", "text": "Frequency" },
+    { "id": "UHS-2022-pastpaper-with-key#140", "letter": "D", "text": "immediately" },
+    { "id": "UHS-2022-pastpaper-with-key#84", "letter": "C", "text": "Chalcogens" },
+    { "id": "UHS-2022-pastpaper-with-key#157", "letter": "A", "text": "Their momentums are same" },
+    { "id": "UHS-2022-pastpaper-with-key#194", "letter": "D", "text": "Floral" },
+    { "id": "UHS-2022-pastpaper-with-key#122", "letter": "D", "text": "Tautomers" },
+    { "id": "UHS-2022-pastpaper-with-key#193", "letter": "A", "text": "Tha first space traveller was Dennis" },
+    { "id": "UHS-2022-pastpaper-with-key#180", "letter": "C", "text": "Told her professors" },
+    { "id": "UHS-2022-pastpaper-with-key#18", "letter": "B", "text": "m/e value" },
+    { "id": "UHS-2022-pastpaper-with-key#58", "letter": "A", "text": "Lateral meristem" },
+    { "id": "UHS-2022-pastpaper-with-key#24", "letter": "C", "text": "nicotine + water" },
+    { "id": "UHS-2022-pastpaper-with-key#83", "letter": "C", "text": "Saprophytes" }
+  ]
+}

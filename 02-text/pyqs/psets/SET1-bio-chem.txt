@@ -1,0 +1,2378 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/psets/SET1-bio-chem.pdf
+# pages: 1-51 of 51
+
+
+===== PAGE 1 [text] =====
+BIOLOGY
+ 1. Out of the given options, choose the one which shows the structures found only in
+plants?
+ (MDCAT-2016)
+ A. Chloroplast, cell wall, mitochondria
+ B. Vacuole, chloroplast, ribosomes
+ C. Chloroplast, microtubules, peroxisomes
+ D. Chloroplast, cell wall, large vacuole
+ 2. Which features do animal cells share with plant cells? (NTS-2017)
+ A. Chloroplast (Present), Cytoplasm (Present), Nucleus (Present), Mitochondria
+ (Present)
+ B. Chloroplast (Absent), Cytoplasm (Present), Nucleus (Present), Mitochondria (Present)
+ C. Chloroplast (Present), Cytoplasm (Absent), Nucleus (Present), Mitochondria (Absent)
+ D. Chloroplast (Absent), Cytoplasm (Absent), Nucleus (Absent), Mitochondria (Present)
+ 3. Select the organelle which is only present in animal cells: (MDCAT-2017)
+ A. Microtubules
+ B. Ribosomes
+ C. Centrioles
+ D. R.E.R
+ 4. Which of the following structure is present in both plant and animal cells but is absent in
+ prokaryotic cells? (MDCAT-2017)
+ A. Microtubule
+ B. Centrioles
+ C. Plastids
+ D. Sieve tubes
+ 5. In which type of cells, cell wall is not present? (PMC-2020)
+ A. Bacterial cells
+ B. Liver cells
+ C. Plant cells
+ D. Fungal cells
+ 6. Cell wall may be absent in which of the following? (UHS-2022)
+ A. Bacteria and archaea
+ B. Algae and fungi
+ C. Fungi and archaea
+ D. Plant and algae
+ 7. The cell wall of bacteria is made up of: (UHS-2022)
+ A. Cellulose
+ B. Hemicellulose
+ C. Murein
+ D. Chitin
+ 8. Which of the following is correct for cell wall? (NUMS-2022)
+ A. Permeable
+
+===== PAGE 2 [text] =====
+B. Semi-permeable
+ C. Differentially permeable
+ D. Not permeable
+ 9. Chemically, cell wall of fungi is made up of: (SZABMU-2022)
+ A. Lignin
+ B. Murein
+ C. Cellulose
+ D. Chitin
+ 10. Cell without cell wall would burst in: (BUMHS-2022)
+ A. Hypertonic solution
+ B. Isotonic solution
+ C. Hypotonic solution
+ D. Solution having more electrolytes
+ 11. Plant cell wall is mainly made up of: (DUHS-2022)
+ A. Cutin
+ B. Cellulose
+ C. Lignin
+ D. Murein
+ 12. Cell become dead due to the deposition of: (DUHS-2022)
+ A. Lignin
+ B. Chitin
+ C. Cellulose
+ D. Cutin
+ 13. The intake of liquid materials across the cell membrane is: (MDCAT-2014)
+ A. Phagocytosis
+ B. Exocytosis
+ C. Pinocytosis
+ D. Endocytosis
+ 14. Which substance from the following is important for the mechanical stability of cell
+mem-
+ branes, as without it membranes quickly break and cells burst open? The hydrophobic
+ region of these molecules help to prevent ion or polar molecules from passing through the
+ cell membrane? (KMDC-2014)
+ A. Cholesterol
+ B. Glycolipids
+ C. Phospholipids
+ D. Protein
+ 15. Fluid mosaic model of plasma membrane states that protein molecules  fl oat in a  fl uid
+like
+ layer. (MDCAT-2015)
+ A. Carbohydrate
+ B. Phospholipid
+ C. Glucose
+ D. Galactose
+ 16. Taking in of solid particle by cell is called: (MDCAT-2017)
+ A. Pinocytosis
+
+===== PAGE 3 [text] =====
+B. Phagocytosis
+ C. Endocytosis
+ D. Exocytosis
+ 17. Self-eating ability of the cells by using lysosomes is called: (MDCAT-2017)
+ A. Autophagy
+ B. Phagocytosis
+ C. Exocytosis
+ D. Pinocytosis
+ 18. Passive processes for the movement of molecules across cell surface membrane are:
+ (MDCAT-2019)
+ A. Osmosis and phagocytosis
+ B. Pinocytosis and facilitated diffusion
+ C. Facilitated diffusion and osmosis
+ D. Diffusion and exocytosis
+ 19. The  fl uid mosaic model of cell membrane is: (AJK-2019)
+ A. Carbohydrate chains are attached with phospholipid bilayer
+ B. In which protein molecules are free to move about in a  fl uid bilayer of phospholipid
+ molecules
+ C. Phospholipid bilayer is enclosed in protein layer
+ D. Protein layers having scattered phospholipids
+ 20. Cell permeability and transport processes of cell membrane depend upon its ponent.
+(NTS-2019)
+ A. Cellulose
+ B. Carbohydrate
+ C. Polysaccharide
+ D. Phospholipid
+ com-
+ 21. According to the  fl uid mosaic model of cell membrane, which zone is embedded inside?
+ (PMC-2020)
+ A. Filamentous
+ B. Hydrophobic
+ C. Hydrophilic
+ D. Globular
+ 22. When plant cell receives a signal for death, it commits suicide by rupturing: (NTS-2019)
+ A. Nucleus
+ B. Cell membrane
+ C. Tonoplast
+ D. Chloroplast
+ 23. Movement of molecules against the concentration gradient is: (UHS-2022)
+ A. Facilitated diffusion
+ B. Passive transport
+ C. Active transport
+ D. Filtration
+ 24. Why it is said that plasma membrane is asymmetrical? (NUMS-2022)
+ A. Proteins are not  fi xed at their position
+ B. Hydrophobic tail facing inward and hydrophilic head facing outward
+
+===== PAGE 4 [text] =====
+C. The two surface and halves are not identical
+ D. Cholesterol molecules are only present inside
+ 25. The A. Carrier proteins
+ B. Glycoprotein
+ C. Lipids
+ D. Carbohydrates
+ part of plasma membrane controls the  fl uidity of the membrane. (NUMS-2022)
+ 26. Which molecules do not contribute to the formation of biological membranes? (NUMS-
+ 2022)
+ A. Phospholipids
+ B. Glycoproteins
+ C. Glycolipids
+ D. Nucleoproteins
+ 27. A group of ribosomes attached to mRNA is known as polysome and the attachment is
+ controlled by: (NUMS-2022)
+ A. K+
+ B. Ca+2
+ C. Mg+2
+ D. Na+
+ 28. Adenylate cyclase, in the cell membrane acts as: (SZABMU-2022)
+ A. Carrier protein
+ B. Channel protein
+ C. Receptor
+ D. Enzyme
+ 29. The statement ’the membrane is like a sea of lipids in which proteins are  fl oating’
+represents: (ETEA-2022)
+ A. Gortel and Grendel model
+ B. S. J. Singer and Nicholson model
+ C. J. F. Danielle and Davison model
+ D. Robertson model
+ 30. Facilitated diffusion involves carrier molecules. The carrier molecules are chemically
+ in nature. (BUMHS-2022)
+ A. Proteins
+ B. Glycolipids
+ C. Carbohydrates
+ D. Lipids
+ 31. Who proposed  fl uid mosaic model? (BUMHS-2022)
+ A. Singer and De-Duve
+ B. Singer and Nicolson
+ C. Lorenz Oken and Brown
+ D. Robert Brown and Palade
+ 32. Plasma membrane is: (DUHS-2022)
+ A. Selective permeable
+ B. Permeable
+ C. Sub-permeable
+ D. Impermeable
+
+===== PAGE 5 [text] =====
+33. Glycolysis is the common stage in both aerobic and anaerobic respiration and it occurs
+in
+ of the cell. (AJK-2019)
+ A. Chloroplast
+ B. Inner membrane of mitochondria
+ C. Mitochondrial matrix
+ D. Cytoplasm
+ 34. Which of the following are single membranous organelles? (UHS-2022)
+ A. Mitochondria and ribosomes
+ B. Golgi bodies, lysosome and ER
+ C. Cytosol, mitochondria and ribosomes
+ D. Golgi bodies, lysosome and mitochondria
+ 35. Glycogen, lipid droplets form the most important A. Cell organelles
+ B. Non-membranous organelles
+ C. Cell inclusions
+ D. Cytoplasmic matrix
+ of the cell. (SZABMU-2022)
+ 36. Ribosomes present in prokaryotes are: (MDCAT-2017, MDCAT-2019)
+ A. 80S
+ B. 50S
+ C. 70S
+ D. 60S
+ 37. Group of ribosomes attached to mRNA is called: (MDCAT-2017)
+ A. Polysome
+ B. Polysaccharide
+ C. Polyploid
+ D. Polynucleotide
+ 38. Which of the following organelle consist of two subunits? (MDCAT-2017)
+ A. Mitochondria
+ B. Plastid
+ C. Ribosome
+ D. Golgi body
+ 39. Ribosomes are made up of and . (MDCAT-2018)
+ A. RNA and lipids
+ B. RNA and carbohydrates
+ C. RNA and proteins
+ D. Proteins and carbohydrate
+ 40. The cytoplasmic organelle commonly found both in prokaryotes and eukaryotes is:
+(AJK-
+ 2019)
+ A. Ribosome
+ B. Nucleoid
+ C. Flagellum
+ D. Mitochondria
+ 41. 70S sized ribosomes are found in the cells of: (PMC-2020)
+ A. Fungi
+
+===== PAGE 6 [text] =====
+B. Bacteria
+ C. Protozoans
+ D. Algae
+ 5are made by the nucleolus. (NUMS-2022)
+ 42. Within the nucleus, A. Ribosomes
+ B. Enzymes
+ C. Proteins
+ D. mRNA
+ 43. Which one of the following cell structures is involved in the synthesis of lipids?
+(MDCAT-
+ 2015)
+ A. Endoplasmic reticulum
+ B. Mitochondria
+ C. Centriole
+ D. Golgi complex
+ 44. Nuclear membrane is continuous with: (MDCAT-2017)
+ A. Endoplasmic reticulum
+ B. Peroxisome
+ C. Golgi Body
+ D. Lysosome
+ 45. Smooth endoplasmic reticulum is responsible for the metabolism of: (MDCAT-2019)
+ A. Nucleic acids
+ B. Proteins
+ C. Lipids
+ D. Carbohydrates
+ 46. Select the one which is not a function of smooth endoplasmic reticulum: (PMC-2020)
+ A. Transport of materials
+ B. Processing of glycoproteins
+ C. Transmission of impulses
+ D. Metabolism of lipids
+ 47. The organelle which provides neurotransmitters in the nervous pathway is: (SZABMU-
+ 2022)
+ A. Golgi apparatus
+ B. Glyoxisome
+ C. Endoplasmic reticulum
+ D. Peroxisome
+ 48. What is true about smooth endoplasmic reticulum? (BUMHS-2022)
+ A. Involved in intracellular digestion
+ B. Involved in transmission of impulses
+ C. Involved in removal of storage and waste products
+ D. Involved in protein metabolism
+ 49. The cisternae break up into vesicles from 2018)
+ A. Concave, forming face
+ B. Convex, maturing face
+ C. Concave, maturing face
+ D. Convex, forming face
+
+===== PAGE 7 [text] =====
+and of Golgi complex. (MDCAT-
+ 50. Which cell organelle is responsible for cell secretion? (MDCAT-2014, 2019)
+ A. Mitochondrion
+ B. Ribosomes
+ C. Golgi body
+ D. Chloroplast
+ 51. Which of the following organelles are involved in the synthesis of plant cell wall? (PMC-
+ 2020)
+ A. Peroxisomes
+ B. Endoplasmic reticulum
+ C. Golgi complex
+ D. Lysosomes
+ 52. Which organelles would be more abundant in a secretory cell than non-secretory cell?
+ (NUMS-2022)
+ A. Golgi complex
+ B. Centrioles
+ C. Lysosomes
+ D. Vacuoles
+ 53. When and who discovered Golgi apparatus? (BUMHS-2022)
+ A. 1888-Camillo Golgi
+ B. 1998-Camillo Golgi
+ C. 1898-Camillo Golgi
+ D. 1988-Camillo Golgi
+ 54. Which of the following cell does not possess Golgi apparatus? (BUMHS-2022)
+ A. Fungal cell
+ B. Bacterial cell
+ C. Plant cell
+ D. Animal cell
+ 55. These structures are involved in the breakdown of old organelles: (MDCAT-2018)
+ A. Lysosomes
+ B. Leucoplasts
+ C. Peroxisomes
+ D. Glyoxysomes
+ 56. The digestive vacuoles and autophagosomes are also known as: (UHS-2022)
+ A. Phagocytosis
+ B. Peroxisomes
+ C. Primary lysosomes and autophagy
+ D. Secondary lysosomes
+ 57. are spherical sacs surrounded by a single membrane and contain hydrolytic enzyme.
+ (NUMS-2022)
+ A. Mitochondria
+ B. Lysosomes
+ C. Golgi bodies
+ D. Chloroplast
+ 58. Intracellular digestion of food is done by the organelle: (SZABMU-2022)
+
+===== PAGE 8 [text] =====
+A. Ribosome
+ B. Golgi apparatus
+ C. Lysosome
+ D. Vacuole
+ 59. Which statement is correct about mitochondria and chloroplast? (MDCAT-2018)
+ A. Number of mitochondria and chloroplast are same in all cells
+ B. Chloroplast and mitochondria are single membrane structure
+ C. Chloroplast and mitochondria cannot live independently
+ D. 70S ribosome is attached with the inner membrane of mitochondria and chloroplast
+ 60. The chloroplasts contain: (ETEA-2022)
+ A. Proteins, Ribosomes and small circular DNA
+ B. Ribosomes only
+ C. Small circular DNA only
+ D. Proteins only
+ 61. Presence of large central vacuole is the characteristic of: (MDCAT-2016)
+ A. Fungi
+ B. Protists
+ C. Prokaryotes
+ D. Plants
+ 62. Which of these is solely present in plant cell only? (AJK-2019)
+ A. Cytoskeleton
+ B. Smooth endoplasmic reticulum
+ C. Central vacuole
+ D. Peroxisomes
+ 63. The membrane separating the vacuole from cytoplasm is called: (MDCAT-2018, PMC-
+ 2020)
+ A. Vacuolar membrane
+ B. Tonoplast
+ C. Cisternae
+ D. Cristae
+ 64. Which organelle is bounded by two membranes? (MDCAT-2015)
+ A. Mitochondria
+ B. Lysosome
+ C. Nucleolus
+ D. Ribosome
+ 65. Functionally, mesosomes can be compared with: (MDCAT-2017)
+ A. Polysomes
+ B. Ribosomes
+ C. Golgi bodies
+ D. Mitochondria
+ 66. Which organelle is required for aerobic respiration? (NTS-2018)
+ A. ER
+ B. Mitochondria
+ C. Plastids
+ D. Nucleus
+
+===== PAGE 9 [text] =====
+67. The  fi nger like infoldings which are formed by inner membrane of mitochondria are
+called:
+ (MDCAT-2019)
+ A. Cristae
+ B. Ribosomes
+ C. Matrix
+ D. Porins
+ 68. Power house of the cell is: (DUHS-2022)
+ A. Endoplasmic reticulum
+ B. Mitochondria
+ C. Chloroplasts
+ D. Ribosomes
+ 69. Ribosomal RNA is synthesized in: (MDCAT-2017)
+ A. Nucleolus
+ B. Nucleoplasm
+ C. Peroxisome
+ D. Golgi body
+ 70. The structure present in a eukaryotic cell but absent in prokaryotic cells is: (MDCAT-
+ 2019)
+ A. Ribosomes
+ B. Cell surface membrane
+ C. Nucleus
+ D. DNA
+ 71. The structure which disappears during cell division is: (NUMS-2022)
+ A. Endoplasmic reticulum
+ B. Nucleolus
+ C. Lysosome
+ D. Vacuole
+ 72. Except during nuclear division, nucleus has the chromosomes in loosely coiled state
+known
+ as: (NUMS-2022)
+ A. Chromatin
+ B. Ribosome
+ C. Genes
+ D. DNA
+ 73. The colloidal mixture of ions, organic and inorganic salts present in the nucleus is
+called:
+ (ETEA-2022)
+ A. Nucleoplasm
+ B. Chromosome
+ C. Nucleolus
+ D. Nuclear membrane
+ 74. Peptidoglycan or murein is a special or distinctive feature of cell wall in: (MDCAT-2014)
+ A. Fungi
+ B. Algae
+ C. Bacteria
+
+===== PAGE 10 [text] =====
+D. Plants
+ 75. DNA molecule in prokaryotes is: (MDCAT-2017)
+ A. Single, circular, double stranded molecule not bound by membrane
+ B. Linear, double stranded molecule
+ C. Double, circular molecule
+ D. Single, circular, double stranded and membrane bound
+ 76. Structure formed by invagination of plasma membrane and involved in cell division and
+ DNA replication of prokaryotic cell: (UHS-2022)
+ A. Lysosome
+ B. Mesosome
+ C. Golgi bodies
+ D. Phragmoplast
+ 77. Which one is common in both prokaryotic and eukaryotic cell? (UHS-2022)
+ A. Binary  fi ssion
+ B. Nuclear envelope
+ C. Cytoplasmic streaming movement
+ D. Ribosome
+ 78. Secondary cell wall in plants is present: (NUMS-2023)
+ A. In between two primary cell walls
+ B. Between the primary cell wall and plasma membrane
+ C. Inner to plasma membrane
+ D. Outer to primary cell wall
+ 79. What distinguishes prokaryotic cell wall from fungal cell wall? (NUMS-2023)
+ A. Prokaryotic cell wall contains silica
+ B. Prokaryotic cell wall contains peptidoglycan
+ C. Prokaryotic cell wall contains cutin
+ D. Prokaryotic cell wall contains cellulose
+ 80. Which of the following is absent from membrane of prokaryotes? (NUMS-2023)
+ A. Phospholipid
+ B. Cholesterol
+ C. Glycolipid
+ D. Glycoprotein
+ 81. Cell membrane also contain active and passive transport. (NUMS-2023)
+ A. Carbohydrates
+ B. Carrier Proteins
+ C. Charged pores
+ D. Lipids
+ through which movement of substances take place by
+ 82. According to the  fl uid mosaic model of cell membrane, which zone is embedded inside?
+ (NUMS-2023)
+ A. Hydrophilic
+ B. Hydrophobic
+ C. Globular
+ D. Filamentous
+ 83. Which part of plasma membrane controls the  fl uidity of the membrane?
+(SZABMU-2023)
+
+===== PAGE 11 [text] =====
+A. Glycoprotein
+ B. Carbohydrates
+ C. Carrier protein
+ D. Lipid
+ 84. Many enzymes are secreted in inactive form to protect: (SZABMU-2023)
+ A. Cell membrane
+ B. Cell DNA
+ C. Mitochondria
+ D. Vacuole
+ 85. Where do phospholipids arrange themselves in a cell? (ETEA-2023)
+ A. Inside the plasma membrane
+ B. Inside the nucleus
+ C. Inside the cytoplasm
+ D. Inside the mitochondrial matrix
+ 86. An additional covering surrounds the cell wall of some bacteria that either prevents the
+ bacteria from being phagocytosed by host cells or helps them to make bio fi lm, which of
+ the following term used for the covering? (ETEA-2023 Retake)
+ A. Capsule
+ B. Glycocalyx
+ C. Slime
+ D. Spore
+ 87. regulates the selective permeability of the plasma membrane, allowing movement
+ of molecules according to the needs of the cells. (ETEA-2023 Retake)
+ A. Membrane cholesterol
+ B. Membrane carbohydrates
+ C. Membrane glycolysis
+ D. Membrane proteins
+ 88. Peripheral parts of cell are often like a: (SZABMU-2023)
+ A. Sol
+ B. Gel
+ C. True solution
+ D. Colloidal
+ 89. The cytoplasm contain/s: (ETEA-2023)
+ A. Insoluble waste only
+ B. All A, B, C
+ C. Storage products only
+ D. Cell organelle only
+ 90. Function of the nucleus is to form: (ETEA-2023 Retake)
+ A. Chromosomes
+ B. Cytoplasm
+ C. rRNA
+ D. Nuclear envelope
+ 91. Sarcoplasmic reticulum for muscle  fi bers is mainly responsible for: (NUMS-2023)
+ A. Calcium storage
+ B. Storing cell wastes
+ C. Protein synthesis
+
+===== PAGE 12 [text] =====
+D. Lipid metabolism
+ 92. Select the one which is not a function of smooth endoplasmic reticulum? (NUMS-2023)
+ A. Processing of glycoproteins
+ B. Transmission of impulses
+ C. Transport of materials
+ D. Metabolism of lipids
+ 93. Lipid synthesis occurs in which one of the following organelles of the cell?
+(ETEA-2023)
+ A. Golgi bodies
+ B. Endoplasmic Reticulum
+ C. Ribosomes
+ D. Mitochondria
+ 94. Outer membrane of mitochondria and chloroplast resembles as both are:
+(SZABMU-2023)
+ A. Freely permeable to small molecules
+ B. Semipermeable
+ C. Freely permeable to large molecules
+ D. Impermeable
+ 95. In mitochondria, ATP synthase is located on its: (SZABMU-2023)
+ A. Inter membrane space
+ B. Inner membrane
+ C. Outer membrane
+ D. Matrix
+ 96. The folds of inner mitochondrial membrane of mitochondria are called: (NUMS-2023)
+ A. Infolds
+ B. Cristae
+ C. Mesosome
+ D. Cisternae
+ 97. Which of the following organelle is regarded as self-replicating organelle? (ETEA-2023)
+ A. Golgi bodies
+ B. Mitochondria
+ C. Vacuoles
+ D. Endoplasmic reticulum
+ 98. Mitochondria is usually absent in: (ETEA-2023)
+ A. Mature RBCs
+ B. Muscle cells
+ C. Cardiac cells
+ D. WBCs
+ 99. Proteins and lipids are modi fi ed into glycolipids and glycoproteins by which cell
+organelles?
+ (UHS-2023)
+ A. Smooth endoplasmic reticulum
+ B. Golgi complex
+ C. Rough endoplasmic reticulum
+ D. Ribosomes and chromosomes
+ 100. consists of units called dictyosomes. (ETEA-2023)
+
+===== PAGE 13 [text] =====
+A. Golgi complex
+ B. Lysosomes
+ C. Glyoxysomes
+ D. Ribosomes
+ 101. Which of the following is not the function of lysosomes? (SZABMU-2023)
+ A. Autophagy
+ B. Intracellular digestion
+ C. Processing of cell secretions
+ D. Autolysis
+ 102. are spherical sacs, surrounded by a single membrane and contain hydrolytic en-
+ zymes. (NUMS-2023)
+ A. Lysosomes
+ B. Golgi bodies
+ C. Chloroplast
+ D. Mitochondria
+ 103. Tay-Sach’s disease particularly results from the malfunctioning of: (ETEA-2023)
+ A. Nucleus
+ B. Cell membrane
+ C. Vacuole
+ D. Lysosomes
+ 104. Storage diseases are caused by the excessive accumulation of substances within the
+cell,
+ due to defects (mutations) in one of the enzymes. (ETEA-2023 Retake)
+ A. Lipase
+ B. Amylase
+ C. Lysosomal
+ D. Lyase
+ 105. Pollination is facilitated by: (NUMS-2023)
+ A. Chromoplast
+ B. Chloroplast
+ C. Amyloplast
+ D. Leucoplast
+ 106. The process of photophosphorylation takes place in: (ETEA-2023)
+ A. Chloroplast
+ B. Nucleolus
+ C. Golgi bodies
+ D. Nucleus
+ 107. Which is the factory for the synthesis of sugar in autotrophic eukaryotes? (ETEA-2023
+ Retake)
+ A. Chloroplast
+ B. Mitochondria
+ C. Amyloplastic
+ D. Ribosome
+ 108. The membrane separating the vacuole from cytoplasm is called: (SZABMU-2023)
+ A. Vacuolar membrane
+ B. Cisternae
+
+===== PAGE 14 [text] =====
+C. Tonoplast
+ D. Cristae
+ 109. Tonoplast is the membrane separating: (NUMS-2023)
+ A. Cytoplasm and nucleoplasm
+ B. Vacuole and nucleoplasm
+ C. Vacuole and cytoplasm
+ D. Vacuole and stroma
+ 110. Cell wall of prokaryotic cell is composed of: (UHS-2023)
+ A. Carbohydrates
+ B. Carbohydrates & Proteins
+ C. Proteins
+ D. Proteins & Lipids
+ 111. Cyclosis and amoeboid movements are due to: (UHS-2023)
+ A. Microtubule
+ B. Micro fi laments
+ C. Cilia
+ D. Intermediate  fi laments
+ 112. Each centriole is composed of A. Seven triplets
+ B. Nine triplets
+ C. Eleven triplets
+ D. Five triplets
+ microtubules. (NUMS-2023)
+ 113. Cell death due to tissue damage is called? (ETEA-2023 Retake)
+ A. Apoptosis
+ B. Necrosis
+ C. Cancer
+ D. Metastasis
+ 114. Middle lamella is composed of: (SZAMBU-2024-Reconduct)
+ A. Magnesium + sodium salts + pectin
+ B. Magnesium + calcium salts + pectin
+ C. Magnesium + calcium salts + pectin (Duplicate)
+ D. Magnesium + potassium salts + pectin
+ 115. In which type of cells, cell wall is not present? (SZAMBU-2024-Reconduct)
+ A. Fungal cells
+ B. Bacterial cells
+ C. Plant cells
+ D. Liver cells
+ 116. The cells in our body are all genetically identical, apart from the: (SZAMBU-2024-
+ Reconduct)
+ A. Reproductive cells
+ B. Muscle  fi bers
+ C. Somatic cells
+ D. White blood cells
+
+===== PAGE 15 [text] =====
+117. Plasma membrane is differentially permeable membrane due to the presence of:
+(KMU-
+ 2024)
+ A. Lipids
+ B. Proteins
+ C. Carbohydrates
+ D. Vitamins
+ 118. Amoeba engulfs liquid food across its membrane by a process: (SZAMBU-2024)
+ A. Exocytosis
+ B. Endocytosis
+ C. Pinocytosis
+ D. Phagocytosis
+ 119. Which function cannot be attributed to plasma membrane lipids? (NUMS-2024)
+ A. Control of metabolic reaction across cell membrane
+ B. Maintaining cell membrane  fl exibility
+ C. Binding ligands for intracellular response
+ D. Recognition of cells having non-self-surface markers
+ 120. Which one is the function of plasma membrane proteins? (NUMS-2024)
+ A. Prevention of freezing during cold weather
+ B. Restrict entry of polar molecules
+ C. Movement of ions in and out of the cell
+ D. Maintenance of membrane  fl exibility
+ 121. Choose the correct sequence for permeability of molecules across the plasma
+membrane:
+ (SZAMBU-2024-Reconduct)
+ A. Water / Glucose > Lipids > Sodium
+ B. Sodium > Lipids > Water / Glucose
+ C. Lipids > Water / Glucose > Sodium
+ D. Sodium > Water / Glucose > Lipids
+ 14122. The active mass movement of mitochondria in the cytoplasm is due to: (KMU-2024)
+ A. Endoplasmic streaming movements
+ B. Transfer RNA
+ C. Cyclosis
+ D. Golgi apparatus
+ 123. The nucleus takes dyes due to the presence of: (UHS-2024)
+ A. Lipid
+ B. Metal ions
+ C. Chromatin
+ D. Thylakoids
+ 124. Chromosome is typically made up from a combination of: (KMU-2024)
+ A. DNA and RNA
+ B. DNA and proteins
+ C. RNA and proteins
+ D. RNA and lipids
+ 125. Where are spindle  fi bres attached during cell division on a chromosome? (KMU-2024)
+ A. Histone proteins
+
+===== PAGE 16 [text] =====
+B. Telomere
+ C. Nucleolus
+ D. Centromere
+ 126. The exchange of materials between nucleus and cytoplasm takes place through:
+ (SZAMBU-2024)
+ A. Nuclear pores
+ B. Nucleoplasm
+ C. Nuclear lamella
+ D. Nucleolus
+ 127. Which organelle contributes towards steroid production? (KMU-2024)
+ A. Endoplasmic Reticulum
+ B. Golgi apparatus
+ C. Lysosome
+ D. Ribosomes
+ 128. Which of the following is the function of Golgi Complex? (UHS-2024)
+ A. Autophagy
+ B. Intracellular digestion
+ C. Processing of cell secretions
+ D. Autolysis
+ 129. Follow the route of pepsinogen secreted by zymogen cells: (NUMS-2024)
+ A. SER  →  RER  →  Golgi complex  →  Secretory vesicles
+ B. RER  →  SER  →  Golgi complex  →  Secretory vesicles
+ C. SER  →  Mitochondria  →  Golgi complex  →  Secretory vesicles
+ D. Golgi complex  →  RER  →  SER  →  Secretory vesicles
+ 130. Cristae in mitochondria serve as a site for: (SZAMBU-2024-Reconduct)
+ A. Calvin cycle
+ B. Glycolysis
+ C. Electron transport chain
+ D. Photophosphorylation
+ 15131. Golgi complex is responsible for: (SZAMBU-2024-Reconduct)
+ A. Synthesis of proteins
+ B. Detoxi fi cation of alcohol
+ C. Processing of cell secretions
+ D. Oxidation of glucose
+ 132. The lysosomes found in eukaryotes contain: (KMU-2024)
+ A. Meiotic enzymes
+ B. Oxidative enzymes
+ C. Hydrolytic enzymes
+ D. Mitotic enzymes
+ 133. Tay-Sach’s is related to the malfunctioning of which of the following organelle?
+(SZAMBU-
+ 2024)
+ A. Endoplasmic reticulum
+ B. Lysosomes
+ C. Golgi complex
+ D. Glyoxysomes
+
+===== PAGE 17 [text] =====
+134. Which enzyme is missing in the patient of Tay-Sach’s disease? Reconduct)
+ A. Carbohydrate digesting enzyme
+ B. Protein digesting enzyme
+ C. Lipid digesting enzyme
+ D. Fatty acid digesting enzyme
+ (SZAMBU-2024-
+ 135. Which one of the following describes best the autophagy?
+(SZAMBU-2024-Reconduct)
+ A. Intracellular food digestion
+ B. Decomposition of hydrogen peroxide
+ C. Self-eating process
+ D. Disintegration of cell
+ 136. Chloroplast are membrane bound bodies containing: (UHS-2024)
+ A. Cisternae
+ B. Linear ds-DNA
+ C. Pigments
+ D. Cristae
+ 137. Which of the following type of plastids is involved in dispersal of seed and pollination?
+ (SZAMBU-2024)
+ A. Chromoplast
+ B. Chloroplast
+ C. Leucoplast
+ D. Amyloplast
+ 138. Which cytoplasmic organelles make their own proteins? (KMU-2024)
+ A. Golgi apparatus
+ B. Chromosomes
+ C. Mitochondria
+ D. Smooth endoplasmic reticulum
+ 16139. In the inner membrane of mitochondria which has many folds called cristae, there
+are
+ granular particles called: (SZAMBU-2024)
+ A. Cytochrome c
+ B. ATP Synthetase
+ C. Porins
+ D. Ubiquinone
+ 140. A group of ribosomes attached to mRNA is known as polysome and the attachment is
+ controlled by: (SZAMBU-2024-Reconduct)
+ A. Mg+2
+ B. Na+
+ C. Ca+2
+ D. K+
+ 141. The organelles found only at seeding stage in oil seed plants are: (UHS-2024)
+ A. Glyoxysomes
+ B. Peroxisomes
+ C. Microbodies
+ D. Vacuoles
+
+===== PAGE 18 [text] =====
+142. A lizard detaches its tail when attacked by a predator. This is an example of: (NUMS-
+ 2024)
+ A. Autolysis
+ B. Autophagy
+ C. Phagocytosis
+ D. Intracellular digestion
+ 143. Choose the correct set of characteristics for intermediate  fi laments: (NUMS-2024)
+ A. Diameter: 8-10nm, Composition: Tubulin, Function: Muscle contraction
+ B. Diameter: 0.2-25μm, Composition: Vimentin, Function: Cilia,  fl agella
+ C. Diameter: 8-10nm, Composition: Vimentin, Function: Mechanical support
+ D. Diameter: 7nm, Composition: Tubulin, Function: Cyclosis
+ 144. Hydrolysis process is a reverse of A. Convection
+ B. Condensation
+ C. Photolysis
+ D. Deduction
+ process. (UHS-2022)
+ 145. Hydrolysis is the breakdown of polymers into its monomers by the addition of:
+(NUMS-
+ 2022)
+ A. Nitrogen
+ B. Hydrogen
+ C. Hydroxyl group
+ D. Water
+ 146. The four types of fundamental biological molecules present in protoplasm are
+carbohy-
+ drates, proteins, lipids and . (ETEA-2022)
+ A. Nucleic acids
+ B. Enzymes
+ C. Hormones
+ D. Alkaloids
+ 17147. The most abundant element present in human body is A. Sulphur
+ B. Nitrogen
+ C. Carbon
+ D. Manganese
+ . (ETEA-2022)
+ 148. If water has high latent heat of vaporization, how this property of water could be
+helpful
+ to plants and animals? (MDCAT-2019)
+ A. It will keep their temperature very high
+ B. With the release of large amount of water vapors, a small amount of heat loss can take
+ place
+ C. With the release of small amount of water vapors, a great amount of heat loss can take
+ place
+ D. No cooling effect with the release of even large amount of water vapors
+ 149. Which property of water helps to maintain the integrity of lipid membranes?
+(PMC-2020)
+
+===== PAGE 19 [text] =====
+A. Cohesion and adhesion
+ B. Speci fi c heat capacity
+ C. Hydrogen bonding
+ D. Hydrophobic exclusion
+ 150. Water acts as universal solvent because of: (PMC-2020)
+ A. Hydrogen bonding
+ B. High polarity
+ C. Cohesion and adhesion
+ D. Heat of vaporization
+ 151. Human bone cells contain A. 20
+ B. 85
+ C. 40
+ D. 90
+ % of water. (UHS-2022)
+ 152. Due to its high heat of vaporization, water plays important role in living organisms as:
+ (NUMS-2022)
+ A. Thermal shock resistant
+ B. Being and excellent solvent
+ C. Membrane stabilizer
+ D. Cooling agent
+ 153. Which of the following molecules would yield glucose and fructose on hydrolysis?
+(NUMS-
+ 2022)
+ A. Maltose
+ B. Sucrose
+ C. Starch
+ D. Lactose
+ 154. Which property of water enables it to act as temperature stabilizer in living
+organisms?
+ (SZABMU-2022)
+ A. High heat of vaporization
+ B. High speci fi c heat capacity
+ C. High polarity
+ D. Being non-polar
+ 18155. Which of the following is antagonistic to condensation? (BUMHS-2022)
+ A. Hydration
+ B. Decarboxylation
+ C. Hydrolysis
+ D. Dehydration
+ 156. Water is the most abundant compound in living organisms its amount varies from:
+(DUHS-
+ 2022)
+ A. 50% to 60%
+ B. 10% to 20%
+ C. 70% to 90%
+ D. 30% to 60%
+
+===== PAGE 20 [text] =====
+157. The simplest monosaccharide containing keto group is: (MDCAT-2014)
+ A. Glyceraldehyde
+ B. Dihydroxyacetone
+ C. Ribose
+ D. Glucose
+ 158. The compounds which, on hydrolysis, yield polyhydroxy aldehyde or ketone subunits
+are:
+ (MDCAT-2016)
+ A. Carbohydrates
+ B. Proteins
+ C. Polynucleotides
+ D. Lipids
+ 159. Which of the following type of carbohydrates has high molecular weight and is
+sparingly
+ soluble in water? (MDCAT-2017)
+ A. Monosaccharide
+ B. Oligosaccharides
+ C. Polysaccharides
+ D. Disaccharides
+ 160. Glycosidic bond is formed by the: (MDCAT-2018)
+ A. Addition of oxygen
+ B. Removal of water
+ C. Addition of water
+ D. Removal of oxygen
+ 161. Starch is present in tuber, fruits and grains but absent in animal cells. Instead, animals
+ have a substance stored in liver and muscles known as: (MDCAT-2019)
+ A. Galactose
+ B. Glucagon
+ C. Glucose
+ D. Glycogen
+ 162. The covalent bond or bridge between two monosaccharides to form a disaccharide is
+called
+ a: (MDCAT-2019)
+ A. Hydroxyl bond
+ B. Hydrogen bond
+ C. Glycosidic bond
+ D. Carboxyl bond
+ 19163. Which is an example of a disaccharide? (MDCAT-2019)
+ A. Glycogen
+ B. Lactose
+ C. Starch
+ D. Fructose
+ 164. is stored in animal cells. (ETEA-2019)
+ A. Starch
+ B. Sucrose
+ C. Glycogen
+
+===== PAGE 21 [text] =====
+D. Cellulose
+ 165. Pure form of cellulose is: (AJK-2019)
+ A. Cellophane
+ B. Chitin
+ C. Cotton
+ D. Paper
+ 166. C5H10O5 is the formula of A. DNA
+ B. Deoxyribose sugar
+ C. ATP
+ D. RNA
+ . (AJK-2019)
+ 167. Monosaccharides have a general formula represented by: (PMC-2020)
+ A. C(H2O)n
+ B. Cn(H2O)n
+ C. (CH2O)n
+ D. C5(H2O)n
+ 168. are the major sites for the storage of glycogen in an animal’s body. (MDCAT-2017)
+ A. Around thighs and belly
+ B. Muscle and liver
+ C. Liver and kidneys
+ D. Around belly and hips
+ 169. Chitin is a: (ETEA-2019)
+ A. Lipoprotein
+ B. Phospholipid
+ C. Polysaccharide
+ D. Glycoprotein
+ 170. Which of the following is not a carbohydrate? (NUMS-2022)
+ A. Sucrose (C12H22O11)
+ B. Lactic acid (C3H6O3)
+ C. Glucose (C6H12O6)
+ D. Rhamnose (C6H12O5)
+ 171. Upon initial hydrolysis, starch yields: (UHS-2022)
+ A. Maltose
+ B. Mannose
+ C. Sucrose
+ D. Glucose
+ 20172. Butyric acid is a A. 6
+ B. 8
+ C. 4
+ D. 2
+ carbon fatty acid. (UHS-2022)
+ 173. Which bond is the potential source of chemical energy for cellular activities?
+(SZABMU-
+ 2022)
+ A. C-R
+ B. C-N
+
+===== PAGE 22 [text] =====
+C. C=O
+ D. C-H
+ 174. Which of the following carbohydrates are the sweetest among all? (SZABMU-2022)
+ A. Monosaccharides
+ B. Polysaccharides
+ C. Oligosaccharides
+ D. Disaccharides
+ 175. Ribose is a pentose sugar (5-carbon) that contains: (ETEA-2022)
+ A. Ketone group
+ B. Carboxyl group
+ C. Aldehyde group
+ D. Ester group
+ 176. Diastase/amylase acts on: (BUMHS-2022)
+ A. Lactose
+ B. Starch
+ C. Sucrose
+ D. Maltose
+ 177. Maltose is a: (BUMHS-2022)
+ A. Oligosaccharide
+ B. Monosaccharide
+ C. Disaccharide
+ D. Polysaccharide
+ 178. Synthesis of disaccharide by condensation two glucose joined by glycosidic linkage to
+form:
+ (DUHS-2022)
+ A. Lactose
+ B. Fructose
+ C. Maltose
+ D. Galactose
+ 179. Molecules of amylose consists of unbranched chains of hundreds of glucose sub
+units, join
+ together by: (DUHS-2022)
+ A. 1-3 glycosidic linkage
+ B. 1-2 glycosidic linkage
+ C. 1-4 glycosidic linkage
+ D. 2-3 glycosidic linkage
+ 180. Which level of protein structure maintains the helix shape of enzymes? (LUMHS-2014)
+ A. Secondary
+ B. Primary
+ C. Tertiary
+ D. Quaternary
+ 21181. Enzymes are molecules of one of the following group of biomolecules. Mark the
+correct
+ answer which can also be de fi ned as a biological catalyst: (KMDC-2014)
+ A. Vitamins
+ B. Carbohydrate
+
+===== PAGE 23 [text] =====
+C. Protein
+ D. Fats
+ 182. Which molecular structure of enzyme is essential for activity of enzyme?
+(MDCAT-2015)
+ A. Primary structure
+ B. Quaternary structure
+ C. Secondary structure
+ D. Tertiary structure
+ 183. Secondary structure of protein is found in: (MDCAT-2016)
+ A. Trypsin
+ B. Keratin
+ C. Glucagon
+ D. Insulin
+ 184. The number of amino acids that have been found to occur in cells and tissues are:
+ (MDCAT-2017)
+ A. 25
+ B. 20
+ C. 45
+ D. 170
+ 185. Backbone of amino acid comprises of: (MDCAT-2017)
+ A.−NH2 Group
+ B.−COOH group
+ C. C-C-N
+ D.−H group
+ 186. Which of the following holds the alpha helix of protein in its place? (MDCAT-2018)
+ A. Hydrogen bond
+ B. R-group
+ C. Disulphide bond
+ D. Amino group
+ 187. The number and sequence of amino acids along a polypeptide chain is called
+structure of
+ a protein. (MDCAT-2018)
+ A. Tertiary
+ B. Quaternary
+ C. Secondary
+ D. Primary
+ 188. Most proteins are made up of: (MDCAT-2019)
+ A. 20 types of amino acids
+ B. 170 types of amino acids
+ C. 16 types of amino acids
+ D. 10 types of amino acids
+ 22189. The structure of a  fi brous protein comprises of polypeptide chains in the form of:
+ (MDCAT-2019)
+ A. Flat uncoiled chains
+ B. Cluster
+ C. Long strands or  fi brils
+
+===== PAGE 24 [text] =====
+D. Spherical or curled up ball
+ 190. In glycine, ’R’ is A. Hydrogen
+ B. Methane
+ C. Ethane
+ D. Fatty acid
+ . (MDCAT-2019)
+ 191. Which type of bonds is required to maintain the alpha helix con fi guration of a protein?
+ (AJK-2019)
+ A. Disul fi de bonds
+ B. Ionic bonds
+ C. Hydrogen bonds
+ D. Hydrophobic interactions
+ 192. The structure given below is the constituent part of:
+ R
+ H2N−
+ C
+ H− COOH
+ (NUMS-2019)
+ A. Proteins
+ B. Lipids
+ C. Vitamins
+ D. Carbohydrates
+ 193. Unique three-dimensional shape of the fully folded polypeptide constitutes:
+(UHS-2022)
+ A. Primary structure of protein
+ B. Quaternary structure of protein
+ C. Secondary structure of protein
+ D. Tertiary structure of protein
+ 194. Which of the following molecules contains amino acid? (NUMS-2022)
+ A. Cellulose
+ B. Collagen
+ C. Sucrose
+ D. Ascorbic acid
+ 195. Select an example of  fi brous protein: (SZABMU-2022)
+ A. Enzymes
+ B. Collagen
+ C. Hemoglobin
+ D. Hormones
+ 196. Which function is not performed by proteins? (SZABMU-2022)
+ A. Providing structural support to cell
+ B. Catalyzing biochemical reactions
+ C. Transporting materials across cell membrane
+ D. Providing insulation against heat loss
+ 197. Proteins are macromolecules formed of units known as amino acids. The amino acids
+in
+ which the variable group (R) is represented by an H atom is: (ETEA-2022)
+
+===== PAGE 25 [text] =====
+A. Lysine
+ B. Phenylalanine
+ C. Glycine
+ D. Alanine
+ 198. Haemoglobin is a: (ETEA-2022)
+ A. Carbohydrate
+ B. Protein
+ C. Nucleic acid
+ D. Enzyme
+ 199. The most common protein in nature is
+ A. Collagen
+ B. Rubisco
+ C. DNAase
+ D. Keratin
+ 200. A haemoglobin molecule consists of amino acids.
+ A. 874
+ B. 474
+ C. 674
+ D. 574
+ CHEMISTRY
+ 201. If we know the mass of one substance, we can calculate the volume of other
+substance and
+ vice versa with the help of chemical equation is called: (MDCAT 2010)
+ A. Mass-mass relationship
+ B. Mass-volume relationship
+ C. Mass-mole relationship
+ D. Mole-volume relationship
+ 202. One mole of any gas at STP occupies a volume of: (MDCAT 2010)
+ A. 22.414 dm3
+ B. 23.414 dm3
+ C. 22.414 cm3
+ D. 20.414 dm3
+ 203. How many chlorine atoms are in 2 moles of Cl? (MDCAT 2011)
+ A. 2 × 6.022 × 1023 atoms
+ B. 35.5 × 6.022 × 1023 atoms
+ C. 2 × 1023 atoms
+ D. 2 × 6.02 × 1022 atoms
+ 204. An organic compound has empirical formula C3H3O if molar mass of the compound is
+ 110.15. Molecular formula of this organic compound is: (MDCAT 2012)
+ (Atomic mass of C = 12, H = 1.008 and O = 16)
+ A. C6H6O2
+ B. C8H9O3
+ C. C2H2O
+
+===== PAGE 26 [text] =====
+D. C6H6O3
+ 205. When 8 grams (4 moles) of H2 react with 2 moles of O2, how many moles of water will
+ be formed? (MDCAT 2012)
+ A. Five
+ B. Six
+ C. Four
+ D. Three
+ 206. Hydrogen burns in chlorine to produce hydrogen chloride. The ratio of masses of
+reactants
+ in chemical reaction H2 + Cl2  →  2HCl is: (MDCAT 2013)
+ A. 2 : 35.5
+ B. 1 : 35.5
+ C. 1 : 71
+ D. 2 : 70
+ 207. A polymer of simplest formula CH2 has molar mass of 28000 g mol−1. Its molecular
+ formula will be: (MDCAT 2014)
+ A. 100 times that of its empirical formula
+ B. 500 times of its empirical formula
+ C. 200 times that of its empirical formula
+ D. 2000 times that of its empirical formula
+ 208. The number of molecules in 9g of ice (H2O) is: (MDCAT 2014)
+ A. 6.02 × 1023
+ B. 6.02 × 1022
+ C. 3.01 × 1022
+ D. 3.01 × 1023
+ 209. How many moles of sodium are present in 0.1g of sodium? (MDCAT 2015)
+ A. 4.3 × 10−3
+ B. 4.01 × 10−2
+ C. 4.03 × 10−1
+ D. 4.3 × 10−2
+ 210. 10.0 grams of glucose are dissolved in water to make 100 cm3 of its solution, its
+molarity
+ is: (MDCAT 2015)
+ A. 0.55
+ B. 10
+ C. 0.1
+ D. 1
+ 211. An organic sample consisting of carbon, hydrogen and oxygen was subjected to
+combustion analysis. 0.5439 g of this compound gave 1.039g carbon dioxide, 0.6369g of
+water vapors. The empirical formula of this compound is: (MDCAT 2016)
+ A. CH3O
+ B. C2H6O
+ C. C4H12H2O
+ D. CH4O
+ 212. The number of moles of CO2 which contain 8.00g of oxygen is: (MDCAT 2016)
+ A. 0.75
+
+===== PAGE 27 [text] =====
+B. 0.25
+ C. 1.50
+ D. 1.00
+ 213. A researcher has prepared a sample of 1-Bromopropane from 10g of 1-propanol. After
+ puri fi cation he had made 12g of product. Which of the following is percentage yield?
+ (MDCAT 2017)
+ A. 60%
+ B. 90%
+ C. 58.5%
+ D. 50%
+ 214. Which one of the followings has same number of molecules as present in 11g of CO2?
+ (MDCAT 2017)
+ A. 4g of O2
+ B. 4g of O
+ C. 4.5 g of H2O
+ D. 1
+ 4 moles of NaCl
+ 215. Choose the correct option regarding number of particles associated with one mole of
+a substance: (MDCAT 2017)
+ A. 6.03 × 1023
+ B. 6.02 × 10−23
+ C. 6.01 × 10−19
+ D. 6.02 × 1023
+ 216. Determinate the number of moles of O in 10.6g of NaCO2: (MDCAT 2017)
+ A. 0.4 moles
+ B. 0.2 moles
+ C. 0.3 moles
+ D. None of these
+ 217. Calculate the gram of H2O formed when 8 g of CH4 burns in excess of oxygen.
+(MDCAT
+ 2017)
+ A. 21 grams
+ B. 18 grams
+ C. 19 grams
+ D. 15 grams
+ 218. While  fi nding the relative atomic mass, which of the following standard is used to
+compare
+ the atomic mass of chlorine (35.5amu)? (MDCAT 2018)
+ A. Neon-20
+ B. Nucleon number
+ C. Carbon-13
+ D. Carbon-12
+ 219. The formula which shows the simplest whole number ratio for the atoms of different
+ elements in compound? (MDCAT 2018)
+ A. Ionic formula
+ B. Empirical formula
+
+===== PAGE 28 [text] =====
+C. Structural formula
+ D. Molecular formula
+ 220. 3.0 mole of calcium will contain A. 105gm
+ B. 80gm
+ C. 100gm
+ D. 120gm
+ g of calcium. (MDCAT 2018)
+ 221. The average atomic mass of Boron is 10.8. It has two isotopes of masses 10 and 11
+ respectively. What is the percentage of isotope with the average mass of 10? (MDCAT
+ 2019)
+ A. 80%
+ B. 60%
+ C. 50%
+ D. 20%
+ 222. Which two elements are isotopes? (MDCAT 2019)
+ A. 12
+ 6 X and 12
+ 7 Y
+ B. 16
+ 8 X and 16
+ 8 Y
+ C. 18
+ 9 X and 20
+ 10Y
+ D. 14
+ 6 X and 15
+ 6 Y
+ 223. The best standard for the calculation of relative atomic mass: (NUMS 2019)
+ A. H-1.008
+ B. Carbon-12
+ C. Carbon-13
+ D. Oxygen-16
+ 224. A piece of diamond embedded in a gold ring weighs 6.0 gram. How many numbers of
+ moles of Carbon does it contain? (SET 2019)
+ A. 6.0 mole
+ B. 0.5 mole
+ C. 1.0 mole
+ D. 1.5 mole
+ 225. Iron is manufactured industrially in Blast furnace using Hematite (an ore of iron) and a
+ reducing agent Carbon monoxide. Fe2O3 + 3CO  →  2Fe + 3CO2. Calculate the mass of
+ iron ore used to manufacture 56g of iron with excess carbon monoxide. Assume that the
+ process gives 100% yield. (SET 2019)
+ A. 160g
+ B. 112g
+ C. 280g
+ D. 80g
+
+===== PAGE 29 [text] =====
+226. How many moles of calcium carbonate are present in 1.75 kg of calcium carbonate?
+(Ar
+ of Ca = 40, Ar of C = 12, Ar of O=16) (MDCAT 2019)
+ A. 0.0175 mol
+ B. 1.75 mol
+ C. 17.5 mol
+ D. 1750 mol
+ 227. According to law of de fi nite proportion, what is the mass ratio of hydrogen and oxygen
+ in water? (SET 2019)
+ A. Hydrogen is 11.11% and oxygen is 88.89%
+ B. Hydrogen is 10.11% and oxygen is 89.89%
+ C. Hydrogen is 20% and oxygen is 80%
+ D. Hydrogen is 30% and oxygen is 70%
+ 228. 2XeF6 + SiO2  →  2XeOF4 + SiF4. Consider the above chemical reaction. If 122.6g of
+XeF6
+ reacts with 60g of SiO2 to form the products. Select the limiting reagent and amount of
+ SiF4 formed (XeF6 = 245.3 amu, SiO2 = 60 amu, SiF4 = 104 amu). (ETEA 2016)
+ A. XeF6, 26g
+ B. SiO2, 26g
+ C. XeF6, 52g
+ D. SiO2, 52g
+ 229. How many oxygen atoms are present in 278g of Hydrated Ferrous Sulphate? (FeSO4·
+ 7H2O = 278amu) (ETEA 2016)
+ A. 6.023 × 1023
+ B. 6.62 × 1024
+ C. 2.408 × 1023
+ D. 6.023 × 1023
+ 230. The water formed in the combustion analysis is usually absorbed by: (ETEA 2016)
+ A. Mg(NO3)2
+ B. Mg(ClO4)2
+ C. Mg(OH)2
+ D. Mg(ClO2)2
+ 231. Which contains more atoms? (ETEA 2019)
+ A. 7 gram Mg
+ B. 8 gram Na
+ C. 9 gram Al
+ D. All same
+ 232. Which contains highest percentage of nitrogen? (ETEA 2019)
+ A. NO
+ B. NO2
+ C. N2O
+ D. N2O5
+ 233. A mixture of 10cm3 of oxygen and 50cm3 of hydrogen is sparked continuously. What
+is
+ the maximum theoretical decrease in volume? (ETEA 2019)
+ A. 10cm3
+
+===== PAGE 30 [text] =====
+B. 15cm3
+ C. 20cm3
+ D. 30cm3
+ 234. The number of moles of water in 1Kg ice are: (MDCAT 2019)
+ A. 50 moles
+ B. 1000 moles
+ C. 55.5 moles
+ D. 100 moles
+ 235. During stoichiometric calculations, which of the following laws must be followed?
+(MD-
+ CAT 2019)
+ A. Law of conservation of mass
+ B. Law of conservation of energy
+ C. Avogadro’s law
+ D. Dalton’s law
+ 236. The e ff iciency of a chemical reaction can be expressed as: (NMDCAT 2020)
+ A. Theoretical yield
+ B. Actual yield
+ C. % yield
+ D. Maximum yield
+ 237. In a vessel, 10 g N2, 10 g H2 and 10 g O2 are present. Which one will have least
+number
+ of atoms? (NMDCAT 2020)
+ A. H2
+ B. N2
+ C. O2
+ D. Both A & B
+ 238. The empirical formula of glucose (C6H12O6) is: (NMDCAT 2020)
+ A. C6H12O6
+ B. CHO
+ C. CH2O
+ D. CH2O2
+ 239. With increase in the value of principal quantum number ”n”, the shape of the s orbitals
+ remains same although their sizes: (MDCAT 2012)
+ A. Decrease
+ B. Remain the same
+ C. Increase
+ D. May or may not remain the same
+ 240. Correct order of energy in the given sub-shells is: (MDCAT 2013)
+ A. 5s > 3d > 3p > 4s
+ B. 3p > 3d > 5s > 4s
+ C. 5s > 3d > 4s > 3p
+ D. 3p > 3d > 4s > 5s
+ 241. According to the number of protons, neutrons and electrons given: As (P=33, N=42,
+
+===== PAGE 31 [text] =====
+E=30), Ga (P=31, N=39, E=28), Ca (P=20, N=20, E=20), which species are represented?
+(MDCAT 2014)
+ A. As+3, Ga, Ca−2
+ B. As+3, Ga+3, Ca+2
+ C. As+3, Ga+3, Ca
+ D. As+3, Ga+2, Ca
+ 242. Which one of the following pairs has the same electronic con fi guration as possessed
+byneon (Ne-10)? (MDCAT 2015)
+ A. Na+, Cl−
+ B. Na+, Mg+
+ C. K+, Cl−
+ D. Na+, F−
+ 243. Number of neutrons in Zn (A=66,Z= 30) will be: (MDCAT 2016)
+ A. 30
+ B. 35
+ C. 38
+ D. 36
+ 244. Number of electrons in (A=71 Z=31)Ga+3 will be: (MDCAT 2017)
+ A. 29
+ B. 30
+ C. 34
+ D. 28
+ 245. The isotopic symbol of a Sulphur-33 ion is ³³₁₆S²⁻. How many protons and neutrons
+are present if the number of electrons is 18? (MDCAT 2017)
+ A. P = 18, n = 15
+ B. P = 16, n = 18
+ C. P = 16, n = 17
+ D. P = 17, n = 16
+ 246. Among the following, which contains same no. of electrons & proton but different no.
+of neutron: (MDCAT 2017)
+ A. Isobars
+ B. Isotopes
+ C. Isotones
+ D. None of these
+ 247. Which is the correct electronic con fi guration of chromium (24Cr)? (MDCAT 2018)
+ A. 1s2 , 2s2 , 2p6 , 3s2, 3p6, 4s2, 3d4
+ B. 1s2, 2s2, 2p6, 3s2, 3p6, 4s1, 3d5
+ C. 1s2, 2s2, 2p6, 3s2, 3p6, 3d6
+ D. 1s2, 2s2, 2p6, 3s2, 3p6, 4s2, 3d6
+ 248. Which of the following element in its atomic state has electrons fully occupying  fi rst
+two
+ spherically symmetrical orbitals? (SET 2019)
+ A. Oxygen
+ B. Helium
+ C. Carbon
+
+===== PAGE 32 [text] =====
+D. Beryllium
+ 31249. The relationship between quantum number n and l is: (NMDCAT 2020)
+ A. n = l− 1
+ B. l= n− 2
+ C. n = l− 2
+ D. l= n− 1
+ 250. Quantum number values for ”2p” orbitals are: (NMDCAT 2020)
+ A. n = 1, l = 0
+ B. n = 2, l = 1
+ C. n = 2, l = 0
+ D. n = 1, l = 2
+ 251. Which pair has 1 electron in its outer most ’s’ orbital? (NMDCAT 2020)
+ A. Li & Fe
+ B. Na & Cr
+ C. K & Mn
+ D. H & He
+ 252. Total no. of electrons that can be accommodated in f-subshell: (PMC 2021)
+ A. 6
+ B. 14
+ C. 10
+ D. 2(2l + 1)
+ 253. Each electron in an atom must have its own unique set of quantum number is a
+statement
+ of: (PMC 2021)
+ A. Aufbau principle
+ B. Hund’s rule
+ C. Pauli exclusion principle
+ D. None of these
+ 254. Which gas in the discharge tube produces lightest canal rays particles? (UHS 2022)
+ A. Ar
+ B. He
+ C. H2
+ D. Ne
+ 255. Which element has the ground state electronic con fi guration of 1s2
+ , 2s2
+ , 2p6
+ , 3s2
+ , 3p6?
+ (UHS 2022)
+ A. Na
+ B. Ar
+ C. Cl
+ D. S
+ 256. Shape of the sub shell is explained by which quantum number: (SZABMU 2022)
+ A. Principal quantum number
+ B. Magnetic quantum number
+
+===== PAGE 33 [text] =====
+C. Azimuthal quantum number
+ D. Spin quantum number
+ 257. The electronic con fi guration for degenerated orbitals is explained by: (SZABMU 2022)
+ A. Aufbau’s Principle
+ B. (n + 1) rule
+ C. Pauli’s exclusion principle
+ D. Hund’s rule
+ 32258. The equation¯
+ ν = Rh [ 1
+ 22−
+ 2022)
+ A. Paschen series
+ B. Lyman series
+ C. Balmer series
+ D. Pfund series
+ 1
+ n2 ] where n > 2 is the equation of H-spectrum for: (DUHS
+ 259. The quantum number allows following orbitals in N-shell: (DUHS 2022)
+ A. s - orbital
+ B. s & p orbital
+ C. s, p, d & f orbital
+ D. All options correct
+ 260. If four balloons are  fi lled with different gases, which gas containing balloon will
+de fl ate
+ fi rst? (BMU 2022)
+ A. Helium
+ B. Oxygen
+ C. Nitrogen
+ D. Hydrogen
+ 261. Which concept was introduced by the scientist Bohr? (BMU 2022)
+ A. Energy levels
+ B. Orbitals
+ C. Sub-orbits
+ D. Sub-energy levels
+ 262. What is the electronic con fi guration of C? (BMU 2022)
+ A. 1s2
+ , 2s2
+ , 2p2
+ B. 1s2
+ , 2s2
+ , 2p4
+ C. 1s2
+ , 2s2
+ , 2p6
+ , 3s2
+ D. 1s2
+
+===== PAGE 34 [text] =====
+, 2s2
+ , 2p6
+ , 3s2
+ , 3p3
+ 263. Why do electrons have opposite spins when they are in the same orbital? (BMU 2022)
+ A. This condition reduces friction
+ B. This condition creates more energy
+ C. This condition results in zero magnetism and removes the charge
+ D. This condition results in less repulsion and opposite magnetic  fi elds
+ 264. With the increase in the value of principal quantum number ”n” the size of the
+s-orbitals?
+ (BMU 2022)
+ A. Decrease
+ B. Increase
+ C. May or may not remain the same
+ D. Remain the same
+ 265. Maximum electrons that can be placed in p subshell are: (NUMS 2022)
+ A. 2
+ B. 10
+ C. 6
+ D. 14
+ 266. The mass of electron is: (NUMS 2022)
+ A. 1836 times more than mass of proton
+ B. 1836 times less than mass of proton
+ C. 1836 times more than mass of neutron
+ D. 1836 time more than mass of hydrogen atom
+ 267. The shape of an orbital is determined by which quantum number? (NUMS 2022)
+ A. n
+ B. m
+ C. l
+ D. s
+ 268. The electronic con fi guration for degenerate orbitals is explained by: (MDCAT Past
+Paper)
+ A. Aufbau’s Principle
+ B. (n + l) Rule
+ C. Hund’s Rule
+ D. Pauli’s Exclusion Principle
+ 269. When 6d orbital is  fi lled, the entering electron goes into? (UHS 2023)
+ A. 7f
+ B. 7d
+ C. 7p
+ D. 7s
+ 270. If value of azimuthal quantum number is 1 then value of m will range from: (SZABMU
+ 2023)
+ A.−1 to 1
+ B.−1 to 2
+
+===== PAGE 35 [text] =====
+C.−1 to 3
+ D.−1 to 4
+ 271. The dumbbell like orbitals can move in how many directions? (SZABMU 2023)
+ A. 7
+ B. 5
+ C. 1
+ D. 3
+ 272. The relationship between quantum number n and l is: (SZABMU 2023)
+ A. n = l− 1
+ B. l= n− 2
+ C. l= n− 1
+ D. n = l− 2
+ 273. The number of orientations of a sub-shell for which n = 4 and l = 3 will be: (ETEA
+2023)
+ A. 5
+ B. 3
+ C. 7
+ D. 1
+ 274. Photon of the lowest wavelength is related to: (ETEA 2023)
+ A. Balmer series
+ B. Pfund series
+ C. Bracket series
+ D. Paschen series
+ 275. All the collisions between the particles of gases are elastic in nature. What is meant
+by
+ ”Elastic Collisions”? (MDCAT 2019)
+ A. The velocity of the molecules changes
+ B. No change in mass during the collisions
+ C. No change in the kinetic energy (no change in total energy)
+ D. No change in potential energy during the Collisions
+ 34276. Which one of the following expressions represent the Avogadro law? (MDCAT 2010)
+ A. V = RnT/P (When T and n are constant)
+ B. V = RnT/P (When T and P are constant)
+ C. V = RnT/P (When P and n are constant)
+ D. V = RP/nT (When T, P and n are constant)
+ 277. The root mean square velocity of gases is inversely proportional to square root of
+their:
+ (MDCAT 2010)
+ A. Temperature
+ B. Pressure
+ C. Molar mass
+ D. Volume
+ 278. The number of molecules in 22.4 dm3 of H2 gas at 0 ◦ C and 1 atm are: (MDCAT 2012)
+ A. 6.02 × 1023
+ B. 6.02 × 1025
+ C. 6.02 × 1023
+
+===== PAGE 36 [text] =====
+D. 6.02 × 1022
+ 279. There are four gases H2, He, N2 and CO2 at 0 ◦ C. Which gas shows greater non-ideal
+ behavior? (MDCAT 2013)
+ A. He
+ B. H2
+ C. CO2
+ D. N2
+ 280. Which graph represents Boyle’s law? (MDCAT 2015)
+ A. Graph of Volume vs Pressure showing an increasing curve
+ B. Graph of Volume vs Pressure showing a horizontal line
+ C. Graph of Volume vs 1/Pressure showing a straight line passing through origin
+ D. Graph of Volume vs Pressure showing a decreasing straight line
+ 281. Identify the value of R at STP. (MDCAT 2017)
+ A. 8.314 atm dm3 mol−1
+ B. 0.0821 atm dm3 K−1 mol−1
+ C. 0.0821 cal K−1 mol−1
+ D. 8.314 cal K−1 mol−1
+ 282. In the equation (P + n2a
+ V 2 ) (V− nb) = RT , ’b’ represents the: (MDCAT 2017)
+ A. Excluded volume
+ B. Actual volume
+ C. Excluded pressure
+ D. Excluded volume per mole
+ 283. Gas is enclosed in a container of 20 cm3 with the moving piston. According to kinetic
+ theory of gases, what is the effect on freely moving molecules of the gas if temperature is
+ increased from 20 ◦ C to 100 ◦ C? (MDCAT 2018)
+ A. Colliding capability of molecule will become lower
+ B. Pressure will become one half
+ C. Temperature has no effect on freely moving molecules
+ D. Volume will be increased
+ 284. Which of the following is the correct equation to calculate the relative molecular mass
+of a gas? (MDCAT 2018)
+ A. M = mPRT/V
+ B. M = mPR/VT
+ C. M = PV/mRT
+ D. M = mRT/PV
+ 285. Which of the statements is applicable for both ideal and real gases molecules? (SET
+2019)
+ A. Have no forces of attraction
+ B. Collisions between the molecules is elastic
+ C. Molecules are in random movement
+ D. The actual volume of gas is negligible as compared to the volume of gas
+ 286. At absolute zero the molecules of hydrogen gas will have: (ETEA 2016)
+
+===== PAGE 37 [text] =====
+A. Only translational motion
+ B. Only vibrational motion
+ C. Only rotational motion
+ D. All the motion are ceased
+ 287. According to the general gas equation, density of an ideal gas depends upon:
+(NMDCAT
+ 2020)
+ A. Pressure
+ B. Temperature
+ C. Molar mass of the gas
+ D. All of the above
+ 288. The actual volume of gas molecules is considered negligible at following pressures.
+(NMD-
+ CAT 2020)
+ A. 2 atm
+ B. 4 atm
+ C. 6 atm
+ D. 8 atm
+ 289. PV/nRT for an ideal gas is called: (PMC 2021)
+ A. Expansion factor
+ B. Depression factor
+ C. Compressibility factor
+ D. Diffusion factor
+ 290. 212 degree Fahrenheit is expressed in Kelvin as: (PMC 2021)
+ A. 373
+ B. 273
+ C. 173
+ D. 0
+ 291. When temperature increases, isotherm moves? (PMC 2021)
+ A. Away from both axis
+ B. Toward x axis
+ C. Toward y axis
+ D. Remains at same position
+ 292. General gas equation is also known as: (PMC 2021)
+ A. Vander walls equation
+ B. Ideal gas equation
+ C. Non-ideal gas equation
+ D. Vant-hoff equation
+ 293. A gaseous mixture contains 9.6% NH3, 22.6% N2 and 67.8% H2 gases. If the total
+pressure is 50atm, then the partial pressure of H2 is: (UHS 2022)
+ A. 67.8 × 100/50
+ B. 50 × 100/100
+ C. 67.8 × 50/100
+ D. 67.8 + 50/100
+ 294. If we want to raise the temperature of one mole of an ideal gas by 1K, we have to
+provide how much amount of energy? (UHS 2022)
+
+===== PAGE 38 [text] =====
+A. 0.0821J
+ B. 0.0821Kj
+ C. 8.314 dm3 atm
+ D. 0.0821 dm3 atm
+ 295. The process of heat  fl ow between hotter and colder gases remains continued until all
+the
+ molecules have equal: (UHS 2022)
+ A. Average translational K.E
+ B. Average rotational K.E
+ C. Average translational P.E
+ D. Average vibrational K.E
+ 296. Air is a mixture of gases. The molecules of air do not settle down due to: (SZABMU
+ 2022)
+ A. Different molar mass
+ B. Non polar nature of gases
+ C. Presence of dust particles in air
+ D. Elastic collision of gas molecules
+ 297. Collision shown by gases involve the following: (SZABMU 2022)
+ A. No energy change
+ B. No pressure change
+ C. Small energy change
+ D. Large energy change
+ 298. According to Charles law volume of gas reduce to zero at: (SZABMU 2022)
+ A. -12 ◦ C
+ B. -0 ◦ C
+ C. -273.15 ◦ C
+ D. -210 ◦ C
+ 299. Which of the following shows marked deviation from ideal behaviour at a given
+temperature and pressure? (ETEA 2022)
+ A. CO2
+ B. He
+ C. N2
+ D. H2
+ 300. The kinetic molecular theory of gases explains: (DUHS 2022)
+ A. Mass number
+ B. Atoms number
+ C. The behavior of gases
+ D. Electron
+ 301. The comparison of rate of diffusion of H2 & O2 is in the ratio of: (DUHS 2022)
+ A. 2:1
+ B. 1:4
+ C. 3:2
+ D. 4:1
+ 302. Gases deviate from ideal behavior more: (DUHS 2022)
+ A. Gases do not deviate from ideal behavior
+ B. Both temperature & pressure low
+
+===== PAGE 39 [text] =====
+C. Both temperature & pressure high
+ D. At high pressure & low temperature
+ 303. Correct order of boiling points of the given liquids is: (MDCAT 2012)
+ A. H2O > HF > HCl > NH3
+ B. H2O > HF > NH3 > HCl
+ C. HF > H2O > HCl > NH3
+ D. HF > H2O > NH3 > HCl
+ 304. At 1489 mmHg, water will boil at: (NUMS 2019)
+ A. 120 ◦ C
+ B. 110 ◦ C
+ C. 100 ◦ C
+ D. 90 ◦ C
+ 305. Ice is less dense than water at: (MDCAT 2014)
+ A. 0 ◦ C
+ B. 4 ◦ C
+ C.−4 ◦ C
+ D. 2 ◦ C
+ 306. In crystal lattice of ice, each O-atom of water molecule is attached to: (MDCAT 2014)
+ A. Four H-atoms
+ B. Two H-atoms
+ C. One H-atom
+ D. Three H-atoms
+ 307. What is reason that the ice at 0 ◦ C occupies more volume than water? (MDCAT 2017)
+ A. Empty spaces
+ B. Intermolecular forces
+ C. Ionic bond
+ D. Debye forces
+ 308. Water has maximum density at: (NUMS 2019)
+ A.−4 ◦ C
+ B. 1 ◦ C
+ C. 0 ◦ C
+ D. 4 ◦ C
+ 309. DNA molecule is double stranded, in which two chains of DNA are twisted around each
+ other by: (MDCAT 2011)
+ A. Hydrogen bonds
+ B. Van der Waal’s forces
+ C. Covalent bonds
+ D. Dative bonds
+ 310. Which of the following substances exhibits hydrogen bonding? (MDCAT 2019)
+ A. H2S
+ B. HI
+ C. NH3
+ D. SiH4
+ 311. In ’H-F’ bond, electronegativity difference is 2.0. What is the type of this bond?
+(MDCAT
+ 2012)
+
+===== PAGE 40 [text] =====
+A. Polar covalent bond
+ B. pi (π) bond
+ C. Non-polar covalent bond
+ D. Co-ordinate covalent bond
+ 312. Boiling point of water is higher than petrol, because intermolecular forces in water
+are:
+ (MDCAT 2011)
+ A. Weaker than petrol
+ B. Stronger than petrol
+ C. Same as in petrol
+ D. Negligible
+ 313. Metallic conduction involves the relatively free movement of their metallic lattice:
+(MDCAT 2010)
+ A. Atoms
+ B. Electrons
+ C. Ions
+ D. Molecules
+ throughout the
+ 314. Which type of force is present in gasoline? (MDCAT 2010)
+ A. Dipole-dipole forces
+ B. Hydrogen bonding
+ C. Dipole-induced dipole forces
+ D. London dispersion forces
+ 315. Which one of the following hydrogen bonds is stronger than the others? (MDCAT
+2015)
+ A. Nδ⁻−Hδ⁺···Nδ⁻−Hδ⁺
+ B. Oδ⁻−Hδ⁺···Oδ⁻−Hδ⁺
+ C. Fδ⁻−Hδ⁺···Fδ⁻−Hδ⁺
+ D. Nδ⁻−Hδ⁺···Oδ⁻−Hδ⁺
+ 316. An inter molecular force of attraction X is relatively stronger than other inter
+molecular forces, it stabilizes α-helix and β-pleated sheets of proteins and DNA. Identify X.
+(MDCAT
+ 2019)
+ A. Dipole-dipole attraction
+ B. Hydrogen bonding
+ C. Ionic interactions
+ D. Van der Waal’s Forces
+ 317. At higher altitude, the boiling point of water is less than 100 ◦ C, this is because of:
+(ETEA
+ 2019)
+ A. Higher atmospheric pressure
+ B. Weak hydrogen bonding
+ C. No change in atmospheric pressure
+ D. Lower atmospheric pressure
+ 318. Steam causes severe burns than boiling water. It is due to: (ETEA 2019)
+
+===== PAGE 41 [text] =====
+A. Absence of hydrogen bonding
+ B. High latent heat of vaporization
+ C. Freely moving molecules
+ D. Statement is incorrect
+ 319. According to Watson and Crick’s model, what type of forces keep two strands of DNA
+ together? (MDCAT 2019)
+ A. Hydrogen bonding
+ B. Van der Waal’s forces
+ C. Ionic bonding
+ D. Dipole-induces dipole forces
+ 320. CO2 and SO2 both are tri-atomic molecules but heat of vaporization of SO2 is greater
+ than that of CO2 due to: (NMDCAT 2020)
+ A. High electronegativity of S
+ B. Greater size of SO2
+ C. SO2 is polar and CO2 is non-polar
+ D. SO2 is more acidic than CO2
+ 321. Which of the following has the lowest vapor pressure at 20 ◦ C? (NMDCAT 2020)
+ A. Diethyl ether
+ B. Chloroform
+ C. Carbon tetrachloride
+ D. Water
+ 322. Which of the following is not a molecular solid under standard conditions? (NMDCAT
+ 2020)
+ A. Bromine
+ B. Sulphur
+ C. Phosphorus
+ D. Carbon dioxide
+ 323. In which of the following water evaporate earlier: (PMC 2021)
+ A. Cup
+ B. Saucepan
+ C. Glass
+ D. Small bowl
+ 324. Which instrument is used to measure the vapor pressure of a liquid? (PMC 2021)
+ A. Barometer
+ B. Manometer
+ C. Thermometer
+ D. Sphygmomanometer
+ 325. Which of the following has highest vapour pressure? (PMC 2021)
+ A. Diethyl ether
+ B. Ethanol
+ C. Water
+ D. Ethylene glycol
+ 326. At 0 ◦ C, what is the physical state of water? (PMC 2021)
+ A. Ice
+ B. Liquid
+
+===== PAGE 42 [text] =====
+C. Vapour
+ D. Both ice and liquid
+ 327. Select the property which is not affected by the strength of dipole-dipole forces? (UHS
+ 2022)
+ A. B.Pt.
+ B. Heat of sublimation
+ C. Heat of vaporization
+ D. Moles
+ 328. Which of the following factor does not affect the magnitude of V.P? (UHS 2022)
+ A. Amount of liquid
+ B. Size of molecule
+ C. Temperature of liquid
+ D. Intermolecular forces
+ 329. When 2 ice cubes are pressed over each other they unite to form one cube due to: (SZ-
+ ABMU 2022)
+ A. Dipole-dipole attraction
+ B. Covalent attraction
+ C. Van Der Waal’s forces
+ D. H-bonding
+ 330. The strongest hydrogen bond is present in: (SZABMU 2022)
+ A. H2S
+ B. HF
+ C. H2O
+ D. NH3
+ 331. Which of the following has highest surface tension? (SZABMU 2022)
+ A. Benzene
+ B. Alcohols
+ C. Ether
+ D. Water
+ 332. Ice  fl oats on the surface of water due to: (SZABMU 2022)
+ A. Large bond length
+ B. Cubic structure of ice
+ C. Weak intermolecular forces
+ D. Empty spaces in the structure of ice
+ 333. Which of the following has highest boiling point? (SZABMU 2022)
+ A. C4H10
+ B. C6H14
+ C. C10H22
+ D. C3H8
+ 334. Exceptionally low acidic strength of HF is due to: (ETEA 2022)
+ A. Strong polar bond between H & F
+ B. Smaller size of  fl uorine
+ C. More electronegativity of  fl uorine
+ D. Strong hydrogen bonding
+ 335. Which of the following compounds has lowest boiling point? (ETEA 2022)
+ A. Water
+
+===== PAGE 43 [text] =====
+B. Ethanol
+ C. Hydrogen sulphide
+ D. Acetic acid
+ 336. The coordination number of Na+ in NaCl crystal is: (MDCAT 2010)
+ A. 8
+ B. 4
+ C. 2
+ D. 6
+ 337. In the structure of NaCl, each sodium ion is surrounded by chloride ions: (MDCAT
+2013)
+ A. 4
+ B. 6
+ C. 5
+ D. 8
+ 338. Which one the following have highest lattice energy? (NUMS 2019)
+ A. NaCl
+ B. KCl
+ C. KBr
+ D. LiCl
+ 339. Electrical conductivity of graphite is greater in one direction than in other due to: (MD-
+ CAT 2016)
+ A. Isomorphism
+ B. Anisotropy
+ C. Cleavage plane
+ D. Symmetry
+ 340. In diamond, each carbon is covalently bonded to four others with no free electrons.
+This
+ explains why: (SET 2019)
+ A. Diamond does not conduct heat and electricity
+ B. Diamond is very hard
+ C. Diamond has high refractive index
+ D. Diamond cuts diamond
+ 341. Graphite is one of the allotropic form of Carbon. It is: (ETEA 2016)
+ A. Isotropic
+ B. Anisotropic
+ C. Good conductor of electricity
+ D. Both B and C
+ 342. Substance that has sharp melting point in the following is: (ETEA 2019)
+ A. Gemstone
+ B. Glass
+ C. Coal tar
+ D. Diamond
+ 343. The lattice energy is also called as: (NMDCAT 2020)
+ A. Energy of a ff inity
+ B. Bond energy
+ C. Crystal energy
+
+===== PAGE 44 [text] =====
+D. Potential energy
+ 344. Shape of iodine unit cell is: (PMC 2021)
+ A. Orthorhombic
+ B. Hexagonal
+ C. Triclinic
+ D. Face-centered cubic
+ 42345. Properties due to change of direction in a crystal are called: (PMC 2021)
+ A. Isotropic properties
+ B. Anisotropy
+ C. Symmetry
+ D. Cleavage plane
+ 346. Current in electrolysis is carried through: (PMC 2021)
+ A. Free electrons
+ B. Positive ions
+ C. Negative ions
+ D. Both B and C
+ 347. The smallest part of the crystal lattice having all properties of the entire crystal is:
+(PMC
+ 2021)
+ A. Unit
+ B. Unit cell
+ C. Unit crystal
+ D. All of these
+ 348. A small building block which belongs to whole information about crystal structure is
+ called? (UHS 2022)
+ A. Cell
+ B. Crystal lattice
+ C. Unit cell
+ D. Crystal unit
+ 349. Which type of solid is called as atomic solid? (UHS 2022)
+ A. Covalent solids
+ B. Ionic solids
+ C. Metallic solids
+ D. Molecular solids
+ 350. The molecules of iodine (I2) formS: (SZABMU 2022)
+ A. Molecular crystals
+ B. Covalent crystals
+ C. Ionic crystals
+ D. Metalic crystals
+ 351. Which of the following ionic compounds has the highest value of lattice energy?
+(ETEA 2022)
+ A. NaF
+ B. LiCl
+
+===== PAGE 45 [text] =====
+C. NaI
+ D. KI
+ 352. Which one of the following is the example of polar molecular solids? (ETEA 2022)
+ A. Ice
+ B. Iodine
+ C. Copper
+ D. Phosphorous
+ 353. Which one of the following pairs of compounds is not isomorphic in nature? (ETEA
+2022)
+ A. NaF and MgO
+ B. KNO3 and NaNO3
+ C. ZnO and CdS
+ D. AgNO3 and KNO3
+ 354. Small diffusion in solid is due to: (DUHS 2022)
+ A. Very fast motion of its particles
+ B. Vibrational motion of its particles
+ C. Translational motion of its particles
+ D. Diffusion into solid is not present
+ 355. Amorphous solids: (BMU 2022)
+ A. Have perfect arrangement of atoms
+ B. Have sharp Melting point
+ C. Can possesses small regions of orderly arrangement of atoms
+ D. Undergo clean cleavage when cut with knife
+ 356. Which one of the following is not a crystalline solid? (BMU 2022)
+ A. Copper sulphate
+ B. Sugar
+ C. NaCl
+ D. Rubber
+ 357. Nature of diamond as solid is: (NUMS 2022)
+ A. Covalent
+ B. Molecular
+ C. Ionic
+ D. Metallic
+ 358. Which one of the following is as light as a feather and as strong as iron? (NUMS 2022)
+ A. Graphite
+ B. Mercury
+ C. Graphene
+ D. Diamond
+ 359. In anisotropic crystals which property do not change with the change in direction?
+(UHS
+ 2023)
+ A. Electrical conductance
+ B. Thermal conductance
+ C. Molar mass
+ D. Refractive index
+
+===== PAGE 46 [text] =====
+360. In metals, why electric conductivity decreases with the increases of temperature?
+(UHS
+ 2023)
+ A. Because electron movement decrease with temperature
+ B. Because metal ions oscillations hinder electron movement
+ C. Because electron direction changes at high temperature
+ D. Because they pass heat current through collision
+ 361. Which of the following information we obtain from the Lattice energy? (SZABMU
+2023)
+ A. It helps while explaining the structure of the ionic compound
+ B. It explains bonding in the covalent compound
+ C. It explains properties of the metallic compounds
+ D. It explains the structure of the molecular compounds
+ 362. Which of the following solids have strong metallic bond? (SZABMU 2023)
+ A. Potassium
+ B. Phosphorus
+ C. Calcium
+ D. Sulphur
+ 363. Units of Kc for the reaction H2 + I2 ⇀  ↽  2HI is: (MDCAT 2010)
+ A. mol2dm−6
+ B. No unit
+ C. mol dm−3
+ D. mol−2dm6
+ 364. Formation of NH3 is reversible and exothermic process, what will happen on cooling?
+ (MDCAT 2012)
+ A. More reactant will form
+ B. More H2 will be formed
+ C. More N2 will be formed
+ D. More product (NH3) will be formed
+ 365. A buffer solution is that which resists/minimizes the change in: (MDCAT 2012)
+ A. pOH
+ B. pKa
+ C. pH
+ D. pKb
+ 366. The chemical substance, when dissolved in water, gives ”H+” is called: (MDCAT 2013)
+ A. Neutral
+ B. Base
+ C. Acid
+ D. Amphoteric
+ 367. The ’pH’ of our blood is: (MDCAT 2013)
+ A. 6.7 - 8
+ B. 7.5
+ C. 7.9
+ D. 7.35 - 7.4
+
+===== PAGE 47 [text] =====
+368. The value of Kc for 2HF(g)  ⇌  H₂(g) + F₂(g) is 10⁻¹³ at 2000°C. Calculate Kp: (MDCAT
+2014)
+ A. 2 × 10⁻¹³
+ B. 186 × 10⁻¹³
+ C. 10⁻¹³
+ D. 3.48 × 10⁻⁹
+ 369. What will be the pH of a solution of NaOH with a concentration of 10⁻³ M? (MDCAT
+2014)
+ A. 3
+ B. 11
+ C. 14
+ D. 7
+ 370. For 2NO(g) + O₂(g)  ⇌  2NO₂(g), ΔH = −114 kJ/mol, to maximize yield: (MDCAT 2015)
+ A. Reaction must not be temperature dependent
+ B. Reaction must be carried out at room temperature
+ C. Reaction must be carried out at low temperature
+ D. Reaction must be carried out at high temperature
+ 371. Human blood maintains its pH between: (MDCAT 2016)
+ A. 6.50 - 7.00
+ B. 7.50 - 7.55
+ C. 7.20 - 7.25
+ D. 7.35 - 7.40
+ 45372. Value of Ksp for PbSO4 system at 25 ◦ C is equal to: (MDCAT 2016)
+ A. 1.6 × 10−5 mol2dm−6
+ B. 1.6 × 10−8 mol2dm−6
+ C. 1.6 × 10−6 mol2dm−6
+ D. 1.6 × 10−7 mol2dm−6
+ 373. For which of the following equilibrium reactions does Kc have no units? (MDCAT
+2017)
+ A. N₂(g) + 3H₂(g)  ⇌  2NH₃(g)
+ B. CO(g) + H₂O(g)  ⇌  CO₂(g) + H₂(g)
+ C. 2SO₂(g) + O₂(g)  ⇌  2SO₃(g)
+ D. 2NO₂(g) + O₂(g)  ⇌  2NO(g)
+ 374. Ca(OH)2 has solubility product value 6.5 × 10−6. What will be its solubility? (MDCAT
+ 2017)
+ A. 2.75 × 10−2
+ B. 1.17 × 10−2
+ C. 2.75 × 102
+ D. 3.63 × 103
+ 375. The product of the concentrations of each ion in saturated solution of a sparingly
+soluble
+ salt at 298K raised to power of relative concentration is: (MDCAT 2018)
+ A. Ksp
+ B. Kb
+
+===== PAGE 48 [text] =====
+C. Ka
+ D. Kw
+ 376. Which one of the following factors does not affect the equilibrium position? (SET
+2019)
+ A. Catalyst
+ B. Concentration of reactants and product
+ C. Temperature
+ D. Pressure
+ 377. The pKa of CH3COOH is 4.74. The pH of equimolar solution of acetic acid and sodium
+ acetate is: (NUMS 2019)
+ A. 13.0
+ B. 7.2
+ C. 4.79
+ D. 4.74
+ 378. pKa values of some acids are given. Choose the weaker acid: (ETEA 2016)
+ A. HClO4 (-10)
+ B. HBr (-9)
+ C. H2SO4 (-3)
+ D. HCl (-7)
+ 379. For N₂(g) + 3H₂(g)  ⇌  2NH₃(g) + Heat, yield of NH₃ is maximum at: (ETEA 2019)
+ A. High temperature and low pressure
+ B. High temperature and high pressure
+ C. Low temperature and low pressure
+ D. Low temperature and high pressure
+ 380. Ice and water are in equilibrium. By increasing pressure the equilibrium shifts in:
+(ETEA 2019)
+ A. Forward
+ B. Reverse
+ C. To all system at equilibrium
+ D. None of the above
+ 381. For 2SO₂(g) + O₂(g)  ⇌  2SO₃(g) (exothermic), increasing temperature shifts equilibrium
+left because: (MDCAT 2019)
+ A. Concentrations of all species increase
+ B. Concentrations of SO₂ and O₂ increase and SO₃ decreases
+ C. Concentrations of SO₂ and O₂ decrease and SO₃ increases
+ D. Concentrations of SO₂ and O₂ increase and SO₃ stays same
+ 382. The equation N2(g) + 3H2(g)  ⇀  ↽  2NH3(g) represents: (NMDCAT 2020)
+ A. Contact process
+ B. Haber’s process
+ C. Solvay’s process
+ D. Avogadro’s law
+ 383. Puri fi cation of table salt (NaCl) by passing HCl gas through its saturated solution is an
+ example of: (NMDCAT 2020)
+
+===== PAGE 49 [text] =====
+A. Law of mass action
+ B. Hess’s law
+ C. Common ion effect
+ D. Henry’s law
+ 384. H2 + I2  ⇀↽  2HI. Relation between Kp and Kc for this reaction is: (PMC 2021)
+ A. Kp = Kc/RT
+ B. Kp = Kc
+ C. Kc = Kp/RT
+ D. Kp = Kc(RT )−1
+ 385. According to Le-Chatelier’s principle, exothermic reactions are favored by: (PMC
+2021)
+ A. Increase in pressure
+ B. Increase in volume
+ C. Decrease in temperature
+ D. All of these
+ 386. Manufacturing of Ammonia by Haber’s process is an: (PMC 2021)
+ A. Endothermic reaction
+ B. Irreversible reaction
+ C. Exothermic reaction
+ D. Slow reaction
+ 387. The decrease in solubility of a salt in a solution containing a common ion is known as:
+ (UHS 2022)
+ A. Le-Chatelier’s principle
+ B. Solubility product
+ C. Common ion effect
+ D. Ksp
+ 47388. The precipitation occurs if the ionic concentration is: (UHS 2022)
+ A. Less than Ksp
+ B. More than Ksp
+ C. Equal to Ksp
+ D. Present in any amount
+ 389. One can estimate the direction in which equilibrium will shift with the help of: (UHS
+ 2022)
+ A. Le-Chatelier’s principle
+ B. Law of mass action
+ C. Hess’s law
+ D. Law of heat of formation
+ 390. Which condition shifts N2 + 3H2 ⇀↽  2NH3 ( Δ H=−92.5) in backward direction?
+(SZABMU 2023)
+ A. Low temperature
+ B. High temperature
+ C. Continuous removal NH3
+ D. Continuous addition of NH3
+ 391. What is not true about the Le-Chatelier’s principle? (SZABMU 2023)
+ A. Allow to predict the change in concentration on system at equilibrium
+
+===== PAGE 50 [text] =====
+B. Allow to predict the change in reaction rate on system at equilibrium
+ C. Allow to predict the change in pressure on system at equilibrium
+ D. Allow to predict the change in temperature on system at equilibrium
+ 392. Haber’s process optimum temperature for ammonia synthesis is: (ETEA 2023)
+ A. 35− 50 ◦ C
+ B. 130− 150 ◦ C
+ C. 400− 450 ◦ C
+ D. 500− 600 ◦ C
+ 393. If ionic product is less than Ksp then: (ETEA 2023)
+ A. Solution will be saturated
+ B. Precipitation will occur
+ C. Solution will be super saturated
+ D. No precipitation will occur
+ 394. For  Δ n = 0: (ETEA 2023)
+ A. Kp = Kc
+ B. Kp ̸ = Kc
+ C. Kp > Kc
+ D. Kp < Kc
+ 395. Which of the following reactions has same value of Kc & Kp? (DUHS 2023)
+ A. N2 + 3H2  →  2NH3
+ B. PCl5  →  PCl3 + Cl2
+ C. H2 + I2  →  2HI
+ D. 2SO2 + O2  →  2SO3
+ 396. Which of the following conditions required for maximum yield of ammonia through
+Haber’s
+ process? (DUHS 2023)
+ A. Increasing temperature
+ B. Decreasing concentration of reactant
+ C. Decreasing pressure
+ D. Decreasing temperature
+ 397. Which of the following is true for reversible reaction at equilibrium? (DUHS 2023)
+ A. The rate of forward reaction is greater than backward reaction
+ B. The rate of forward reaction is lesser than backward reaction
+ C. The rate of backward reaction is equal to forward reaction
+ D. The rate of backward reaction is greater than forward reaction
+ 398. The solubility of KClO3 is decreased by adding: (BUMHS 2023)
+ A. KCl
+ B. KClO3
+ C. H2O
+ D. Not effected
+ 399. The equilibrium stage that is not affected by temperature is called? (BUMHS 2023)
+ A. Static equilibrium
+ B. Natural equilibrium
+ C. Dynamic equilibrium
+ D. Unstable equilibrium
+ 400. Temperature increase in an exothermic reversible reaction, shift the equilibrium to:
+
+===== PAGE 51 [text+ocr] =====
+(BUMHS 2023)
+ A. Product side
+ B. Reactant side
+ C. Remains unchanged
+ D. Increase in both

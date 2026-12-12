@@ -1,0 +1,180 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/psets/set2-nuclear-worksheet.pdf",
+  "base": "set2-nuclear-worksheet",
+  "total_pages": 28,
+  "extracted_pages": 28,
+  "ocr_pages": 0,
+  "total_chars": 28408,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 714
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 930
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 1136
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1111
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 1336
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 1341
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 964
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 1194
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 1008
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 1218
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 1156
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1010
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 1030
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 1218
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 820
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1152
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 989
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 1241
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 1010
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 1140
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 1033
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 933
+    },
+    {
+      "page": 23,
+      "method": "text",
+      "note": "",
+      "chars": 1053
+    },
+    {
+      "page": 24,
+      "method": "text",
+      "note": "",
+      "chars": 911
+    },
+    {
+      "page": 25,
+      "method": "text",
+      "note": "",
+      "chars": 911
+    },
+    {
+      "page": 26,
+      "method": "text",
+      "note": "",
+      "chars": 1006
+    },
+    {
+      "page": 27,
+      "method": "text",
+      "note": "",
+      "chars": 620
+    },
+    {
+      "page": 28,
+      "method": "text",
+      "note": "",
+      "chars": 223
+    }
+  ],
+  "generated_at": "2026-12-04T23:47:37.388Z"
+}

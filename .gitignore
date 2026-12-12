@@ -1,0 +1,10 @@
+# Large local-only folders (build deps and old broken snapshots)
+_tools/node_modules/
+03-questions/_bak/
+
+# Temp and OS files
+*.tmp
+*.swp
+Thumbs.db
+.DS_Store
+nohup.out

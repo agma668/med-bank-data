@@ -1,0 +1,42 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-repeaters/lr/LR-U01-letter-number-series.pdf",
+  "base": "LR-U01-letter-number-series",
+  "total_pages": 5,
+  "extracted_pages": 5,
+  "ocr_pages": 5,
+  "total_chars": 7324,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=73",
+      "chars": 1101
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 775
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=67",
+      "chars": 2945
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 1443
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=43",
+      "chars": 1060
+    }
+  ],
+  "generated_at": "2026-12-04T23:28:16.181Z"
+}

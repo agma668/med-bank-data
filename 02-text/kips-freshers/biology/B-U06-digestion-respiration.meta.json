@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/biology/B-U06-digestion-respiration.pdf",
+  "base": "B-U06-digestion-respiration",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 17131,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=62",
+      "chars": 3404
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=55",
+      "chars": 4519
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=53",
+      "chars": 3278
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=65",
+      "chars": 3748
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=45",
+      "chars": 960
+    }
+  ],
+  "generated_at": "2026-12-04T23:58:37.222Z"
+}

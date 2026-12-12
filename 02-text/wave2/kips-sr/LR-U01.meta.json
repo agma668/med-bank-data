@@ -1,0 +1,48 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-sr/LR-U01.pdf",
+  "base": "LR-U01",
+  "total_pages": 6,
+  "extracted_pages": 6,
+  "ocr_pages": 5,
+  "total_chars": 10142,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1087
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 2364
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1574
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=71",
+      "chars": 2371
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=61",
+      "chars": 1796
+    }
+  ],
+  "generated_at": "2026-12-05T00:58:24.580Z"
+}

@@ -1,0 +1,293 @@
+# source: D:/MED-BANK/01-pdfs/pyqs/psets/Physics-set1-part2.pdf
+# pages: 1-11 of 11
+
+
+===== PAGE 1 [text] =====
+MDCAT Physics — SET 1, PART 2
+ Atomic Spectra
+ 1. The Balmer series of hydrogen spectrum appears in the:
+ A. Infrared region
+ B. Ultraviolet region
+ C. X-ray region
+ D. Visible region
+ 2. The potential through which an electron should be accelerated, so that, on collision it can lift the electron in the atom from
+its ground state to some higher state is known as:
+ A. Ionization potential
+ B. Excitation potential
+ C. String potential
+ D. Acceleration potential
+ 3. Which of the following is the longest wavelength of radiation for the Paschen series?
+ A. 187000000 m
+ B. 187000000/m
+ C. 0.00000187 m
+ D. 0.00000187/m
+ 4. The Balmer series of hydrogen is important because it:
+ A. Is the only one for which the quantum theory can be used
+ B. Is the only series that occurs for hydrogen
+ C. Is in the visible region
+ D. Involves the lowest possible quantum number n
+ 5. If the wavelength of light coming from a galaxy shifts towards the red end of the spectrum then the galaxy is:
+ A. Approaching Earth
+ B. Receding from Earth
+ C. Stationary
+ D. Approaching Earth or is stationary
+ 6. The line spectrum of hydrogen atom contains spectral lines in the region of:
+ A. Ultraviolet
+ B. Infrared
+
+===== PAGE 2 [text] =====
+C. Visible
+ D. All of these
+ 7. The speed of electron in the first Bohr orbit is:
+ A. 2.19 × 10 ⁶  m s ⁻ ¹
+ B. 2.19 × 10 ⁻⁶  m s ⁻ ¹
+ C. 2.19 × 10 ⁴  m s ⁻ ¹
+ D. 2.19 × 10 ⁻⁴  m s ⁻ ¹
+ 8. In the hydrogen spectrum, Brackett series lies in:
+ A. Ultraviolet region
+ B. Visible region
+ C. Infrared region
+ D. X-rays region
+ 9. If an electron in the hydrogen atom jumps from second to first orbit, the emitted radiation has a wavelength of
+ A. 4/3RH
+ B. 3/4RH
+ C. RH
+ D. 4RH
+ 10. According to Bohr’s model of the hydrogen atom, electrons move in specific orbits around the nucleus called:
+ A. Quanta
+ B. Shell
+ C. Clouds
+ D. Wavelengths
+ 11. Which radiation cannot be generated under electron transitions in different orbits?
+ A. Infrared
+ B. Ultraviolet
+ C. X-rays
+ D. Gamma rays
+
+===== PAGE 3 [text] =====
+12. The longest wavelength observed in Balmer series is:
+ A. 36R/5
+ B. 36R/7
+ C. 36R/11
+ D. 36R/13
+ 13. The shortest wavelength of the Lyman series is:
+ A. RH
+ B. 1/RH
+ C. 3RH
+ D. 5/RH
+ 14. If electronic transitions in the hydrogen atom terminate in the second orbit, the emitted series is known as:
+ A. Brackett series
+ B. Paschen series
+ C. Lyman series
+ D. Balmer series
+ E. Pfund series
+ 15. In electromagnetic spectrum of radiations, the wavelength spectrum that is visible to humans lies in the range of:
+ A. 400–700 nm
+ B. 300–600 nm
+ C. 200–500 nm
+ D. 100–400 nm
+ 16. The radius of third Bohr orbit is:
+ A. 0.529 × 3² Å
+ B. 0.529 × 2² Å
+ C. 0.529 × 4² Å
+ D. 0.529 Å
+ 17. The ground state of an atom corresponds to a state of:
+ A. Minimum energy
+ B. Maximum energy
+ C. Zero energy
+ D. Cannot be determined
+
+===== PAGE 4 [text] =====
+18. The series limit for the Balmer series of hydrogen spectrum occurs at 3664 Å. Calculate the ionization energy of the
+hydrogen atom.
+ A. 21.7 × 10 ⁻ ¹ ⁹  J
+ B. 13.6 × 10 ⁻ ¹ ⁹  J
+ C. 3.4 × 10 ⁻ ¹ ⁹  J
+ D. 8.2 × 10 ⁻ ¹ ⁹  J
+ 19. Which of the following best describes the emission spectrum of atomic hydrogen?
+ A. Several discrete series of lines with both intensity and spacings between lines decreasing as the wavenumber increases
+with each series
+ B. A continuous spectrum with no distinct lines
+ C. A few broad, overlapping lines
+ D. A single, sharp line
+ 20. According to Bohr’s theory of the hydrogen atom, only those atomic orbits with radius r and atomic shell n around the
+nucleus are allowed which have the angular momentum:
+ A. nh/2π
+ B. n²h/2π
+ C. h/2π
+ D. n³h/2π
+ 21. If R is the Rydberg constant for hydrogen, then the wave number of the first line in the Lyman series is:
+ A. 4R/3
+ B. R/4
+ C. 4/R
+ D. 4R/3
+ E. 3R/4
+ 22. The kinetic energy of an electron in the first Bohr orbit of a hydrogen atom is:
+ A. 13.6 J
+ B. 13.6 eV
+ C. −13.6 eV
+ D. 13.6 keV
+ E. 13.6 kJ
+
+===== PAGE 5 [text] =====
+23. Q. Two spectral lines in the hydrogen atom spectrum are close together. This likely means:
+ A. The energy difference is zero
+ B. The energy difference is small
+ C. The light intensity is low
+ D. The atom becomes unstable
+ 24. Q. Which series of the hydrogen spectrum lies in the visible region?
+ A. Balmer
+ B. Brackett
+ C. Lyman
+ D. Paschen
+ 25. Q. The Lyman series of the hydrogen spectrum lies in the:
+ A. Far-infrared region
+ B. Infrared region
+ C. Ultraviolet region
+ D. Visible region
+ 26. The ratio of longest to shortest wavelengths in Brackett series of hydrogen spectrum is:
+ A. 25/9
+ B. 17/6
+ C. 9/5
+ D. 4/3
+ 27. Which of the following statements is correct? I. Nuclear radiation with the least penetrating power has the greatest
+ionization power. II. Nuclear radiation with the greatest penetrating power has the least ionization power.
+ A. I only
+ B. II only
+ C. Both I and II
+ D. Neither I nor II
+ 28. The longest wavelength of Lyman series is equal to?
+ A. 1/RH
+ B. 9/RH
+ C. 4/3 RH
+ D. 4/2 RH
+
+===== PAGE 6 [text] =====
+29. During an electronic transition, an atom cannot emit:
+ A. Gamma rays
+ B. Infrared radiation
+ C. Ultraviolet radiation
+ D. Visible light
+ 22. Which photon carries the most energy?
+ A. Blue
+ B. Violet
+ C. Red
+ D. Green
+ 30. Which photons carry the most energy?
+ A. Blue
+ B. Violet
+ C. Red
+ D. Green
+ X-Rays
+ 1. Which of the following regarding X-rays is INCORRECT?
+ A. Have higher wavelength than visible light
+ B. They are part of electromagnetic spectrum
+ C. They are highly penetrating in soft body tissues
+ D. They are high energy photons
+
+===== PAGE 7 [text] =====
+2. Fast moving electrons stopped by a heavy metallic target in an evacuated glass tube give rise to:
+ A. β-rays
+ B. γ-rays
+ C. X-rays
+ D. Cosmic rays
+ E. α-rays
+ 3. Which X-ray photon has the longest wavelength?
+ A. Kα
+ B. Kβ
+ C. Kγ
+ D. Mα
+ 4. Which X-ray photon will have the longest wavelength?
+ A. Kα
+ B. Kβ
+ C. Kγ
+ D. M
+ 5. If a photon of gamma ray and one of X-ray are compared, then:
+ A. X-ray photon has more energy
+ B. Both have same energy
+ C. Gamma-ray photon has more energy
+ D. Both have same wavelength
+
+===== PAGE 8 [text] =====
+Torque
+ 1. Two forces equal in magnitude but opposite in direction and not acting along the same line constitute a couple:
+ A. Independent of the location of origin
+ B. Dependent on the location of origin
+ C. Always produces a net force
+ D. Always produces a net torque
+ E. A and D
+ 2. The angular momentum of a particle changes from 0 to 720 J·s in 4 s. The magnitude of torque is:
+ A. 2880 N·m
+ B. 180 N·m
+ C. 360 N·m
+ D. 1440 N·m
+ E. 90 N·m
+
+===== PAGE 9 [text] =====
+Vectors
+ 1. In a three-dimensional Cartesian coordinate system (x, y, z), vector A has components (4, 3, 2) and vector B has
+components (1, 5, 2). What is the dot product of vectors A and B?
+ A. 23
+ B. −23
+ C. 0
+ D. 19
+ 2. Which one is not a vector quantity?
+ A. Angular displacement
+ B. Impulse
+ C. Moment of inertia
+ D. Momentum
+ 3. Consider these two vectors A = 2i + 3j and B = –6i + 4j. The angle between these two vectors is
+ A. 0°
+ B. 90°
+ C. 120°
+
+===== PAGE 10 [text] =====
+D. 180°
+ 4. For vectors A = 2i + 3j and B = –6i + 4j, the angle between them is
+ A. 0°
+ B. 90°
+ C. 120°
+ D. 180°
+ 5. Which pair includes a vector quantity and a scalar quantity respectively?
+ A. Force, kinetic energy
+ B. Velocity, acceleration
+ C. Acceleration, displacement
+ D. Mass, momentum
+ 6. Magnetic flux is the dot product of:
+ A. Magnetic field and scalar area
+ B. Magnetic field and vector area
+ C. Magnetic field per unit scalar area
+ D. Magnetic field per unit vector area
+ 7. The dot product of two vectors is negative. If one vector lies along the positive x-axis, then the projection of second vector
+is along:
+ A. x-axis
+ B. −x-axis
+ C. y-axis
+ D. −y-axis
+ 8. The result of vector product of two vectors:
+ A. number
+
+===== PAGE 11 [text] =====
+B. unit
+ C. number and unit
+ D. magnitude and a unit vector
+ 9. Which of the following is a vector quantity?
+ A. Electric Flux
+ B. Work done
+ C. Electric Potential Energy
+ D. None of the given options
+ 10. Angular displacement is a vector quantity only when the:
+ A. Time of circular motion is large enough
+ B. Time of circular motion has no effect
+ C. Time of circular motion is moderate
+ D. Time of circular motion is small enough
+ 11. Kinetic energy is the product of two vectors. It is:
+ A. Dot product of velocities
+ B. Cross product of velocities
+ C. Product of mass and velocity
+ D. Half product of mass and velocity squared
+ 12. The magnitude of the vector product of two vectors is √3 times the scalar product. The angle between the two vectors is:
+ A. 45°
+ B. 90°
+ C. 30°
+ D. 60°

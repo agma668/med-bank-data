@@ -1,0 +1,18 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/psets/Physics-set1-part2-KEYS.pdf",
+  "base": "Physics-set1-part2-KEYS",
+  "total_pages": 1,
+  "extracted_pages": 1,
+  "ocr_pages": 0,
+  "total_chars": 612,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 612
+    }
+  ],
+  "generated_at": "2026-12-04T23:47:29.247Z"
+}

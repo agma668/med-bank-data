@@ -1,0 +1,96 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-nums-flps/KIPS-NUMS-FLP2-academic-with-key.pdf",
+  "base": "KIPS-NUMS-FLP2-academic-with-key",
+  "total_pages": 14,
+  "extracted_pages": 14,
+  "ocr_pages": 13,
+  "total_chars": 38616,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 1125
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3008
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 3139
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=90",
+      "chars": 3077
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 3109
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 2751
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=67",
+      "chars": 2656
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3267
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 3386
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 3423
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 3449
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3447
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=37",
+      "chars": 1829
+    }
+  ],
+  "generated_at": "2026-12-05T00:44:14.025Z"
+}

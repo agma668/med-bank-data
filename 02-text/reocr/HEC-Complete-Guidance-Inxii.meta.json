@@ -1,0 +1,34 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/reocr/HEC-Complete-Guidance-Inxii.pdf",
+  "base": "HEC-Complete-Guidance-Inxii",
+  "total_pages": 3,
+  "extracted_pages": 3,
+  "ocr_pages": 0,
+  "total_chars": 13949,
+  "dpi": 600,
+  "split_columns": true,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 3732,
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 5235,
+      "columns": 1
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 4982,
+      "columns": 1
+    }
+  ],
+  "generated_at": "2026-12-05T22:57:02.576Z"
+}

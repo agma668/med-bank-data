@@ -1,0 +1,78 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/swifts/SW-biology.pdf",
+  "base": "SW-biology",
+  "total_pages": 11,
+  "extracted_pages": 11,
+  "ocr_pages": 9,
+  "total_chars": 37345,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 4182
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3101
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 4285
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 3584
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 4571
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 5415
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 4219
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 4530
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=40",
+      "chars": 2236
+    }
+  ],
+  "generated_at": "2026-12-04T23:29:52.118Z"
+}

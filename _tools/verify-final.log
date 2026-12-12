@@ -1,0 +1,450 @@
+fills to verify: 64
+Estimating resolution as 554
+  ocr B-U09-reproduction-support-movement p2: 704 chars, conf 88
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 312
+  ocr B-U09-reproduction-support-movement p3: 1582 chars, conf 82
+Estimating resolution as 334
+  ocr B-U09-reproduction-support-movement p4: 2588 chars, conf 79
+1/64 not-found opt=0.00 stem=1.00 C "Fructose" B-U09-reproduction-support-movement#1 p3
+Detected 284 diacritics
+Estimating resolution as 554
+  ocr C-U05-thermochem-electrochem p2: 704 chars, conf 88
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 363
+  ocr C-U05-thermochem-electrochem p3: 2090 chars, conf 69
+Detected 399 diacritics
+Estimating resolution as 315
+  ocr C-U05-thermochem-electrochem p4: 2592 chars, conf 76
+2/64 unclear opt=0.50 stem=0.89 C "Nuclear reaction" C-U05-thermochem-electrochem#3 p3
+Estimating resolution as 554
+  ocr C-U07-organic-hydrocarbons p2: 704 chars, conf 88
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 337
+  ocr C-U07-organic-hydrocarbons p3: 2332 chars, conf 77
+Detected 156 diacritics
+Estimating resolution as 342
+  ocr C-U07-organic-hydrocarbons p4: 2645 chars, conf 65
+3/64 unclear opt=0.60 stem=1.00 C "Bonded with four different groups" C-U07-organic-hydrocarbons#13 p3
+Detected 699 diacritics
+Estimating resolution as 554
+  ocr P-U03-rotational-circular-fluid p2: 704 chars, conf 88
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 349
+  ocr P-U03-rotational-circular-fluid p3: 1925 chars, conf 75
+Estimating resolution as 331
+  ocr P-U03-rotational-circular-fluid p4: 2378 chars, conf 77
+4/64 confirmed opt=1.00 stem=1.00 C "Pressure" P-U03-rotational-circular-fluid#3 p3
+5/64 not-found opt=0.00 stem=1.00 D "Power" P-U03-rotational-circular-fluid#3 p3
+Estimating resolution as 554
+  ocr P-U04-waves-vectors-equilibrium p2: 704 chars, conf 88
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 310
+  ocr P-U04-waves-vectors-equilibrium p3: 2074 chars, conf 76
+Estimating resolution as 290
+  ocr P-U04-waves-vectors-equilibrium p4: 2892 chars, conf 73
+6/64 confirmed opt=1.00 stem=0.95 A "Progressive waves" P-U04-waves-vectors-equilibrium#1 p3
+7/64 confirmed opt=1.00 stem=0.95 C "Electromagnetic waves" P-U04-waves-vectors-equilibrium#1 p3
+Estimating resolution as 554
+  ocr P-U06-electrostatics p2: 704 chars, conf 88
+Estimating resolution as 322
+  ocr P-U06-electrostatics p3: 2373 chars, conf 75
+Estimating resolution as 344
+  ocr P-U06-electrostatics p4: 2679 chars, conf 78
+8/64 not-found opt=0.00 stem=1.00 B "Uniform" P-U06-electrostatics#13 p3
+9/64 not-found opt=0.33 stem=1.00 D "Inversely proportional to distance" P-U06-electrostatics#13 p3
+Estimating resolution as 359
+  ocr P-U06-electrostatics p5: 2314 chars, conf 76
+Estimating resolution as 328
+  ocr P-U06-electrostatics p6: 2232 chars, conf 76
+Estimating resolution as 772
+  ocr P-U06-electrostatics p7: 314 chars, conf 63
+10/64 not-found opt=0.00 stem=0.69 B "Decrease" P-U06-electrostatics#3 p6
+Estimating resolution as 554
+  ocr P-U07-current-electricity-ac p2: 704 chars, conf 88
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 394
+  ocr P-U07-current-electricity-ac p3: 2039 chars, conf 75
+Detected 478 diacritics
+Estimating resolution as 366
+  ocr P-U07-current-electricity-ac p4: 2432 chars, conf 82
+11/64 confirmed opt=1.00 stem=1.00 A "Both have equal resistance" P-U07-current-electricity-ac#1 p3
+12/64 not-found opt=0.00 stem=0.80 D "Neutral particles" P-U07-current-electricity-ac#2 p3
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 319
+  ocr P-U08-electromagnetism-emi p4: 2586 chars, conf 74
+Estimating resolution as 300
+  ocr P-U08-electromagnetism-emi p5: 2624 chars, conf 71
+Estimating resolution as 344
+  ocr P-U08-electromagnetism-emi p6: 2576 chars, conf 76
+13/64 confirmed opt=1.00 stem=0.91 A "Magnetic flux density" P-U08-electromagnetism-emi#0 p5
+Estimating resolution as 554
+  ocr P-U09-electronics-modern-physics p2: 704 chars, conf 88
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 359
+  ocr P-U09-electronics-modern-physics p3: 2451 chars, conf 79
+Estimating resolution as 359
+  ocr P-U09-electronics-modern-physics p4: 2685 chars, conf 79
+14/64 confirmed opt=1.00 stem=1.00 A "Equal their rest mass energy" P-U09-electronics-modern-physics#1 p3
+15/64 confirmed opt=1.00 stem=1.00 C "Exceed their rest mass energy" P-U09-electronics-modern-physics#1 p3
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 334
+  ocr SW-lr p6: 2400 chars, conf 83
+Estimating resolution as 320
+  ocr SW-lr p7: 2014 chars, conf 76
+Detected 377 diacritics
+  ocr SW-lr p8: 3096 chars, conf 80
+16/64 garbage opt=0.00 stem=0.57 C "A3A201IMD" SW-lr#1 p7
+Estimating resolution as 300
+  ocr SW-lr p9: 3870 chars, conf 82
+Estimating resolution as 270
+  ocr SW-lr p10: 2649 chars, conf 83
+17/64 garbage opt=0.00 stem=0.94 C "A3A201IMD" SW-lr#1 p9
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 306
+Estimating resolution as 759
+  ocr EP-biology-u1-10 p7: 823 chars, conf 49
+Estimating resolution as 388
+  ocr EP-biology-u1-10 p8: 2112 chars, conf 80
+Detected 76 diacritics
+  ocr EP-biology-u1-10 p9: 1659 chars, conf 83
+18/64 unclear opt=0.50 stem=0.88 B "Nucleic acid" EP-biology-u1-10#2 p8
+19/64 not-found opt=0.00 stem=0.88 D "Vitamins" EP-biology-u1-10#2 p8
+Estimating resolution as 382
+Detected 65 diacritics
+  ocr EP-biology-u1-10 p12: 611 chars, conf 48
+Estimating resolution as 851
+  ocr EP-biology-u1-10 p13: 2382 chars, conf 86
+Estimating resolution as 373
+Detected 173 diacritics
+  ocr EP-biology-u1-10 p14: 2388 chars, conf 86
+20/64 not-found opt=0.00 stem=0.90 C "Repolarization" EP-biology-u1-10#11 p13
+Estimating resolution as 390
+  ocr EP-biology-u1-10 p27: 723 chars, conf 49
+Estimating resolution as 756
+  ocr EP-biology-u1-10 p28: 2645 chars, conf 70
+Estimating resolution as 319
+  ocr EP-biology-u1-10 p29: 2594 chars, conf 78
+21/64 not-found opt=0.33 stem=1.00 A "Dilate the pupil" EP-biology-u1-10#0 p28
+22/64 not-found opt=0.33 stem=1.00 B "Accelerates the heartbeat" EP-biology-u1-10#0 p28
+23/64 unclear opt=0.50 stem=1.00 B "Nucleic acid" EP-biology-u1-10#2 p28
+24/64 not-found opt=0.00 stem=1.00 D "Vitamins" EP-biology-u1-10#2 p28
+Estimating resolution as 336
+  ocr EP-biology-u1-10 p30: 2430 chars, conf 74
+Estimating resolution as 324
+  ocr EP-biology-u1-10 p31: 2119 chars, conf 70
+Estimating resolution as 364
+Detected 36 diacritics
+  ocr EP-biology-u1-10 p32: 729 chars, conf 29
+25/64 not-found opt=0.00 stem=0.73 B "Hyper- polarization" EP-biology-u1-10#11 p31
+Estimating resolution as 758
+Detected 20 diacritics
+  ocr EP-biology-u1-10 p33: 2382 chars, conf 85
+Estimating resolution as 366
+Detected 31 diacritics
+  ocr EP-biology-u1-10 p34: 2187 chars, conf 83
+Estimating resolution as 387
+  ocr EP-biology-u1-10 p35: 2423 chars, conf 84
+26/64 not-found opt=0.00 stem=0.94 A "Monococcus" EP-biology-u1-10#15 p34
+Estimating resolution as 362
+Detected 196 diacritics
+  ocr EP-biology-u1-10 p36: 2336 chars, conf 87
+Estimating resolution as 397
+  ocr EP-biology-u1-10 p37: 483 chars, conf 38
+27/64 confirmed opt=1.00 stem=1.00 B "Accelerates the heartbeat" EP-biology-u1-10#0 p36
+Estimating resolution as 1024
+  ocr EP-biology-u1-10 p42: 563 chars, conf 29
+Estimating resolution as 540
+Detected 187 diacritics
+  ocr EP-biology-u1-10 p43: 1934 chars, conf 84
+Estimating resolution as 387
+  ocr EP-biology-u1-10 p44: 2199 chars, conf 89
+28/64 not-found opt=0.00 stem=1.00 C "Repolarization" EP-biology-u1-10#11 p43
+29/64 not-found opt=0.00 stem=1.00 D "Polarization" EP-biology-u1-10#11 p43
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 390
+Detected 111 diacritics
+Estimating resolution as 763
+  ocr EP-chemistry-u1-10 p7: 819 chars, conf 59
+Estimating resolution as 356
+  ocr EP-chemistry-u1-10 p8: 2033 chars, conf 79
+Detected 87 diacritics
+  ocr EP-chemistry-u1-10 p9: 2115 chars, conf 83
+30/64 not-found opt=0.00 stem=1.00 A "Copper (1) oxide" EP-chemistry-u1-10#1 p8
+Estimating resolution as 378
+Detected 74 diacritics
+  ocr EP-chemistry-u1-10 p16: 756 chars, conf 52
+Estimating resolution as 757
+  ocr EP-chemistry-u1-10 p17: 2647 chars, conf 89
+Estimating resolution as 367
+Detected 59 diacritics
+  ocr EP-chemistry-u1-10 p18: 2491 chars, conf 84
+31/64 not-found opt=0.00 stem=1.00 B "Ether linkage" EP-chemistry-u1-10#13 p17
+Estimating resolution as 383
+Detected 154 diacritics
+  ocr EP-chemistry-u1-10 p27: 1602 chars, conf 76
+Estimating resolution as 377
+  ocr EP-chemistry-u1-10 p28: 2524 chars, conf 73
+Estimating resolution as 390
+Detected 344 diacritics
+  ocr EP-chemistry-u1-10 p29: 1993 chars, conf 81
+32/64 not-found opt=0.00 stem=0.83 A "Ester linkage" EP-chemistry-u1-10#13 p28
+33/64 not-found opt=0.00 stem=0.83 B "Ether linkage" EP-chemistry-u1-10#13 p28
+Estimating resolution as 379
+Detected 154 diacritics
+  ocr EP-chemistry-u1-10 p30: 2275 chars, conf 77
+34/64 unclear opt=0.50 stem=1.00 A "Maleic acid" EP-chemistry-u1-10#42 p29
+Estimating resolution as 372
+Detected 275 diacritics
+  ocr EP-chemistry-u1-10 p36: 456 chars, conf 40
+Estimating resolution as 790
+  ocr EP-chemistry-u1-10 p37: 2199 chars, conf 77
+Estimating resolution as 368
+  ocr EP-chemistry-u1-10 p38: 2375 chars, conf 83
+35/64 not-found opt=0.25 stem=1.00 A "Formation of silver copper alloy" EP-chemistry-u1-10#3 p37
+36/64 not-found opt=0.00 stem=1.00 A "Ester linkage" EP-chemistry-u1-10#13 p37
+37/64 unclear opt=0.50 stem=1.00 B "Ether linkage" EP-chemistry-u1-10#13 p37
+Estimating resolution as 366
+Detected 166 diacritics
+  ocr EP-chemistry-u1-10 p43: 2132 chars, conf 78
+Estimating resolution as 365
+  ocr EP-chemistry-u1-10 p44: 2111 chars, conf 76
+Estimating resolution as 375
+  ocr EP-chemistry-u1-10 p45: 1946 chars, conf 81
+38/64 unclear opt=0.50 stem=0.77 A "Maleic acid" EP-chemistry-u1-10#42 p44
+39/64 confirmed opt=1.00 stem=0.77 C "Phthalic acid" EP-chemistry-u1-10#42 p44
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 377
+Estimating resolution as 397
+  ocr EP-english-u1-10 p5: 1638 chars, conf 82
+Estimating resolution as 401
+  ocr EP-english-u1-10 p6: 1312 chars, conf 89
+Estimating resolution as 962
+  ocr EP-english-u1-10 p7: 500 chars, conf 49
+40/64 not-found opt=0.00 stem=1.00 D "dull" EP-english-u1-10#38 p6
+Estimating resolution as 389
+  ocr EP-english-u1-10 p10: 1395 chars, conf 87
+Estimating resolution as 387
+  ocr EP-english-u1-10 p11: 1477 chars, conf 85
+Estimating resolution as 742
+  ocr EP-english-u1-10 p12: 792 chars, conf 48
+41/64 not-found opt=0.00 stem=1.00 B "insidious" EP-english-u1-10#34 p11
+Estimating resolution as 404
+  ocr EP-english-u1-10 p13: 1228 chars, conf 87
+Estimating resolution as 408
+  ocr EP-english-u1-10 p14: 2019 chars, conf 88
+42/64 not-found opt=0.40 stem=1.00 B "The students write the letters." EP-english-u1-10#8 p13
+Estimating resolution as 737
+  ocr EP-english-u1-10 p42: 549 chars, conf 49
+Estimating resolution as 378
+  ocr EP-english-u1-10 p43: 1731 chars, conf 86
+Estimating resolution as 378
+  ocr EP-english-u1-10 p44: 1864 chars, conf 91
+43/64 not-found opt=0.40 stem=1.00 B "The chef baked the cake." EP-english-u1-10#2 p43
+Estimating resolution as 403
+  ocr EP-english-u1-10 p45: 1658 chars, conf 83
+Estimating resolution as 379
+  ocr EP-english-u1-10 p46: 2176 chars, conf 81
+44/64 not-found opt=0.00 stem=1.00 D "disparaging" EP-english-u1-10#36 p46
+Estimating resolution as 455
+  ocr PYQ-forces-motion p1: 629 chars, conf 88
+Estimating resolution as 437
+  ocr PYQ-forces-motion p2: 801 chars, conf 89
+45/64 not-found opt=0.00 stem=1.00 C "Mass" PYQ-forces-motion#4 p1
+46/64 confirmed opt=1.00 stem=1.00 D "Weight" PYQ-forces-motion#4 p1
+Estimating resolution as 443
+  ocr PYQ-forces-motion p11: 831 chars, conf 94
+Estimating resolution as 434
+  ocr PYQ-forces-motion p12: 1017 chars, conf 89
+Estimating resolution as 446
+  ocr PYQ-forces-motion p13: 669 chars, conf 79
+47/64 not-found opt=0.33 stem=1.00 C "Law of conservation of velocity" PYQ-forces-motion#5 p12
+Estimating resolution as 403
+  ocr PYQ-work-power-energy p13: 563 chars, conf 91
+Estimating resolution as 403
+  ocr PYQ-work-power-energy p14: 535 chars, conf 86
+Estimating resolution as 402
+  ocr PYQ-work-power-energy p15: 737 chars, conf 91
+48/64 unclear opt=0.50 stem=0.00 C "Gravitational force" PYQ-work-power-energy#6 p14
+Estimating resolution as 302
+  ocr Physics-set1-part2 p1: 1123 chars, conf 94
+Estimating resolution as 302
+  ocr Physics-set1-part2 p2: 675 chars, conf 90
+49/64 not-found opt=0.00 stem=1.00 C "Magnetic field per unit scalar area" Physics-set1-part2#6 p1
+50/64 not-found opt=0.00 stem=1.00 D "Magnetic field per unit vector area" Physics-set1-part2#6 p1
+Estimating resolution as 682
+  ocr UHS-2023-pastpaper-with-key p2: 1920 chars, conf 88
+Estimating resolution as 743
+  ocr UHS-2023-pastpaper-with-key p3: 1731 chars, conf 86
+Estimating resolution as 738
+  ocr UHS-2023-pastpaper-with-key p4: 2157 chars, conf 86
+51/64 not-found opt=0.00 stem=1.00 D "Pox virus" UHS-2023-pastpaper-with-key#37 p3
+Estimating resolution as 726
+  ocr UHS-2023-pastpaper-with-key p14: 1603 chars, conf 85
+Estimating resolution as 732
+  ocr UHS-2023-pastpaper-with-key p15: 1668 chars, conf 81
+Estimating resolution as 728
+  ocr UHS-2023-pastpaper-with-key p16: 1784 chars, conf 88
+52/64 not-found opt=0.00 stem=0.89 C "Pair production" UHS-2023-pastpaper-with-key#171 p15
+Estimating resolution as 796
+  ocr UHS-2023-pastpaper-with-key p22: 2044 chars, conf 85
+Estimating resolution as 790
+  ocr UHS-2023-pastpaper-with-key p23: 1877 chars, conf 81
+Estimating resolution as 796
+  ocr UHS-2023-pastpaper-with-key p24: 1742 chars, conf 81
+53/64 not-found opt=0.00 stem=0.81 A "Phospholipids" UHS-2023-pastpaper-with-key#48 p23
+54/64 not-found opt=0.00 stem=1.00 D "Cyanobacteria" UHS-2023-pastpaper-with-key#49 p23
+Estimating resolution as 780
+  ocr UHS-2023-pastpaper-with-key p25: 1753 chars, conf 79
+55/64 confirmed opt=1.00 stem=0.88 D "Decarboxylase" UHS-2023-pastpaper-with-key#62 p24
+Estimating resolution as 939
+  ocr UHS-2023-pastpaper-with-key p30: 697 chars, conf 77
+Estimating resolution as 637
+  ocr UHS-2023-pastpaper-with-key p31: 1857 chars, conf 83
+Estimating resolution as 637
+  ocr UHS-2023-pastpaper-with-key p32: 2075 chars, conf 76
+56/64 confirmed opt=1.00 stem=0.75 B "Mass" UHS-2023-pastpaper-with-key#134 p31
+Estimating resolution as 691
+  ocr UHS-2023-pastpaper-with-key p35: 1400 chars, conf 78
+Estimating resolution as 733
+  ocr UHS-2023-pastpaper-with-key p36: 1630 chars, conf 84
+Estimating resolution as 750
+  ocr UHS-2023-pastpaper-with-key p37: 1425 chars, conf 81
+57/64 confirmed opt=1.00 stem=1.00 A "Regular verb" UHS-2023-pastpaper-with-key#177 p36
+58/64 not-found opt=0.00 stem=0.88 A "East" UHS-2023-pastpaper-with-key#179 p36
+Estimating resolution as 736
+  ocr UHS-2023-pastpaper-with-key p38: 2136 chars, conf 83
+59/64 confirmed opt=1.00 stem=0.86 B "sinking" UHS-2023-pastpaper-with-key#188 p37
+Estimating resolution as 415
+  ocr PHY-U01 p6: 3078 chars, conf 89
+Detected 50 diacritics
+Estimating resolution as 379
+  ocr PHY-U01 p7: 3290 chars, conf 84
+Estimating resolution as 401
+  ocr PHY-U01 p8: 2241 chars, conf 81
+60/64 confirmed opt=1.00 stem=1.00 B "One has half the range" PHY-U01#1 p7
+Estimating resolution as 261
+  ocr NUMS-Dogars-solved-papers p122: 616 chars, conf 35
+Estimating resolution as 561
+  ocr NUMS-Dogars-solved-papers p123: 650 chars, conf 85
+Estimating resolution as 504
+  ocr NUMS-Dogars-solved-papers p124: 1485 chars, conf 75
+61/64 not-found opt=0.00 stem=1.00 D "baryons" NUMS-Dogars-solved-papers#109 p123
+Estimating resolution as 450
+  ocr NUMS-Dogars-solved-papers p131: 1200 chars, conf 88
+Estimating resolution as 454
+  ocr NUMS-Dogars-solved-papers p132: 1555 chars, conf 82
+Estimating resolution as 219
+  ocr NUMS-Dogars-solved-papers p133: 815 chars, conf 37
+62/64 not-found opt=0.00 stem=1.00 D "Accidental" NUMS-Dogars-solved-papers#187 p132
+Estimating resolution as 430
+  ocr NUMS-Dogars-solved-papers p147: 1380 chars, conf 60
+Estimating resolution as 447
+  ocr NUMS-Dogars-solved-papers p148: 1531 chars, conf 71
+Estimating resolution as 465
+  ocr NUMS-Dogars-solved-papers p149: 1443 chars, conf 76
+63/64 not-found opt=0.00 stem=0.77 D "Diesel fuel" NUMS-Dogars-solved-papers#132 p148
+Estimating resolution as 332
+  ocr STEP-FLP2-marked p1: 2090 chars, conf 79
+Detected 790 diacritics
+  ocr STEP-FLP2-marked p2: 2665 chars, conf 80
+64/64 confirmed opt=1.00 stem=0.92 C "Epistasis" STEP-FLP2-marked#4 p1
+verdicts: {"not-found":38,"unclear":8,"confirmed":16,"garbage":2}
+Estimating resolution as 323
+Detected 1021 diacritics

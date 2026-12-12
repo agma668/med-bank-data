@@ -1,0 +1,180 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/physics/PYQ-forces-motion.pdf",
+  "base": "PYQ-forces-motion",
+  "total_pages": 28,
+  "extracted_pages": 28,
+  "ocr_pages": 0,
+  "total_chars": 25659,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 756
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 962
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 837
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1030
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 875
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 656
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 1048
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 1370
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 794
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 697
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 1053
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1202
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 798
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 788
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 684
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 766
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 1655
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 728
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 904
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 591
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 907
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 851
+    },
+    {
+      "page": 23,
+      "method": "text",
+      "note": "",
+      "chars": 913
+    },
+    {
+      "page": 24,
+      "method": "text",
+      "note": "",
+      "chars": 855
+    },
+    {
+      "page": 25,
+      "method": "text",
+      "note": "",
+      "chars": 992
+    },
+    {
+      "page": 26,
+      "method": "text",
+      "note": "",
+      "chars": 1169
+    },
+    {
+      "page": 27,
+      "method": "text",
+      "note": "",
+      "chars": 1215
+    },
+    {
+      "page": 28,
+      "method": "text",
+      "note": "",
+      "chars": 563
+    }
+  ],
+  "generated_at": "2026-12-04T23:46:16.304Z"
+}

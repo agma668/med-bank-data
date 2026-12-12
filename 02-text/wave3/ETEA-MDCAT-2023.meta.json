@@ -1,0 +1,132 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave3/ETEA-MDCAT-2023.pdf",
+  "base": "ETEA-MDCAT-2023",
+  "total_pages": 17,
+  "extracted_pages": 17,
+  "ocr_pages": 17,
+  "total_chars": 53846,
+  "dpi": 400,
+  "split_columns": true,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=60",
+      "chars": 2820,
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "method": "ocr-2col",
+      "note": "ocr_conf=53",
+      "chars": 3053,
+      "columns": 2
+    },
+    {
+      "page": 3,
+      "method": "ocr-2col",
+      "note": "ocr_conf=45",
+      "chars": 2715,
+      "columns": 2
+    },
+    {
+      "page": 4,
+      "method": "ocr-2col",
+      "note": "ocr_conf=57",
+      "chars": 3262,
+      "columns": 2
+    },
+    {
+      "page": 5,
+      "method": "ocr-2col",
+      "note": "ocr_conf=53",
+      "chars": 2902,
+      "columns": 2
+    },
+    {
+      "page": 6,
+      "method": "ocr-2col",
+      "note": "ocr_conf=52",
+      "chars": 2453,
+      "columns": 2
+    },
+    {
+      "page": 7,
+      "method": "ocr-2col",
+      "note": "ocr_conf=55",
+      "chars": 3001,
+      "columns": 2
+    },
+    {
+      "page": 8,
+      "method": "ocr-2col",
+      "note": "ocr_conf=55",
+      "chars": 2820,
+      "columns": 2
+    },
+    {
+      "page": 9,
+      "method": "ocr-2col",
+      "note": "ocr_conf=70",
+      "chars": 3606,
+      "columns": 2
+    },
+    {
+      "page": 10,
+      "method": "ocr-2col",
+      "note": "ocr_conf=51",
+      "chars": 2640,
+      "columns": 2
+    },
+    {
+      "page": 11,
+      "method": "ocr-2col",
+      "note": "ocr_conf=58",
+      "chars": 3125,
+      "columns": 2
+    },
+    {
+      "page": 12,
+      "method": "ocr-2col",
+      "note": "ocr_conf=55",
+      "chars": 2751,
+      "columns": 2
+    },
+    {
+      "page": 13,
+      "method": "ocr-2col",
+      "note": "ocr_conf=47",
+      "chars": 2156,
+      "columns": 2
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=36",
+      "chars": 3762,
+      "columns": 1
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=62",
+      "chars": 5289,
+      "columns": 1
+    },
+    {
+      "page": 16,
+      "method": "ocr",
+      "note": "ocr_conf=57",
+      "chars": 4489,
+      "columns": 1
+    },
+    {
+      "page": 17,
+      "method": "ocr",
+      "note": "ocr_conf=39",
+      "chars": 3002,
+      "columns": 1
+    }
+  ],
+  "generated_at": "2026-12-05T22:26:59.825Z"
+}

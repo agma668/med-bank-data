@@ -1,0 +1,1028 @@
+# source: D:/MED-BANK/01-pdfs/uhs-past-papers/UHS-2011-pastpaper-with-key.pdf
+# pages: 1-23 of 23
+
+
+===== PAGE 1 [ocr] =====
+Page 1 of 19
+University of Health Sciences, Lahore
+g           Ie
+5d       J
+Total MCQs: 220                           : Rei! -                         Max. Marks: 1100
+ENTRANCE TEST — 2011
+For F.Sc. and Non-F.Sc. Students
+Time Allowed: 150 minutes
+Instructions:
+i. Read the instructions on the MCQs Response Form carefully.
+ii. Choose the Single Best Answer for each question.
+ii. Candidates are strictly prohibited from giving any identification mark except
+Roll No. & Signature in the specified columns only.
+Q-ID. What is the color of your Question Paper?                 a|B[c|p|
+A) White.                                     C) Pink.                       oN Yorex |
+B) Blue.                              D) Green.               110000
+Ans: Colour of your Question Paper is Green.            210000
+Fill the Circle Corresponding to Letter 'D’             30000
+against ‘ID’ in your MCQ response form             sal0O000
+(Exactly as shown in the diagram).
+Q.1        When the dimensions of both sides of an equation are equal, then the equation is said to be
+A) Simultaneous                                           C) Instantaneous
+B) Homologous                                            D) Quadratic
+Q.2      Radian is a unit of angular displacement which can also be measured in degrees. How many
+radians are equal to one degree?
+Ry                                                 ey
+)  m                                                     180
+m                                                       hi)
+®) 180                                                 P) 573
+Q.3       An elevator is moving upwards with constant velocity of 'v’. What is a weight of a person of a
+mass 'm’ inside the elevator during upward motion?
+A) mg + mv                                 C) mg — mv
+B) mg                                                  D) zero
+Q4        An object having spherical shape of radius ‘r’ experiences a retarding force F from a fluid of co-
+efficient of viscosity ‘nn’ when moving through the fluid with speed 'v’. What is the ratio of
+retarding force to speed?
+A) 61 r?                                                C)emnr
+B) 61rn/r2                                                      D) 6wn/r
+Q.5        When the drag force is equal to the weight of the droplet, the droplet will fall with:
+A) High Speed                                                  C) Certain acceleration
+B) Low Speed                                                     D) Constant Speed
+ CamScanner
+
+===== PAGE 2 [ocr] =====
+Page 2 of 19
+Q.6      A simple pendulum length ‘L’ with bob of mass ‘'m’ is slightly displaced from its mean position
+so that it string makes an angle ‘8’ with vertical line as shown in the figure. Then bob of
+pendulum released. What will be the expression of torque with which the bob starts to move
+towards the mean position?
+g             |
+0
+»w\ mM
+A) mgl                                                             C0
+B) mgL sin 8                                                      D) mgL cos 6
+Q.7        The density of blood is:
+A) Less than water                                             C) Greater than water
+B) Nearly equal to water                                       D) Three times that of water
+Q.8      A monochromatic light of wavelength A’ is used to produce the diffraction pattern through a
+single slit of width X. Which one of the following represents the intensity distribution across the
+screen?
+A) [aA                                    Q) bie
+B) °                                          D) °
+Q.9        For interference of light waves to take place, the required condition is
+A) The path difference of the light waves from the two sources must be large
+B) The interfering waves must be non-coherent
+C) The light waves may come from different sources
+D) The light waves must come from two coherent sources
+Q.10       The property of bending of light around an obstacle and spreading of light waves into geometric
+shadow of an obstacle is called:
+A) Diffraction of Light                                        C) Quantization of Light
+B) Polarization of Light                                         D) Interference of Light
+Q.11      The normal human eye can focus a sharp image of an object on the eye if the object is located
+at certain distance called
+A) Least Point                                                   C) Far Point
+B) Near Point                                                   D) Distinct Point
+Q.12      A source of sound wave emits waves of frequency ‘f’, If ‘v’ is speed of sound waves, then what
+will be the wavelength of the waves
+v                                                           V = Ug
+A)                                                                QO —
+B) vf                                                                    D) (v —u,)f
+ CamScanner
+
+===== PAGE 3 [ocr] =====
+Page 3 of 19
+Q.13       The spectrum of a star's light is measured and the wavelength of one of the lines as the sodium’s
+line is found to be 589 nm. The same line has the wavelength of 497 nm when observed in the
+laboratory. This means the star is
+A) Moving away from the earth                               C) Stationary
+B) Moving towards the north                              D) Revolving around the planet
+Q.14      What is the period of mass spring system during SHM if the ratio of mass to spring constant is
+Va?
+A)                                                      C) 1m
+B)2w                                                       D)am
+Q.15      Waveform of SHM is given in figure. At what time /times displacement is equal to zero?
+B
+bd
+&
+E
+o
+=
+(=H
+7]
+Q a         T/4                              T
+D
+A) T/4 only                                                        C)0,T/4,3T/4and T
+B) 3T/4 only                                                        D)O0, T/2and T
+Q.16      A wire is stretched by a force which causes an extension. The energy is stored in it only when:
+A) The extension of wire is proportional to force applied
+B) The cross-section area of the wire remains constant
+C) The wire is not stretched beyond its elastic limit
+D) The weight of wire is negligible
+Q.17       Which statement is correct:
+A) Elasticity is that property of body which enables body to regain its original dimension
+B) Elasticity is that property of a body that does not allow it to return to its original shape
+C) Elasticity is that property of a body that allows it to retain its original shape and dimension after the stress
+is removed.
+D) Elasticity is that property of a body that obeys Hooke's law.
+Q.18      Which of the following is the expression of root mean square speed of a gas having n number
+of molecules contained in the container?
+   24 5:2         2
+Vic+ Vast Vy                                                   Vit Vat... + Vx
+A)   ple                                                     C)  [uth
+viZ+ vada + v2                                                    Vi+ Vat... + Vy
+B) L—                                                       p) “1
+Q.19      For a gas of volume V in its equilibrium state, if the pressure does change with time then total
+kinetic energy of gas is constant because
+A) Collisions between gas molecules occur                C) Collisions must be elastic
+B) Collisions between gas molecules occur linearly      D) Collisions must be inelastic
+Q.20       Which of the following is the proper way to study the sinusoidal waveform of the voltage?
+A) Voltage is connected to X input and the time base is switched off
+B) Voltage is connected to Y input and the time base is switched on
+C) Voltage is connected to Y input and the time base is switched off
+D) Voltage is connected to X input and the time base is switched on
+Q.21      Electron gun in cathode ray oscilloscope contains
+A) Filament, cathode, grid, anodes                      C) Emitter, base, collector
+B) Cathode, anode, capacitor, screen                    D) Resistance, capacitor, inductor
+ CamScanner
+
+===== PAGE 4 [ocr] =====
+Page 4 of 19
+Q.22      In which of the following, the change in internal energy is more?
+B
+i                D
+o
+o                                                 lo]
+vim) ——                                 Vim) —*
+A) In system A                                                  C) Cannot be predicted
+B) In system B                                             D) Change is zero in both. (both are cyclic)
+Q.23     Pressure volume graph of two systems 'A' and 'B' are plotted under isothermal and adiabatic
+conditions. Which of the following observation of graph represents the two systems?
+Isothermal
+Adiabatic                                                   Adiabatic
+A)                                                           9)
+Isothermal
+P                                                             P
+RE. —
+Isothermal
+REE. ——
+Adiabatic                                                                  Adiabatic
+Q
+B)                                                           D)
+Q.24      Which of the following curve is an isotherm?
+P                                                            P
+dd
+\')                                                            Vv
+A)                                                           0)
+|                                          Ny
+0              Vv                                                            m
+B)                                                           D)
+Q.25      If 2 A current passes through a resistor when connected to a certain battery. If the resistance
+is replaced by the double resistance, then the current will become
+A) 2A                                                           C)6A
+B)4 A                                                     D)1A
+Q.26      In Helium-Neon laser, population inversion of                  atoms is achieved which emit
+radiations, when they are stimulated to fall at lower level.
+A) Neon                                                        C) Helium and Neon
+B) Helium                                             D) Chromium
+ CamScanner
+
+===== PAGE 5 [ocr] =====
+Page 5 of 19
+Q.27      Three resistors each having value 'R' are connected as shown in figure. What is the equivalence
+resistance between 'X' and 'Y'?
+X                 R
+R
+R
+Y
+A) 3R                                                               C)R/3
+B) R                                                   D)R?
+Q.28       If the number of turns of a solenoid circular coil is doubled, but the current in the coil and radius
+of the coil remains same, then what will be the magnetic flux density produced by the coil?
+A) Magnetic flux density will be halved
+B) Magnetic flux density increases by different amount at different points
+C) Magnetic flux density remains unchanged
+D) Magnetic flux density will be doubled
+Q.29     Two long parallel wires Wire 1 and Wire 2 repel each other as shown in the figure. What could
+be the reasons?
+F
+Wire 1
+Wire 2
+F
+A) Both carry current in same direction                    C) Wire 1 has current, but Wire 2 has no current
+B) Both carry current in opposite direction                D) Wire 2 has current, Wire 1 has no current
+Q.30      The diagram shows a wire, carrying a current 'I', placed the poles of a magnet:
+In which direction does the force on the wire act?
+HEE Sa
+A) Upwards                                                      C) Towards the 'N' pole of the magnet
+B) Downwards                                                   D) Towards the 'S' pole of the magnet
+Q.31      Wavelength of X-rays is the order of:
+A) 10m                                                C) 108 m
+B) 10m                                                D) 100 m
+Q.32      Laser beam can be used to generate three-dimensional image of object in a process called:
+A) Computed technology                                      C) Holography
+B) Computed tomography                                D) Computerized axial tomography
+Q.33       Which of the following is true for Lasers?
+A) Electrons are emitted                                       C) Coherent monochromatic light is emitted
+B) Stimulated emission of electrons is needed           D) There is a population inversion of photons
+ CamScanner
+
+===== PAGE 6 [ocr] =====
+Page 6 of 19
+Q.34      Three resistors of resistance Ri, Rz and Rs are connected as shown in figure. Equivalence
+resistance is:
+R2
+Ri
+X                                                         Y
+Rs
+RiRy+ RyR3+ RR,
+A) Ry+R,+R;                                     0         Ri+ R,
+Ri+ R+ R                                              Ri Rz2 R
+B)   1+ Ro+ R3                                        D)   1 R2 R3
+Q.35      What is meant by spontaneous emission of electrons in solids?
+A) Electrons being emitted by the solids through photoelectric effect when irradiated with electromagnetic
+radiation
+B) Incident electrons colliding with electrons in solids and releasing doubling the number of incident electrons
+C) Electrons in solids are emitted without any external stimulus through radiation
+D) Excited electrons going back to lower energy states immediately by releasing energy.
+Q.36       When electrons lose all their kinetic energy in the first collision, the entire kinetic appears as an
+X-ray photon of energy:
+hc
+A) KEE =eV                                               C)KE=—
+ha,                                                                  8
+B)KE=="                                HME
+Q.37      The characteristic X-ray spectrum is due to:
+A) The absorption of neutrons by target material        C) The bombardment of target material by electrons
+B) The bombardment of target material by protons ~~ D) The bombardment of target material by alpha
+particles
+Q.38      Ionizing capability of gamma rays is:
+A) Equal to alpha and beta particle                       C) Less than both alpha and beta particles
+B) Less than alpha but greater than beta particles      D) Less than beta but greater than alpha particles
+Q.39      Half-life of a radioactive element is:
+A) Inversely proportional to square of decay constant C) Directly proportional to decay constant
+B) Directly proportional to square of decay constant  D) Inversely proportional to decay constant
+Q.40      The transformation of a neutron into proton in the nucleus gives rise to emission of:
+A) Beta particles                                         C) Gamma partides
+B) Alpha particles                                           D) X-rays
+Q.41     The ratio of the rate of decay of a parent atom to the number of radioactive nuclei present at
+that time is equal to:
+A) Half-life of radioactive element                            C) Decay constant of radioactive element
+B) Mean life                                                       D) Activity if radioactive element
+Q.42      Which one of the following particle is emitted as a result of nuclear reaction?
+Ra226  I  Rn222
+A) Beta                                                   C) Gamma rays
+B) Alpha                                                          D) One alpha and one beta
+Q.43      Which of following is used to estimate the circulation of blood in a patient?
+A) Carbon-14                                                        C) Phosphorus-32
+B) Carbon-12                                                       D) Sodium-24
+Q.44      For the radiotherapy of a patient, it is required to double the absorbed dose in gray. What step
+must be taken?
+A) Energy must be quadrated                               C) Energy must be raised four times
+B) Energy must be halved                                 D) Energy must be doubled
+ CamScanner
+
+===== PAGE 7 [ocr] =====
+Page 7 of 19
+Q.45       In mass spectrometer, detector or collector measures the:
+A) Masses of isotopes                                         C) Relative abundances of isotopes
+B) Percentages of isotopes                                     D) Mass numbers of isotopes
+Q.46       How many 'Cl' (chlorine) atoms are in two moles of chlorine?
+A) 2 x 6.02 x 102 atoms                         C) 2 x 10% atoms
+B) 35.5 x 6.02 x 10% atoms                        D) 2 x 6.02 x 10% atoms
+Q.47      Melting point of water is higher than petrol, because intermolecular forces in water are:
+A) Weaker than petrol                                     C) Same as in petrol
+B) Stronger than petrol                                D) Negligible
+Q.48       DNA molecule is double stranded, in which two chains of DNA are twisted around each other by:
+A) Hydrogen bonds                                         C) Covalent bonds
+B) Vander Waal's force                                          D) Dative bonds
+Q.49      The elements for which the value of ionization energy is low, can:
+A) Gain electrons readily                                       C) Loss electrons less readily
+B) Gains electron with difficulty                              D) Lose electrons readily
+Q.50      The nature of cathode rays in discharge tube:
+A) Depends on the nature of gas taken in the discharge tube
+B) Depends upon the nature of cathode in discharge tube
+C) Is independent of the nature pf the gas in discharge tube
+D) Depends upon the nature of anode in the discharge tube
+Q.51      The ability of an atom in a covalent bond to attract the bonding electrons is called:
+A) Ionization energy                                       C) Electronegativity
+B) Ionic bond energy                                        D) Electron affinity
+Q.52       The paramagnetic character of a substance is due to:
+A) Bond pairs of electrons                                   C) Unpaired electrons in atom or molecule
+B) Lone pairs of electrons                                     D) Paired electrons in valence shells of electrons
+Q.53       Lattice energy of an ionic crystal is the enthalpy of:
+A) Combustion                                                C) Dissolution
+B) Dissociation                                              D) Formation
+Q.54      In standard enthalpy of atomization, heat of the surrounding:
+A) Remains unchanged                                         C) Increases than decreases
+B) Increases                                                D) Decreases
+Q.55      Mole fraction of any compound us the ratio of moles of all components in a:
+A) Compound                                               C) Molecule
+B) Solution                                                          D) Solid
+Q.56       Molarity is defined as the number of moles of any substance dissolved:
+A) Per dm? of water                                             C) Per m3 of water
+B) In one gram of water                                       D) In 100 ml of water
+Q.57      In electrolytic cell, a salt bridge is used in order to:
+A) Pass the electric current                                  C) Mix solution of two half cells
+B) Prevent the flow of ions                                    D) Allow movement of ions b/w two half cells
+Q.58      In all oxidation reactions, atoms of an element in a chemical species lose electrons and increase
+their:
+A) Oxidation states                                        C) Electrode
+B) Reductions                                              D) Negative charges
+Q.59      In 'AgCl' solution. Some salt of NaCl is added, 'AgCl' will be precipitated due to:
+A) Solubility                                                      C) Unsaturation effect
+B) Electrolyte                                            D) Common ion effect
+ CamScanner
+
+===== PAGE 8 [ocr] =====
+Page 8 of 19
+Q.60      ‘Ka’ for an acid is higher, the stronger is the acid; relate the strength an acid with ‘pKa’
+A) Higher pKa, weaker the acid                           C) pKa has no relation with acid strength
+B) Lower pKa, stronger the acid                          D) Both A and B
+Q.61      It is experimentally found that a catalyst is used to:
+A) Lower the activation energy                               C) Lower the pH
+B) Increase the activation energy                          D) Decrease the temp of the reaction
+Q.62    According to collision theory of bimolecular reaction sin gas phase, the minimum amount of
+energy required for an effective collision is known as:
+A) Heat of reaction                                         C) Has no effect on the reaction
+B) Rate of reaction                                              D) Energy of activation
+Q.63    Carbon exists as allotropes, which are different crystalline or molecular forms of the same
+substance. Graphite and diamond are allotropes of carbon. Diamond is a non-conductor whereas
+graphite is a good conductor because:
+A) Graphite has a layered structure                         C) In graphite one of valence electron is free to move
+B) In graphite, all valence electrons are tetrahedrally D) Graphite is soft and greasy
+bound
+Q.64      The diagram below is a plot of melting points of elements of second period against
+their atomic numbers. Lithium and fluorine are placed at the extreme ends of the plot,
+on the basis of melting points where will you place Carbon among the empty slots
+on the plot?
+           ®
+@
+Melting Point
+@        @       ®
+[a]      —
+Atomic No.   LN
+A) 1                                                        C)4
+B) 2                                                        D)3
+Q.65      When elements of group II-A (alkaline earth metals) are exposed to air, they quickly
+become coated with a layer of oxide. What is the purpose of this oxide layer?
+A) The oxide layer exposes the metal to Atmospheric attack
+B) The oxide layer increases the reactivity of metal
+C) The oxide layer protects the metal from further atmospheric attack
+D) The oxide layer gives the metal a shiny silvery appearance
+Q.66      In silicon dioxide each silicon atom is tetrahedrally bonded to four oxygen atoms and
+each oxygen atom is bonded to two silicon atoms. The ratio of silicon to oxygen atoms is:
+A) 2:2                                                      C) 2:1
+B) 1:2                                                 D) 1:4
+Q.67      Hydrogenation of unsaturated oils is done by using:
+A) Finally divided nickel                                   C) Vanadium pentaoxide
+B) Finally divided iron                                         D) Copper
+Q.68        Pick the correct statement:
+A) Chelates are usually more stable than ordinary       C) Monodentate ligands form the chelates
+complexes
+B) Ordinary complexes are more stable than chelates D) Chelates have no ring structures
+Q.69      In contact process, the catalyst used for the conversion of Sulphur dioxide to Sulphur trioxide
+is:
+A) Magnesium oxide                                        C) Silicon dioxide
+B) Aluminum oxide                                              D) Vanadium pentoxide
+ CamScanner
+
+===== PAGE 9 [ocr] =====
+Page 9 of 19
+Q.70      The unpolluted natural rain water is slightly acidic due to the reaction of rain water
+with:
+A) Sulphur dioxide                                            C) Carbon dioxide
+B) Oxides of nitrogen                                         D) Hydrogen present in air
+Q.71      In the Haber's process for the manufacturing of ammonia, nitrogen is taken from:
+A) Proteins occurring in living bodies                       C) Air
+B) Ammonium salts obtained industrially                D) Mineral containing nitrates
+Q.72      In comparison with oxygen gas, a strong triple bond is present between two nitrogen
+atoms in a molecule and therefore nitrogen gas is:
+A) Highly reactive gas                                          C) Very less reactive gas
+B) Completely inert like noble gases                        D) Moderately reactive gas
+Q.73      The compound with an atom, which has unshared pair of electrons is called:
+A) Nucleophile                                              C) Protophile
+B) Electrophile                                                    D) None of the above
+Q.74      1-chloropropane and 2-chlorpropane are isomers of each other, the type of isomerism in these
+two is called:
+A) Cis-trans isomerism                                        C) Position isomerism
+B) Chain isomerism                                         D) Functional group isomerism
+Q.75       Benzene in the presence of AICI: produces acetophenone when reacts with:
+A) Acetyl chloride                                         C) Ethyl benzene
+B) Acetic acid                                                      D) Ethanoic add
+Q.76     The substitution of a '-H' by '-NO2' group in benzene is called:
+A) Nitration                                                      C) Sulphonation
+B) Ammunolusis                                                    D) Reduction of benzene
+Q.77      When purely alcoholic solution of sodium/potassium hydroxide and halogenoalkanes are
+reacted an alkene is formed, what is the mechanism of reaction?
+A) Elimination                                               C) Debromination
+B) Dehydration                                                     D) Reduction of benzene
+Q.78      The organic compound carbon tetrachloride is used as:
+A) Lubricant                                                     C) Oxidant
+B) Solvent                                                          D) Plastic
+Q.79      An alcohol is converted to an aldehyde with same number of carbon atoms as that of alcohol in
+the presence of K2Cr207/H25S04 the alcohol is:
+A) CH3CI(CH).0H                                                 C) (CH3);:COH
+B) CHiCH.CH20H                                                 D) (CH3);CHOH
+Q.80      Which of the following is a secondary alcohol?
+H3C—CH—CH                                             H3C—CH —CH,—O0H
+A)          CH;                                               0)         CHj
+gH
+H3C—CH—CH,;—C——CH3
+B) H3C—CH,—CH,—OH                                      D)          CH3            OH
+Q.81      Which enzyme is involved in the fermentation of glucose:
+A) Zymase                                                         C) Urease
+B) Invertase                                                       D) Diastase
+Q.82      Relative acidic strength of alcohol, phenol, water and carboxylic acid is:
+A) Carboxylic acid > Alcohol > Phenol > Water         C) Phenol > Carboxylic acid > Alcohol > Water
+B) Carboxylic acid > Phenol > Water > Alcohol         D) Water > Alcohol > Phenol > Carboxylic acid
+ CamScanner
+
+===== PAGE 10 [ocr] =====
+Page 10 of 19
+Q.83      Consider the following reaction:
+R—CHO + 2[Ag(NH3)2]JOH —— R—COONH4 + 2Ag + 2NHs + H20
+This reaction represents one of the following tests.
+A) Fehling test                                                 C) Ninhydrin test
+B) Benedict test                                                    D) Tollens test
+Q.84      In the below reaction, the nucleophile is:
+OH
+HCHO + HON ————» |
+H,C—CN
+A) CN—                                                             C)d
+B) HCI                                                               D) OH
+Q.85      Which one of the following compound belongs to the homologous series of aldehydes?
+0                                                                    0
+A) H—C—C                                        C)H—C—H
+I             I
+Q.86    CHsCOOH +PCls —» ?
+The products of the above reaction are:
+A) CH3;COI + POCl; + HCI                             C) CHsCl + POCl; + HO
+B) CHiCOIl + POCI: + HA                              D) CH:COQ + POCl3 + Hz
+Q.87      CHsCN + HCI —» A + B (in the presence of water)
+In the above reaction, A and B are:
+A) Acetic acid and acid amide                                C) Acetic acid and methyl chloride
+B) Acetic acd and ammonia                               D) Acetic acid and ammonium chloride
+Q.88      Consider the following reaction:
+CH3;COOH + Mg (metal) ——» 7?
+What product will form?
+A) Magnesium formate                                    C) Magnesium ion
+B) Magnesium acetate                                          D) Carboxylate ion
+Q.89      The —NH—CO is called:
+A) Amide group                                                   C) Protein linkage
+B) Amino group                                                 D) Peptide linkage
+Q.90      Which one of the following is an alpha amino acid?
+H3C—CH—COOH                                              H3C—CH—CH—COOH
+A)           NH»                                                    C)          NH;
+|                                                                  H
+|
+a TR                                          FgC=t——gi—Cily
+B)          HaC——NH;                                          py HOOC NH;
+Q.91      Which of the following has an amino R-group?
+A) Lysine                                                     C) Valine
+B) Proline                                                       D) Alanine
+Q.92      At intermediate value of pH, amino acids form Zwitter ions containing:
+A) —N*H3 and COO—                                      C) —N*Hs; and COOH
+B) —NHi and COO—                                          D) —NH3 and COOH
+Q.93      When hexane dioic acid is heated with hexamethylene diamine, the compound formed is:
+A) Polypeptide                                               C) Ester
+B) Addition polymer                                           D) Nylon 6,6
+ CamScanner
+
+===== PAGE 11 [ocr] =====
+Page 11 of 19
+Q.94      A polymer in which the number of amino acid residue is greater than 100 or molecular mass is
+greater than 1000, is known as:
+A) Protein                                                    C) Dipeptide
+B) Polypeptide                                                              D) Tripeptide
+Q.95      Aspartic acid is an acidic amino acid, which has chemical formula:
+H3C—CH—COOH                                         H3C—CH—CH;—COOH
+Pel yr —SRl                                     HC—{e==CH-—CoaH
+Q.96      Glucose and fructose are common examples of:
+A) Pentoses                                               C) Heptoses
+B) Hexoses                                                   D) Butoses
+Q.97      The reaction between fats and caustic soda is called:
+A) Hydrogenolysis                                                  C) Carboxylation
+B) Fermentation                                             D) Saponification
+Q.98      Macromolecules are described as large molecules built up from small repeating units known as:
+A) Monomers                                             C) Metameres
+B) Isomers                                                          D) Tautomer
+Q.99       Polyvinyl chloride is an example of:
+A) Addition polymer                                           C) Biopolymer
+B) Condensation polymer                                  D) Thermosetting polymer
+Q.100 Terylene, a polyester is an example of:
+A) Biopolymer                                               C) Condensation polymer
+B) Lipids                                              D) Addition polymer
+Q.101 The suspected liver carcinogen which also has negative reproduction and developmental effect
+on humans is:
+A) lodoform                                                           C) Tropoform
+B) Bromoform                                                  D) Chloroform
+Q.102 Peroxyacetyl nitrate is an irritant to human beings and it effects:
+A) Nose                                                        C) Ears
+B) Stomach                                                  D) Eyes
+Q.103 She managed to                    a ticket for the cricket match.
+A) Procure                                                  C) Improvise
+B) Obscure                                                      D) Preclude
+Q.104 Things have got out of hand; we must take stepsto__________ the situation
+A) Rectify                                                   C) Purify
+B) Pacify                                              D) Testify
+Q.105 George Orwell's animal farm isa stinging____ on the Russian revolution
+A) Myth                                               C) Fallacy
+B) Satire                                                             D) Legend
+Q.106 All the           and ceremony of the royal wedding was telecast on the national television
+circuit.
+A) Festival                                                      C) Pomp
+B) Romp                                                    D) Happiness
+ CamScanner
+
+===== PAGE 12 [ocr] =====
+Page 12 of 19
+——> SPOT THE ERROR: In the following sentences, some segments of each sentence are
+underlined. Your task is to identify that underlined segment of the sentence, which
+contains the mistake that needs to be corrected. Fill the Circle corresponding to that
+letter under the segment in the MCQ Response From.
+Q.107 The patients blood analysis shows that there is a big number of amorphous cells which are quiet unidentifiable.
+A)                                                                   B)                         C)          D)
+Q.108 The palice, in their investigation, used coercive measure to get favorable statement from the accused.
+A) B)                                  0)         D)
+Q.109 Your argument is simply abstruse as there is no clarity of thought and coherence in ideas and it also lack vision.
+A)                                                B)                               0)                       D)
+Q.110 The workers were [aising much hue and cry when their demands were turned gway.
+A)        B)                                     0)                       D)
+Q.111 The disease is uncurable without the judicious use of antibiotics.
+A)           B)             CQ D)
+Q.112 The younger sister hopes to emulate her elder sister's sporting achievement as she is putting up hectic effort.
+A)                           B)                        0)                            D)
+—   In each of the following question, four alternative sentences are given.
+Choose the CORRECT one and fill the Circle corresponding to that letter in the
+MCQ Response Form.
+Q.113
+A) The government should accrue taxes for strengthen the economy of the country.
+B) The government should accrue taxes in strengthen the economy of the country.
+C) The government should accrue taxes to strengthen the economy of the country.
+D) The government should accrue taxes by strengthen the economy of the country.
+Q.114
+A) Foreign trade have assumed greater importance in recent years.
+B) Foreign trade is assumed greater importance in recent years.
+C) Foreign trade has assumed greater importance in recent years.
+D) Foreign trade shall assumed greater importance in recent years.
+Q.115
+A) The space procgramme has been battered in bureaucratic wrangling.
+B) The space programme has been battered into bureaucratic wrangling.
+C) The space preagramme has been battered by bureaucratic wrangling.
+D) The space programme has been battered to bureaucratic wrangling.
+Q.116
+A) He will has to deal with the problem by showing adroitness.
+B) He will have to deal with the problem by showing adroitness.
+C) He will had to deal with the problem by showing adroitness.
+D) He will having to deal with the problem by showing adroitness.
+Q.117
+A) He does possesses altruistic behavior.                  C) He does possessing altruistic behavior.
+B) He does possess altruistic behavior.                     D) He does possessed altruistic behavior.
+Q.118
+A) He has great affinity in nature.                            C) He has great affinity by nature.
+B) He has great affinity with nature.                        D) He has great affinity at nature.
+Q.119
+A) He stands on arms akimbo.                               C) He stands with arms akimbo.
+B) He stands to arms akimbo.                                D) He stands through arms akimbo.
+ CamScanner
+
+===== PAGE 13 [ocr] =====
+Page 13 of 19
+Q.120
+A) An amorphous mass of cells are difficult to understand.
+B) An amorphous mass of cells were difficult to understand.
+C) An amorphous mass of cells had difficult to understand.
+D) An amorphous mass of cells is difficult to understand.
+Q.121
+A) He is suffering to anaphylactic shock.                   C) He is suffering from anaphylactic shock.
+B) He is suffering in anaphylactic shock.                     D) He is suffering into anaphylactic shock.
+Q.122
+A) If you had asked him, he would had accepted the offer with alacrity.
+B) If you had asked him, he would have being accepted the offer with alacrity.
+C) If you had asked him, he would have accepted the offer with alacrity.
+D) If you had asked him, he would been accepted the offer with alacrity.
+t——> In each of the following question, four alternative meanings of a word are
+given. You have to select the NEAREST CORRECT MEANING of the given word
+and fill the appropriate Circle on the MCQ Response Form.
+Q.123 MUSE
+A) Wander                                                         C) Robust
+B) Fonder                                                  D) Ponder
+Q.124 FECKLESS
+A) Useless                                                     C) Dauntless
+B) Careless                                                    D) Fearless
+Q.125 MOSAIC
+A) Pattern                                                        C) Ordinary
+B) Mortal                                                   D) Musical
+Q.126 INSCRUTABLE
+A) Immoral                                                    C) Enigmatic
+B) Unethical                                                   D) Unaccountable
+Q.127 JUXTAPOSE
+A) Justify                                                     C) Expose
+B) Compare                                                            D) Jettison
+Q.128 LACERATING
+A) Landing                                                         C) Flagging
+B) Tearing                                                         D) Lactating
+Q.129 EMPATHY
+A) Fictitious                                                      C) Ability
+B) Facility                                                  D) Felicity
+Q.130 EVANESCENT
+A) Evident                                                     C) Event
+B) Permanent                                                 D) transitory
+Q.131 SIDLE
+A) Sneak                                                     C) Sledge
+B) Sift                                                         D) Sieve
+Q.132 DISSONANCE
+A) Inconsistency                                              C) Perceptible
+B) Expansion                                                  D) WrapPart
+ CamScanner
+
+===== PAGE 14 [ocr] =====
+Page 14 of 19
+Q.133 When chromosomes uncoil, the nucleoli are reformed and two nuclei are the two poles of the
+cell; stage is known as
+A) Prophase                                                       C) Telophase
+B) Metaphase                                                     D) Anaphase
+Q.134 Mental retardation, short stature, broad face and squint eyes are the symptoms of
+A) Down's syndrome                                            C) Turner's syndrome
+B) Klinefelter's syndrome                                       D) XYZ syndrome
+Q.135 Chiasmata formation takes place during the process which is known as
+A) Crossing Over                                          C) Pairing
+B) Attachment                                                    D) Leptotene
+Q.136 Healing of a wound and repair is the phenomenon which takes place by the process of
+A) Mitosis                                                   C) Cell Growth
+B) Meiosis                                                        D) Mitosis & Meiosis
+Q.137 Which one of the following is the main cause of cancer?
+A) Mutation                                                   C) Regulated Mitosis
+B) Controlled Cell Division                             D) Haploid Division
+Q.138 The covalent bond formed between two monosaccharides is called
+A) Glycosidic Bond                                            C) Peptide Bond
+B) Hydrogen Band                                           D) Disulphide
+Q.139 The bond formed between glucose and fructose form sucrose is
+A) 1,4 Glycosidic Linkage                                     C) 1,6 Glycosidic Linkage
+B) 1,2 Glycosidic Linkage                                    D) 1,3 Glycosidic Linkage
+Q.140 In an amino acid in which the R-group is H, its name will be
+A) Alanine                                                       C) Leucine
+B) Glycine                                                               D) Valine
+Q.141 Fatty acid are the organic compounds containing hydrogen, oxygen and one of the following are
+A) COOH                                                          C) Acyl
+B) —NH:                                                                  D) Sucrose
+Q.142 Posomes are used in gene therapy against
+A) Hypercholesterolemia                                       C) Cystic Fibrosis
+B) Coronary Artery Angioplasty                                 D) Severe Combined Immunodeficiency Syndrome
+(SCID)
+Q.143 Genetically engineered cells are introduced into bone marrow cells in the treatment of
+A) Hypercholesterolemia                                       C) Cystic Fibrosis
+B) Severe Combined Immunodeficiency Syndrome      D) Coronary Artery Angioplasty
+(SCID)
+Q.144 Which one of the following is depleting and causing thinning of ozone?
+A) Chlorine                                                        C) Chlorofluorocarbon
+B) Bromine                                                    D) Carbon
+Q.145 The typical environment of a particular organism population community is called
+A) Niche                                                     C) Habitat
+B) Ecosystem                                                  D) Biosphere
+Q.146. Excessive enrichment of water with nutrients by human activity by which large amount of living
+organic matter grows is called
+A) Archeotrophication                                         C) Enrichment
+B) Eutrophication                                                          D) Low Trophication
+ CamScanner
+
+===== PAGE 15 [ocr] =====
+Page 15 of 19
+Q.147 In an ecosystem, mycorrhizae is an example of
+A) Symbiosis                                                        C) Commensalism
+B) Predation                                                D) Parasitism
+Q.148 Successive stages of eating and being eaten by which recycling of materials and flow of energy
+takes place is called
+A) Food Chain                                              C) Trophic Level
+B) Food Web                                              D) Food Link
+Q.149 The sex of individuals of next generation always depends on one of the parents who is
+A) Heterogametic                                                   C) Isogametic
+B) Homogametic                                           D) Isomorphic
+Q.150 Which of the following will be hemophilic?
+A) XHxh                                                             C) X"y
+B) XHx"                                                             D) XHY
+Q. 151 Which of the following is an example of X-linked recessive trait in humans?
+A) Hypophaospatemic Rickets                                    C) Baldness
+B) Colour Blindness                                               D) Beard Growth
+Q.152 Which trait in human in an example of multiple alleles?
+A) Eye Colour                                                  C) ABO-Blood Group
+B) Skin Colour                                                   D) Rh-Blood Group
+Q.153 When a gene pair at one locus interacts with another gene at another locus, the interaction is
+called
+A) Dominance                                                  C) Pleiotropy
+B) Multiple Alleles                                          D) Epistasis
+Q.154 The combination of a pentose sugar with a base result in a compound is known as
+A) Nucleotide                                                           C) Nucleic Add
+B) Nucleoside                                          D) Polynucleotide
+Q.155 An enzyme and substrate reacts through a special feature or site present in enzyme:
+A) Building Site                                           C) Catalyst Site
+B) Active Site                                               D) Inhibition Site
+Q.156 The non-protein part of enzyme which is covalently and permanently bonded is called
+A) Prosthetic Group                                                C) Co-Enzyme
+B) Co-Factor                                                  D) Activator
+Q.157 One of the pyrimidine bases is absent in DNA
+A) Uracil                                                            C) Cytosine
+B) Thymine                                                            D) Adenine
+Q.158 Enzymes increase the rate of reaction by
+A) Increasing Temperature                                  C) Decreasing Activation Energy
+B) Decreasing pH                                           D) Increasing Activation Energy
+Q.159 Which one of the following diseases caused by enveloped RNA virus and spread in epidemic
+form?
+A) Influenza                                                 C) Polio
+B) Herpes Simplex                                          D) Small Pox
+Q.160 The structure which contains the gene for drug resistance bacteria are
+A) Nucleoids                                                   C) Chromatin Bodies
+B) Mesosomes                                             D) Plasmids
+Q.161 Antibiotics that kill microbes immediately are called
+A) Microbistatic                                                     C) Biostatic
+B) Microbicidal                                                D) Chemotherapeutic
+ CamScanner
+
+===== PAGE 16 [ocr] =====
+Page 16 of 19
+Q.162 Which one of the following fungi causes vaginal thrush?
+A) Candida                                                          C) Tortula
+B) Aspergillus                                                 D) Penicillium
+Q.163 Body cavity of round worms is called
+A) Pseudocoelom                                            C) Acocelom
+B) Coelom                                                   D) Enteron
+Q.164 Fasciola is endoparasite of
+A) Colon                                                     C) Small Intestine
+B) Liver                                                       D) Bile Duct
+Q.165 Trypanosoma is transmitted in human beings by
+A) Plasmodium                                               C) House Fly
+B) Anopheles                                                 D) Tsetse Fly
+Q.166 The nervous system develops from which of the following layer during embryonic development
+of animals
+A) Mesoderm                                               C) Endoderm
+B) Ectoderm                                             D) Mesoderm and Endoderm
+Q.167 Endosperm is formed as a result of
+A) Pollination                                              C) Double Fertilization
+B) Self-Pollination                                                D) Cross Pollination
+Q.168 Which of the following enzyme is released in an inactive form
+A) Amylase                                                  C) Enterokinase
+B) Lipase                                                   D) Pepsin
+Q.169 Which of the following hormones stimulate the secretion of pancreatic juice from pancreas in
+liver?
+A) Secretin                                                    C) Gastrin
+B) Pepsinogen                                               D) Both Gastrin and Secretin
+Q.170 In large intestine, vitamin k is formed by the activity of
+A) Symbiotic Bacteria                                        C) Parasitic Bacteria
+B) Obligate Bacteria                                        D) Facultative Bacteria
+Q.171 During swallowing of food which structure close nasal opening?
+A) Hard Palate                                       C) Epiglottis
+B) Soft Palate                                                D) Larynx
+Q.172 The right atrium of the heart usually receives the
+A) Deoxygenated Blood                                    C) Filtered Blood
+B) Oxygenated Blood                                  D) Non-Filtered Blood
+Q.173 The largest lymph duct called thoracic lymph duct drains into
+A) Subclavian Vein                                                  C) Pulmonary Vein
+B) Renal Vein                                                        D) Hepatic Portal Vein
+Q.174 Which protein plays a major role in maintaining osmotic balance?
+A) Albumin                                                        C) Fibrinogen
+B) Globulin                                                     D) Prothrombin
+Q.175 The type of agranulocytes which stays in blood for a few hours and then enters tissues and
+become macrophages are
+A) Lymphocytes                                           C) Eosinophils
+B) Monocyte                                                D) Basophils
+Q.176 Reabsorption of water by counter current multiplier mechanism takes place at
+A) Proximal Tubule                                    C) Collecting Duct
+B) Distal Tubule                                                  D) Loop of Henle
+ CamScanner
+
+===== PAGE 17 [ocr] =====
+Page 17 of 19
+Q.177 Antiduretic hormone helps in reabsorption of water by changing permeability of
+A) Proximal Tubule                                          C) Collecting Duct
+B) Distal Tubule                                             D) Loop of Henle
+Q.178 During peritoneal dialysis, dialysis fluid is introduced into which part of human body?
+A) Liver                                                          C) Kidney
+B) Abdomen                                                     D) Pancreas
+Q.179 Aldosterone helps in conservation or active absorption of
+A) Sodium                                                    C) Potassium
+B) Calcium                                                   D) Bicarbonate Ions
+Q.180 Maximum reabsorption takes place in which part of the nephron?
+A) Distal Tubule                                             C) Cortical Tissue
+B) Villi                                                             D) Proximal Tubule
+Q.181 Over-activity of sympathetic nervous system causes
+A) Disturbance of Vision                                   C) Decrease in Blood Pressure
+B) Constipation                                             D) Increase in Heart Rate
+Q.182 Which structures respond when they are stimulated by impulse coming through motor neuron?
+A) Receptors                                                 C) Effectors
+B) Responses                                                D) Transduction
+Q.183 Respiratory center is located in
+A) Cerebrum                                                        C) Medulla
+B) Cerebellum                                                   D) Hypothalamus
+Q.184 A neurological condition characterized by involuntary tremors, diminished motor activity and
+rigidity is called
+A) Epilepsy                                                  C) Alzheimer’s Disease
+B) Parkinson's Disease                                     D) Cerebullar Tumours
+Q.185 A type of cell in human testes which produces testosterone is called
+A) Interstitial Cells                                             C) Sertoli Cells
+B) Germ Cells                                                    D) Spermatocytes
+Q.186 Breakdown of endometrium during menstruation is due to
+A) Increase in Level of LH                                    C) Increase in Level of Progesterone
+B) Decrease in Level of Progesterone                     D) Increase in Level of Oestrogen
+Q.187 Oogonia are produced in the germ cells
+A) Both Uterus and Cervix                                   C) Uterus
+B) Cervix                                                             D) Ovary
+Q.188 Which of the following diseases can be prevented through vaccination?
+A) AIDS and Cancer                                            C) Typhoid and Cancer
+B) Malaria and AIDS                                       D) Measles and Mumps
+Q.189 Newly produced cells/individuals which are identical in each other are known as
+A) Genetically Modified                                         C) Transgenic Bacteria
+B) Transgenic Animals                                                D) Clones
+Q.190 Which of the following is a blood borne disease?
+A) Hepatitis                                                  C) Influenza
+B) Cholera                                                           D) Candidiasis
+Q.191 The control of pest has traditionally meant regulation by natural enemies, predators, parasites
+and pathogens. This type of control is known as
+A) Cultural Control                                                     C) Pesticides Control
+B) Biological Control                                           D) Insecticddes Control
+ CamScanner
+
+===== PAGE 18 [ocr] =====
+Page 18 of 19
+Q.192 Which of the following organelles is concerned with the cell secretion
+A) Ribosomes                                                 C) Lysosomes
+B) Golgi Apparatus                                             D) Mitochondria
+Q.193 Which of the following contains peptidoglycan cell wall?
+A) Penicillium                                                    C) Adiantum
+B) Bacterium                                               D) Polytrichum
+Q.194 The inner membrane of mitochondria is folded to form finger like structure called
+A) Cristae                                                      C) Matrix
+B) Vesicle                                                          D) Cisternae
+Q.195 Interior of chloroplast is divided into heterogeneous structure, embedded in the matrix known as
+A) Grana                                                               C) Thylakoids
+B) Stroma                                                      D) Cisternae
+Q.196 In which phase of the cell division the metabolic activity of the nucleus is high?
+A) Mitosis                                                      C) Meiosis
+B) Interphase                                               D) Cell Cycle
+Q.197 Luteinizing hormone triggers
+A) Cessation of Oogenesis                                  C) Ovulation
+B) Breakdown of Oocyte                                        D) Development of Zygote
+Q.198 Syphilis is a sexually transmitted disease which is caused by
+A) HIV / AIDS                                                   C) Treponema Pallidum
+B) Pseudomonas Pyogenes                                    D) Neisseria
+Q.199 Muscle is made up of many cells which are referred to as
+A) Myofilaments                                              C) Sarcolemma
+B) Myofibrils                                                       D) Muscles Fiber
+Q.200 The length of myofibril from one Z-band to the next is known as
+A) Sarcomere                                                 C) Sarcoplasm
+B) Sarcolemma                                              D) Muscle Fiber
+Q.201 Calcium ions released during a muscle fiber contraction attach with
+A) Myosin                                                                            C) Tropomyasin
+B) Actin                                                                  D) Troponin
+Q.202 A muscle condition resulting from the accumulation of lactic acid and ionic imbalance is:
+A) Tetany                                                                   C) Cramp
+B) Muscle Fatigue                                         D) Tetanus
+Q.203 The pigment which stores oxygen in muscles is
+A) Hemoglobin                                                C) Myosin
+B) Myoglobin                                                  D) Actinomyosin
+Q.204 Neurosecretory cells are present in which part of brain
+A) Hypothalamus                                             C) Pons
+B) Midbrain                                                    D) Cerebellum
+Q.205 Which of the following is the function of glucagon hormone?
+A) Glycogen to Glucose                                      C) Glucose to Lipids
+B) Glucose to Glycogen                                    D) Glucose to Proteins
+Q.206 Addison's disease is caused due to destruction of
+A) Adrenal Cortex                                            C) Adrenal Medulla
+B) Pituitary Adrenal Axis                                        D) Hypothalamus
+Q.207 Which group of hormones is made up of amino acids and their derivatives?
+A) Vasopressin and ADH                                      C) Osterogen and Testosterone
+B) Epinephrine and Non-Epinephrine                    D) Insulin and Glucagon
+ CamScanner
+
+===== PAGE 19 [ocr] =====
+Page 19 of 19
+Q.208 Thymus gland is involved in maturation of
+A) Platelets                                                     C) Eosinophils
+B) B-Lymphocytes                                     D) T-Lymphocytes
+Q.209 In passive immunity which of the following component are injected into blood
+A) Antigens                                                         C) Serum
+B) Immunogens                                            D) Immunoglobulins
+Q.210 Mucous membranes are part of body defense system and they offer
+A) Physical Barriers                                               C) Chemical Barriers
+B) Mechanical Barriers                                 D) Biological Barriers
+Q.211 Immediate protection is obtained from
+A) Passive Immunity                                      C) Vaccination
+B) Active Immunity                                              D) Natural Activity Immunity
+Q.212 The immunity in which T-cells recognize the antigens or micro-organisms is known as
+A) Tissue Grafting                                         C) Cell Mediated Immunity / Response
+B) Phagocytosis                                             D) Hormonal Immunity / Response
+Q.213 Oxidative phosphorylation, synthesis of ATP in the presence of oxygen occurs in:
+A) All Types of Cells                                                C) All Primitive Cells
+B) All Anaerobic Cells                                            D) All Aerobic Cells
+Q.214 Glycolysis is the breakdown of glucose into two molecules of
+A) Glycerate                                                        C) Pyruvate
+B) Lactic Acid                                                         D) Sucdnic Aad
+Q.215 Before entering Krebs's cycle, the pyruvate is first decarboxylated and oxidized into
+A) Alpha Ketoglutaric Acid                                         C) Glyceric Acid
+B) Citric Add                                                            D) Acetic Acid
+Q.216 Some electron from the second primary acceptor may pass back to chlorophyll molecules by
+electron carrier system, yielding ATP. This process is called
+A) Phosphorylation                                               C) Non-Cydic Phosphorylation
+B) Photophosphorylation                                        D) Cyclic Phosphorylation
+Q.217 Z-scheme is used for
+A) Non-Cyclic Photophospharylation                       C) Both Cyclic and Non-Cydic Phaotophosphorylation
+B) Cyclic Photophosphorylation                           D) Oxidative Phosphorylation
+Q.218 The common vectors used in recombinant DNA technology are
+A) Probes                                                        C) Plasmids
+B) Palindromes                                              D) Prions
+Q.219 The enzyme used to isolate gene from DNA is
+A) Helicase                                                  C) Restriction Enzyme
+B) Reverse Transcriptase                                      D) DNA Polymerase
+Q.220 Which one of the following enzymes is temperature insensitive?
+A) DNA Polymerase I                                       C) DNA Polymerase 111
+B) Taq Polymerase                                            D) RNA Polymerase
+ee Bee
+(MCAT Preparations 2017 — ARK)
+(Copyright Protected MCAT Preparations 2017 — ARK)
+ CamScanner
+
+===== PAGE 20 [ocr] =====
+£ Uf  )   UNIVERSITY OF HEALTH SCIENCES, LAHORE
+2) ¢        V4                                                     —
+A SE,                        Entrance Test — 2011
+For admission to Medical / Dental Institutions of the Punjab
+ANSWER KEY
+The answer key to the questions of Entrance Test 2011 is being released.
+
+Candidates can calculate their scores with the help of carbon copy of their response forms. Each
+ Complaints/
+queries will be dealt only after the declaration of official result of the Entrance Test by the
+University. No request in this regard will be entertained before that.
+[QNo. | Ans | |[QNo. | Ans | [QNo. | Ans | |[QNo. | Ans | [QNo. | Ans |
+Cm pl Las | op |] ea IDA Nr [Lassi Gn il JlLisal] BO
+2 IL. 8B 1 La | 8 3 (tes I © [1 | ass 3c—p 4 [| 1851 A |
+| 2 | 8B | [48 | A | [94 | A | [140 | B | [286 | B |
+3 1 8 1 [a | bp | jes | B® I [a4 A 7 [|_1s7 | OD |
+— 4 1 ® |] | so | ¢c | |e | 8 1 | 162 | c | [188 |] D |
+5 [op | ps1 Te) cer lon) 34s |B 0 me] A
+| 6 17 8 1 | =x | ¢ 1 [5s i A J Laas lz © 3 [Laser] RK _|
+C7 1 8 1 [Es Lo cl [ee fc A] | was dlc | asa) 8 |
+| 8 | «© | |. s& | pop J [L300 | © | [26 |B 3 (asx) B |
+TE TT [THN] (a IS I VO] a 7 [EF [J 7 7 2 EY YER) a (OT - TN [TE
+[| 10 | A | |. s6& | A | [302 |' D || [268 | A | [394 | A 4
+| 11 | mw | |. 52 | bp | [a3] A |) | 249 |" cA |] | 195 | gAN |
+22 | a | | sa [- A” | [20a] A] | ase | ¢ ] || 198k 8 Ni
+ax eae cl ose. taps] [caes dhoB dl (Las. ml greet IRGC
+| 14 | A | [eo | 0 | [206 | € | [| as2s] Ca | §| 1sawf C |
+| 15 | op | |e | A | | 207 | OD | | 1sau[fFDw]_ "199 | D |
+26 | A | | 62 | o | | 208 | A «] J 3154 YABA|" | 200 | A |
+     | 63 |. € | [200 |= w|f|9ss EB | [201 | DO |
+| 18 | A | [ea | pb | [110 | Db | | 156 | A | [202 | B |
+| 19 | € | | 65 | € | %l.1af fisiawal | as? | A | (203 | B |
+| 20 | B | [es |" 8 Ji M12 |p | | 258 |] C€ | |_208 |" A
+a | A] [Perel AR Wass | ec 1 [iss 1 Al [D208 A
+| 22 | pb | ream AARNJ*224 | C | | 260 | D | [208 |] A |
+[| 23 | A | Geet NW WD) | 215 | C€ | [ae | BB | | 202 | B |
+| 24. | Don | 700 IA | | 336 | B | | 262 | A | | 208 | D |
+2S JeupDY |J|weyt [Cc | [217 [| B_| Jas |] A | | 209 | D |
+| 26. 8] AWS | 72 |B | [118 | B | |assa | OD | [210 |] A |
+2% Weed NW 7a fA | | 339 | € | [aesi] pb | | ma } A |
+288A pl ya_ de 4 faze | ol [aes | BJ} [- 31) iC |
+29 il-® lias Loa il Tam | oe | ae | ie | (| 2s) vce |
+i S0:al. R53], Joes [PUA i] [2222 | & i] Tae of] [aa llFECT |
+ar 8 | |L7@ | Aa | [233 | ©O | 28: | A | | a8 | D |
+[CEe|c=e =] leslie | Lease | a cf foagers]o ean) o216F dC ip |
+EE ay Wl (Town Fc NY TT [Vie A [NC | Ve J [J | Fl
+= Feo [| FER Fy, ad (7 i el | CE | WY [ETT TE) FT
+3s Jip 1] [=e UA 7) [maw | [iva] cA] | ae] ©
+[a= alr=A~ 7 [82 ie] [Eas 8 | Isc wc) [Tassie el
+
+car-free oss ton Of aw | C6 fF [asl Bb
+| 38 | c | |. 8 [ A | [130 [| op | [176 | D
+| 39 | © | | 8 |] € | [131] A | |] € |
+| 40 | A | [8 | A | | 132 | A | | 178 [| B |
+| 42 | ¢ | | & | o | [1 | cc | 179 | A |
+| 42 | B | | 88 | B | [134 | A | [ 180 | D |
+a3: | 0 | [eo | pb | | 235 | A | im |] © |
+posal -o—1| [Cee a | [ase [| aA | |[as2 | _¢ |
+jexag a ul Joes CA | Lay J A | Lass: | €¢
+ CamScanner
+
+===== PAGE 21 [ocr] =====
+oo
+If you want to
+add in Group for more
+MDCAT stuff whatsapp at
+0314-3200007
+
+===== PAGE 22 [ocr] =====
+<                                            :
+Dr. or Die
+MDCAT Study Buddy 121
+Group - 921 participants
+LC a Q
+Group call     Add      Search
+Add group description
+Created on 12/5/22
+
+===== PAGE 23 [ocr] =====
+¢                                                :
+Dr. or Die
+MDCAT Study Buddy 101
+Group - /34 participants
+
++9        Q
+Add      Search
+
+Add group description
+
+Created on 11/18/22

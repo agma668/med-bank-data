@@ -1,0 +1,351 @@
+# source: D:/MED-BANK/01-pdfs/kips-freshers/physics/P-U08-electromagnetism-emi.pdf
+# pages: 1-7 of 7
+
+
+===== PAGE 1 [text] =====
+@ preptitans
+ Follow
+ ELEVATE YOUR MDCAT PREP WITH  PREPTITANS
+ DIVE INTO A COMMUNITY OF ASPIRING MEDICAL MINDS
+ ON INSTAGRAM AND WHATSAPP.
+ Comment  Share
+ contact us:
+ prep like  pros!
+ STAY AHEAD WITH THE LATEST UPDATES, STUDY STRATERGIES AND
+ NAVIGATE THE MEDICAL JOURNEY TO SUCCESS WITH US!
+ LETS TURN DREAMS INTO  STETHOSCOPE!
+ @preptitans
+ +92-3417964379
+ preptitans@gmail.com  SCAN THE QR CODE TO JOIN US
+
+===== PAGE 2 [text] =====
+Follow
+ Comment
+Share
+ Follow our official Instagram account:
+ INSTAGRAM
+ Follow our Official WhatsApp Channel:
+ WHATSAPP CHANNEL
+ @ preptitans
+ prep like  pros!
+ LETS TURN DREAMS INTO  STETHOSCOPES!
+ FOUNDERS: Muhammad Tayyab Ali & Mellow
+ Join our WhatsApp community groups:
+ PREPTITANS  1
+ PREPTITANS 2
+ PREPTITANS  3
+ NOTE : If you have already joined one of our communities, please avoid joining
+ others, as the same material is shared across all of them
+ If all community groups are full or the links are not working, please contact us and
+ we will add you manually.
+ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ ᴮⁱᵍᵍᵉˢᵗ  ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ ᴹᴰᶜᴬᵀ  ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ ᴰʳⁱᵛᵉ  ᵉᵛᵉʳ ᵉᵛᵉʳ ᵉᵛᵉʳ
+ Click Here Click Here Click Here
+ tͤ eͣ sͨ tͪ  Sͣ eͨ sͣ sͩ ıͤ oͫ nⷱ s drive
+ Click Here
+ Our Youtube Channel:
+ Click Here
+ Our Facebook platform:
+ ClicK Here
+
+===== PAGE 3 [ocr] =====
+Fe Se ol           7,                         i
+Y KIPS[Rmsrs “nS               oh
+CaN    cy    CC)
+PHYSICS MDCAT
+TOPIC WISE TEST (UNIT-8)                                       :
+TOPICS:            ;
+v       Electromagnetism
+¥      Electromagnetic Induction
+Q.1 ~~ What is the condition for magnetic flux to be zero?
+A. Angle between magnetic field and area vectors 0
+B. Angle between magnetic field and arca vector 1s 90°
+Angle between magnetic field and arca vector is 1807
+.    D  Angle between magnetic field and arca vector is 45°
+Q.2 The unit of magnetic flux density is:
+A. Volt                                 C. Weber m -
+B. Gauss m™!                               1). Henry
+Q.3 If the velocity of a charged particle is doubled, the foree on it in a magnetic field will:
+A. Double                             C. Halve
+B. Remain the same                          D. Quadruple
+Q.4 The kinetic energy of a charged particle moving in a magnetic field:
+A. Increases                                 C. Decreases
+13. Remains constant                          D. Becomes zero
+Q.5 In a magnetic ficld, the path of a proton compared to an electron will have:
+A Smaller radius                        C. Larger radius
+13. Same radius                               1). No path
+.6 If the magnetic Mux through a loop of wire changes from 2 Wb to 6 Wh in 2 seconds
+the induced EMF is:
+A. 1V                                Fv
+3 4V                                    D.8V
+().7 The negative sign in Faraday's Law & = - 2  is a consequence of:
+A Ohm's [aw                             C. Lens's Law
+3. Coulomb's Law                          D. Ampere's Law
+0.8 A coil of wire is placed in a changing magnetic field. If the number of turns in the
+coil is doubled, the induced EMF will:
+A. Remain the same                         C. Double
+BB Halve                                       1). Quadruple
+0.9 A bar magnet is moved toward a coil of wire. The direction of the induced current
+in the coil will be such that it:
+A. Attracts the magnet                     C. Repels the magnet
+           13 Does not affect the magnet               D. Cancels the magnetic held                S
+Q.10 If the magnetic field through a loop is doubled, the induced EMF will:
+\. Reman the same                          C. Double
+;               1B. Halve                                   D. Quadruple
+        0.11 The primary and secondary coils of a transformer are:
+              A. Electrically connected
+              13. Magnetically connected
+C Both electrically and magnetically connected
+                1). Not connected at all
+Q.12 loan ideal transformer, the power in the primary coil is:
+A Greater than the secondary coil           C. Less than the secondary coil
+B. qual 10 the secondary coil               1D. Zero
+        0.13 A transformer is used to:                               :
+A. Convert AC to DC                        C. Convert DC to AC
+13. Step up or step down AC voltage          1). Step up or step down DC voltage
+:       O.14 In a step-up transformer, primary coil has 10 turns while secondary has 100 turns.
+    © A batters of emf 4.5V0 is connected to the primary of transformer. The voltages
+bri          across secondary will be
+;            ASV         id                             (odsy
+        Coe BLDASY       :                          CD. Zero
+i                                                  paAnFE 1 OF 4                ]
+ CamScanner
+
+===== PAGE 4 [ocr] =====
+#  NID ruranation   ’   a ag i   Cy     y   Ea   wd
+ley Sc  .  }   3     '
+C2 aansey from |
+ys asad in a maonetic field which changes
+(.15 A coil having an area of 2m” is placed in a magnetic field  I eR
+Weher/m? to 4 W cher/m? in 2 seconds. 1 he e.m.f. induced in the col
+A. d-volt                                  iN : -
+"                                              yl
+3 2-volt                                                         od                             "     .          .        oa
+       "               ine   + directi     [   . magnetic ficld around «
+0.16 Which rule 8  used to determin  the direction of the mag
+current-carrying wire?
+:                        'ht-hand rule
+A Leti-hand rule                    (Right = d rule
+>  ’                             a   5 Law
+B Fleming s rule                        D. Lens field at a point will:               |
+(.17 If the current in a straight wire is doubled, the magnetic field at aj          ’                 |
+\. Halve                            (Double
+13. Remain the same                         D Quadruple.   wry         hen the
+0.18 The force on a current-carrying conductor in a magnetic field is maximum wit
+angle between the current and the magnetic field is:
+A 0)                             C45                                   |
+B90                                       180                                                |
+0.19 The unit of magnetic field strength (B) is:                                                         |
+A. Tesla                                (. Weber                                       h
+B Ampere                                  1. Coulomb         |
+(0.20 The magnetic field due to a  straight current-carrying wire  at a distance ry        |
+proportional to:                                                                                           |
+[                    ,                         |                           {
+\ 1                 3.                  C.r                 D                           1
+I                                            !                            |
+().21 The magnetic field lines around a straight current-carrying wire arc:                            ;
+A. Straight hnes                            (. Concentric circles
+13 1 ihipucal                           [. Parabolic
+().22 The forccona current-carrying conductor in a magnetic field is perpendicular to:
+A. The current only                          C. I'he magnetic field onls                        oe
+BB. Both the current and the magnetic field D. Neither the current nor the magnetic field
+().23 In the absence of an clectric field, the Lorentz force reduces to:
+All                                   EF =qvB
+B L=gv xB                            PB. F = gl xy
+().24 The force on a current-carrying wire in a magnetic field is given by:
+A. Fall. £8)                       CE=l B
+                  BE Wl +B                     DF IL B)
+|               AES Am thie potential difference method, the velocity of an electron is given by:
+{2 \Y                  A              .      2 *V                  v\/
+Ny =]  x            B.y   L id             WT             Dy   os
+-                               Vm                   m                    Vom                   po
+0.26 The kinetic energy of an clectron aeeelratsd rough a potential difference (V) is:
+A. qV                                               ie
+i                            BA                                        I
+3. qV                                           DRESS
+2 v                                 2                                        {
+B                   0.27   The time period of an electron ina magnetic field is directly proportional to:
+A. Charge                                      C. Mass                                                    |
+i                        B. Speed :             D. Magnetic field strength                   {
+().28 The velocity selector method is used to determine:                                                 {
+A. Charge ofa particle                       C. Velocity of a particle                               |
+“                        13  Mass ola particle       bo      D. Magnetic field strength                           |
+{                     «     he       \      .    .           ”     sel §;   a     4      i    TBR
+i                  ().29 What is the primary condition required for electromagnetic induction to occur?              {
+|                       AA stationary magnetic field             C. A changing magnetic {Tuy          :             |
+1                        B. A constant clectric field                  DD. A uniform magnetic field                          |
+0.30 WwW hich of the following does NOT affect the magnitude of induced FMF?
+;                       A. Number of turns in the coil               C. Rate of change of magnetic p
+                      13 Resistance of the coil                   D. Area of the coil     agietie Hux         hf
+gy              (.31 Which of the following is an example of motional EMF?                                      io
+                         A. A stationary coil ina changing magnetic field                   ,                :    |
+                            13 A moving conductor ina uniform magnetic field                                                 pst
+:                        CA stationary magnet near a coil                                        :
+                            1). A rotating coil in a uniform magnetic field      :
+4                             UNIT-8 (A+ SERIES)                                                  ss      £0
+PHYSICS MDCAT                                                         XE
+PAGE20F 4
+ CamScanner
+
+===== PAGE 5 [ocr] =====
+¥ KIp§|rmyresr           pi         Vou
+i.     . $  "    [4  4
+0.32 A conductor of length 0.5 m moves at speed of 10 m/s perpendicular to a magni
+field of 0.2 T. What is the induced EME?       .
+IARY                                  C.1V
+3. 2\                             DD. 10Y%
+O13 Two identical cofls are placed in the same magnetic field. Coil A has mee the
+number of turns as Coil B. If the magnetic flux through both coils changes at the
+same rate, the induced EMF in Coil Ads:
+A. Half of Coil B                        C Equal to Coll BB
+B. Twice that of Corll B                   D Four times that of Cotl BB
+0.34 A conductor moves in a magnetic field such that the induced EME is zevo. W hich ol
+the following could be true?
+A. Lhe conductor 1s stationary
+B The conductor is moving parallel to the magneue field
+C The magnet field as cro
+1). Ad of the above
+© Q.35 The turns ratio of a transformer is 2:1. If the secondary current iv 4 A, what as the
+primary current?
+A. 1 A                                    C.2A
+B 4A                                    D.8 A
+0.36 The velocity selector allows particles with a specific velocity to pass through when:
+\ yl   qv B                          CC. E=vB
+BoE                                  a
+B)                                        qi3
+Q.37 1 weber as the same as:
+oy de BLD                                Gh.
+BIi'm            D.1 VES                 |
+(0.3% The magnetic field in a certain region is given by 01 - 18k. How much flux passes             i]
+through a 5.0 cm? area loop in this region if loop lies flat in YZ plane?                                  {
+\ V0 10 Wh                 C.F 10° Wb
+32-100 Wh                     nM «10° Wb                                !
+(0.39 A square coil 10 *m? area is placed perpendicular to a uniform magnetic field of
+strength 10°Wh/m?. The magnetic flux through the coil                                                  !
+A 10 weber                     C10 “weber                                !
+B10" weber                         D. 10" weber                                       |
+Q.40 When a charged particle moves at right angles to the magnetic field, the variable
+quantity is?             :
+‘      A Momentum           C. Speed                                 |
+13. Kinetic energy                          D. None of these
+Q.41 A magnetic field directed in north direction acts on an clectron moving in cast            |
+direction. The magnetic force on the electron will act
+\ Vertically upwards              C. Towards cast                                |
+3 \ertically downwards                D. Towards north                                    |
+(42 Which surface has greater magnetic flux in same magnetic field, cach has an area 1 m=?                      |
+A. Cieular                                 C. Rectangular                                               |
+1B. Square                      D. Flux 1s independent of shape                                |
+().43 The core of transformer made up of the material which has high value of                                |
+:            \. Magnetic permeability                   C. Electric permeability         Br                   |
+13 Magnetic as well as electric permeability D. Conduction                                          |
+0.44 The north pole of a magnet is moved away from a metallic ring as shown in figure.
+I'he current in the metallic ring flows
+Metallic ring
+—     a
+['s       N |   (    )
+Re =a    Ne #
+\ \nticlockwise         C. Clockwise
+13] sl anticlockwise then clockwise     D. First clockwise then anticlockwise
+0.45 A proton and an cleetron, with -~ sae momenta, enter a magnetic field in a
+direction at right angles to the lines " Posies) I the radii of their circular paths are rp
+               and re respectively then the value of ry: ddudid  ;                                                  i
+A 1d                                    D4
+i$. 22)                                                                                            :
+© PHYSICS MDCAT UNIT-8 (A* SERIES)                                      © PAGE 3 OF 4
+ CamScanner
+
+===== PAGE 6 [ocr] =====
+i                           ¥      £0    hes oi
+Q.46 A charge of two micro coulombs (2 pC) moves with velocity of two mefer per         |
+          second (2 m/sec) in the direction of two Tesla magnetic field, The force that will
+act on it will be:
+A. 2N                                      C.8N
+BB. Zero                            1. 4N
+Q.47 A long straight current ¢arry ing conductor has current direction from bottom ta top
+when held vertically. What will be the  direction of magnetic field lines when           |
+observed from below the conductor?
+A Clockwise                        {. Anticlockwise
+3 \ ernically upward                    ND Vertically downward
+Q.48 Due to current in straight conductor the distance between magnetic field lines,                  |
+\ Increases away trom conductor
+13. Increases towards conductor
+C Decreases away from conductor
+D Decreases and then mereases towards conductor
+0.49 A charge 1s projected with velocity of Tom/s in a magnetic field of 1077 at angle of
+C60". Hf force of 2.78 x 10 7 Nis exerted on the charge then value of charge will be:
+A 1.60 «107 C                  C.480 2 10"C
+B 2.70 x10" C                   D.3.20%x 107 C
+().50 A neutron having mass equal to a proton (mp= 1.6 *%  10% kg) is moving in a
+magnetic field of intensity 1.20 x 10 9T with a speed of 2.0 % 10 7 ms! what is the
+Maximum force experienced by the neutron.            .
+A.3.84 10 °N                    C.3.84 « 10""N
+BON                          0.384 « 10"N
+.51 Magnitude of magnetic field of Earth:
+A 06G                                   C. 61
+B04]                              D. 4                                         |
+Q.52 Magnetic force depends upon:
+A. Current                                C. Magnetic field
+3 length                          D. All
+Q.53 A charged particle of mass ‘m’ and charge ‘q’ is projected in a magnetic field of        |
+induction B at the angle 0’. The radius of curvature of its curved path given by:
+" .  my         Be  my       Cr  my cost)      Dr  my sin
+’                    qB                   qBsmo                 qb                    ql
+Q.54 10.5 T field is applied over area of 2-meter square w hich lies at an angle of 60
+degree with the field, then the resulting flux will be:                                           ‘
+x. (JE                                      C. 0.25 Wb
+                        3.0.5 Wb                                   D.0251
+|                  (0.55 The dimension of magnetic field is same as that of:
+A. Magnetic flux density                   C. Magnetic force                                  “4
+BB. Magnetic flux                          D. Work done
+’                 Q.56 If a charged particle enters the magnetic field parallel, it will:                                      i
+A. Defleet toward north                      (. Move straight                                         f
+1                         13. Dellect toward south                DD. Move in circular path                                $
+|                .57 A coil of 100 turns is linked by a flux of 20 mWb. If this flux is reversed in a time of         ly
+|                          2ms, calculate the average induced emf in the coil?                                                  3
+A 1000 volts                                C. 3000 vols                        !             :     &
+13. 2000 volts                                 DD. 4000 volis
+Q.58 A transformer used a 220 ¥ line delivers 22 A at 1800 V. What current is down from          a
+the line (assume 100% efficiency)?
+A 22 A                             €. 200 A                               ;
+B 180 A              :                     D. 350A                                               f
+Q.59 The induced emf in a 100 turns coil if change in flux through the coil 2 * 10 * Wh in         3
+|                 :          0.02 sec:                                                                                                        i
+ALLOY                                   C.1oVv                                             ]
+Q.o0   ‘Eddy current’ are set up in a direction:
+A. Parallel 10 flux                           is Antiparallel to flux                                 bh
+B AL45¢ 0 flux                           D. Perpendicular to flux                    eo     i
+~. pHYSICS MDCAT UNIT-8 (A+ SERIES)                                          PAGE 4 OF 4          4
+;      PR     AL            ;                     ed
+ CamScanner
+
+===== PAGE 7 [ocr] =====
+LC Cae                                    ———
+
+Ws KIPS                                                   -_
+
+© NF PREPARATIONS
+_— ee ——
+1 OOO 18 OOOO 31 OOOO 4 OOO
+2 O00 17 PCO 2 OOO 7 @®O® [[
+3 O®O® 1B O0O0G® 3 OOOO 48 @OO® OC
+4 O0O® 1B @CPO® 338 OEOO® 2» OPO OCG
+5 OOO 20 OOO 3 OCOO® 550 AOO® OCG
+6 WEO® 21 WEOO® 3 OEOO® 51 @EOO® OCG
+7 OO 22 OOO 337 @EPO® 52 PEC OG
+8 OOOO® 23 OOOO® 38 OOOO 53 CEO OCG
+9 WEOEO0OO® 22 @O®OO® 393 OEPOE® 4 OOOO OCG
+10 OEO® 235 OEOO® 440 @EOO® 5 OO OG
+11 OOOO 2 OEOEOO® 44 AOO® 356 OOOO GCG
+2 WOO 27 OOOO 2 OEeO® 57 POO® OG
+13 O@O® 2 OOOO 13 @EOO® 2 OOOG
+1 OEO® 29 OOO 4 EEG 5H EOOE "Ue
+15 O@EO0® 30 OOOE 5 @OO® 60 ®eoe
+SUBJECT:                                    CH/UNIT#                                  In The
+a A ed Correct E
+R. NO. (IN Ly ND A1 "TOL ADT OQ NE
+CLASS:                                                          SESSION:                                                  Incorrect E
+
+©  SIGN:                                        DATE:                EE ——
+
+®
+
+ CamScanner

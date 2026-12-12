@@ -1,0 +1,76 @@
+STUDY OCR LIBRARY — INDEX
+==========================
+
+63 files, 2104 PDF pages total.
+44 extracted from existing PDF text layers; 19 OCR transcriptions.
+
+OCR   57 pp    98 KB  AKU Files\11 Chemistry MCQs Anees Hussain.txt
+OCR   76 pp   110 KB  AKU Files\12 Chemistry MCQs Anees Hussain.txt
+TXT    2 pp     5 KB  AKU Files\AKU Practice Worksheet - Math.txt
+OCR   50 pp    43 KB  AKU Files\AKU Science Reasoning Anees Hussain.txt
+OCR  141 pp   186 KB  AKU Files\AKU anees hussain.txt
+TXT   32 pp    70 KB  AKU Files\MedAngle Premed -AKU Reasoning Guide.txt
+TXT    2 pp     5 KB  AKU Material\AKU PAST PAPER 1.txt
+TXT    3 pp     4 KB  AKU Material\AKU PAST PAPER 2.txt
+TXT   27 pp    38 KB  AKU Material\AKU PAST PAPER 2012.txt
+TXT    3 pp     9 KB  AKU Material\AKU PAST PAPER 2013.txt
+TXT   13 pp    15 KB  AKU Material\AKU PAST PAPER 2024 (recreated).txt
+TXT    3 pp     4 KB  AKU Material\AKU PAST PAPER 3.txt
+TXT    5 pp     7 KB  AKU Material\AKU PAST PAPER 4.txt
+TXT    4 pp     6 KB  AKU Material\AKU PAST PAPER 6.txt
+TXT   10 pp    11 KB  AKU Material\AKU Recreated Exam 3.txt
+TXT   14 pp    23 KB  AKU Material\AKU Recreated Exam.txt
+OCR    8 pp     6 KB  AKU Material\G. maths PI class9 Sep2010.txt
+OCR  315 pp   379 KB  AKU Material\MADS-panda-sat-math.txt
+TXT   59 pp   143 KB  AKU Material\curriculum-biology.txt
+TXT   43 pp   104 KB  AKU Material\curriculum-chemistry.txt
+TXT   33 pp    85 KB  AKU Material\curriculum-physics.txt
+TXT   17 pp    14 KB  AKU Material\pr-mbbs-biology AKU.txt
+TXT   14 pp    12 KB  AKU Material\pr-mbbs-chemistry AKU.txt
+TXT   16 pp    17 KB  AKU Material\pr-mbbs-mathematics-reasoning AKU.txt
+TXT   17 pp    13 KB  AKU Material\pr-mbbs-physics AKU.txt
+TXT   22 pp    21 KB  AKU Material\pr-mbbs-science-reasoning AKU.txt
+TXT  141 pp   212 KB  HEC USAT Prep\1.HEC ENGLISH NK ACADEMY NOTES (1).txt
+OCR   77 pp   105 KB  HEC USAT Prep\11 Biology MCQs Anees Hussain.txt
+TXT   13 pp     9 KB  HEC USAT Prep\ANALOGY FOR HEC TEST 2025 BY NK ACADEMY.txt
+TXT    3 pp     4 KB  HEC USAT Prep\ANTONYMS FOR HEC TEST 2025 BY NK ACADEMY (b1258c).txt
+TXT    3 pp     4 KB  HEC USAT Prep\ANTONYMS FOR HEC TEST 2025 BY NK ACADEMY.txt
+TXT    9 pp    14 KB  HEC USAT Prep\CA SUMMARY OF REACTIONS OF ORGANIC CHEMISTRY-1.txt
+TXT    3 pp     4 KB  HEC USAT Prep\Change_the_Voice_Interrogative_Questions_Grade7.txt
+TXT    2 pp     7 KB  HEC USAT Prep\Content-Weightages-BAL-FATA.txt
+OCR   26 pp    18 KB  HEC USAT Prep\DOC-20241103-WA0078.txt
+TXT  310 pp    44 KB  HEC USAT Prep\Dogar_USAT_Preparation_Book.txt
+OCR   21 pp    12 KB  HEC USAT Prep\HEC 2022 paper.txt
+TXT    3 pp    15 KB  HEC USAT Prep\HEC Complete Guidance By Inxii_Dawar.txt
+OCR   25 pp    19 KB  HEC USAT Prep\HEC Complete paper pre medical 2023 (1).txt
+TXT   35 pp    35 KB  HEC USAT Prep\HEC FATA BALOCHISTAN SCHOLARSHIP PAST PAPERS OF 2022 AND 2023 BY TaHir BalOch (1).txt
+OCR    4 pp    13 KB  HEC USAT Prep\HEC Model QCA Key.txt
+OCR   20 pp    14 KB  HEC USAT Prep\HEC PAST PAPER 2019 with Answer Keys_.txt
+TXT   48 pp   119 KB  HEC USAT Prep\HEC PAST PAPER BY NK ACADEMY.txt
+OCR   67 pp    53 KB  HEC USAT Prep\HEC Past Papers.txt
+OCR   25 pp    17 KB  HEC USAT Prep\HEC Test 2024 .. Dawar 🩺-1.txt
+OCR   18 pp    14 KB  HEC USAT Prep\HEC past papers (5bdf8d).txt
+OCR   17 pp    14 KB  HEC USAT Prep\HEC past papers 2019-1.txt
+OCR   19 pp     5 KB  HEC USAT Prep\HEC test 2022 2023.txt
+OCR   17 pp    13 KB  HEC USAT Prep\HEC_2018_past_paper_with_answer_key-1.txt
+TXT    6 pp    12 KB  HEC USAT Prep\MOST IMPORTANT SYNONYMS FOR HEC TEST 2025 BY NK ACADEMY.txt
+OCR   12 pp    19 KB  HEC USAT Prep\MedExel - Chemistry Shorlisting.txt
+TXT   28 pp    34 KB  HEC USAT Prep\Parts of speech for HEC TEST 2025 BY NK ACADEMY-1.txt
+TXT    6 pp     8 KB  HEC USAT Prep\Sentence Completion for hec test 2025 by NK ACADEMY.txt
+TXT    7 pp     7 KB  HEC USAT Prep\USAT_Arts_Humanities_Sample.txt
+TXT    8 pp     9 KB  HEC USAT Prep\USAT_Commerce_Sample.txt
+TXT    7 pp     8 KB  HEC USAT Prep\USAT_Computer_Science_Sample.txt
+TXT    6 pp    17 KB  HEC USAT Prep\USAT_Content_Weightages.txt
+TXT    8 pp     9 KB  HEC USAT Prep\USAT_Pre_Engineering_Sample.txt
+TXT    8 pp     7 KB  HEC USAT Prep\USAT_Pre_Medical_Sample.txt
+TXT   26 pp    14 KB  Interview Guide\Interview Guide for Cadet & Military College Aspirants.txt
+TXT   15 pp    45 KB  MDCAT Curriculum\Draft-MDCAT-Curriculum-2025.txt
+TXT   41 pp   115 KB  Master Notes\Biology_Master_Notes.txt
+TXT   34 pp    87 KB  Master Notes\Chemistry_Master_Notes.txt
+
+Blank sources skipped:
+- 11 Physics MCQs Anees Hussain.pdf (pages contain only a watermark)
+- Chem Claude 20 days.pdf (pages are blank)
+
+KIPS library: C:/Users/admin/Downloads/KIPS OCR
+Practice-book chapters: C:/Users/admin/Downloads/KIPS Bio Practice Book 2025 - Chapters

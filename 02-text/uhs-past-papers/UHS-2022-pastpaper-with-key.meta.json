@@ -1,0 +1,102 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/uhs-past-papers/UHS-2022-pastpaper-with-key.pdf",
+  "base": "UHS-2022-pastpaper-with-key",
+  "total_pages": 15,
+  "extracted_pages": 15,
+  "ocr_pages": 15,
+  "total_chars": 52664,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=91",
+      "chars": 4024
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=90",
+      "chars": 4545
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=90",
+      "chars": 4785
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 4550
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=90",
+      "chars": 4757
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 4474
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 4523
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 4555
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 4681
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 4509
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=91",
+      "chars": 3953
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=88",
+      "chars": 2119
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=34",
+      "chars": 915
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=92",
+      "chars": 90
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 184
+    }
+  ],
+  "generated_at": "2026-12-04T23:50:30.746Z"
+}

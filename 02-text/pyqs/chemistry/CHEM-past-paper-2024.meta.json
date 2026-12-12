@@ -1,0 +1,246 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/pyqs/chemistry/CHEM-past-paper-2024.pdf",
+  "base": "CHEM-past-paper-2024",
+  "total_pages": 39,
+  "extracted_pages": 39,
+  "ocr_pages": 0,
+  "total_chars": 52785,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 1323
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 1915
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 1504
+    },
+    {
+      "page": 4,
+      "method": "text",
+      "note": "",
+      "chars": 1499
+    },
+    {
+      "page": 5,
+      "method": "text",
+      "note": "",
+      "chars": 1645
+    },
+    {
+      "page": 6,
+      "method": "text",
+      "note": "",
+      "chars": 1353
+    },
+    {
+      "page": 7,
+      "method": "text",
+      "note": "",
+      "chars": 1427
+    },
+    {
+      "page": 8,
+      "method": "text",
+      "note": "",
+      "chars": 1419
+    },
+    {
+      "page": 9,
+      "method": "text",
+      "note": "",
+      "chars": 1349
+    },
+    {
+      "page": 10,
+      "method": "text",
+      "note": "",
+      "chars": 1217
+    },
+    {
+      "page": 11,
+      "method": "text",
+      "note": "",
+      "chars": 1546
+    },
+    {
+      "page": 12,
+      "method": "text",
+      "note": "",
+      "chars": 1413
+    },
+    {
+      "page": 13,
+      "method": "text",
+      "note": "",
+      "chars": 1260
+    },
+    {
+      "page": 14,
+      "method": "text",
+      "note": "",
+      "chars": 1606
+    },
+    {
+      "page": 15,
+      "method": "text",
+      "note": "",
+      "chars": 1438
+    },
+    {
+      "page": 16,
+      "method": "text",
+      "note": "",
+      "chars": 1831
+    },
+    {
+      "page": 17,
+      "method": "text",
+      "note": "",
+      "chars": 1176
+    },
+    {
+      "page": 18,
+      "method": "text",
+      "note": "",
+      "chars": 1268
+    },
+    {
+      "page": 19,
+      "method": "text",
+      "note": "",
+      "chars": 1512
+    },
+    {
+      "page": 20,
+      "method": "text",
+      "note": "",
+      "chars": 1239
+    },
+    {
+      "page": 21,
+      "method": "text",
+      "note": "",
+      "chars": 1063
+    },
+    {
+      "page": 22,
+      "method": "text",
+      "note": "",
+      "chars": 1147
+    },
+    {
+      "page": 23,
+      "method": "text",
+      "note": "",
+      "chars": 970
+    },
+    {
+      "page": 24,
+      "method": "text",
+      "note": "",
+      "chars": 1446
+    },
+    {
+      "page": 25,
+      "method": "text",
+      "note": "",
+      "chars": 1050
+    },
+    {
+      "page": 26,
+      "method": "text",
+      "note": "",
+      "chars": 1321
+    },
+    {
+      "page": 27,
+      "method": "text",
+      "note": "",
+      "chars": 1240
+    },
+    {
+      "page": 28,
+      "method": "text",
+      "note": "",
+      "chars": 1079
+    },
+    {
+      "page": 29,
+      "method": "text",
+      "note": "",
+      "chars": 1176
+    },
+    {
+      "page": 30,
+      "method": "text",
+      "note": "",
+      "chars": 1582
+    },
+    {
+      "page": 31,
+      "method": "text",
+      "note": "",
+      "chars": 1422
+    },
+    {
+      "page": 32,
+      "method": "text",
+      "note": "",
+      "chars": 1279
+    },
+    {
+      "page": 33,
+      "method": "text",
+      "note": "",
+      "chars": 1077
+    },
+    {
+      "page": 34,
+      "method": "text",
+      "note": "",
+      "chars": 1422
+    },
+    {
+      "page": 35,
+      "method": "text",
+      "note": "",
+      "chars": 1279
+    },
+    {
+      "page": 36,
+      "method": "text",
+      "note": "",
+      "chars": 1126
+    },
+    {
+      "page": 37,
+      "method": "text",
+      "note": "",
+      "chars": 979
+    },
+    {
+      "page": 38,
+      "method": "text",
+      "note": "",
+      "chars": 936
+    },
+    {
+      "page": 39,
+      "method": "text",
+      "note": "",
+      "chars": 2251
+    }
+  ],
+  "generated_at": "2026-12-04T23:46:37.639Z"
+}

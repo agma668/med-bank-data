@@ -1,0 +1,22 @@
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/17 ocr-2col 3213ch
+  p2/17 ocr-2col 3360ch
+  p3/17 ocr-2col 3646ch
+  p4/17 ocr-2col 3231ch
+  p5/17 ocr-2col 2910ch
+  p6/17 ocr-2col 3323ch
+  p7/17 ocr-2col 4145ch
+  p8/17 ocr-2col 3616ch
+  p9/17 ocr-2col 4323ch
+  p10/17 ocr-2col 3437ch
+  p11/17 text 555ch
+  p12/17 text 531ch
+  p13/17 text 525ch
+  p14/17 text 551ch
+  p15/17 text 557ch
+  p16/17 text 557ch
+  p17/17 text 269ch
+{"base":"ETEA-MDCAT-2024","pages":17,"ocr_pages":10,"chars":38749}

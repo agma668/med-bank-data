@@ -1,0 +1,34 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/reocr/HEC-ANTONYMS-2025-NK.pdf",
+  "base": "HEC-ANTONYMS-2025-NK",
+  "total_pages": 3,
+  "extracted_pages": 3,
+  "ocr_pages": 0,
+  "total_chars": 3042,
+  "dpi": 600,
+  "split_columns": true,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 279,
+      "columns": 1
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 1972,
+      "columns": 1
+    },
+    {
+      "page": 3,
+      "method": "text",
+      "note": "",
+      "chars": 791,
+      "columns": 1
+    }
+  ],
+  "generated_at": "2026-12-05T22:57:02.386Z"
+}

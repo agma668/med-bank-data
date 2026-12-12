@@ -1,0 +1,102 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/shortlistings/SL-physics-one-page.pdf",
+  "base": "SL-physics-one-page",
+  "total_pages": 15,
+  "extracted_pages": 15,
+  "ocr_pages": 15,
+  "total_chars": 50095,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=31",
+      "chars": 2789
+    },
+    {
+      "page": 2,
+      "method": "ocr",
+      "note": "ocr_conf=31",
+      "chars": 2338
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=32",
+      "chars": 2180
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=33",
+      "chars": 2702
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=31",
+      "chars": 4514
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=33",
+      "chars": 3319
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=34",
+      "chars": 1933
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=35",
+      "chars": 4399
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=31",
+      "chars": 4797
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=36",
+      "chars": 6131
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=38",
+      "chars": 3104
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=35",
+      "chars": 2489
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=30",
+      "chars": 2835
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=34",
+      "chars": 2361
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=34",
+      "chars": 4204
+    }
+  ],
+  "generated_at": "2026-12-05T00:13:07.603Z"
+}

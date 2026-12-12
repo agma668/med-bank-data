@@ -1,0 +1,1825 @@
+STUDY MATERIAL — EXTRACTED TEXT
+curriculum-biology
+Source: C:/Users/admin/OneDrive/Desktop/EXISTING AKU/AKU Material/curriculum-biology.pdf
+PDF pages: 59
+Mode: existing PDF text layer (pdftotext), not OCR.
+
+This text was extracted from the PDF for personal study. Some tables, diagrams and symbols may not survive extraction.
+
+
+--- PDF page 1 ---
+
+Biology
+
+Part I (Grade XI)                                                    Student Learning Outcomes                        Cognitive Level1
+              Topics and Sub-topics                                                                                   K U A
+                                            Students should be able to:
+ 1. Introduction to Biology                 1.1.1 differentiate among the branches of biology, i.e. fresh water                *
+     1.1 Major Fields of Specialisation in
+             Biology                                   biology, marine biology, sociobiology, veterinary science and           *
+                                                       bioclimatology;
+     1.2 Levels of Biological Organisation                                                                                     *
+                                            1.2.1 differentiate among the levels of biological organisation from               *
+     1.3 Biological Method                             subatomic particles to biosphere;                                       *
+
+     1.4 Services of Biology                1.3.1 exemplify deductive and inductive reasoning;
+                                            1.3.2 differentiate among hypothesis, theory and scientific law;
+
+                                            1.4.1 discuss the role of biology with respect to disease control in
+                                                       plants and animals (preventive measures, immunisation, drug
+                                                       treatment, biological control, integrated disease management
+                                                       and integrated pest management).
+
+1 K = Knowledge, U = Understanding, A = Application and other higher-order cognitive skills
+
+                                            Biology                                                                                     1
+
+--- PDF page 2 ---
+
+Biology
+
+             Topics and Sub-topics                                Student Learning Outcomes                      Cognitive Level
+2. Biological Molecules                                                                                          K U A
+                                        Students should be able to:
+    2.1 Introduction to Biochemistry                                                                             *
+                                        2.1.1 define biochemistry and biological molecules;                      *
+    2.2 Properties of Carbon            2.1.2 state the chemical composition of protoplasm;
+    2.3 Chemical Nature and Importance  2.1.3 differentiate between organic and inorganic molecules;                      *
+                                        2.1.4 differentiate among covalent, ionic bond and hydrogen bond;                 *
+            of Water                                                                                                      *
+                                        2.2.1 describe properties of carbon, i.e. tetra-valency, isomerism and
+    2.4 Carbohydrates                              catenation;                                                            *
+                                                                                                                          *
+                                        2.3.1 describe polarity of water molecules that results in hydrogen
+                                                   bonding;                                                      *
+                                                                                                                          *
+                                        2.3.2 discuss properties of water that contribute to the sustainability           *
+                                                   of life on Earth, i.e.                                                          *
+                                                        a. cohesion                                                       *
+                                                        b. specific heat
+                                                        c. low density of ice
+                                                        d. heat of vapourisation
+                                                        e. hydrophobic exclusion;
+
+                                        2.4.1 define carbohydrates;
+                                        2.4.2 describe properties of monosaccharides, disaccharides and
+
+                                                   polysaccharides with examples;
+                                        2.4.3 differentiate between condensation and hydrolysis;
+                                        2.4.4 illustrate the formation and breakage of disaccharides, i.e.
+
+                                                   maltose, sucrose and lactose;
+                                        2.4.5 compare structure and function of starch, cellulose, glycogen
+
+                                                   and chitin;
+
+                                        Biology                                                                                       2
+
+--- PDF page 3 ---
+
+Biology                                     Student Learning Outcomes                                     Cognitive Level
+                                                                                                          K U A
+             Topics and Sub-topics  Students should be able to:
+    2.5 Lipids                                                                                            *
+                                     2.5.1 define lipids;                                                          *
+    2.6 Proteins                     2.5.2 describe the properties of acylglycerols, phospholipids,                         *
+                                                                                                                   *
+                                               terpenoids and waxes;
+                                     2.5.3 illustrate the molecular structure of an acylglycerol          *
+                                                                                                                            *
+                                               (triglyceride), a phospholipid and a terpene;                                *
+                                     2.5.4 describe the roles of steroids and prostaglandins in living
+                                                                                                                   *
+                                               organisms;
+                                                                                                                   *
+                                    2.6.1   define proteins and amino acids;                                       *
+                                    2.6.2   illustrate the structure of amino acids;                               *
+                                    2.6.3   illustrate synthesis and breakage of peptide linkage;
+                                    2.6.4   differentiate between:                                        *
+                                                                                                                   *
+                                    2.6.5       a. essential and non-essential amino acids
+                                    2.6.6       b. acidic and basic amino acids                           *
+                                    2.6.7       c. polar and non-polar amino acids;
+                                            explain amphoteric property of amino acids;
+                                    2.6.8   differentiate between dipeptides and polypeptides;
+                                    2.6.9   differentiate among levels of organisation of proteins, i.e.
+                                    2.6.10      a. primary
+                                                b. secondary
+                                                c. tertiary
+                                                d. quaternary;
+                                            define fibrous and globular proteins;
+                                            exemplify significance of sequence of amino acids in a
+                                            polypeptide chain through sickle cell anaemia;
+                                            list functions of proteins in the body;
+
+                                            Biology                                                                            3
+
+--- PDF page 4 ---
+
+Biology                                                       Student Learning Outcomes                      Cognitive Level
+                                                                                                             K U A
+             Topics and Sub-topics  Students should be able to:
+    2.7 Nucleic Acids                                                                                        *
+                                     2.7.1 define nucleic acid;                                                       *
+    2.8 Conjugated Molecules         2.7.2 differentiate between nucleotide and nucleoside;                                    *
+                                     2.7.3 illustrate structure of deoxyribonucleic acid (DNA);                       *
+                                     2.7.4 classify nucleotides on the basis of their sugar molecules and
+                                                                                                                      *
+                                               nitrogen bases;
+                                     2.7.5 differentiate between a mononucleotide, i.e. adenosine            *
+                                                                                                                      *
+                                               triphosphate (ATP) and a dinucleotide, i.e. nicotinamide
+                                               adenine di nucleotide (NAD);                                  *
+                                     2.7.6 define genetic code;                                                       *
+                                     2.7.7 differentiate among different types of ribonucleic acid (RNA)
+                                               molecules with reference to their role in protein synthesis;
+
+                                     2.8.1 define conjugated molecules;
+                                     2.8.2 describe functions of glycolipids, glycoproteins, lipoproteins
+
+                                               and nucleoproteins.
+
+                                    Biology                                                                                       4
+
+--- PDF page 5 ---
+
+Biology
+
+             Topics and Sub-topics                                 Student Learning Outcomes                        Cognitive Level
+3. Enzymes                                                                                                          K U A
+                                         Students should be able to:
+    3.1 Structure of Enzyme               3.1.1 describe enzyme, cofactor (prosthetic group and coenzyme                     *
+    3.2 Characteristics of Enzymes
+    3.3 Mechanism of Enzyme Action                  with examples), apoenzyme and holoenzyme;                                *
+                                                                                                                             *
+    3.4 Factors Affecting Enzyme Action   3.2.1 describe characteristics of enzymes;
+                                                                                                                                      *
+    3.5 Enzyme Inhibition                 3.3.1 compare lock and key model and induced fit model of enzyme          *
+                                                    action;
+    3.6 Classification of Enzymes                                                                                            *
+                                          3.3.2 illustrate the mechanism of enzyme action through lock and
+                                                    key model and induced fit model;                                                  *
+                                                                                                                             *
+                                          3.3.3 define energy of activation;                                                 *
+                                          3.3.4 explain that enzymes speed up a chemical reaction by lowering
+                                                                                                                             *
+                                                    the energy of activation using graphs;                                   *
+                                                                                                                             *
+                                          3.4.1 verify the effect of different factors, i.e. pH and temperature on           *
+                                                    the rate of enzyme action using graph;
+
+                                          3.4.2 compare optimum temperature of human body enzymes and
+                                                    thermophilic bacteria;
+
+                                          3.4.3 compare optimum pH of different enzymes like trypsin and
+                                                    pepsin;
+
+                                          3.5.1 classify inhibitors into competitive and non-competitive
+                                                    inhibitors;
+
+                                          3.5.2 describe the significance of inhibitors;
+                                          3.5.3 explain feedback inhibition;
+
+                                          3.6.1 classify enzymes on the basis of reactions they catalyse and
+                                                    nature of substrate.
+
+                                         Biology                                                                                         5
+
+--- PDF page 6 ---
+
+Biology
+
+             Topics and Sub-topics                                    Student Learning Outcomes                           Cognitive Level
+4. The Cell                                                                                                               K U A
+                                            Students should be able to:                                                  CA2
+    4.1 Discovery of Cell
+    4.2 Microscope                           4.1.1 state the contributions of different scientists in the discovery of                       *
+    4.3 Techniques used in Cell Biology                cell (Robert Hooke 1665 to August Weismann 1880);                            *
+
+    4.4 Structure of Animal and Plant Cell   4.2.1 apply the concept of resolution versus magnification of a                        *
+                                                       microscope;
+
+                                             4.3.1 describe the techniques used in cell biology, i.e.
+                                                            a. cell fractionation
+                                                            b. differential staining
+                                                            c. centrifugation;
+
+                                             4.4.1 explain structure, chemical composition and functions of the
+                                                       cellular organelles of animal and plant cell as revealed through
+                                                       the electron microscope:
+                                                            a. cell wall
+                                                            b. cell membrane with reference to Fluid Mosaic Model
+                                                            c. cytoplasm
+                                                            d. endoplasmic reticulum
+                                                            e. ribosomes
+                                                            f. mitochondria
+                                                            g. Golgi apparatus
+                                                            h. lysosomes
+                                                            i. vacuoles
+                                                            j. cytoskeleton
+                                                            k. centrioles
+                                                            l. plastids
+                                                            m. nucleus;
+
+2 CA=Classroom Activity, not to be assessed under examination conditions
+
+                                                                          Biology                                                               6
+
+--- PDF page 7 ---
+
+Biology                                                       Student Learning Outcomes                    Cognitive Level
+                                                                                                           K U A
+             Topics and Sub-topics  Students should be able to:
+                                                                                                                    *
+                                     4.4.2 describe storage diseases with reference to the malfunctioning           *
+                                               of lysosomes;
+
+                                     4.4.3 compare the structure and function of:
+                                                    a. glyoxisome and peroxisome
+                                                    b. cell wall and cell membrane
+                                                    c. chloroplast and chromoplast
+                                                    d. animal cell and plant cell
+                                                    e. prokaryotic cell and eukaryotic cell.
+
+                                    Biology                                                                                 7
+
+--- PDF page 8 ---
+
+Biology
+
+         Topics and Sub-topics              Student Learning Outcomes                                                Cognitive Level
+                                                                                                                     K U A
+5. Classification and Acellular Life        Students should be able to:
+    5.1 Classification of Living Organisms                                                                                    *
+                                             5.1.1 describe basis of classification of living organisms, i.e.                 *
+                                                       homology, biochemistry, cytology and genetics;
+                                                                                                                              *
+                                             5.1.2 exemplify hierarchy of biological classification (species,                 *
+                                                       genera, family, order, class, phylum/ division and kingdom);           *
+
+5.2 Nomenclature                            5.2.1 describe binomial nomenclature;                                             *
+                                            5.2.2 describe the significance of binomial nomenclature;                *
+
+5.3 Two and Five-Kingdom System             5.3.1 compare kingdoms of living organisms, i.e.                                  *
+                                                           a. two-kingdom system                                              *
+                                                           b. five-kingdom system of Whittaker                       *
+                                                           c. five-kingdom system of Lynn Marguilis and Karlene               *
+                                                                Schwartz;                                                     *
+
+5.4 Characteristics of Viruses              5.4.1 trace the discovery of viruses;
+                                            5.4.2 state characteristic features of viruses;
+                                            5.4.3 explain how viruses survive inside a host cell;
+
+5.5 Classification of Viruses               5.5.1 classify viruses on the basis of their structure, type of nucleic
+                                                      acid and host;
+
+                                            5.5.2 list diseases caused by viruses in animals and plants;
+
+5.6 Life Cycle of Viruses                   5.6.1 compare lytic and lysogenic life cycle of a bacteriophage;
+                                            5.6.2 discuss use of a bacteriophage in genetic engineering;
+
+                                            Biology                                                                                   8
+
+--- PDF page 9 ---
+
+Biology                                    Student Learning Outcomes                                     Cognitive Level
+                                                                                                         K U A
+             Topics and Sub-topics  Students should be able to:
+    5.7 Viral Diseases                                                                                            *
+                                    5.7.1  describe causative agent, symptoms, treatment and preventive
+    5.8 Prions and Viroids                 measures of viral diseases:                                            *
+    5.9 Economic and Human Loss by                                                                       *
+                                               a. hepatitis
+            Viruses                            b. polio                                                           *
+                                               c. bird flu
+                                               d. tobacco mosaic disease
+                                               e. acquired immune deficiency syndrome (AIDS);
+
+                                    5.8.1  differentiate between prions and viroids;
+                                    5.8.2  list diseases caused by prions and viroids;
+
+                                    5.9.1  discuss the loss of economic and human resources caused by
+                                           viral epidemics using Zika and Ebola as examples.
+
+                                           Biology                                                                        9
+
+--- PDF page 10 ---
+
+Biology                                                       Student Learning Outcomes                     Cognitive Level
+                                                                                                            K U A
+             Topics and Sub-topics  Students should be able to:
+6. Kingdom Prokaryotae               6.1.1 state characteristic features of prokaryotes;                    *
+
+    6.1 Characteristic Features of  6.2.1 state characteristic features of archaebacteria (thermophilic,    *
+            Prokaryotes
+                                    acidophilic and hallophilic);
+    6.2 Morphology of Bacteria
+                                    6.2.2 describe discovery, occurrence and habitat of bacteria;              *
+    6.3 Nutrition in Bacteria
+                                    6.2.3 describe morphological diversity (shapes) of bacteria;               *
+
+                                    6.2.4 differentiate between gram positive and gram negative bacteria       *
+
+                                    with reference to their colour and composition of cell wall;
+
+                                    6.2.5 relate the function of each component of bacterial cell with its     *
+
+                                    structure, i.e.
+
+                                    a. cell wall
+
+                                    b. cell membrane
+
+                                    c. cytoplasm
+
+                                    d. mesosomes
+
+                                    e. chromatin
+
+                                    f. endospore
+
+                                    g. plasmid
+
+                                    h. ribosomes
+
+                                    i. flagella
+
+                                    j. capsule;
+
+                                    6.3.1 differentiate between the types of nutrition in bacteria:            *
+
+                                    a. autotrophic and heterotrophic nutrition
+
+                                    b. symbiotic and parasitic nutrition;
+
+                                    6.3.2 differentiate between the chlorophyll present in bacteria and        *
+
+                                    plants;
+
+                                             Biology                                                                         10
+
+--- PDF page 11 ---
+
+Biology
+
+        Topics and Sub-topics               Student Learning Outcomes                                     Cognitive Level
+6.4 Respiration in Bacteria                                                                               K U A
+6.5 Locomotion in Bacteria           Students should be able to:
+6.6 Growth in Bacteria                                                                                             *
+6.7 Reproduction in Bacteria         6.4.1  describe obligatory aerobes, micro-aerobes, facultative and            *
+                                            obligatory anaerobes;                                                  *
+6.8 Economic Importance of Bacteria                                                                                *
+                                     6.5.1  compare methods of locomotion in bacteria, i.e. chemotaxis
+                                            and magnetotaxis;                                                      *
+
+                                     6.6.1 explain different phases of growth in bacteria using graph;             *
+
+                                     6.7.1  differentiate among different modes of reproduction in
+                                            bacteria, i.e.
+
+                                                a. binary fission
+                                                b. endospore formation
+                                                c. genetic recombination, i.e. conjugation, transduction
+
+                                                      and transformation;
+
+                                     6.8.1  discuss role of beneficial bacteria in:
+                                     6.8.2      a. medicine
+                                                b. agriculture
+                                                c. industry
+                                                d. symbiosis
+                                                e. research and technology;
+
+                                            discuss role of harmful bacteria in:
+                                                a. human and animal health
+                                                b. food spoilage;
+
+                                            Biology                                                                        11
+
+--- PDF page 12 ---
+
+Biology
+
+         Topics and Sub-topics          Student Learning Outcomes                                           Cognitive Level
+                                                                                                            K U A
+                                                     Students should be able to:
+                                                                                                                     *
+6.9 Control and Prevention of Bacteria 6.9.1 describe different physical and chemical methods to control
+                                                                 bacteria;                                           *
+                                                                                                            *
+                                                      6.9.2 describe immunisation (vaccination);
+                                                      6.9.3 list uses and misuses of antibiotics;           *
+                                                                                                                     *
+6.10 Cyanobacteria              6.10.1  list general characteristics of cyanobacteria;                               *
+                                6.10.2  describe habitat, structure, nutrition and reproduction in nostoc;
+                                6.10.3  describe role of cyanobacteria in nitrogen fixation.
+
+                                        Biology                                                                              12
+
+--- PDF page 13 ---
+
+Biology                                                      Student Learning Outcomes                    Cognitive Level
+                                                                                                          K U A
+             Topics and Sub-topics  Students should be able to:
+7. Kingdom Protista (Protoctista)   7.1.1 describe characteristics of protists;                                    *
+
+    7.1 Unifying Features           7.2.1 trace evolutionary relationship among protists;                          *
+    7.2 Diversity among Protists
+    7.3 Animal-like Protists        7.3.1 describe salient features of animal-like protists;                       *
+                                    7.3.2 classify animal-like protists on the basis of their locomotory           *
+    7.4 Plant-like Protists
+                                               organelles with examples;                                  *
+    7.5 Fugus-like Protists         7.3.3 list the pathogenic protozoan and diseases caused by them;
+                                                                                                                   *
+                                    7.4.1 describe salient features of plant-like protists;                        *
+                                    7.4.2 classify photosynthetic protists;                                        *
+                                    7.4.3 differentiate among brown, red and green algae;
+                                                                                                                   *
+                                    7.5.1 compare features of myxomycota and oomycota;                    *
+                                    7.5.2 state importance of Phytophthora infestans.
+
+                                    Biology                                                                                13
+
+--- PDF page 14 ---
+
+Biology                                                      Student Learning Outcomes                  Cognitive Level
+                                                                                                        K U A
+             Topics and Sub-topics  Students should be able to:
+8. Kingdom Fungi                    8.1.1 differentiate between fungi and organisms of other kingdoms            *
+                                                                                                                 *
+    8.1 General Characteristics                on the basis of their characteristic features;                    *
+                                    8.1.2 describe structure and nutrition in fungi;                             *
+    8.2 Classification of Fungi     8.1.3 compare lichens with mycorrhizae;
+    8.3 Land Adaptations of Fungi   8.1.4 explain different methods of asexual and sexual reproduction           *
+    8.4 Importance of Fungi
+                                               in fungi;                                                         *
+                                                                                                                 *
+                                    8.2.1 differentiate among main groups of fungi based on their                *
+                                               reproductive structures and methods of reproduction;
+
+                                    8.3.1 describe adaptive features of fungi in the land habitat;
+
+                                    8.4.1 discuss ecological and commercial importance of fungi;
+                                    8.4.2 discuss economic losses due to fungi.
+
+                                    Biology                                                                              14
+
+--- PDF page 15 ---
+
+Biology                                                      Student Learning Outcomes                    Cognitive Level
+                                                                                                          K U A
+             Topics and Sub-topics  Students should be able to:
+9. Kingdom Plantae                  9.1.1 state general characteristics of plants;                        *
+                                    9.1.2 describe phylogeny of kingdom plantae;                                   *
+    9.1 Diversity among Plants      9.1.3 classify kingdom plantae;                                                *
+    9.2 Bryophytes
+                                    9.2.1 state characteristic features of bryophytes;                    *
+    9.3 Tracheophyta                9.2.2 classify bryophytes as musci, hepaticae or anthocerotae;                 *
+                                    9.2.3 explain the life cycle of mosses;                                        *
+    9.4 Seed Plants                 9.2.4 describe the significance of alternation of generation in                *
+
+                                               bryophytes;                                                         *
+                                    9.2.5 discuss the adaptive characteristics of bryophytes in the land
+                                                                                                                   *
+                                               habitat;
+                                                                                                                   *
+                                    9.3.1 compare major groups of tracheophyta, i.e.
+                                                   a. psilopsida                                                   *
+                                                   b. lycopsida                                                    *
+                                                   c. sphenopsida
+                                                   d. pteropsida;                                                  *
+
+                                    9.3.2 explain evolution of single-veined (microphyllus) and multi-             *
+                                               veined (megaphyllus) leaf;                                          *
+                                                                                                                   *
+                                    9.3.3 differentiate between homospory and heterospory;
+                                    9.3.4 explain the evolution of seed;
+
+                                    9.4.1 describe general characteristics of gymnosperms and
+                                               angiosperms;
+
+                                    9.4.2 explain life cycle of pinus (gymnosperm) with diagram;
+                                    9.4.3 explain life cycle of an angiosperm with diagram;
+                                    9.4.4 compare dicotyledonous and monocotyledonous plant;
+
+                                    Biology                                                                                15
+
+--- PDF page 16 ---
+
+Biology                                                      Student Learning Outcomes                   Cognitive Level
+                                                                                                         K U A
+             Topics and Sub-topics  Students should be able to:
+                                                                                                                  *
+    9.5 Angiospermic Families       9.4.5 discuss that vascular plants are the most successful group of
+                                               land plants;                                                       *
+
+                                    9.5.1 differentiate among vegetative characteristics, floral
+                                               characteristics and economic importance of angiospermic
+                                               families, i.e.
+                                                   a. Rosaceae
+                                                   b. Solanaceae
+                                                   c. Fabaceae
+                                                   d. Caesalpiniaceae
+                                                   e. Mimosaceae
+                                                   f. Poaceae.
+
+                                    Biology                                                                               16
+
+--- PDF page 17 ---
+
+Biology
+
+             Topics and Sub-topics                    Student Learning Outcomes                                     Cognitive Level
+10. Kingdom Animalia                                                                                                K U A
+                                              Students should be able to:
+     10.1 Introduction                        10.1.1 describe general characteristics of animals;                            *
+     10.2 Criteria for Animal Classification                                                                                 *
+                                              10.2.1  differentiate among various phyla of kingdom animalia on the
+     10.3 Phylum Porifera                             basis of their body plan, i.e.                                         *
+     10.4 Grade Radiata                                                                                                      *
+                                                          a. type of symmetry (radial and bilateral symmetry)                *
+            Phylum Coelenterata                           b. tissue organisation (diploblastic and triploblastic)
+                                                          c. body cavities (acoelomates, pseudocoelomates and                *
+     10.5 Grade Bilateria Triploblastic                                                                                      *
+            Animals-Acoelomates Phylum                          coelomates)                                                  *
+            Platyhelminthes                               d. pattern of development (protostomes and
+
+                                                                deuterostomes);
+
+                                              10.3.1 explain general characteristics of poriferans;
+                                              10.3.2 describe the economic importance of poriferans;
+
+                                              10.4.1  explain coelenterates with reference to their
+                                              10.4.2      a. general characteristics
+                                                          b. origin of diploblastic organisation
+                                                          c. radial symmetry
+                                                          d. polymorphism and alternation of generation
+                                                          e. formation of coral reefs;
+
+                                                      describe the economic importance of coelenterates;
+
+                                              10.5.1  explain general characteristics of platyhelminthes;
+                                              10.5.2  describe the adaptations for parasitic mode of life in
+                                                      platyhelminthes;
+
+                                                      Biology                                                                        17
+
+--- PDF page 18 ---
+
+Biology                                         Student Learning Outcomes                                Cognitive Level
+                                                                                                         K U A
+             Topics and Sub-topics      Students should be able to:
+                                        10.5.3 describe infestation and disinfestations of tapeworms;             *
+    10.6 Grade Bilateria Triploblastic                                                                            *
+            Animals-Pseudocoelomates    10.6.1  explain nematodes with reference to their
+            Phylum Aschelminthes        10.6.2      a. general characteristics                                    *
+            (Nematoda)                              b. parasitic adaptations;                                     *
+
+    10.7 Grade Bilateria Triploblastic          describe the importance of nematodes;                             *
+            Animals-Coelomates Phylum                                                                             *
+            Annelida                    10.7.1  explain annelides with reference to their                         *
+                                                    a. general characteristics                                    *
+    10.8 Phylum Arthropoda              10.7.2      b. segmentation and its advantages
+                                        10.7.3      c. coelom and its advantages;                                 *
+                                                                                                                  *
+                                                classify annelides up to classes;                                 *
+                                                describe the importance of annelides;
+
+                                        10.8.1  explain general characteristics of arthropodes;
+                                        10.8.2
+                                                describe the major classes of arthropodes, i.e.
+                                        10.8.3      a. arachnida
+                                        10.8.4      b. crustaceae
+                                        10.8.5      c. insecta
+                                                    d. myriapoda;
+
+                                                describe metamorphosis in insects;
+                                                discuss economic importance (beneficial and harmful) of
+                                                insects;
+                                                discuss insects as a successful group of animals;
+
+                                                Biology                                                                   18
+
+--- PDF page 19 ---
+
+Biology                                                                    Student Learning Outcomes                                  Cognitive Level
+                                                                                                                                      K U A
+             Topics and Sub-topics                                Students should be able to:
+    10.9 Phylum Mollusca                                                                                                                       *
+                                                                  10.9.1   explain general characteristics of molluscs;                        *
+    10.10 Phylum Echinodermata                                    10.9.2   describe characteristics of classes of molluscs, i.e.
+    10.11 Phylum Hemichordata                                                                                                                  *
+    10.12 Phylum Chordata                                         10.9.3       a. gastropoda                                                   *
+                                                                               b. bivalvia
+    10.13 Sub-phylum Vertebrata                                                c. cephalopoda;                                                 *
+                                                                           describe the economic importance of molluscs;                       *
+                                                          {{{{{{                                                                               *
+                                                                  10.10.1 explain general characteristics of spiny skinned animals             *
+                                                                              (echinoderms) and their affinities;
+                                                                                                                                               *
+                                                                  10.11.1 describe the basic characteristics of hemichordates;                 *
+                                                                                                                                               *
+                                                                  10.12.1  describe fundamental characteristics of chordates;         *
+                                                                  10.12.2  classify chordates;                                                 *
+                                                                  10.12.3  differentiate between:                                              *
+                                                                                                                                               *
+                                                                               a. acraniata and craniata
+                                                                               b. urochordata and cephalochordata;
+
+                                                                  10.13.1  describe general characteristics of super-class pisces;
+                                                                  10.13.2  differentiate among cyclostomes, chondrichthyes
+                                                                           (cartilaginous) and osteichthyes (bony fishes);
+                                                                  10.13.3  describe aquatic adaptations of super-class pisces;
+                                                                  10.13.4
+                                                                  10.13.5  list some familiar edible fishes in Pakistan;
+                                                                  10.13.6  explain origin and general characteristics of amphibians;
+                                                                  10.13.7  discuss amphibians as unsuccessful land vertebrates;
+                                                                           explain general characteristics of reptiles;
+
+                                                                           Biology                                                                     19
+
+--- PDF page 20 ---
+
+Biology                                       Student Learning Outcomes                                         Cognitive Level
+                                                                                                                K U A
+             Topics and Sub-topics
+                                                                                                                         *
+                                    Students should be able to:                                                          *
+                                                                                                                         *
+                                    10.13.8   discuss reptiles as successful land vertebrates;
+                                    10.13.9   describe general characteristics of birds;                                 *
+                                    10.13.10  explain the adaptations of birds for aerial mode of life (flight           *
+                                              adaptations);
+                                                                                                                         *
+                                    10.13.11  exemplify running and flying birds;                                        *
+                                    10.13.12  trace the evolutionary origin of birds with reference to
+                                              archaeopteryx;
+                                    10.13.13  trace the evolutionary origin of mammals;
+                                    10.13.14  describe general characteristics and classification of
+                                              mammals (prototheria, metatheria and eutheria).
+
+                                              Biology                                                                            20
+
+--- PDF page 21 ---
+
+Biology                                     Student Learning Outcomes                                        Cognitive Level
+                                                                                                             K U A
+             Topics and Sub-topics  Students should be able to:
+11. Bioenergetics                                                                                            *
+                                    11.1.1 define bioenergetics;                                                      *
+     11.1 Role of ATP               11.1.2 describe the role of ATP as currency of energy in metabolism;
+     11.2 Photosynthesis                                                                                     *
+                                    11.2.1  define photosynthesis;                                                    *
+     11.3 Respiration               11.2.2  describe the significance of photosynthesis;
+                                    11.2.3  state the reactants and products of photosynthesis;              *
+                                    11.2.4  describe chromatography and spectrophotometry;                            *
+                                    11.2.5  explain the role of chlorophyll and other photosynthetic                  *
+                                            pigments, light, carbon dioxide and water in photosynthesis;
+                                    11.2.6  describe main events of light dependent reactions (energy                 *
+                                            conversion, formation of ATP and NADPH);
+                                    11.2.7  compare cyclic and non-cyclic phosphorylation in light                    *
+                                            dependent reactions;
+                                    11.2.8  describe three phases of light independent (dark) reactions;              *
+                                    11.2.9  compare C3, C4 and CAM plants;                                            *
+
+                                    11.3.1  define cellular respiration, oxidative phosphorylation, aerobic  *
+                                            respiration and fermentation;
+                                    11.3.2  differentiate between alcoholic and lactic acid fermentation;             *
+                                    11.3.3  state the role of mitochondria in respiration;                   *
+                                    11.3.4  explain the steps involved in the mechanism of cellular
+                                            respiration, i.e.                                                         *
+
+                                                a. glycolysis
+                                                b. pyruvic acid oxidation (formation of acetyl CoA)
+                                                c. Krebs cycle (citric acid cycle)
+                                                d. respiratory chain.
+
+                                            Biology                                                                           21
+
+--- PDF page 22 ---
+
+Biology                                     Student Learning Outcomes                                         Cognitive Level
+                                                                                                              KU A
+             Topics and Sub-topics  Students should be able to:                                               *
+12. Nutrition
+                                    12.1.1  define nutrition;                                                          *
+     12.1 Nutrition in Plants       12.1.2  differentiate between autotrophic and heterotrophic nutrition in           *
+                                    12.1.3  plants;
+     12.2 Nutrition in Animals              describe various conditions caused by the deficiency of:                   *
+                                    12.1.4
+                                                a. nitrogen                                                            *
+                                                b. phosphorus
+                                                c. potassium                                                           *
+                                                d. magnesium;
+                                            differentiate among various modes of heterotrophic nutrition in
+                                            plants, i.e.
+                                                a. saprophytic nutrition
+                                                b. parasitic nutrition
+                                                c. symbiotic nutrition
+                                                d. insectivorous nutrition;
+
+                                    12.2.1  differentiate among various forms of heterotrophic nutrition in
+                                    12.2.2  animals, i.e.
+
+                                                a. saprotrophic nutrition
+                                                b. parasitic (ectoparasitic and endoparasitic) nutrition
+                                                c. holozoic nutrition;
+                                            classify holozoic heterotrophs, i.e.
+                                                a. herbivores
+                                                b. carnivores
+                                                c. omnivores;
+
+                                            Biology                                                                            22
+
+--- PDF page 23 ---
+
+Biology                                      Student Learning Outcomes                                           Cognitive Level
+                                                                                                                 K U A
+             Topics and Sub-topics   Students should be able to:
+                                                                                                                          *
+    12.3 Nutrition in Non-Chordates  12.2.3  classify the types of heterotrophic nutrition on the basis of size
+                                     12.2.4  of food particle:                                                            *
+                                                                                                                          *
+                                                 a. microphagous feeding                                                  *
+                                                 b. macrophagous feeding
+                                                 c. fluid feeding
+                                                 d. filter feeding;
+                                             differentiate between intercellular and intracellular digestion;
+
+                                     12.3.1  describe nutrition in amoeba, hydra, planaria and cockroach;
+                                     12.3.2  differentiate between complete and incomplete alimentary
+                                             canal;
+
+                                             Biology                                                                              23
+
+--- PDF page 24 ---
+
+Biology                                     Student Learning Outcomes                                        Cognitive Level
+                                                                                                             K U A
+             Topics and Sub-topics  Students should be able to:
+    12.4 Digestion in Human Beings                                                                                    *
+                                    12.4.1  relate the function of each organ of digestive system of the
+                                            human with its structure:                                                 *
+                                    12.4.2                                                                            *
+                                    12.4.3    a. gastrointestinal tract (GIT)                                *
+                                    12.4.4         i. oral cavity                                                     *
+                                    12.4.5         ii. pharynx                                                        *
+                                    12.4.6         iii. oesophagus
+                                                   iv. stomach
+                                                   v. small intestine
+                                                   vi. large intestine
+                                                   vii. rectum and anus
+
+                                              b. accessory digestive organs
+                                                   i. dentition
+                                                   ii. tongue
+                                                   iii. salivary glands (composition of saliva)
+                                                   iv. liver (gall bladder and composition of bile)
+                                                   v. pancreas (composition of pancreatic juice);
+
+                                            discuss the process of digestion of carbohydrates, proteins and
+                                            lipids in human being;
+                                            describe dental diseases;
+                                            state causes and preventive measures of different types of
+                                            dental diseases;
+                                            describe disorders of GIT, i.e. diarrhoea, dysentery,
+                                            constipation, piles, dyspepsia, peptic ulcer, food poisoning,
+                                            anorexia and bulimia nervosa;
+                                            discuss causes and preventive measures of gastrointestinal
+                                            disorders.
+
+                                            Biology                                                                           24
+
+--- PDF page 25 ---
+
+Biology                                       Student Learning Outcomes                                     Cognitive Level
+                                                                                                            K U A
+             Topics and Sub-topics    Students should be able to:
+13. Gaseous Exchange                                                                                        *
+                                      13.1.1  define respiration;                                                    *
+    13.1 Gaseous Exchange in Plants   13.1.2  describe conditions necessary for gaseous exchange;                    *
+                                      13.1.3  differentiate between gaseous exchange in plants through
+    13.2 Gaseous Exchange in Animals          stomata and lenticels;                                                 *
+                                      13.1.4  describe process and importance of photorespiration;
+    13.3 Respiratory System of Human                                                                                 *
+              Being                   13.2.1  describe properties of respiratory surface;                            *
+                                      13.2.2  describe process of gaseous exchange in hydra, earthworm and
+                                              cockroach;                                                             *
+                                      13.2.3  explain the mechanism of gaseous exchange in fish, frogs and
+                                              birds;                                                                 *
+                                      13.2.4  differentiate between complete and incomplete ventilation;
+                                                                                                                     *
+                                      13.3.1  relate the function of each organ of respiratory system of
+                                              human being with its function, i.e.
+
+                                                a. upper respiratory tract
+                                                    i. nose
+                                                    ii. pharynx
+                                                    iii. larynx
+
+                                                b. lower respiratory tract
+                                                    i. trachea
+                                                    ii. bronchi and bronchioles
+                                                    iii. lungs
+                                                    iv. pleurae;
+
+                                              Biology                                                                        25
+
+--- PDF page 26 ---
+
+Biology                                     Student Learning Outcomes                                   Cognitive Level
+                                                                                                        K U A
+             Topics and Sub-topics  Students should be able to:
+                                                                                                                 *
+    13.4 Respiratory Disorders      13.3.2  explain mechanism of breathing in human beings;                      *
+                                    13.3.3  differentiate between voluntary and involuntary control of           *
+                                            breathing;                                                           *
+                                    13.3.4  explain transportation of carbon dioxide and oxygen by the
+                                            blood;                                                               *
+
+                                    13.4.1  discuss causes, symptoms and preventive measures of:
+                                    13.4.2    a. upper respiratory tract infections
+                                                  i. sinusitis
+                                                  ii. otitis media
+                                              b. lower respiratory tract infections
+                                                  i. pneumonia
+                                                  ii. tuberculosis
+                                                  iii. emphysema
+                                                  iv. lung cancer;
+
+                                            explain the effects of smoking on respiratory system.
+
+                                            Biology                                                                      26
+
+--- PDF page 27 ---
+
+Biology                                     Student Learning Outcomes                                          Cognitive Level
+                                                                                                               K U A
+             Topics and Sub-topics  Students should be able to:
+14. Transport                                                                                                  *
+                                    14.1.1  define transport in living organisms;                                       *
+     14.1 Introduction              14.1.2  describe the importance of transport of material in living
+     14.2 Transportation in Plants          organisms;                                                                  *
+                                                                                                               *
+     14.3 Ascent of Sap             14.2.1  explain uptake of water and minerals by roots and pathways
+                                            (apoplast, symplast and vacuolar) involved in it;                                    *
+     14.4 Transpiration             14.2.2  define water potential, osmotic potential and pressure potential;           *
+                                    14.2.3  calculate water potential of living cells;                         *
+                                    14.2.4  differentiate between plasmolysis and deplasmolysis;                        *
+
+                                    14.3.1  define ascent of sap;                                                       *
+                                    14.3.2  explain factors affecting ascent of sap, i.e.                      *
+                                                                                                               *
+                                    14.3.3      a. cohesion
+                                    14.3.4      b. adhesion                                                             *
+                                                c. xylem vessels;                                                       *
+                                            explain mechanism of transpiration pull with reference to
+                                            cohesion tension theory, root pressure and imbibition;
+                                            define bleeding in plants;
+
+                                    14.4.1  define transpiration;
+                                    14.4.2  differentiate among types of transpiration, i.e. cuticular,
+                                            lenticular and stomatal transpiration;
+                                    14.4.3  explain mechanisms involved in opening and closing of
+                                            stomata, i.e.
+
+                                                a. starch sugar hypothesis
+                                                b. influx of potassium ions;
+
+                                            Biology                                                                                 27
+
+--- PDF page 28 ---
+
+Biology                                     Student Learning Outcomes                                          Cognitive Level
+                                                                                                               KU A
+             Topics and Sub-topics  Students should be able to:
+                                                                                                                                  *
+    14.5 Translocation              14.4.4  analyse the effect of various factors affecting the rate of
+    14.6 Transportation in Animals  14.4.5  transpiration, i.e.                                                         *
+                                                                                                               *
+                                                a. light
+                                                b. wind                                                                 *
+                                                c. humidity
+                                                d. temperature                                                          *
+                                                e. availability of soil water                                           *
+                                                f. carbon dioxide concentration;                                        *
+                                            discuss why transpiration is considered as a necessary evil;                *
+                                                                                                                        *
+                                    14.5.1  define translocation;                                                       *
+                                    14.5.2  explain mechanism of phloem translocation, i.e. diffusion and
+                                            pressure flow hypothesis;
+
+                                    14.6.1  describe the process of transportation in amoeba, hydra and
+                                            planaria;
+                                    14.6.2  describe circulatory system of vertebrates;
+                                    14.6.3  exemplify open and closed circulatory system;
+                                    14.6.4  differentiate between single circuit and double circuit
+                                            circulation;
+                                    14.6.5  describe evolutionary variation in vertebrates’ heart, i.e. fish,
+                                            amphibians, reptiles, birds and mammals;
+                                    14.6.6  compare circulatory systems of fishes, amphibians, reptiles,
+                                            birds and mammals;
+
+                                            Biology                                                                                  28
+
+--- PDF page 29 ---
+
+Biology                                        Student Learning Outcomes                                          Cognitive Level
+                                                                                                                  K U A
+             Topics and Sub-topics    Students should be able to:
+    14.7 Circulatory System of Human                                                                                       *
+                                      14.7.1   describe the composition and functions of blood in human                    *
+             Beings                            beings;
+                                      14.7.2   describe disorders of blood, i.e.                                           *
+    14.8 Cardiovascular Disorders                                                                                          *
+                                      14.7.3       a. leukaemia                                                            *
+                                      14.7.4       b. thalassemia                                                          *
+                                      14.7.5       c. oedema;                                                              *
+                                               discuss preventive measures and treatment of blood disorders;               *
+                                      14.7.6   describe structure and function of human heart;                             *
+                                               explain cardiac cycle (sequence of events and mechanism of                  *
+                                      14.7.7   heart excitation and contraction);                                          *
+                                      14.7.8   relate the function of the artificial pace maker with that of the           *
+                                               sino-atrial node;
+                                      14.7.9   describe causes of blue babies;                                             *
+                                      14.7.10  differentiate among artery, vein and capillary on the basis of
+                                      14.7.11  their structure and function;                                      *
+                                               differentiate between blood pressure and pulse pressure;
+                                               describe lymphatic system, lymph vessels and lymph node;
+                                               describe functions of lymphatic system;
+
+                                      14.8.1   describe atherosclerosis, arteriosclerosis, thrombus formation
+                                      14.8.2   embolus, coronary thrombosis, myocardial infarction, stroke
+                                      14.8.3   and hypertension;
+                                               describe causes, effects and preventive measures of
+                                               atherosclerosis, arteriosclerosis, myocardial infarction and
+                                               hypertension;
+                                               define haemorrhage;
+
+                                               Biology                                                                             29
+
+--- PDF page 30 ---
+
+Biology                                     Student Learning Outcomes                                  Cognitive Level
+                                                                                                       KU A
+             Topics and Sub-topics  Students should be able to:
+    14.9 Immune System                                                                                 *
+                                    14.9.1  define immunity;                                                    *
+                                    14.9.2  explain innate defence, i.e. barrier defence and internal           *
+                                            defence;                                                            *
+                                    14.9.3  explain adaptive immune system, i.e. humoral response and           *
+                                    14.9.4  cell mediated response;
+                                    14.9.5  differentiate between primary and secondary immune
+                                            responses;
+                                            differentiate between active and passive immunity.
+
+                                            Biology                                                                     30
+
+--- PDF page 31 ---
+
+Biology                                         Student Learning Outcomes                                       Cognitive Level
+                                                                                                                K U A
+Part II (Grade XII)                     Students should be able to:
+             Topics and Sub-topics                                                                              *
+                                        15.1.1 define homeostasis;                                                       *
+15. Homeostasis                         15.1.2 describe the significance of homeostasis;
+     15.1 Introduction                                                                                          *
+     15.2 Feedback System               15.2.1  define feedback system;                                                  *
+                                        15.2.2  describe components of feedback system;                                  *
+     15.3 Osmoregulation in Plants and  15.2.3  compare positive and negative feedback with examples;
+              Animals                                                                                           *
+                                        15.3.1  define osmosis, water potential, pressure potential and solute           *
+     15.4 Excretion in Plants           15.3.2  potential;
+                                                explain osmoregulation in plants, i.e.                                   *
+                                        15.3.3                                                                           *
+                                        15.3.4      a. hydrophytes
+                                                    b. halophytes                                               *
+                                                    c. mesophytes                                                        *
+                                                    d. xerophytes;
+                                                differentiate among hypotonic, isotonic and hypertonic
+                                                solution;
+                                                explain osmoregulation in aquatic (fresh water and marine) and
+                                                terrestrial animals;
+
+                                        15.4.1  define excretion;
+                                        15.4.2  explain different excretory products in plants and methods by
+                                                which they are stored and removed from the plant body;
+
+                                                Biology                                                                          31
+
+--- PDF page 32 ---
+
+Biology                                     Student Learning Outcomes                                           Cognitive Level
+                                                                                                                K U A
+             Topics and Sub-topics  Students should be able to:
+    15.5 Excretion in Animals                                                                                            *
+    15.6 Excretion in Man           15.5.1  differentiate among types of excretory products and                          *
+                                    15.5.2  relationship of these products to the habitat of animals;
+    15.7 Kidney Problems                    explain the process of excretion in hydra, planaria, earthworm               *
+                                            and cockroach;                                                               *
+                                                                                                                         *
+                                    15.6.1  describe metabolic waste and excretory organs in man (kidney,                *
+                                    15.6.2  liver, skin);                                                                *
+                                    15.6.3  explain role of liver in urea formation (urea cycle or ornithine             *
+                                    15.6.4  cycle);
+                                    15.6.5  discuss the role of liver in homeostasis;                                    *
+                                    15.6.6
+                                            relate the structure of each part of urinary system of man with              *
+                                    15.6.7  its function;                                                                *
+                                            relate the internal structure of nephron with its function (simple
+                                            filtration, reabsorption, secretion, counter current);
+                                            describe the
+
+                                                a. effect of hormones on the working of kidneys
+                                                b. composition of urine
+                                                c. variation in the composition of urine
+                                            describe the significance of variation in the composition of
+                                            urine;
+
+                                    15.7.1  describe kidney problems, i.e. kidney stone and renal failure;
+                                    15.7.2  discuss the treatment of kidney problems, i.e.
+
+                                                 a. lithotripsy
+                                                 b. dialysis
+                                                 c. kidney transplantation;
+
+                                            Biology                                                                              32
+
+--- PDF page 33 ---
+
+Biology                                       Student Learning Outcomes                                        Cognitive Level
+                                                                                                               K U A
+             Topics and Sub-topics    Students should be able to:
+                                      15.8.1 describe adaptations of plants to low and high temperature;                *
+    15.8 Thermoregulation in Plants                                                                                     *
+    15.9 Thermoregulation in Animals  15.9.1  classify animals on the basis of thermoregulation;                        *
+                                      15.9.2  describe structural, physiological, behavioural adaptations in            *
+                                              animals for temperature regulation;                                       *
+                                      15.9.3  explain thermoregulation in mammals (human) in cold and hot               *
+                                      15.9.4  environment;
+                                      15.9.5  describe thermostatic function of brain and feedback control in
+                                              humans;
+                                              describe pyrexia (fever).
+
+                                              Biology                                                                           33
+
+--- PDF page 34 ---
+
+Biology                                     Student Learning Outcomes                                        Cognitive Level
+                                                                                                             K U A
+             Topics and Sub-topics  Students should be able to:
+16. Support and Movement                                                                                              *
+                                    16.1.1  differentiate among supporting structures in plants, i.e.                 *
+     16.1 Support in Plants         16.1.2  parenchyma, collenchyma and sclerenchyma;                                 *
+                                            differentiate between primary and secondary growth in plants;
+     16.2 Movement in Plants                                                                                          *
+                                    16.1.3 describe the significance of primary and secondary growth in               *
+                                               plants;                                                                *
+                                                                                                                      *
+                                    16.2.1  describe the types of plant movements, i.e. growth and turgor             *
+                                    16.2.2  movements;                                                                *
+                                    16.2.3  differentiate between types of growth movements, i.e.                     *
+                                    16.2.4  autonomic and paratonic movements;                                        *
+                                    16.2.5  describe the autonomic movement of nutation;
+                                    16.2.6
+                                    16.2.7  differentiate between types of paratonic movement, i.e. tropic
+                                    16.2.8  and nastic movement;
+                                            describe types of tropic movements, i.e. geotropism,
+                                            thigmotropism, hydrotropism, chemotropism and phototropism;
+                                            differentiate between types of nastic movement, i.e. photonasty
+                                            and thermonasty;
+                                            describe the type of turgor movement, i.e. haptonastic
+                                            movement;
+                                            describe the role of growth substances (plant hormones) in
+                                            plant movement;
+
+                                            Biology                                                                           34
+
+--- PDF page 35 ---
+
+Biology                                     Student Learning Outcomes                                         Cognitive Level
+                                                                                                              K U A
+             Topics and Sub-topics  Students should be able to:
+    16.3 Support and Locomotion in                                                                            *
+                                    16.3.1  define skeleton;                                                           *
+             Animals                16.3.2  exemplify types of skeleton, i.e. hydrostatic skeleton,                    *
+                                            exoskeleton and endoskeleton;
+    16.4 Human Skeleton             16.3.3  describe advantages and disadvantages of the process of                    *
+                                            ecdysis or moulting;                                                       *
+                                                                                                                       *
+                                    16.4.1  differentiate between bone and cartilage on the basis of their             *
+                                    16.4.2  structure and function;                                                    *
+                                    16.4.3  describe human skeletal system, i.e. axial and appendicular                *
+                                    16.4.4  skeleton;
+                                    16.4.5  discuss functions of human skeleton;                                       *
+                                    16.4.6  describe joints (articulation) and its types with examples;
+                                            explain structure of synovial joint with diagram;                          *
+                                    16.4.7  differentiate between
+                                                                                                                       *
+                                    16.4.8      a. tendon and ligament
+                                                b. origin and insertion;
+                                    16.4.9  describe deformities of skeleton, i.e.
+                                                a. cleft palate
+                                                b. microcephaly
+                                                c. rickets;
+                                            discuss skeleton related diseases and their preventive measures,
+                                            i.e.
+                                                a. disc slip
+                                                b. spondylitis
+                                                c. sciatica
+                                                d. osteoarthritis;
+                                            explain repairing of broken bones;
+
+                                            Biology                                                                            35
+
+--- PDF page 36 ---
+
+Biology                                      Student Learning Outcomes                                        Cognitive Level
+                                                                                                              K U A
+             Topics and Sub-topics   Students should be able to:
+    16.5 Muscular System                                                                                               *
+                                     16.5.1  describe muscular tissue;                                                 *
+    16.6 Locomotion in Protozoa and  16.5.2  differentiate between voluntary and involuntary muscles;                  *
+             Animals                 16.5.3  differentiate among types of muscles and their occurrence, i.e.
+                                             skeletal, smooth and cardiac muscles;                                     *
+                                     16.5.4  describe structure of skeletal muscles;                                   *
+                                     16.5.5  explain the mechanism of muscle contraction (sliding filament
+                                             theory of Huxley, cross bridge cycle and regulation of muscle             *
+                                     16.5.6  contraction);                                                             *
+                                     16.5.7  describe all or no response of muscles and muscle fatigue;       *
+                                     16.5.8  describe abnormal muscle contraction (tetany and cramps);                 *
+                                     16.5.9  define antagonistic muscles;
+                                             describe different types of antagonistic muscles which help to   *
+                                             move shoulder in man;                                                     *
+
+                                     16.6.1  define locomotion;                                                        *
+                                     16.6.2  exemplify amoeboid, flagellary and cilliary movement in
+                                             protozoa;
+                                     16.6.3  describe locomotion in invertebrates, i.e.
+
+                                                 a. jelly fish
+                                                 b. earth worm
+                                                 c. snail
+                                                 d. starfish
+                                                 e. cockroach;
+
+                                             Biology                                                                           36
+
+--- PDF page 37 ---
+
+Biology                                     Student Learning Outcomes                Cognitive Level
+                                                                                     K U A
+             Topics and Sub-topics
+                                                                                              *
+                                    Students should be able to:
+
+                                    16.6.4  compare locomotion in vertebrates, i.e.
+                                                a. fishes
+                                                b. amphibians
+                                                c. reptiles
+                                                d. birds
+                                                e. mammals.
+
+                                            Biology                                                   37
+
+--- PDF page 38 ---
+
+Biology                                       Student Learning Outcomes                                            Cognitive Level
+                                                                                                                   K U A
+              Topics and Sub-topics  Students should be able to:
+17. Coordination and Control                                                                                       *
+                                     17.1.1 define the general concept of coordination and control;                         *
+    17.1 Introduction                17.1.2 discuss the need for coordination;
+    17.2 Coordination in Plants                                                                                             *
+                                     17.2.1   describe control through hormones in plants;                                  *
+    17.3 Coordination in Animals     17.2.2   explain biological clock and circadian rhythm;                                *
+                                     17.2.3   describe plant hormones and their commercial application;
+                                                                                                                   *
+                                     17.3.1   define nervous coordination, receptors and neurons;                           *
+                                     17.3.2   classify receptors with examples;                                             *
+                                     17.3.3   explain working of sensory receptors with reference to skin;                  *
+                                     17.3.4   relate the function of each type of neuron with its structure, i.e.
+                                                                                                                            *
+                                     17.3.5       a. sensory                                                                *
+                                     17.3.6       b. relay/ interneuron                                            *
+                                     17.3.7       c. motor neuron;
+                                     17.3.8                                                                                          *
+                                              explain reflex arc;
+                                     17.3.9   exemplify monosynaptic and polysynaptic reflexes;                             *
+                                              define nerve impulse;
+                                     17.3.10  illustrate different steps involved in the action potential and               *
+                                              propagation of nerve impulse;
+                                              describe synapse, pre synapse, post synapse and
+                                              neurotransmitter;
+                                              explain synaptic transmission of nerve impulse;
+
+                                              Biology                                                                                   38
+
+--- PDF page 39 ---
+
+Biology                                       Student Learning Outcomes                                            Cognitive Level
+                                                                                                                   K U A
+             Topics and Sub-topics    Students should be able to:
+    17.4 Evolution of Nervous System                                                                                        *
+                                      17.4.1  differentiate between diffused and centralised nervous system
+    17.5 Chemical Coordination                taking example of nervous system of hydra and planaria;                       *
+                                      17.4.2  explain different parts and functions of human brain;                         *
+                                      17.4.3  relate the function of each part of spinal cord with its structure;           *
+                                      17.4.4  describe peripheral nervous system;                                           *
+                                      17.4.5  differentiate between sympathetic and parasympathetic nervous
+                                              system;                                                                       *
+                                      17.4.6  describe nervous disorders, i.e. Parkinson’s disease, epilepsy
+                                              and Alzheimer’s disease;                                                      *
+                                      17.4.7  discuss effects of drugs (nicotine and caffeine) on nervous
+                                              activity;                                                                     *
+                                                                                                                            *
+                                      17.5.1  describe chemical nature of hormones;                                         *
+                                      17.5.2  differentiate between nervous and chemical coordination;
+                                      17.5.3  explain endocrine glands of mammals, hormones secreted from                   *
+                                              them and their disorders;
+                                      17.5.4  exemplify feedback mechanism with reference to endocrine                      *
+                                              glands;
+                                      17.5.5  discuss the role of reproductive hormones that cause infertility
+                                              in males and females;
+
+                                              Biology                                                                               39
+
+--- PDF page 40 ---
+
+Biology                                     Student Learning Outcomes                                        Cognitive Level
+                                                                                                             K U A
+             Topics and Sub-topics  Students should be able to:
+    17.6 Behaviour                                                                                           *
+                                    17.6.1  define animal behaviour;                                                  *
+                                    17.6.2  differentiate between innate and learned behaviour;                       *
+                                    17.6.3  exemplify types of innate behaviour, i.e. orientation, reflexes
+                                            and instincts;                                                            *
+                                    17.6.4  explain types of learned behaviour through examples and
+                                            experiments performed, i.e.
+
+                                                a. imprinting
+                                                b. habituation
+                                                c. conditioned reflex type I
+                                                d. conditioned reflex type II/ latent learning
+                                                e. insight learning.
+
+                                            Biology                                                                           40
+
+--- PDF page 41 ---
+
+Biology                                           Student Learning Outcomes                                       Cognitive Level
+                                                                                                                  K U A
+              Topics and Sub-topics       Students should be able to:
+18. Reproduction                                                                                                  *
+                                          18.1.1  define asexual reproduction and sexual reproduction in plants;           *
+     18.1 Asexual Reproduction in Plants  18.1.2  explain role of mitosis and meiosis in reproduction;                     *
+                                          18.1.3                                                                           *
+     18.2 Photoperiodism                  18.1.4  describe advantages and disadvantages of asexual reproduction;           *
+                                          18.1.5  describe importance of asexual reproduction;
+     18.3 Sexual Reproduction in Plants           exemplify natural and artificial methods of reproduction in              *
+                                          18.1.6  plants, i.e.                                                    *
+
+                                                      a. vegetative reproduction                                           *
+                                                      b. parthenocarpy
+                                                      c. apomixes;                                                         *
+                                                  describe the process of fruit ripening in plants;                        *
+                                                                                                                           *
+                                          18.2.1  define photoperiodism, long day, short day and day neutral               *
+                                          18.2.2  plants;                                                                  *
+                                          18.2.3  describe mechanism of photoperiodism with respect to mode of
+                                                  action of phytochromes;
+
+                                                  differentiate between florigan and phytochromes;
+
+                                          18.3.1  describe salient features in the life cycle of gymnosperms;
+                                          18.3.2  explain the structure of flower, pollination and its different
+                                                  types;
+                                          18.3.3  describe alternation of generation in plants;
+                                          18.3.4  explain process of sexual reproduction in angiosperms;
+
+                                                  Biology                                                                          41
+
+--- PDF page 42 ---
+
+Biology
+
+         Topics and Sub-topics               Student Learning Outcomes                                             Cognitive Level
+                                                                                                                   K U A
+                                     Students should be able to:
+                                                                                                                            *
+18.4 Germination in Plants           18.4.1  describe seed dormancy;                                                        *
+                                     18.4.2  explain epigeal and hypogeal germination of seeds;                             *
+                                     18.4.3  explain process of vernalisation;                                              *
+
+18.5 Asexual Reproduction in Animals 18.5.1 exemplify different types of asexual reproduction in animals,                   *
+                                                                 i.e.                                                       *
+                                                                      a. fission
+                                                                      b. budding                                            *
+                                                                      c. regeneration                                       *
+                                                                      d. parthenogenesis;                                   *
+                                                                                                                            *
+                                                      18.5.2 differentiate between identical and fraternal twins;  *
+                                                                                                                            *
+18.6 Sexual Reproduction in Animals  18.6.1  differentiate between:                                                         *
+                                                 a. asexual and sexual reproduction
+                                     18.6.2      b. spermatogenesis and oogenesis
+                                     18.6.3      c. unisexual and bisexual animals
+                                     18.6.4      d. oviparity and viviparity;
+                                     18.6.5
+                                     18.6.6  relate external and internal fertilisation with the habitat of
+                                     18.6.7  animals;
+                                     18.6.8  describe male and female reproductive system of humans;
+                                             explain different stages of reproductive cycle and its hormonal
+                                             control in human female;
+                                             differentiate between menstrual cycle and oestrous cycle;
+                                             define conception, implantation, pregnancy and gestation;
+                                             describe the roles of placenta, umbilical cord and extra-
+                                             embryonic coats;
+                                             explain the role of different hormones in birth;
+
+                                             Biology                                                                                42
+
+--- PDF page 43 ---
+
+Biology                                      Student Learning Outcomes                                Cognitive Level
+                                                                                                      K U A
+             Topics and Sub-topics                                                                    *
+
+                                    Students should be able to:                                                *
+                                                                                                               *
+                                    18.6.9   define lactation and colostrum;
+                                    18.6.10  explain in-vitro fertilisation;                                   *
+                                    18.6.11  describe causes, symptoms and prevention of sexually
+                                             transmitted diseases, i.e.
+                                    18.6.12
+                                                 a. gonorrhoea
+                                                 b. syphilis
+                                                 c. genital herpes
+                                                 d. acquired immune deficiency syndrome (AIDS);
+                                             differentiate between spontaneous and induced abortion.
+
+                                             Biology                                                                   43
+
+--- PDF page 44 ---
+
+Biology                                      Student Learning Outcomes                                       Cognitive Level
+                                                                                                             K U A
+              Topics and Sub-topics  Students should be able to:
+19. Growth and Development                                                                                            *
+                                     19.1.1  differentiate between:
+    19.1 Introduction                            a. growth and development                                   *
+                                                 b. embryo and larva;                                                 *
+    19.2 Growth and Development in
+              Plants                 19.2.1  define growth and meristem in plants;                           *
+                                     19.2.2  describe the types of meristem in plants;
+    19.3 Phases of Growth in Plants  19.2.3  state the roles of meristem in the development of plants;                *
+                                                                                                                      *
+    19.4 Growth and Development in   19.3.1  explain primary and secondary growth in plants;                          *
+              Animals                19.3.2  describe phases of growth in plants;
+                                     19.3.3  discuss the external and internal factors affecting the growth  *
+                                             rate in plants;                                                          *
+                                     19.3.4  define cell differentiation and correlations;
+                                     19.3.5  explain growth correlation effects in plants;                            *
+                                                                                                                      *
+                                     19.4.1  describe process of development in vertebrates;
+                                     19.4.2  describe the key events which occur during development of
+                                             animals;
+
+                                             Biology                                                                          44
+
+--- PDF page 45 ---
+
+Biology                                        Student Learning Outcomes                                       Cognitive Level
+                                                                                                               K U A
+             Topics and Sub-topics     Students should be able to:
+    19.5 Development of Chick                                                                                           *
+                                       19.5.1  differentiate between animal and vegetal pole of avian (hen)             *
+    19.6 Cell Differentiation and its  19.5.2  egg;                                                                     *
+             Mechanism                         describe the cleavage pattern of avian (hen) egg;                        *
+
+    19.7 Abnormal Development          19.5.3 describe development of chick up to three germinal layers;                *
+                                                                                                                        *
+                                       19.5.4  explain the stages of chick development, i.e.                            *
+                                                   a. morula formation                                                  *
+                                                   b. blastulation                                             *
+                                                   c. gastrulation                                                      *
+                                                   d. notochord formation                                      *
+                                                   e. neurulation                                                       *
+                                                   f. somites and coelom formation;
+
+                                       19.6.1  explain the role of cytoplasm in development through
+                                               experiments performed on ascidians larva;
+                                       19.6.2  explain the role of nucleus in development through experiments
+                                               performed on Acetabularia;
+                                       19.6.3  explain cell differentiation with examples;
+                                       19.6.4  explain embryonic induction as investigated by Hans Spemann
+                                               and Hilde Mangold;
+                                       19.6.5  list genetic and extrinsic factors responsible for aging;
+                                       19.6.6
+                                               exemplify regeneration in invertebrates and vertebrate;
+
+                                       19.7.1  state abnormalities inherited from parent to offspring;
+                                       19.7.2  relate different environmental and metabolic factors with
+                                               abnormal development.
+
+                                               Biology                                                                          45
+
+--- PDF page 46 ---
+
+Biology
+
+              Topics and Sub-topics          Student Learning Outcomes                                       Cognitive Level
+20. Chromosomes and DNA                                                                                      K U A
+                                     Students should be able to:
+     20.1 Structure and Types of                                                                             *
+              Chromosomes            20.1.1  define chromosomes with examples of some organisms with
+                                             different number of chromosomes (penicillium, corn, sugarcane,           *
+     20.2 Chromosomal Theory of      20.1.2  mosquito, honey bee, mouse and human being);
+              Inheritance                    differentiate among types of chromosomes, i.e.                           *
+                                     20.1.3                                                                           *
+                                     20.1.4      a. autosomes and sex chromosomes                                     *
+                                     20.1.5      b. homologous and non-homologous chromosomes,                        *
+                                                 c. telocentric, acrocentric, metacentric and sub-
+                                                                                                                               *
+                                                       metacentric chromosomes;
+                                             describe levels of eukaryotic chromosomal organisation;
+                                             describe chromosome karyotype;
+                                             differentiate between heterochromatin and euchromatin;
+
+                                     20.2.1  trace chromosomal theory of inheritance from Karl Correns
+                                     20.2.2  1900 to Thomas Hunt Morgan 1910;
+
+                                             infer chromosomal theory of inheritance by Hunt Morgan 1910;
+
+20.3 DNA as the Hereditary Material 20.3.1 explain deoxyribonucleic acid (DNA) as a heredity material        *
+
+                                             with reference to the experiments conducted by Frederick
+
+                                             Griffith, Colin Macleod and Maclyn McCarty and Alfred
+
+                                             Hershey and Martha Chase;
+
+                                     20.3.2 describe the model of DNA as proposed by Watson and Crick;       *
+
+                                             Biology                                                                              46
+
+--- PDF page 47 ---
+
+Biology                                     Student Learning Outcomes                                   Cognitive Level
+                                                                                                        K U A
+             Topics and Sub-topics  Students should be able to:
+    20.4 DNA Replication            20.4.1 illustrate semi-conservative replication of DNA;                               *
+    20.5 Gene Expression                                                                                         *
+                                    20.5.1  describe gene and genetic code;                                      *
+    20.6 Mutations                  20.5.2  describe one gene-one enzyme hypothesis;                             *
+                                    20.5.3  explain mechanism of protein synthesis by means of DNA and
+                                            RNA;                                                                 *
+                                                                                                                 *
+                                    20.6.1  describe types of mutation;                                          *
+                                    20.6.2                                                                       *
+                                    20.6.3  differentiate between chromosomal aberration and gene
+                                    20.6.4  mutation;                                                            *
+                                            describe chromosomal aberration and its effects;
+                                    20.6.5  discuss gene mutation and its causes, i.e.
+
+                                                a. ionisation radiation
+                                                b. ultraviolet radiation
+                                                c. chemical mutagens;
+                                            describe sickle cell anaemia and phenylketonuria.
+
+                                            Biology                                                                          47
+
+--- PDF page 48 ---
+
+Biology
+
+             Topics and Sub-topics                 Student Learning Outcomes                                     Cognitive Level
+21. Cell Cycle                                                                                                   K U A
+                                           Students should be able to:
+    21.1 Phases of Cell Cycle                                                                                    *
+                                           21.1.1  define cell cycle;                                                     *
+    21.2 Mitosis                           21.1.2  differentiate between interphase and M-phase;                          *
+                                           21.1.3  explain changes occurring during G1 phase, Go phase, S-phase
+    21.3 Meiosis                                   and G2-phase;                                                          *
+    21.4 Meiotic Errors (Non-disjunction)  21.1.4  exemplify amitotic cell division, cell death, necrosis and
+                                                   apoptosis;                                                             *
+                                           21.1.5  differentiate between karyokinesis and cytokinesis;
+                                                                                                                 *
+                                           21.2.1  define mitosis;                                                        *
+                                           21.2.2  describe different stages of mitosis;                                  *
+                                           21.2.3  describe the significance of mitosis;                                  *
+                                           21.2.4  describe cancer as uncontrolled cell division;
+                                                                                                                 *
+                                           21.3.1  define meiosis;                                                        *
+                                           21.3.2  describe different stages of meiosis;                                  *
+                                           21.3.3  describe the significance of meiosis;
+                                                                                                                          *
+                                           21.4.1  describe meiotic errors (non-disjunction) and its types;               *
+                                           21.4.2  describe Down’s syndrome, Klinefelter’s syndrome and
+                                                   Turner’s syndrome.
+
+                                                   Biology                                                                        48
+
+--- PDF page 49 ---
+
+Biology
+
+              Topics and Sub-topics             Student Learning Outcomes                                           Cognitive Level
+22. Variation and Genetics                                                                                          K UA
+                                        Students should be able to:
+     22.1 Gene and Allele                                                                                           *
+     22.2 Mendel’s Law of Inheritance   22.1.1 define gene, loci, alleles, gene pool, phenotype, genotype,
+                                                   homozygous, heterozygous, dominant and recessive;                *
+     22.3 Incomplete Dominance and Co-                                                                                       *
+              dominance                 22.2.1  state characteristics of pea plant used by Gregor Mendel in his
+                                        22.2.2  experiment;                                                                  *
+     22.4 Multiple Allele                       explain Mendel’s law of dominance, i.e.                                               *
+                                        22.2.3                                                                                        *
+     22.5 Linkage and Crossing over     22.2.3      a. law of segregation and
+                                                    b. law of independent assortment;                                        *
+                                                                                                                             *
+                                                explain the purpose and methods of a test cross;                             *
+                                                illustrate Mendel’s laws through genetic crosses;                            *
+                                                                                                                             *
+                                        22.3.1 illustrate through crosses, incomplete dominance and                          *
+                                                   co-dominance with suitable examples;                                      *
+
+                                        22.4.1  describe multiple alleles with reference to ABO blood group
+                                                system;
+                                        22.4.2  describe Rh factor in blood group;
+                                        22.4.3  discuss the role of Rh factor in erythroblastosis foetalis and its
+                                                prevention in newborns;
+                                        22.4.4  describe epistasis, dominant and recessive epistasis;
+                                        22.4.5  exemplify pleiotropy;
+                                        22.4.6  exemplify polygenic inheritance;
+
+                                        22.5.1 describe linkage and crossing using the examples of drosophila;
+
+                                                Biology                                                                                  49
+
+--- PDF page 50 ---
+
+Biology                                     Student Learning Outcomes                                       Cognitive Level
+                                                                                                            K U A
+             Topics and Sub-topics  Students should be able to:
+    22.6 Sex Determination and Sex                                                                                   *
+                                    22.6.1  describe the patterns of sex determination with examples, i.e.
+             Linkage                            a. XO-XX type                                                        *
+                                    22.6.2      b. XY-XX type                                                        *
+    22.7 Genetic Disorder           22.6.3      c. ZZ-ZW type;
+                                                                                                                              *
+                                            compare chromosomal determination of sex between drosophila
+                                            and human;                                                               *
+                                            describe sex-linked inheritance in drosophila;                           *
+
+                                    22.6.4  illustrate sex-linked inheritance in human, i.e.
+                                                a. colour blindness
+                                                b. haemophilia;
+
+                                    22.7.1 describe diabetes mellitus as a genetic disorder;
+                                    22.7.2 differentiate between type I and type II of diabetes mellitus.
+
+                                            Biology                                                                              50
+
+--- PDF page 51 ---
+
+Biology
+
+         Topics and Sub-topics                    Student Learning Outcomes                                       Cognitive Level
+                                                                                                                  K U A
+23. Biotechnology                         Students should be able to:                                             *
+     23.1 Introduction to Biotechnology
+                                          23.1.1 define biotechnology;                                                     *
+                                          23.1.2 describe the importance of biotechnology;                                 *
+
+23.2 Genetic Engineering                  23.2.1  explain steps of genetic engineering through recombinant DNA             *
+                                          23.2.2  technology, i.e.
+                                                                                                                           *
+                                                      a. isolation of the gene of interest                                 *
+                                                      b. amplifying the gene of interest
+                                                      c. insertion of the gene of interest in bacteria
+                                                      d. cloning of recombinant DNA;
+                                                  explain:
+                                                      a. polymerase chain reactions (denaturation, annealing
+
+                                                            and extension) as a technique to amplify the gene of
+                                                            interest
+                                                      b. genome library as a collection of DNA fragments
+                                                      c. gel electrophoresis as a technique to analyse proteins
+                                                            and nucleic acids
+                                                      d. dideoxy chain termination method as a technique to
+                                                            determine the sequence of DNA fragments;
+
+23.3 Applications of Genetic Engineering  23.3.1  describe the applications of:
+                                          23.3.2      a. polymerase chain reaction
+                                                      b. DNA fingerprinting;
+
+                                                  describe the goals and significance of the Human Genome
+                                                  Project;
+
+                                                  Biology                                                                          51
+
+--- PDF page 52 ---
+
+Biology                                         Student Learning Outcomes                                         Cognitive Level
+                                                                                                                  K U A
+             Topics and Sub-topics      Students should be able to:
+    23.4 Biotechnology and Health                                                                                          *
+                                        23.4.1  describe the process of amniocentesis in the diagnosis of                  *
+    23.5 Biotechnology and Agriculture  23.4.2  diseases;                                                                  *
+                                        23.4.3  describe genetic diseases
+                                                                                                                           *
+                                        23.4.4      a. Huntington’s disease
+                                                    b. cystic fibrosis;                                                    *
+                                                describe the process of gene therapy in the treatment of genetic           *
+                                                diseases, i.e.                                                             *
+                                                    a. Huntington’s disease
+                                                    b. cystic fibrosis;
+                                                discuss the applications of:
+                                                    a. genetic counselling
+                                                    b. tissue culture
+                                                    c. cloning;
+
+                                        23.6.1  describe genetically modified organisms;
+                                        23.6.2  discuss the role of biotechnology in improving the quality and
+                                                yield of crops;
+                                        23.6.2  discuss the social and ethical aspects of genetic engineering.
+
+                                                Biology                                                                            52
+
+--- PDF page 53 ---
+
+Biology                                      Student Learning Outcomes                                         Cognitive Level
+                                                                                                              K U A
+              Topics and Sub-topics  Students should be able to:
+24. Evolution                                                                                                 CA
+                                     24.1.1  define organic evolution and give reference of Quranic verses              *
+     24.1 Introduction                       (Al-Quran-6:98, 37:11, 4:1, 51:49);                                        *
+                                     24.1.2  differentiate between evolution and special creation;                      *
+     24.2 Theories of Evolution      24.1.3  trace evolution from prokaryotes to eukaryotes;                            *
+                                                                                                                        *
+     24.3 Evidences of Evolution     24.2.1  describe inheritance of acquired characters as proposed by                 *
+                                             Lamarck;
+                                     24.2.2  discuss the objections put forward on Lamarck’s theory;                    *
+                                     24.2.3  describe Darwin’s theory and the modern theory of evolution;
+
+                                     24.3.1  describe evidences of organic evolution, i.e.
+                                     24.3.2      a. biogeography
+                                                 b. paleontology
+                                                 c. comparative anatomy
+                                                 d. comparative embryology
+                                                 e. biochemistry;
+
+                                             differentiate between convergent and divergent evolution on the
+                                             basis of inheritance of homologous and analogous structures;
+
+                                             Biology                                                                            53
+
+--- PDF page 54 ---
+
+Biology                                     Student Learning Outcomes                                         Cognitive Level
+                                                                                                              K U A
+             Topics and Sub-topics  Students should be able to:
+    24.4 Mechanism of Evolution                                                                                        *
+                                    24.4.1  compare artificial selection and natural selection;                        *
+                                    24.4.2  explain natural selection as a possible mechanism for evolution;           *
+                                    24.4.3  discuss the role of artificial selection in the production of
+                                            economically important plants and animals and controlled          *
+                                    24.4.4  breeding;                                                                  *
+                                    24.4.5  define gene pool, allele, genotype and gene frequency;                     *
+                                    24.4.6  describe gene frequency and its role in evolution;                         *
+                                    24.4.7  describe factors affecting gene frequency;                                          *
+                                    24.4.8  explain Hardy Weinberg law and its implications;
+                                            solve problems related to gene frequencies using the Hardy
+                                            Weinberg equation.
+
+                                            Biology                                                                                54
+
+--- PDF page 55 ---
+
+Biology                                      Student Learning Outcomes                                        Cognitive Level
+                                                                                                              K U A
+              Topics and Sub-topics  Students should be able to:
+25. Ecosystem                                                                                                 *
+                                     25.1.1  define ecosystem, population, community, environment, habitat,            *
+    25.1 Introduction                25.1.2  niche, biome and biosphere;                                               *
+    25.2 Components of Ecosystem             differentiate between autecology and synecology;                          *
+                                                                                                                       *
+    25.3 Biogeochemical Cycles       25.2.1  differentiate between abiotic and biotic components;                      *
+                                     25.2.2  identify climatic, topographic and edaphic factors;                       *
+                                     25.2.3  differentiate among producers, consumers and decomposers in
+                                             an ecosystem;                                                             *
+                                     25.2.4  differentiate between positive and negative ecological                    *
+                                             interactions;                                                             *
+                                     25.2.5  exemplify the types of ecological interactions, i.e.
+                                                                                                                                *
+                                                 a. positive ecological interactions                                   *
+                                                       i. mutualism                                                    *
+                                                       ii. commensalism
+
+                                                 b. negative ecological interactions
+                                                       i. parasitism
+                                                       ii. competition
+                                                       iii. predation;
+
+                                     25.3.1  describe nitrogen cycle;
+                                     25.3.2  discuss factors causing nitrogen depletion and its remedies;
+                                     25.3.3  describe energy flow in an ecosystem;
+                                     25.3.4  construct pyramids of energy, biomass and number;
+                                     25.3.5  differentiate among primary productivity, gross primary and net
+                                             primary productivity;
+                                     25.3.6  describe advantages of short food chain;
+
+                                             Biology                                                                               55
+
+--- PDF page 56 ---
+
+Biology                                     Student Learning Outcomes                                Cognitive Level
+                                                                                                     K U A
+             Topics and Sub-topics  Students should be able to:
+    25.4 Ecological Succession                                                                       *
+                                    25.4.1  define succession;                                                *
+                                    25.4.2  differentiate between primary and secondary succession;           *
+                                    25.4.3  describe main stages involved in hydrarch and xerarch;            *
+                                    25.4.4  describe the concept of climax in an ecosystem.
+
+                                            Biology                                                                   56
+
+--- PDF page 57 ---
+
+Biology                                      Student Learning Outcomes                                          Cognitive Level
+                                                                                                                K U A
+              Topics and Sub-topics  Students should be able to:
+26. Some Major Ecosystems            26.1.1 explain abiotic and biotic components of fresh water ecosystem;              *
+                                                                                                                         *
+    26.1 Fresh Water Ecosystem       26.2.1 explain zonation in fresh water and their abiotic and biotic
+    26.2 Lake Ecosystem                         components;                                                              *
+
+    26.3 Terrestrial Ecosystem       26.3.1  describe abiotic and biotic components of forest ecosystems, i.e.           *
+                                                 a. tropical rain forest                                                 *
+                                     26.3.2      b. coniferous forest                                                    *
+                                     26.3.3      c. temperate deciduous forest;                                          *
+                                     26.3.4
+                                     26.3.5  explain grass land ecosystem;
+                                             describe biotic and abiotic components of savannah;
+                                             explain desert ecosystem (desert biome);
+
+                                             explain tundra ecosystem.
+
+                                             Biology                                                                             57
+
+--- PDF page 58 ---
+
+Biology
+
+              Topics and Sub-topics            Student Learning Outcomes                                   Cognitive Level
+27. Man and his Environment                                                                                K U A
+                                       Students should be able to:
+     27.1 Resources                                                                                        *
+     27.2 Man’s Impact on Environment  27.1.1 define renewable and non-renewable resources;                         *
+                                       27.1.2 exemplify types of renewable and non-renewable resources;             *
+     27.3 Pollution                                                                                                 *
+                                       27.2.1  discuss degradation and depletion of resources;
+                                       27.2.2  describe the characteristics of population, i.e.                     *
+                                                                                                                    *
+                                       27.2.3      a. growth                                               *
+                                       27.2.4      b. density                                                       *
+                                                   c. distribution
+                                                   d. carrying capacity;
+                                               relate the effects of rising population on food resources;
+                                               discuss the need of population control;
+
+                                       27.3.1  define pollution;
+                                       27.3.2  explain different types of pollution, i.e.
+
+                                                   a. air pollution
+                                                   b. land pollution
+                                                   c. water pollution;
+
+                                               Biology                                                                      58
+
+--- PDF page 59 ---
+
+Biology                                            Student Learning Outcomes                                            Cognitive Level
+                                                                                                                        K U A
+             Topics and Sub-topics         Students should be able to:
+    27.4 Protection and Conservation of                                                                                          *
+                                           27.4.1  discuss strategies for the management of:
+             Environment and Biodiversity              a. natural resources                                                      *
+                                           27.4.2      b. pollution free environment                                             *
+    27.5 Health and Diseases               27.4.3      c. recycling of waste                                                     *
+                                           27.4.4      d. biodiversity;
+                                           27.4.5                                                                                        CA
+                                                   describe bioremediation as an effective and economic way to
+                                                   control pollution;                                                            *
+                                                   differentiate between deforestation and afforestation;
+                                                   discuss the factors causing species to become endangered and
+                                                   their risk for extinction;
+                                                   explore the endangered species of Pakistan mentioned in The
+                                                   IUCN (International Union for Conservation of Nature) Red
+                                                   List;
+
+                                           27.5.1 classify diseases as infectious, parasitic, nutritional, genetic and
+                                                      diseases related to aging (cause, transmission and control).
+
+                                                   Biology                                                                                   59

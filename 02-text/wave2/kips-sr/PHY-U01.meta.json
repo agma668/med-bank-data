@@ -1,0 +1,72 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/wave2/kips-sr/PHY-U01.pdf",
+  "base": "PHY-U01",
+  "total_pages": 10,
+  "extracted_pages": 10,
+  "ocr_pages": 9,
+  "total_chars": 40169,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1087
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=89",
+      "chars": 4095
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 3463
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 4764
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=87",
+      "chars": 4452
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 5340
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 4425
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 6452
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 5141
+    }
+  ],
+  "generated_at": "2026-12-05T01:00:28.576Z"
+}

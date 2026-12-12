@@ -1,0 +1,42 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/english/E-U05-misc-mistakes-modifiers.pdf",
+  "base": "E-U05-misc-mistakes-modifiers",
+  "total_pages": 5,
+  "extracted_pages": 5,
+  "ocr_pages": 3,
+  "total_chars": 14405,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 5975
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=69",
+      "chars": 6014
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=40",
+      "chars": 1194
+    }
+  ],
+  "generated_at": "2026-12-04T23:32:54.210Z"
+}

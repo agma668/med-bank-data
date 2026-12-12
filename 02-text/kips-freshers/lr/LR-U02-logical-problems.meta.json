@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/lr/LR-U02-logical-problems.pdf",
+  "base": "LR-U02-logical-problems",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 10889,
+  "dpi": 300,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 1777
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 1974
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 2011
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=76",
+      "chars": 2550
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=41",
+      "chars": 1355
+    }
+  ],
+  "generated_at": "2026-12-04T23:28:41.576Z"
+}

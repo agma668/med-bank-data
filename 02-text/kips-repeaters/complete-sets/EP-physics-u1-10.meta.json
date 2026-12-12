@@ -1,0 +1,318 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-repeaters/complete-sets/EP-physics-u1-10.pdf",
+  "base": "EP-physics-u1-10",
+  "total_pages": 51,
+  "extracted_pages": 51,
+  "ocr_pages": 50,
+  "total_chars": 152431,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "ocr",
+      "note": "ocr_conf=74",
+      "chars": 1087
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 950
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3290
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 3497
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3748
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3661
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=48",
+      "chars": 1034
+    },
+    {
+      "page": 8,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3488
+    },
+    {
+      "page": 9,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 3625
+    },
+    {
+      "page": 10,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 3398
+    },
+    {
+      "page": 11,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3306
+    },
+    {
+      "page": 12,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 3428
+    },
+    {
+      "page": 13,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3724
+    },
+    {
+      "page": 14,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 4180
+    },
+    {
+      "page": 15,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 3630
+    },
+    {
+      "page": 16,
+      "method": "ocr",
+      "note": "ocr_conf=29",
+      "chars": 829
+    },
+    {
+      "page": 17,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3369
+    },
+    {
+      "page": 18,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 3696
+    },
+    {
+      "page": 19,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 3729
+    },
+    {
+      "page": 20,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3420
+    },
+    {
+      "page": 21,
+      "method": "ocr",
+      "note": "ocr_conf=41",
+      "chars": 1009
+    },
+    {
+      "page": 22,
+      "method": "ocr",
+      "note": "ocr_conf=86",
+      "chars": 3317
+    },
+    {
+      "page": 23,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 3665
+    },
+    {
+      "page": 24,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3935
+    },
+    {
+      "page": 25,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 3349
+    },
+    {
+      "page": 26,
+      "method": "ocr",
+      "note": "ocr_conf=42",
+      "chars": 688
+    },
+    {
+      "page": 27,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 3357
+    },
+    {
+      "page": 28,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3776
+    },
+    {
+      "page": 29,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 3869
+    },
+    {
+      "page": 30,
+      "method": "ocr",
+      "note": "ocr_conf=80",
+      "chars": 3973
+    },
+    {
+      "page": 31,
+      "method": "ocr",
+      "note": "ocr_conf=51",
+      "chars": 1559
+    },
+    {
+      "page": 32,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3489
+    },
+    {
+      "page": 33,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 3802
+    },
+    {
+      "page": 34,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 3911
+    },
+    {
+      "page": 35,
+      "method": "ocr",
+      "note": "ocr_conf=64",
+      "chars": 2931
+    },
+    {
+      "page": 36,
+      "method": "ocr",
+      "note": "ocr_conf=30",
+      "chars": 617
+    },
+    {
+      "page": 37,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3359
+    },
+    {
+      "page": 38,
+      "method": "ocr",
+      "note": "ocr_conf=84",
+      "chars": 4348
+    },
+    {
+      "page": 39,
+      "method": "ocr",
+      "note": "ocr_conf=85",
+      "chars": 3199
+    },
+    {
+      "page": 40,
+      "method": "ocr",
+      "note": "ocr_conf=83",
+      "chars": 3678
+    },
+    {
+      "page": 41,
+      "method": "ocr",
+      "note": "ocr_conf=41",
+      "chars": 829
+    },
+    {
+      "page": 42,
+      "method": "ocr",
+      "note": "ocr_conf=78",
+      "chars": 3492
+    },
+    {
+      "page": 43,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 4133
+    },
+    {
+      "page": 44,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 3511
+    },
+    {
+      "page": 45,
+      "method": "ocr",
+      "note": "ocr_conf=82",
+      "chars": 3361
+    },
+    {
+      "page": 46,
+      "method": "ocr",
+      "note": "ocr_conf=40",
+      "chars": 700
+    },
+    {
+      "page": 47,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3270
+    },
+    {
+      "page": 48,
+      "method": "ocr",
+      "note": "ocr_conf=81",
+      "chars": 3728
+    },
+    {
+      "page": 49,
+      "method": "ocr",
+      "note": "ocr_conf=72",
+      "chars": 3422
+    },
+    {
+      "page": 50,
+      "method": "ocr",
+      "note": "ocr_conf=77",
+      "chars": 2237
+    },
+    {
+      "page": 51,
+      "method": "ocr",
+      "note": "ocr_conf=32",
+      "chars": 828
+    }
+  ],
+  "generated_at": "2026-12-05T00:16:10.242Z"
+}

@@ -1,0 +1,35 @@
+[tess] loading tesseract core
+[tess] initializing tesseract
+[tess] loading language traineddata
+[tess] initializing api
+  p1/18 ocr 1090ch
+  p2/18 ocr 954ch
+  p3/18 ocr-2col 905ch
+  p4/18 ocr-2col 1008ch
+  p5/18 ocr-2col 799ch
+Estimating resolution as 1104
+  p6/18 ocr 690ch
+Estimating resolution as 1129
+  p7/18 ocr 1073ch
+Estimating resolution as 1056
+  p8/18 ocr 892ch
+Estimating resolution as 1075
+  p9/18 ocr 925ch
+Estimating resolution as 1022
+  p10/18 ocr 791ch
+Estimating resolution as 1022
+  p11/18 ocr 791ch
+Estimating resolution as 1080
+  p12/18 ocr 875ch
+  p13/18 ocr-2col 1331ch
+Estimating resolution as 1163
+  p14/18 ocr 686ch
+Estimating resolution as 1163
+  p15/18 ocr 686ch
+Estimating resolution as 1119
+  p16/18 ocr 723ch
+Estimating resolution as 1086
+  p17/18 ocr 796ch
+Estimating resolution as 1288
+  p18/18 ocr 614ch
+{"base":"HEC-past-papers","pages":18,"ocr_pages":18,"chars":15629}

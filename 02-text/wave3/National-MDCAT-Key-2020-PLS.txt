@@ -1,0 +1,1748 @@
+# source: D:/MED-BANK/01-pdfs/wave3/National-MDCAT-Key-2020-PLS.pdf
+# pages: 1-26 of 26
+
+
+===== PAGE 1 [ocr] =====
+www.PakLearningSpot.com
+PHYSICS                                 5 Astronomers calculate speed of
+distance stars and galaxies using
+1 If during circular motion. tangential                        which of the following phenomena?
+velocity of a body becomes double
+then centripetal force becomes:                         A beats
+A Double                                                             B interference
+B one half                                                            C superposition principle
+             [oper eter
+D one fourth
+6 In aripple tank, 40 ways pass through
+a certain point in one second. if the
+2 Under what condition and object will                        wavelength of the wave is 5 cm, then
+have zero displacement but non zero                        speed of the wave is:
+distance?
+A 0.5 ms-1
+A linear motion                                                                                                                        fo
+o[orosarmoton             9
+OM 5 ms-1
+C random motion                                                &                                                                  =
+RS =
+D Oscillation                                                &                                                                       QQ.
+>                                                                           oO
+<                                                                             oN
+NAG           7 In which process the entire of heat             cps
+3 Which one of the following properties?                     supplied to the gas is converted to the        @
+is not exhibited by the longitudinal                           internal energy of the gas?                        O
+wave?                                                                                                                                 °
+A | Isochoric process                                        =
+A Interference                                                                                                                          Oo
+B isobaric process                                             oO
+B Reflection                                                                                                                            an
+C isothermal process                                 0)
+C Defection                                                                                                                             =
+D adiabatic process
+=
+8 The internal energy of a system during
+4 The speed of sound in the ear is 332                        an isothermal process:
+M/s. The speed of sound at 22 *c will
+be:                                                                  A degrees
+B 340M/s                                                           C becomes zero
+D 330M/s
+9 If the potential at a point which is 1m
+PLSBOOST.comfrom a charge is 1 volt, then the
+
+===== PAGE 2 [ocr] =====
+www.PakLearningSpot.com
+potential at a point which is 2m from                   13 If we drop an object, its initial velocity
+the same charge will be:                                            is zero. how far will it fall in time “t" ?
+A 2v                                                                  A 98¢
+B 1v                                                                   B 491
+c             c
+D 3v                                                                  D 98+
+10 The values of electric intensity                         14 The Newton-second is unit of:
+will                Due to the presence of
+dielectric medium:
+A work
+A increase
+B power
+B increase exponentially
+:
+CE           :
+D momentum                                              oO
+D remain same
+S                                                             =
+as   1.75 m height weight- lifter rises               =
+11 The slope of distance           time               &       weights with amass of 50 kg to a              -
+graph will always be:                             NN           height of 0.5 m above his head. How        =
+0               much work is being done by him?             i
+A negative                                        NY                  (g=10ms-?)                                              =
+O
+Cc 0                                                                  B 2500J        write Answer is 250 Option        .
+is not available                                              3
+D Maxim                                                                                                                                 ®)
+Cc 100J                                                         an
+)
+12 At what angle of projection of a                           Db 50J                                                         =
+projectile the range becomes half of
+its maximum value?                                                                                                             0
+16 What is the speed of 2.0 kg metallic           =
+pendulum, when released from its
+B 20°                                                                    extreme position 0.5 m height?
+(g=10ms-?)
+Cc 30°
+:
+D 40°
+B 10 ms
+C 100 ms-!
+PLSBOOST.com
+
+===== PAGE 3 [ocr] =====
+www.PakLearningSpot.com
+D 50 ms-!
+21 In translation from grid station, power
+losses are minimised by:
+17 When the speed of your car is halved,
+by what factor does its kinetic energy                 A increasing current
+decreases?
+B decreasing current
+A 1/72
+C increasing resistance
+:
+D | increasing voltage
+C 1/8
+D 1/6                                                                    22 The domestic electricity supply has a
+frequency of:
+18 Which one of the following force is                     A 150 Hz
+non conservative force?
+B 100 Hz
+A | Frictional force                                                                                                                    n
+C 50Hz                                                      C
+Ca        SCL
+fm
+                                                                                                                                 +
+C electric force                                               &~                                                                 x
+sce                                               QO                                                                       oO
+D elastic spring force                                   {23 PIV stands for:                                         =}
+>                        S
+NY                                                                              N
+19 The Earth rotates on its Axis once gp:              A Positive Inverse voltage                            D
+day. suppose, by some process th         —                                OQ
+earth contracts so that its radius is                    B Power integrated voltage                            0
+only half As large as present, then                           Peak inverse voltage                            LL
+along the earth will take to complete                    C | Peak inverse voltage                                   2
+Re rotstion’?                                                      D Peek integrated voltage                              2
+A 24 hours                                                                                                                             0)
+—
+B 18 hours                                                       24 In full wave rectification, the diodes           al
+are used:                                                =
+A 1                                                            =>
+D 12 hours
+B
+20 1 Radian is equal to:                            Cc 3
+D 4
+A §1
+B 572°                                                                25 The wavelength associated with an
+electron is of the order of:
+ofa]
+A Visible light
+D    57 4°                                                                         ee —————————————————————————————————————
+PLSBOOST.com
+Femail
+
+===== PAGE 4 [ocr] =====
+www.PakLearningSpot.com
+Er A
+C radio waves                                                     D 25
+D infrared
+30 While using radiation therapy,
+cancerous thyroid is treated with
+26 Which Photon carries the most                                               radioisotope:
+energy?
+A Carbon
+A Blue
+B 235-Uranium
+:
+C Thorium
+C red
+°
+D green
+31 In capacitors, energy is stored in the
+27 Which one of the following series lies                      form of:
+in the ultraviolet region?                                                                                                 n
+A Gravitation energy                                 3
+A Balmer series                                                                                                                  =
+BS Kinetic energy
+B Pascher series                                               on                                                            Rs
+AOC | Electric intensity                                 S
+ R           S
+>        D Magnetic induction                                 (-)
+D Bracket series                                   \Y                                                                         AN
+>                                                                             5
+4                  32 Ohm time's farads is equivalent              Q
+28 The main difference between X rays                        to:                                                     9
+and y rays is?                                                                                                                            —
+:            3
+A frequency                                                                                                                       Oo
+B Charge                                                0
+B wavelength                                                                                                                    @
+C energy                                                           C Distance                                              a
+29 There are initially 400 atoms in a                       33 One-kilowatt hour is commonly
+radioactive sample. what would be the                     termed as one commercial unit of
+number of atoms after three half-life?                        electric energy which is equal to:
+A 400                                           A 36 x10%J
+B 200                                               B |3.6 x10°J
+PLSBOOST.com
+
+===== PAGE 5 [ocr] =====
+www.PakLearningSpot.com
+C 36 x10*J
+38 Magnetic flux is maximum when
+D 36 x10°J                                                     angle between magnetic field and
+vector area is:
+radius become 2R then its resistance
+will be:                                                          B 90°
+A 16R                                                             Cc 180°
+B 4R                                                               D 45°
+C 116R
+39 Transformer is a device which steps
+D|[14R                                                 up or Steps down the input:
+A Current
+35 One of the following is an ohmic
+A filament bulb                                                  C energy                                                   2
+o
+B Semiconductor diode                                   F  power                                                    =
+)                                                                       (-
+C tansistor              NN     CHEMISTRY       S
+>                                                                         (-
+—                   is placed near a coil at rest                      Fo
+<                       maximum lines of force pass through         ©)
+36 The change in resistance of metallic                         the coil ,the Galvanometer shows:               o
+conductor at temperature below 0 °C                               :                                                            ——
+ia:                                                                A Maximum current                                      2
+A Non linear                                                     B minimum current                                       2
+ClNocure 0 | 7
+B Curve                                                                                                                             =
+D curvilinear                                                                                                                       >
+41 Alkyl halides involving _C_X Bond
+breakage and_C _NU Bond
+37 When current are flowing through two                     ne SERS IY wow
+long Parallel wires Same direction                          Ollow the mechanism:
+electric field between them:
+A SN1
+C Remains same                                               D Es
+D infinite
+PLSBOOST.com
+
+===== PAGE 6 [ocr] =====
+www.PakLearningSpot.com
+42 Secondary alkyl halide is:                                   C R-X-OH
+D RH
+*     CH
+3
+|                                                       CeHsO(CHa)z2
+44 IUPAC name of         is:
+H—C——CI
+|                                                       A 2-methyl-3-hexanone
+H                                                       B | 2,6- Dimethyl cyclohexanone
+C 3 methyl cyclohexanone
+B
+H                                                  D 4- methyl-3-hexanone
+H            |           Cl                                     45 Phenol is known as:
+— Cy S—                                                                                                                         Wn
+C
+|                                                            A Carpolic Acid                                                         O
+L —_—           =
+H                                                   eR   Carbonylic Acid                                                 +
+Sd                                                                             oO
+(N2C | Carbolic Acid                                                  -)
+C                                                                   &                                                                                  ©
+      i                                                    (-
+CHa                                     0          D Carboxylic Acid                                                         =
+NS
+|       Q                          0
+46 Phenol is more acidic than alcohols                 O
+CH; —C ——(CI                                          because of the following reason:                         fe
+|                                                 A Delocalisation of negative charge in the                 3
+OH group                                                    oO
+H                                                                                                                              an
+B    Delocalisation of positive charge on the                 WN
+carbon atom in ring                                          1
+D                                                                                                                                                         al
+CHCl                                                             C | Delocalisation of negative charge in                   hy
+the ring                                                                        9D
+=
+D Delocalization of positive charge in the
+43 R-X reaction with alcohols forms:                            OH group
+A R-OH
+.
+PLSBOOST.com
+
+===== PAGE 7 [ocr] =====
+www.PakLearningSpot.com
+47 The common name of following aldehyde               D                      0
+CH3CH2 —C —H
+Cl       CHz        CH         CHO
+Eo                CH»                            50 Which of the following is the
+is:                                                                            strongest acid?
+A a---Methyl--Y--Chloro Propionaldehyde               A Propionic acid
+B B--Chloro--Y--methyl Propionaldehyde                   B Fluoroethanoic acid
+C | p~Chloro--a-methyl Propionaldehyde                C | Trichloroethanoic acid
+D pB--methyl--a--chloro Propionaldehyde                    D Nitro Ethanoic acid
+48 Which of the following regent is used                 51 Hydrolysis of acyl chloride results in          fo
+to separate purify carbonyl and non-                        the formation of:                                       O
+carbonyl compounds:
+nn                                                A Aci anhydride                                            =
+A HCN                                                             S                                                                   S
+oD B | Carboxylic acid                                 Oo
+B BrMgCH3                                               &                |                                                        =1
+WO         C Amides                                                   o
+clvamsos                  ~
+—               D Esters                                             ©
+D H20                                                                                                                                   O
+S
+52 The exact reactivity order for                     —
+49 Secondary alcohol is the product of                         carboxylic acid derivatives is:                    3
+reduction of which carbonyl                               Oo
+compound?                                                     A Anhydride > Acyl Chloride > ester                 Mm
+0)
+A                                                                              B Ester > Anhydride > Acyl chloride                   —I
+9)                                                                                                                        0.
+| |                                                        C Amide > Acyl chloride > ester                        =
+CH3 —C —H                                            D | Acyl Chloride > Anhydride > ester             >
+B                                                                      53 Based on the physio-chemical
+properties, proteins may be classified
+into the following types:
+A Simple proteins
+C                   0                                                          B Compound proteins
+| |                                                      C Derived proteins
+I ce nt)                    D | All of the above
+PLSBOOST.com
+rr
+
+===== PAGE 8 [ocr] =====
+www.PakLearningSpot.com
+58 Densities of alkali metals are low due
+54 Based on function, thyroxin can be                         to:
+classified as:
+A Weak intermolecular forces
+A | Hormonal protein
+B | Large atomic
+B Structural protein                                                     volume
+C Transport protein                                             C Smaller size
+D Genetic protein                                  D ns Configuration
+55 L-Asparaginase enzyme has been                     59 In 3rd series of transition elements,
+used for the treatment of:                                        paramagnetic behaviour is maximum
+for Mn+2 and:
+A Jaundice
+ales]
+o [onic
+B Ti3+                                                               ”
+C Rickets
+C V3+                                                               +
+D Heart disease                                                                                                                              =
+D OEN+2
+eX                   S
+56 Potassium, Rubidium, Cesium                     . >)                                                                          oO
+react with oxygen to form                         {60 Electronic configuration of                              o
+\               hromium (Proton number 24) is:
+which types of oxides?                         0               c                                                                       =
+Ng            A  [Ar]j3dedS2                                                       +
+                                       QP                                                                                          3
+A Peroxide                                                          B  [Aradsds2                                                       B
+o[wmonae              :
+C | [Ar]adsds1                                                       nh
+C Suboxide                                                                                                                                    Q
+D [Ar]aded4S2                                                      mM
+D Normal Oxide                                                                                                                              %
+61 The transition element which does not              al
+57 Magnesium reacts with Nitrogen to                          show variable valency os;                               —
+form:                                                                                                                                        wn
+A Cu                                                                 =>
+A Mg2N2
+B Sc
+elm
+C MgN2
+v                                                                  D Cr
+D MgN
+PLSBOOST.com
+
+===== PAGE 9 [ocr] =====
+www.PakLearningSpot.com
+62 Select the organic compound which                   C
+belongs to Arene family:                                                                          H
+A CH2=CH2
+B CH3—0—CH3
+C CH3--NH2
+D | ceHe                                                                                             H
+D
+63 The type of isomerism existing in a
+compound of molecular formula
+C2H60 is:
+:
+gee                                           65 Generic formula of cycloalkane is?
+B Position
+Wn
+C   Chain                                                          A   CnH2 n+2                                             J
+O
+0 Metamerism            sfowan | =
+                                                                 +
+&F   CnH2n+ 1                                               S
+64 Which of the following compounds           AD CnHzn-2                                                OS
+show geometric isomerism?                 2                                                                                  =)
+A                                                     Nad                                                                             =
+CH3              QP               66 Electrophile in sulphonation of                  D
+benzene is:                                            O
+S
+A HSOs-                                                   b—
+S
+B H2S04                                                    Oo
+0
+     :
+CH3                                                                                                    _
+D HSO03-                                                   Ho
+8                                                                                                                                       =
+CH3                                                                                                                =
+CH3                                                          67 The following has IUPAC name of:
+CH3 —— CHs
+H                                                                             CH3—C — C—CHz2z —CHs
+CHs ——CHs
+PLSBOOST.cofn - 2,3 - tetramethyl butane
+=
+
+===== PAGE 10 [ocr] =====
+www.PakLearningSpot.com
+B |2,2,3,3-tetramethyl pentane                              B
+2S02+ 02 — 2803
++
+D 3.,4- bis (dimethyl butane).                                         2NOCL             2NO     CL2
+D
+NO2 + 3H2 &— 2NH3
+68 Acetophenone can be formed by
+which of the following reaction
+f
+BE—                                                    72 The equation N2g+ 3H2g = 2NH3,
+A Alkylation                                                             represents:
+8 |Acylation                                                       A Contact process
+C Halogenation                                                   B | Haber's process
+D Nitration                                                         C Solvay process
+D Avogadro's law                                         fo
+69 In alkanes, each Carbon has                               x                                                          2
+hybridization:
+yo                                                             37 The unit of the rate constant is the               +
+A         (7 same as that of the rate of reaction              oO
+OO        in:                                                         =
+B Sp                                                      &                                                                          a
+Ca      :
+C sp2                                            INE                    :                                        @
+Q                  B First order reaction                                     0
+D d
+Rd                                                               C Second order reaction                                  oO
+                                       1%,
+70 When CH3 is attached with the                          LLL                                      Q
+benzene ring, it makes the ring:                                                                                                   m
+A Good electrophile                                             74 The study of rates of chemical                    @®
+reactions and the factors that affect               0
+B | Good nucleophile                                                 the rates of chemical reactions is                a
+known as:                                                 7)
+C Resonance hybrid                                                                                                              =>
+yo                                               A Thermodynamics
+D Extraordinary stable                                                   —
+B Stoichiometry
+71 Which of the following reaction has                   GC Clectrochemiskry
+greater Kp than Kc (Kp > Kc)?                          D | Chemical Kinetics
+A
+2NO + CL2 — 2NOCL
+PLSBOOST.com
+
+===== PAGE 11 [ocr] =====
+www.PakLearningSpot.com
+75 For the reaction A(g) —> products,                    79 One calorie is equal to:
+When the concentration of' A(g)
+‘doubles, the rate of reaction
+increases four folds, which means it                 A 418KJ
+is:
+.
+A Negative order reaction
+C 0.418 KJ mol
+B First order reaction
+D 0418KJ
+C Zero order reaction
+D | Second order reaction
+80 The oxidation state of ‘'S’ in the (S203)-
+2is:
+76 For which of the following order of the
+reaction, rate of reaction in inversely                 A +4
+proportional to the concentration
+reaction?                                                        B +6
+Wn
+A 1 order reaction                                                Cc -2                                                            3
+OX                  +
+C | Negative order of reaction  Ke)                                                                           SQ
+                                    RN   81 The common oxidation number of               (a)
+D Zero order of reaction                        >          halogens is:                                    ps
+<&                                                                              aN
+Nod                        »
+>                A                                                                   3)
+77 The thermal energy at constant    <Q                                                                                       ©)
+pressure is called:                                            B +1                                                             Oo
+S
+B Internal energy                                                  D 0                                                             Mm
+C Heat capacity                                                                                                                       @®
+82 During oxidation process, oxidation            0
+D Work done                                                                number of an element:                                 =
+A Decreases                                                 =>
+78 Born-Haber cycle is used to determine
+A Molecular solids                                                C Remains constant
+B Metallic solids                                                   D Both A&B
+C | lonic solids
+83 Which of the following has the height
+D Covalent solids                                                          value of electronegativity?
+A 1
+PLSBOOST.com
+f(r — |
+
+===== PAGE 12 [ocr] =====
+www.PakLearningSpot.com
+B Br                                                                     B N2
+84 Which of the following hybrid orbitals                88 The empirical formula of Glucose
+has maximum '‘S’ —character?>                                C6H1206 is:
+A Sp3 - hybrid orbital                                               A C6H12016
+B Sp2 - hybrid orbital                                              B CHO
+[spo o      CO
+D Dsp2 - hybrid orbital                                            D CH202
+89 The relationship between quantum
+85 The first ionization energy is                                   number n and | is:                                       Nn
+maximum for:                                                                                                                                      e/
+A   N = 11                                               O
+A Na
+801 =n-2                                                                    ~
+;  2             :
+. OC                                                            (-
+C Al                                                            NN                                                                             ©
+4        D N=1-2                                                 -)
+D K                                                      \                                                                                    oN
+INE                                                                                      >
+4                   90 Quantum number values for ‘2p’                   O
+86 The efficiency of chemical reaction                            orbitals are:                                                  oO
+cay be expressed as:                                                                                                              a=
+A | N=2, I=1                                                       3
+A Theoretical yield                                                                                                                          oO
+B N=1,1=2                                                      on
+B Actual yield                                                                                                                               0)
+C N=1,I1=0                                         |
+C | %yield                                                                                                                                     =
+D N=2 1=0                                         =
+D Maximum yield                                                                                                                           =
+91 Which pair has 1 electron in it's 's’
+87 Ina vessel, 10g N2, 10g H and 10g 02                      orbital?
+are present. Which one will have least
+number of atoms?                                                  A LiFe
+PLSBOOST.com
+
+===== PAGE 13 [ocr] =====
+www.PakLearningSpot.com
+C K&Mn
+96 Which of the following has the lowest
+D H&He                                                                   vapour pressure at 20 oC?
+A Diethyl ether
+92 Which of the following has the lowest
+e/m ratio?                                                 B Chloroform
+A Li+2                                                                   C Carbon tetrachlonde
+C He
+97 Which of the following is not a
+:
+93 According to the general gas equation
+density of an ideal gas depends upon:                 B Sulphur
+Wn
+A Pressure                                                             C Phosphorus                                               3
+B Temperature                                                      cP —— dioxide                                           =
++
+C Molar mass of the gas &                                                S
+98 The lattice energy is also called as:             Oo
+D | All of the above                                           >                                                                                           os
+:                                                                                  oN
+ONE                A Energy of affinity                                           4
+94 The actual volume of gas molecules is                                                                               @)
+considered negligible a following     g  >
+pressures:                                                                                                                               -
+C Crystal energy                                             hn
+A               3
+D Potential energy                                        2
+B 4am                                                                                                                                       2
+C 6atm                                                             99 For a gaseous phase reaction, when          0
+number of moles of reactants and              =
+D 8atm                                                                       products are equal:                                   =
+A The values of Kp and Kc are different
+95 CO2 and SO2 both are triatomic
+molecules but heat of vaporization of                 B The values of Kp is greater than Kc
+i                                     2          -
+S02 is greater than that of CO2 due to                 C The values of Kc is greater than Kp
+                      ity of
+A: HSCEI 5                                       D | The values of Kp and KC are the same
+B Greater size of SO2
+C | SOz is polar and CO2 is non-polar                       100 Purification of table salt (NaCl) by
+passing HCI gas through its
+D S02 is more acidic than CO2                                       saturated aqueous solution is an
+example of:
+PLSBOOST.com
+=)
+
+===== PAGE 14 [ocr-2col] =====
+V
+A      Law of mass action
+B Hess's law
+C    | Common ion effect
+D Henry's law
+101 We prefer fruits         sweets
+B On
+C Over
+D From
+102 Choose the correct spelling
+A  Exantuated
+B Axantuated
+C Accenchuated
+103 Choose the correct spelling
+A  Cotioned
+:
+C Causchuned
+D Coschuned
+w.PakLearningSpot.com
+104 Choose the correct spelling
+A
+_             B Eccentrac
+C  Akcantric
+D Accentric
+105 Choose the correct spelling
+A Dafinite
+B Defanite
+C Dafanite
+;                      :
+C
+O
+106} The Headmaster        to speed to you          =
+2)                  5
+&&        3
+&°        B Is wanting                                                =
+Ne                                                                                   4
+QP                C Was wanting                                              D
+O
+D Want                                                       oO
+1%
+Oo
+107 Choose the correct option:                          2
+Knowledge and wisdom         no time
+for connection                                                 @®
+al
+A Has                                                        +
+DN
+       =
+C Had
+D Are
+108 Identify the errors and choose the
+correct option:
+PLSBOOST.com
+
+===== PAGE 15 [ocr] =====
+www.PakLearningSpot.com
+
+| hope this letters finds in the best of                  A | No start is brighter than the moon
+your spirits
+B No star is more bright than the moon
+A | | hope this letter will find you in good
+of high spirits                                                 C No star is brighter then the moon
+B | hope this letter finds you in best of                     D No star is brighter than moon
+your spirit
+C  Ihope letter finds you in the best of                    113 Choose the correctly structured
+spirits                                                                       sentence.
+D  Ihope the letter found you in greatest of               A Had he lived in England he would miss
+spirite                                                                          his family
+
+B | Had he lived in England, he would
+109 Identify the errors and choose the                            have missed his family
+correct option:
+
+C Had he lives in England he had missed
+
+A Gulliver travel was written by swift                                 his family
+B Gulliver travels was written to swift                      D Had he live in England he will missed
+fo  his family
+C | Gulliver's travels was written by swift              cR
+pep               :          n           o &N
+D Gulliver's travel was written by swift            RN    114 She always carried an umbrella. The
+>               sentence indicates___ tense.
+\Z
+
+Present tense
+
+Past simple
+
+110 Fill in the blank with the appropri                          A
+B
+
+The                                                                           C Past perfect
+D
+
+article as required. Umbrella is      0
+avail against a thunderstorm
+
+A                                                                             Present perfect
+
+A
+
+B
+
+cfm 000]
+
+5                                     115 Ahmed    me for a long time
+
+No article required
+
+A     Know
+111 Choose the correct sentence
+B Have known
+| wish | have been a millionaire                           C Knows
+| wish | am being a millionaire                            D
+
+A
+
+B
+
+C |! wish | were a millionaire
+
+5                                                                                 116 Pick the correct option: his first
+
+| wish | was millionaire                                               inning consists of four 6s and three
+4s
+
+112 Pick the correct option
+PLSBOOST.com
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 16 [ocr] =====
+oo OO oo >»
+
+oO OO oOo >»
+
+www.PakLearningSpot.com
+
+His first innings consists of four 6 and
+
+three 4
+
+120 Not only the parents but also their
+
+His first innings consist of four 6's and
+
+three 4's
+
+A
+
+His first innings consist of four 6's                         B
+and three 4's
+
+His first inning's consist of four 6's and
+
+three 4's
+
+C
+D
+
+Choose the correctly punctuated
+
+sentence:
+
+What a fall was there, my
+
+countrymen! Long live the king!
+
+What a fall was there! My countrymen.
+
+Long live the King!
+
+What a fall was there, my countrymen,
+
+Long live the king.
+
+What a fall was there, my countrymen,           RN
+NN
+>
+
+Long live the king
+
+Choose the correct option:
+
+He and | was playing
+He and | were playing
+He and | were being playing
+
+He and | was being playing
+
+Choose the correct option:
+
+Every one of the prisons are full
+Every one of the prisons had full
+Every one of the prisons have full
+
+Every one of the prisons is full
+
+121
+
+son for interview
+Has called
+
+Have called
+
+Have been called
+
+Has been called
+
+BIOLOGY
+
+When the temperature of the body
+surrounding rises, baby responds by
+
+A Vasoconstriction
+B | Vasodilation
+cf
+Shivering
+OS
+D Raising body hairs
+nN
+QP              122 The excretion of hypertonic urine in
+
+humans is associated best with the
+
+A Glomerular capsule
+
+B Proximal convoluted tubule
+
+C | Loop of henle
+
+D Distal convoluted tubule
+
+123 In humans, the temperature
+regulation control conter is located
+in
+
+A Kidneys
+
+:
+
+C Lungs
+
+PLSBOOST.com
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 17 [ocr] =====
+124
+
+www.PakLearningSpot.com
+Liver                                                                 128 What do we call the cell surface
+membrane of a muscle fiber?
+
+As an excretory organ, liver                                    Sarcolemma
+
+Plasma membrane
+Detoxifies many chemical poisons
+
+Produces ammonia for excretion by the
+
+A
+
+B
+
+C | Sarcoplasm
+kidneys                                                                     D
+
+Myofibrils
+
+Produces urine and uric nitrogen of
+amino acids                                                   129 Which of the following
+
+neurotransmitters function, both as
+D | All of the above                                                      neurotransmitter and hormones,
+
+oc OO om >
+
+126
+
+oo oO om >
+
+oO OO om >»
+
+decreasing our perception of pain?
+
+The active uptake of sodium in the                    A Epinephrine
+ascending limb or thick loop of henle
+is promoted by the action of                           B Serotonin
+
+Qs
+
+Thyroxine                                                      5  Endorphins                                     S
+NN
+
+ADH                                                      &                                                           =
+                                                             "130 Which body function is controlled ~~ =
+Cortisone                                             os                through a positive feedback              =
+QF                  mechanism?                                  ~N
+
+>                                                                            :
+
+considered as ‘Voluntary Muscles’?                                                                         »
+B Body temperature                                  -
+
+Smooth muscles                                                                                                        2,
+C insulin production                              Q
+
+Cardiac muscles                                                om
+D Thyroxine release                             nN
+
+Skeletal muscles                                                                                                     =
+Glandular muscles                               131 Which of the following is common to “7;
+all neurons?                                   =
+
+Which one of the following ‘myoenic’                         A cell which contains a nucleus
+
+types of muscle?
+
+A thick myelin sheath
+Glandular muscles
+
+A
+
+B
+
+C Presence of node of Ranvier
+Cardiac muscles
+
+D     Presence of Schwann cells
+
+Skeletal muscles
+
+Smooth muscles                                             132 Neurons are cells adopted for the
+rapid transmission of electrical
+
+PLSBOOST.com
+
+===== PAGE 18 [ocr] =====
+www.PakLearningSpot.com
+impulses. To do this, they have long                  D
+
+thin process called:
+
+Amos |
+B Dendrites
+C Myelin sheath                                                   A
+D Schwann cells
+B
+Cc
+133 ___ is a junction between two
+neurons or between a motor neuron
+and a muscle cell                                            D
+A Impulse
+B | Synapse
+C Axon
+A
+D Cleft                                                             5°
+S
+134 Which of the following represents          N     C
+the changes that occur in the ovary 0
+and the uterus approximately every             D
+
+28 days involving evolution with
+breakdown and loss of the lining
+the uterus
+
+Ovulation
+
+Uterine cycle
+
+oo OO oo >
+
+Embryo formation
+
+135 Which of the following diseases is
+sexually transmitted?
+
+A Tuberculosis
+B | AlDs
+
+C Dengue fever
+
+Menstrual cycle
+
+Cholera
+
+136 Which of the following hormones of
+
+the pituitary gland regulate the
+menstrual cycle?
+
+Follicle stimulating hormone and
+estrogen
+
+Luteinizing hormone and estrogen
+
+Follicle stimulating hormone and
+luteinizing hormone
+
+Estrogen and progesterone
+
+137 Haemophilia A and B, color
+
+blindness and testicular feminization
+are example of
+
+x X-linked dominant trait
+
+Y-linked recessive trait
+Y-linked inheritance
+
+Pseudosutosomal trait
+
+NOTE: None of these is correct.
+138 Which traits ar most likely to affect
+
+A
+B
+C
+D
+
+men than women?
+
+The form of appearance of a trait
+
+X linked dominant
+Autosomal dominant
+
+Autosomal recessive
+
+139 Alleles both have an effect on the
+
+A
+B
+
+PLSBOOST.com
+
+phenotype heterozygotic organism
+Dominant
+
+Recessive
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 19 [ocr] =====
+C
+D
+
+140 When both the allele of a genes are
+
+oO OO oo >»
+
+2 0 WP
+
+142
+
+oO OO oOo >
+
+oo OO mo >»
+
+www.PakLearningSpot.com
+
+Multiple
+
+-
+:
+.
+:
+
+Co-dominant
+
+same, the organism is said to be:
+Heterozygous
+
+Genotype
+
+144 The membrane separating the
+vacuole from cytoplasm is called
+
+Cristae
+
+Cisternae
+
+A
+B
+C | Tonoplast
+D
+
+Vacuolar membrane
+
+Phenotype
+
+function of smooth endoplasmic
+reticulum (SER)?
+
+A Metabolism of lipids
+
+In which type of cell. Cell wall is not
+
+present?
+Plant cells
+Fungal cells
+
+Bacterial cells
+
+B Transmission of impulses
+
+C Transport of materials
+©
+*)
+
+wall?
+
+XP   Processing of glycoproteins
+
+« \
+&   146 Which of the following organelles are
+To Plier To
+PN
+
+70S size ribosomes are found in the
+
+cells of
+Algae
+Protozoans
+
+Fungi
+
+Endoplasmic reticulum
+
+Golgi complex
+
+A
+B
+C Lysosomes
+D
+
+Peroxisomes
+
+maintain the integrity of cell
+membranes?
+
+According to the fluid mosaic model
+
+of cell membrane, which zone is
+embedded inside?
+
+Globular
+Hydrophilic
+
+Filamentous
+
+Specific heat capacity
+
+Hydrogen bonding
+
+A
+B
+
+             C Cohesion and adhesion
+D
+
+Hydrophobic exclusion
+
+148 Water act as universal solvent
+because of
+
+PLSBOOST.com
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 20 [ocr] =====
+www.PakLearningSpot.com
+
+Heat of vaporization                                               B | Dinucleotide
+
+Hydrogen bonding                                           C  Trinucleotide
+High polarity                                                 D Tetra nucleotide
+
+oO OO oO >»
+
+Cohesion and adhesion
+
+153 Lock and key model! of enzyme
+action proposed by Emil Fischer
+
+149 Lipids store double amount of                                 suggested that
+energy as compared to
+carbohydrates because of                              A Enzymes are unbiased for the substrate
+A High proportion of oxygen                                  B Enzymes are restricted to one reaction
+type
+B High C-O ratio
+C | Enzymes are restricted to one
+C Low proportion of carbon                                             reaction type
+D | High proportion of C-H                                    D An enzyme can catalyze variety of
+reactions
+150 Which of the following is an                                 NS
+unsaturated fatty acid?                                       i Most enzymes have and optimum
+AO        temperature of around
+A | Oleic acid                                               &
+> A 300C
+B  Palmitic acid                                     \Z
+PN                B | 400C (close to exact range i.e 36.1 to
+C  Butyric acid                                <                           37.8)
+D Acetic acid                                                       C 500C
+200C
+
+151 Monosaccharides have a general
+formula represented by
+
+155 Enzymes work by lowering the ___ of
+
+C(H20)n                                                                    Kinetic energy
+
+Activation energy
+
+A
+
+B                                                                                  A
+
+C C2(H20)n                                                                       B
+
+D C2(H20)n                                                              C Heat energy
+D
+
+Potential energy
+152 NAD is an example of
+
+:                                                156 First stable compound during calvin
+
+PLSBOOST.com
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 21 [ocr] =====
+www.PakLearningSpot.com
+
+3-phosphoglycerate                                           C Cytochromes to plastocyanin
+
+A
+
+B Glyceraldehyde 3-phosphatse                           D Plastocyanin (Pc) to photosystem 1
+
+C 1,3 bisphosphoglyceratae                                           ro
+
+D  Ribulose biphosphate                                           161 “law of independent assortment”
+states
+
+157 What is the function of ribulose?                        A | The each pair of alleles assort
+
+independent of other pairs of alleles
+
+during gamete formation
+Intermediate in photosynthesis
+
+)                                                                B That allele for each pair of contrasting
+Respirator fuel                                                        trait have unequal probability to assort
+with the alleles of other pairs
+
+C That that coexisting alleles for each trait
+segregate (separate) from each other at
+meiosis so that each gamete receives
+only one of the two alleles
+
+A
+B
+C Intermediate in cellular respiration
+D
+
+Component of DNA and RNA
+
+158 Which of the following processes
+does not need pyruvic acid as a                       Ro" That pertain to inheritance of single trait
+substrate?                                                   &       (monohybrid cross)
+
+Alcohol fermentation                                 &
+
+CECE   10% Phenelypes
+0
+
+A The genetic complement ie the genes in
+
+:                :                                                an individual for a particular trait
+Lactic acid fermentation
+
+B Partner of gene pair
+
+159 Which of the following is a copper                    C | The form of appearance of a trait
+
+containing protein in electron
+
+transport chain?                                                D The position of a gene on the
+chromosome
+A  Plastoquinone
+B  Cytochrome-C                                                 163 In complete dominance
+C | Plastocyanin
+A Different alleles of a gene are both
+D Ferredoxin                                                          expressed in heterozygous condition
+B | One alleles (R) is completely
+160 In electron transport chain, ATP                                  dominant over the other (r) and the
+synthesis takes place when electron                          presence of recessive allele is
+moves from                                                                 functionally hidden the heterozygote
+(Rr) has the same sound phenotype
+A Primary electron acceptor (PEA) to                               (RR) heterozygote
+
+plastoquinone
+
+B | Plastoquinone (Pq) to cytochromed SPOS com
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 22 [ocr] =====
+co OO oOo >»
+
+co OO oO >»
+
+166
+
+oo OO oO >»
+
+167
+
+www.PakLearningSpot.com
+
+The phenotype of the heterozygote is
+intermediate between phenotypes of the
+homozygotes
+
+Gene mutation may produce many
+different alleles of a gene
+
+Which one of the following is found
+in both messenger RNA and DNA of
+a mammalian cell?
+
+Double helical structure
+
+Ribose sugar
+
+Thymine
+
+The cells in our body are all
+genetically identical apart from the:
+
+Somatic cells
+
+Ne
+
+Muscle fibers
+
+White blood cells
+
+Transcription is the process in which
+an RNA copy of the DNA sequence
+and coding the gene is produced
+with help of an enzyme called
+
+DNA polymerases
+RNA polymerase
+
+DNA transcriptase
+
+RNA transcriptase
+
+The particular array of chromosomes
+that an individual process is called
+its
+
+A
+B
+Cc
+D
+
+Genotype
+Phenotype
+
+Karyotype
+Allele
+
+168 During meiosis, the homologous
+
+A
+B
+Cc
+D
+
+chromosomes comes together and
+form pairs this process is called
+
+Linkage
+
+Synapsis
+
+Pairing
+
+Crossing over
+
+168) At what phase the DNA content of a
+
+eR
+
+171
+
+PLSBOOST.com
+
+cell is doubled?
+
+Prophase
+
+Anaphase
+
+Telophase
+
+Which statement correctly describes
+transcription of DNA?
+
+It produces aminon acids
+
+It produces messenger RNA
+
+It results in increased DNA synthesis
+
+It is a semi conservative process
+
+This theory says that “mitochondria
+and chloroplast area in effect ancient
+bacteria which now live inside the
+large cells”
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 23 [ocr] =====
+www.PakLearningSpot.com
+
+A Darwin's theory of evolution                                    B
+B  Lamarckism                                                           Cc
+C Neo-darwinism                                                          D
+D
+
+Endosymbiont theory
+
+Polymerase chain reaction
+
+DNA extraction
+
+Recombination
+
+176 What is the effect of DNA ligase?
+
+172 The organs which are similar but
+
+differ in structure are called                             A DNA is broken up at specific sites
+t [nsogomagms | &[oNAmmens re one opie
+B Homologous organs                                         C DNA replication occurs
+C Convergent evolution                                        D DNA transcription occurs
+D Divergent evolution
+
+177 Which of the following is the
+components/ tools of recombinant
+
+173           occurs because natural                                 «_DNA technology?
+
+selection gives some alleles a batter                 O              |
+
+chance of survival than others                     SK    Gene of interest
+A Fitness                                                  NN  B Molecular scissors
+
+>
+B          C Molecular glue and expression system
+Q°
+
+C Crossing over                                            D | All of the above
+D Artificial selection
+
+174 The DNA that has been altered and
+
+which now contains length of                          A
+nucleotides from two different
+
+organisms is called a
+
+Plasmid
+
+Combined DNA
+
+Vector                                                                       C
+
+oo OO oo >»
+
+Recombinant DNA
+
+175 It is a method for rapid production of
+a very large number of copies of a
+particular fragment of DNA
+
+A Gel electrophoresis                                               179
+-_————PrsSBOOST.com
+
+Gel electrophoresis is a technique
+
+Employed by forensic scientists to
+assist in the identification of the
+
+individuals by their respective type
+of DNA
+
+Collect all the genes found in one
+complete set of chromosomes
+
+Is a technique to separate different size
+fragment of charge bearing polymers
+(proteins, RNA or DNA)
+
+Grows single cells of a group of cells in
+
+a glass ware on artificial medium under
+aseptic conditions
+
+Transgenic organisms
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 24 [ocr] =====
+www.PakLearningSpot.com
+
+Have a foreigh gene inserted into them                 A
+
+Have an important role in the large                        B
+
+scale production of medicinal products
+
+Are considered beneficial to humans                    ©
+184
+
+Which of the following is not
+necessary for PCR to occur?
+
+dATP
+
+Ribonucleotides
+
+185
+The end product of glycolysis in                           x.
+acrobic respiration is                                     3S
+9
+Ethanol and carbon dioxide & A
+QO
+Lactate                                              2        B
+
+Measles
+Influenza
+
+Hepatitis A
+
+The complete, mature and infection
+virus particle is known as
+
+Venome
+
+Genome
+
+A
+
+B
+primers
+
+;
+DNA fragments
+
+D
+
+Capsid
+
+Which of the following is not TRUE
+about Human Immunodeficiency
+virus ( HIV)?
+
+It is retrovirus
+
+It is surrounded by an envelop
+
+pro       5 RA rrr
+
+Acetyl CoA                                               D
+
+Which of the following is not related
+enveloped virus?                                              186
+
+They survive for a short time
+
+Their envelop is sensitive to sunlight                     A
+
+They are tolerant to antidotes                                 B
+
+Envelop is derived from host                               C
+D
+
+Numerous opportunistic diseases
+
+might attack a person suffering from
+
+which of the following diseases?                       187
+
+PLSBOOST.com
+
+It causes the deficiency of the human
+immune system
+
+Select a method which cause the
+oxidation of constituent of
+
+a bacterial cell
+
+Steam
+
+Filtration
+
+Radiation
+
+Which of the following is TRUE about
+the structure of a typical bacterium?
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+===== PAGE 25 [ocr] =====
+www.PakLearningSpot.com
+
+A It has a cell wall                                                 C Inner membrane
+B It has cytoplasm                                                 D Outer membrane
+C It has genetic material
+192 Select an amniote from the following
+D | All of the above
+A Snake
+188 Red algae do not contribute towards
+Making coral reefs                                           C Parrot
+Forming limestone deposits                                D Crocodile
+
+A
+B
+c [ee]
+D
+
+193 |       t              last     h        f
+Forming chalk deposits                                       3 In roots the apoplast pathway o
+
+water is disrupted when water
+
+reaches
+
+189 Which of the following is true about                A x  Plasmodesmata
+
+amoeba?                                                       O
+
+$B    Cortex
+
+A They havae flagella                                  OO
+
+They are multicellular                            id
+
+NAY            D Pith
+
+C They do not cause any disease in  QP
+
+humans
+
+194 Regarding structure of human heart
+
+D | They move by forming specialized                             chordae tendinea are present in
+
+cytoplasmic projections called
+
+Visit PLS Boost to Get 20,000+ MCQs
+
+pseudopodia                                                 A Atria
+B Pulmonary valve
+
+190 The directional movement toward or
+
+away from the stimulus is called                       C | Ventricles
+B Orientation
+C Taxi                                                          195 The only vein in human body
+
+es                                                               carrying oxygenated blood is
+
+D Non orientation                                                A Femoral
+191 Photophosphorylation takes place in
+
+the         of the chloroplasts                             C Renal
+A Stroma                                                          D lac
+
+B    | Granum                                               JpOOST oo
+
+===== PAGE 26 [ocr] =====
+www.PakLearningSpot.com
+196 The cells which play very important                  A
+
+in developing immunity are
+Monocytes
+
+Neutrophils
+
+oo OO oOo >»
+
+Thrombocyles
+
+B
+Cc
+D
+
+197 Which of the following blood vessels
+have the highest pressure of blood?
+
+A
+
+B Pulmonary arteries
+C Pulmonary veins
+D
+
+Vena cava
+
+198 Autoimmune disease act at the
+principle of
+
+Sell against antigens
+
+Antigens against self
+
+A
+
+8                                                                          \%
+(J
+
+C | Self against self                              1%
+
+D
+
+Antigens self-destroyed
+
+199 In human heart, the left atrium
+receives
+
+The superior Vena Cava
+The inferior Vena Cava
+
+The coronary sinus
+
+2 © WW
+
+200 Antibodies are manufactured in
+
+The four pulmonary veins
+
+PLSBOOST.com
+
+T lymphocytes
+Red blood cells
+
+Platelets
+
+Visit PLS Boost to Get 20,000+ MCQs

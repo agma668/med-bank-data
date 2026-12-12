@@ -1,0 +1,12 @@
+{
+  "name": "med-bank-tools",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Portable PDF text-extraction + OCR toolchain (no admin installs)",
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38",
+    "@napi-rs/canvas": "^0.1.65",
+    "tesseract.js": "^5.1.1"
+  }
+}

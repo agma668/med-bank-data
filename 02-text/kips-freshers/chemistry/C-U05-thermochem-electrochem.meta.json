@@ -1,0 +1,54 @@
+{
+  "source": "D:/MED-BANK/01-pdfs/kips-freshers/chemistry/C-U05-thermochem-electrochem.pdf",
+  "base": "C-U05-thermochem-electrochem",
+  "total_pages": 7,
+  "extracted_pages": 7,
+  "ocr_pages": 5,
+  "total_chars": 17753,
+  "dpi": 400,
+  "pages": [
+    {
+      "page": 1,
+      "method": "text",
+      "note": "",
+      "chars": 412
+    },
+    {
+      "page": 2,
+      "method": "text",
+      "note": "",
+      "chars": 810
+    },
+    {
+      "page": 3,
+      "method": "ocr",
+      "note": "ocr_conf=66",
+      "chars": 3545
+    },
+    {
+      "page": 4,
+      "method": "ocr",
+      "note": "ocr_conf=75",
+      "chars": 4489
+    },
+    {
+      "page": 5,
+      "method": "ocr",
+      "note": "ocr_conf=71",
+      "chars": 3872
+    },
+    {
+      "page": 6,
+      "method": "ocr",
+      "note": "ocr_conf=79",
+      "chars": 3747
+    },
+    {
+      "page": 7,
+      "method": "ocr",
+      "note": "ocr_conf=42",
+      "chars": 878
+    }
+  ],
+  "generated_at": "2026-12-05T01:54:35.789Z"
+}

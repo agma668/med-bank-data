@@ -1,0 +1,342 @@
+fills to check: 116
+1/116 not-attached 0.00 C "Fructose" B-U09-reproduction-support-movement#1
+2/116 not-attached 0.50 C "Nuclear reaction" C-U05-thermochem-electrochem#3
+3/116 not-attached 0.40 C "Bonded with four different groups" C-U07-organic-hydrocarbons#13
+4/116 not-attached 0.00 D "All of these" C-U07-organic-hydrocarbons#13
+Estimating resolution as 554
+  ocr COMB-3-phy-eng-lr p2: 704 chars
+Estimating resolution as 362
+  ocr COMB-3-phy-eng-lr p3: 3154 chars
+Detected 253 diacritics
+Estimating resolution as 361
+  ocr COMB-3-phy-eng-lr p4: 3205 chars
+5/116 not-attached 0.00 D "None is true" COMB-3-phy-eng-lr#16
+6/116 not-attached 0.00 C "Pressure" P-U03-rotational-circular-fluid#3
+7/116 not-attached 0.00 D "Power" P-U03-rotational-circular-fluid#3
+8/116 attached 1.00 A "Progressive waves" P-U04-waves-vectors-equilibrium#1
+9/116 attached 1.00 C "Electromagnetic waves" P-U04-waves-vectors-equilibrium#1
+10/116 not-attached 0.00 B "Uniform" P-U06-electrostatics#13
+11/116 not-attached 0.33 D "Inversely proportional to distance" P-U06-electrostatics#13
+12/116 not-attached 0.00 B "Decrease" P-U06-electrostatics#3
+13/116 attached 0.75 A "Both have equal resistance" P-U07-current-electricity-ac#1
+14/116 not-attached 0.00 D "Neutral particles" P-U07-current-electricity-ac#2
+15/116 attached 1.00 A "Magnetic flux density" P-U08-electromagnetism-emi#0
+16/116 attached 1.00 A "Equal their rest mass energy" P-U09-electronics-modern-physics#1
+17/116 attached 1.00 C "Exceed their rest mass energy" P-U09-electronics-modern-physics#1
+18/116 attached 1.00 C "Wavelength" P-U09-electronics-modern-physics#3
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 328
+  ocr SW-english p6: 2034 chars
+Estimating resolution as 337
+  ocr SW-english p7: 1999 chars
+Detected 118 diacritics
+  ocr SW-english p8: 2760 chars
+19/116 attached 1.00 A "have worked" SW-english#13
+20/116 garbage 1.00 C "A3A201IMD" SW-lr#1
+21/116 garbage 0.00 C "A3A201IMD" SW-lr#1
+22/116 not-attached 0.00 B "Nucleic acid" EP-biology-u1-10#2
+23/116 not-attached 0.00 D "Vitamins" EP-biology-u1-10#2
+24/116 not-attached 0.00 C "Repolarization" EP-biology-u1-10#11
+25/116 not-attached 0.33 A "Dilate the pupil" EP-biology-u1-10#0
+26/116 not-attached 0.33 B "Accelerates the heartbeat" EP-biology-u1-10#0
+27/116 not-attached 0.00 B "Nucleic acid" EP-biology-u1-10#2
+28/116 not-attached 0.00 D "Vitamins" EP-biology-u1-10#2
+29/116 not-attached 0.00 B "Hyper- polarization" EP-biology-u1-10#11
+30/116 not-attached 0.00 A "Monococcus" EP-biology-u1-10#15
+31/116 attached 1.00 B "Accelerates the heartbeat" EP-biology-u1-10#0
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 330
+Detected 129 diacritics
+Estimating resolution as 363
+  ocr EP-biology-u1-10 p38: 2105 chars
+Estimating resolution as 368
+  ocr EP-biology-u1-10 p39: 2166 chars
+32/116 not-attached 0.00 C "XX-XY type" EP-biology-u1-10#8
+33/116 attached 1.00 A "XO-XX type" EP-biology-u1-10#8
+34/116 not-attached 0.00 C "Repolarization" EP-biology-u1-10#11
+35/116 not-attached 0.00 D "Polarization" EP-biology-u1-10#11
+36/116 not-attached 0.00 A "Copper (1) oxide" EP-chemistry-u1-10#1
+37/116 not-attached 0.00 B "Ether linkage" EP-chemistry-u1-10#13
+38/116 not-attached 0.00 A "Ester linkage" EP-chemistry-u1-10#13
+39/116 not-attached 0.00 B "Ether linkage" EP-chemistry-u1-10#13
+40/116 not-attached 0.00 A "Maleic acid" EP-chemistry-u1-10#42
+41/116 not-attached 0.00 A "Formation of silver copper alloy" EP-chemistry-u1-10#3
+42/116 not-attached 0.00 A "Ester linkage" EP-chemistry-u1-10#13
+43/116 not-attached 0.00 B "Ether linkage" EP-chemistry-u1-10#13
+44/116 not-attached 0.00 A "Maleic acid" EP-chemistry-u1-10#42
+45/116 not-attached 0.00 C "Phthalic acid" EP-chemistry-u1-10#42
+46/116 not-attached 0.33 D "All of the above" EP-chemistry-u1-10#42
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 370
+  ocr EP-chemistry-u1-10 p48: 2329 chars
+Detected 94 diacritics
+Estimating resolution as 378
+  ocr EP-chemistry-u1-10 p49: 2559 chars
+Detected 240 diacritics
+  ocr EP-chemistry-u1-10 p50: 1946 chars
+47/116 attached 1.00 B "2-Methylpropanoic acid" EP-chemistry-u1-10#42
+48/116 not-attached 0.00 D "dull" EP-english-u1-10#38
+49/116 not-attached 0.00 B "insidious" EP-english-u1-10#34
+50/116 not-attached 0.40 B "The students write the letters." EP-english-u1-10#8
+51/116 not-attached 0.40 B "The chef baked the cake." EP-english-u1-10#2
+52/116 not-attached 0.00 D "disparaging" EP-english-u1-10#36
+53/116 not-attached 0.00 C "Mass" PYQ-forces-motion#4
+54/116 attached 1.00 D "Weight" PYQ-forces-motion#4
+55/116 not-attached 0.33 C "Law of conservation of velocity" PYQ-forces-motion#5
+56/116 not-attached 0.00 D "All" PYQ-forces-motion#5
+57/116 not-attached 0.00 C "Gravitational force" PYQ-work-power-energy#6
+58/116 not-attached 0.00 C "Magnetic field per unit scalar area" Physics-set1-part2#6
+59/116 not-attached 0.00 D "Magnetic field per unit vector area" Physics-set1-part2#6
+Estimating resolution as 399
+Detected 124 diacritics
+  ocr UHS-2022-pastpaper-with-key p1: 2399 chars
+Estimating resolution as 831
+  ocr UHS-2022-pastpaper-with-key p2: 2896 chars
+Estimating resolution as 831
+Detected 93 diacritics
+  ocr UHS-2022-pastpaper-with-key p3: 3089 chars
+60/116 not-attached 0.00 C "Progesterone" UHS-2022-pastpaper-with-key#26
+61/116 not-attached 0.00 D "Cranium" UHS-2022-pastpaper-with-key#27
+62/116 not-attached 0.00 D "Medulla" UHS-2022-pastpaper-with-key#28
+Estimating resolution as 829
+  ocr UHS-2022-pastpaper-with-key p4: 2824 chars
+63/116 not-attached 0.00 D "Tiredness" UHS-2022-pastpaper-with-key#47
+Estimating resolution as 835
+  ocr UHS-2022-pastpaper-with-key p5: 3163 chars
+64/116 not-attached 0.00 C "Pedigree Analysis" UHS-2022-pastpaper-with-key#68
+Estimating resolution as 832
+Detected 80 diacritics
+  ocr UHS-2022-pastpaper-with-key p6: 2711 chars
+Estimating resolution as 835
+  ocr UHS-2022-pastpaper-with-key p7: 3208 chars
+65/116 not-attached 0.50 C "Fixed bonds" UHS-2022-pastpaper-with-key#105
+Estimating resolution as 836
+  ocr UHS-2022-pastpaper-with-key p8: 2952 chars
+66/116 attached 1.00 C "Both acids have similar melting point UHS-2022-pastpaper-with-key#120
+Estimating resolution as 838
+  ocr UHS-2022-pastpaper-with-key p9: 3265 chars
+67/116 attached 1.00 D "Frequency" UHS-2022-pastpaper-with-key#139
+68/116 attached 1.00 D "immediately" UHS-2022-pastpaper-with-key#140
+Estimating resolution as 798
+  ocr UHS-2022-pastpaper-with-key p10: 2763 chars
+69/116 not-attached 0.00 D "mass" UHS-2022-pastpaper-with-key#156
+Estimating resolution as 837
+  ocr UHS-2022-pastpaper-with-key p11: 2953 chars
+70/116 not-attached 0.00 C "Gamma" UHS-2022-pastpaper-with-key#175
+71/116 not-attached 0.00 D "Pox virus" UHS-2023-pastpaper-with-key#37
+Estimating resolution as 835
+  ocr UHS-2023-pastpaper-with-key p5: 1784 chars
+72/116 attached 1.00 C "Blue green algae" UHS-2023-pastpaper-with-key#49
+73/116 attached 1.00 D "Cyanobacteria" UHS-2023-pastpaper-with-key#49
+Estimating resolution as 733
+  ocr UHS-2023-pastpaper-with-key p6: 1621 chars
+Estimating resolution as 776
+  ocr UHS-2023-pastpaper-with-key p7: 1357 chars
+Estimating resolution as 782
+  ocr UHS-2023-pastpaper-with-key p8: 2040 chars
+74/116 attached 1.00 C "Chalcogens" UHS-2023-pastpaper-with-key#84
+Estimating resolution as 731
+  ocr UHS-2023-pastpaper-with-key p10: 1523 chars
+Estimating resolution as 780
+  ocr UHS-2023-pastpaper-with-key p11: 1485 chars
+Estimating resolution as 732
+  ocr UHS-2023-pastpaper-with-key p12: 1667 chars
+75/116 attached 1.00 B "Mass" UHS-2023-pastpaper-with-key#134
+76/116 not-attached 0.00 D "Sievert" UHS-2023-pastpaper-with-key#134
+Estimating resolution as 749
+  ocr UHS-2023-pastpaper-with-key p13: 1794 chars
+77/116 attached 1.00 A "Their momentums are same" UHS-2023-pastpaper-with-key#157
+78/116 attached 1.00 C "Charge" UHS-2023-pastpaper-with-key#167
+79/116 not-attached 0.00 C "Pair production" UHS-2023-pastpaper-with-key#171
+Estimating resolution as 777
+  ocr UHS-2023-pastpaper-with-key p17: 1472 chars
+80/116 not-attached 0.00 C "North" UHS-2023-pastpaper-with-key#179
+Estimating resolution as 749
+  ocr UHS-2023-pastpaper-with-key p18: 2093 chars
+Estimating resolution as 731
+  ocr UHS-2023-pastpaper-with-key p19: 0 chars
+81/116 attached 1.00 C "Decked" UHS-2023-pastpaper-with-key#194
+82/116 attached 1.00 D "Floral" UHS-2023-pastpaper-with-key#194
+Estimating resolution as 793
+  ocr UHS-2023-pastpaper-with-key p20: 2142 chars
+Estimating resolution as 785
+  ocr UHS-2023-pastpaper-with-key p21: 1869 chars
+83/116 not-attached 0.00 C "Sarcomere" UHS-2023-pastpaper-with-key#24
+84/116 attached 1.00 A "Ovary" UHS-2023-pastpaper-with-key#26
+85/116 not-attached 0.00 A "Phospholipids" UHS-2023-pastpaper-with-key#48
+86/116 not-attached 0.00 D "Cyanobacteria" UHS-2023-pastpaper-with-key#49
+87/116 not-attached 0.50 C "External respiration" UHS-2023-pastpaper-with-key#53
+88/116 not-attached 0.00 B "polar covalent bonds" UHS-2023-pastpaper-with-key#59
+89/116 not-attached 0.00 D "Decarboxylase" UHS-2023-pastpaper-with-key#62
+Estimating resolution as 779
+  ocr UHS-2023-pastpaper-with-key p26: 1710 chars
+Detected 47 diacritics
+  ocr UHS-2023-pastpaper-with-key p27: 1503 chars
+Estimating resolution as 742
+  ocr UHS-2023-pastpaper-with-key p28: 1757 chars
+90/116 not-attached 0.67 A "Alkaline earth metals" UHS-2023-pastpaper-with-key#100
+Estimating resolution as 747
+  ocr UHS-2023-pastpaper-with-key p29: 1239 chars
+91/116 attached 1.00 D "Tautomers" UHS-2023-pastpaper-with-key#122
+92/116 not-attached 0.00 B "Mass" UHS-2023-pastpaper-with-key#134
+Estimating resolution as 793
+  ocr UHS-2023-pastpaper-with-key p34: 1730 chars
+93/116 attached 1.00 D "Positive" UHS-2023-pastpaper-with-key#168
+94/116 not-attached 0.00 A "Regular verb" UHS-2023-pastpaper-with-key#177
+95/116 not-attached 0.00 A "East" UHS-2023-pastpaper-with-key#179
+96/116 not-attached 0.00 B "sinking" UHS-2023-pastpaper-with-key#188
+97/116 attached 1.00 A "found" UHS-2023-pastpaper-with-key#190
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_w.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_..".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_t.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_l.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_3.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_6.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_0.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Helvetica_path_o.".
+Estimating resolution as 684
+Image too small to scale!! (2x36 vs min width of 3)
+Line cannot be recognized!!
+  ocr UHS-2024-pastpaper-with-key p14: 1584 chars
+Estimating resolution as 634
+Detected 93 diacritics
+  ocr UHS-2024-pastpaper-with-key p15: 2627 chars
+Estimating resolution as 634
+  ocr UHS-2024-pastpaper-with-key p16: 1534 chars
+98/116 attached 0.83 A "Tha first space traveller was Dennis" UHS-2024-pastpaper-with-key#193
+Estimating resolution as 575
+  ocr BIO-U07 p1: 2399 chars
+Estimating resolution as 279
+  ocr BIO-U07 p2: 1813 chars
+99/116 attached 1.00 D "Seventy two" BIO-U07#5
+100/116 not-attached 0.60 B "One has half the range" PHY-U01#1
+101/116 not-attached 0.00 D "baryons" NUMS-Dogars-solved-papers#109
+102/116 not-attached 0.00 D "Accidental" NUMS-Dogars-solved-papers#187
+103/116 not-attached 0.00 D "Diesel fuel" NUMS-Dogars-solved-papers#132
+Estimating resolution as 282
+Detected 14 diacritics
+  ocr STEP-FLP1-marked p1: 2397 chars
+Estimating resolution as 364
+Detected 807 diacritics
+  ocr STEP-FLP1-marked p2: 2584 chars
+Estimating resolution as 357
+Detected 1054 diacritics
+  ocr STEP-FLP1-marked p3: 2904 chars
+104/116 not-attached 0.00 A "Extended euchromatin" STEP-FLP1-marked#33
+105/116 not-attached 0.00 C "Epistasis" STEP-FLP2-marked#4
+Estimating resolution as 368
+Detected 910 diacritics
+  ocr ETEA-RECONDUCTED-2023 p12: 2495 chars
+Estimating resolution as 780
+  ocr ETEA-RECONDUCTED-2023 p13: 1998 chars
+Estimating resolution as 787
+  ocr ETEA-RECONDUCTED-2023 p14: 2656 chars
+106/116 attached 1.00 C "Told her professors" ETEA-RECONDUCTED-2023#180
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 781
+  ocr SZABMU-MDCAT-RECONDUCT-2024 p11: 938 chars
+Estimating resolution as 424
+Detected 265 diacritics
+  ocr SZABMU-MDCAT-RECONDUCT-2024 p12: 592 chars
+Estimating resolution as 456
+  ocr SZABMU-MDCAT-RECONDUCT-2024 p13: 1143 chars
+107/116 not-attached 0.00 C "Volt" SZABMU-MDCAT-RECONDUCT-2024#97
+Estimating resolution as 441
+Detected 284 diacritics
+  ocr SZABMU-MDCAT-RECONDUCT-2024 p17: 1173 chars
+Estimating resolution as 439
+Detected 344 diacritics
+  ocr SZABMU-MDCAT-RECONDUCT-2024 p18: 630 chars
+Estimating resolution as 454
+Detected 163 diacritics
+  ocr SZABMU-MDCAT-RECONDUCT-2024 p19: 997 chars
+108/116 not-attached 0.00 A "Methane" SZABMU-MDCAT-RECONDUCT-2024#148
+Estimating resolution as 443
+Detected 117 diacritics
+  ocr HEC-2018-past-paper-with-key p2: 640 chars
+Estimating resolution as 635
+Detected 44 diacritics
+  ocr HEC-2018-past-paper-with-key p3: 404 chars
+Estimating resolution as 677
+  ocr HEC-2018-past-paper-with-key p4: 309 chars
+109/116 attached 1.00 B "m/e value" HEC-2018-past-paper-with-key#18
+Estimating resolution as 184
+  ocr HEC-2018-past-paper-with-key p8: 808 chars
+Estimating resolution as 571
+  ocr HEC-2018-past-paper-with-key p9: 688 chars
+Estimating resolution as 622
+  ocr HEC-2018-past-paper-with-key p10: 11 chars
+110/116 attached 1.00 A "Lateral meristem" HEC-2018-past-paper-with-key#58
+Warning: UnknownErrorException: Ensure that the `standardFontDataUrl` API parameter is provided.
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_S.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_c.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_a.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_n.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_e.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_d.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_ .".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_w.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_i.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_t.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_h.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_C.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_m.".
+Warning: getPathGenerator - ignoring character: "Error: Requesting object that isn't resolved yet Times_path_r.".
+Estimating resolution as 175
+  ocr HEC-past-papers p3: 746 chars
+Estimating resolution as 533
+  ocr HEC-past-papers p4: 819 chars
+Estimating resolution as 554
+  ocr HEC-past-papers p5: 705 chars
+111/116 attached 1.00 C "nicotine + water" HEC-past-papers#24
+Estimating resolution as 569
+  ocr HEC-past-papers p6: 601 chars
+112/116 not-attached 0.00 B "Acidic" HEC-past-papers#30
+113/116 not-attached 0.00 C "Neutral" HEC-past-papers#30
+Estimating resolution as 555
+  ocr HEC-past-papers p13: 801 chars
+Estimating resolution as 388
+  ocr HEC-past-papers p14: 604 chars
+Estimating resolution as 581
+  ocr HEC-past-papers p15: 604 chars
+114/116 attached 1.00 C "Saprophytes" HEC-past-papers#83
+115/116 not-attached 0.00 B "Acidic" HEC-past-papers#30
+116/116 not-attached 0.00 C "Neutral" HEC-past-papers#30
+verdicts: {"not-attached":80,"attached":34,"garbage":2}
+Estimating resolution as 581
